@@ -13,38 +13,38 @@
 
 | النسخة | الاسم القديم | الحجم (MB) | الجديد باختصار | افتح |
 |:---:|---|:---:|---|:---:|
-| v01 | kobsola-site.html | 0.16 | النسخة الأساسية: 65 كبسولة و3 صور | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v01-basic.html) |
-| v02 | كبسولة روحية.html | 1.14 | واجهة جديدة: رئيسية وأقسام وبطاقات، 75 كبسولة و45 صورة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v02.html) |
-| v03 | كبسولة روحية (1).html | 1.14 | مطابقة تمامًا لـ v02 | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v03.html) |
-| v04 | كبسولة روحية (2).html | 1.75 | حركات وتأثيرات، 64 صورة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v04.html) |
-| v05 | كبسولة روحية (3).html | 2.26 | 4 لغات، وضع ليلي ونهاري، حذف 6 كبسولات | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v05.html) |
-| v06 | كبسولة روحية (4).html | 2.26 | مطابقة تمامًا لـ v05 | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v06.html) |
-| v07 | كبسولة روحية (5).html | 2.33 | نافذة القراءة، الألعاب، المفضلة، الكبسولة العشوائية | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v07.html) |
-| v08 | كبسولة روحية (6).html | 2.33 | «مين أنا؟»: المعلومة المجهولة لا تُحسب نفيًا | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v08.html) |
-| v09 | كبسولة روحية (7).html | 2.35 | «مين أنا؟»: تدقيق صفات الشخصيات | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v09.html) |
-| v10 | كبسولة روحية (8).html | 2.36 | ترجمة واجهة اللعبة، إمكانية وصول أفضل، شريط الروابط | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v10.html) |
-| v11 | index.html | 2.36 | بحث أذكى، 72 صفة في «مين أنا؟» | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v11.html) |
-| v12 | كبسولة روحية (9).html | 2.38 | أرشيف المناسبات الكنسية (12 مناسبة) | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v12.html) |
-| v13 | كبسولة روحية (10).html | 2.38 | ألوان هوية رحلة الإصحاح (كحلي وذهبي وعاجي) | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v13.html) |
-| v14 | رحلة الإصحاح.html | 2.38 | اسم «رحلة الإصحاح» وعدّاد اليوم وروابط القناتين | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v14.html) |
-| v15 | كبسولة روحية × رحلة الإصحاح.html | 2.88 | اسم الموقع المشترك، أقسام رحلة الإصحاح بصورها، 20 مناسبة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v15.html) |
-| v16 | كبسولة روحية × رحلة الإصحاح (1).html | 2.88 | تقسيم الأقسام إلى مجموعتين | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v16.html) |
-| v17 | كبسولة روحية × رحلة الإصحاح (2).html | 2.93 | لوجو رحلة الإصحاح، «ردود على أسئلتكم» بعرض كامل | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v17.html) |
-| v18 | كبسولة روحية × رحلة الإصحاح (3).html | 2.93 | ميزة «كلمة من القلب» | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v18.html) |
-| v19 | كبسولة روحية × رحلة الإصحاح (4).html | 2.94 | تحسين تفاعل «كلمة من القلب» ومرجع الآية | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v19.html) |
-| v20 | كبسولة روحية × رحلة الإصحاح (5).html | 2.94 | استجابة للشاشات وأداء أفضل | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v20.html) |
-| v21 | كبسولة روحية × رحلة الإصحاح (6).html | 3.03 | +41 كبسولة (111)، قسم الآيات، روابط وخط عريض داخل النص | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v21.html) |
-| v22 | index(1).html | 3.05 | أول شريط تنقل بقائمة جانبية وقائمة الألعاب | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v22.html) |
-| v23 | كبسولة روحية × رحلة الإصحاح (7).html | 3.04 | شريط علوي مبسّط وقائمة جانبية، توثيق صفات «مين أنا؟» | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v23.html) |
-| v24 | كبسولة روحية × رحلة الإصحاح (8).html | 3.07 | +8 كبسولات (119)، 26 مناسبة، صفحة المناسبة والتاريخ القبطي | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v24.html) |
-| v25 | كبسولة روحية × رحلة الإصحاح (10).html | 3.10 | +4 كبسولات (123)، 38 مناسبة، اختيار نوع المناسبات | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v25.html) |
-| v26 | كبسولة روحية × رحلة الإصحاح (11).html | 3.10 | تنقل بين الأشهر القبطية والمناسبات، 36 مناسبة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v26.html) |
-| v27 | — | 3.12 | +2 كبسولة (125) | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v27.html) |
-| v28 | V28.html | 3.12 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v28.html) |
-| v29 | رحلة الإصحاح (1).html | 3.18 | +2 صورة (111) | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v29.html) |
-| v30 | رحلة الإصحاح (2).html | 3.18 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v30.html) |
-| v31 | index.html | 3.18 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v31.html) |
-| v32 | index.html | 3.19 | تعديل 17 كبسولة | [افتح](https://rafael09tarek.github.io/Coptic-Orthodox/versions/v32.html) |
+| v01 | kobsola-site.html | 0.16 | النسخة الأساسية: 65 كبسولة و3 صور | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v01-basic.html) |
+| v02 | كبسولة روحية.html | 1.14 | واجهة جديدة: رئيسية وأقسام وبطاقات، 75 كبسولة و45 صورة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v02.html) |
+| v03 | كبسولة روحية (1).html | 1.14 | مطابقة تمامًا لـ v02 | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v03.html) |
+| v04 | كبسولة روحية (2).html | 1.75 | حركات وتأثيرات، 64 صورة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v04.html) |
+| v05 | كبسولة روحية (3).html | 2.26 | 4 لغات، وضع ليلي ونهاري، حذف 6 كبسولات | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v05.html) |
+| v06 | كبسولة روحية (4).html | 2.26 | مطابقة تمامًا لـ v05 | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v06.html) |
+| v07 | كبسولة روحية (5).html | 2.33 | نافذة القراءة، الألعاب، المفضلة، الكبسولة العشوائية | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v07.html) |
+| v08 | كبسولة روحية (6).html | 2.33 | «مين أنا؟»: المعلومة المجهولة لا تُحسب نفيًا | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v08.html) |
+| v09 | كبسولة روحية (7).html | 2.35 | «مين أنا؟»: تدقيق صفات الشخصيات | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v09.html) |
+| v10 | كبسولة روحية (8).html | 2.36 | ترجمة واجهة اللعبة، إمكانية وصول أفضل، شريط الروابط | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v10.html) |
+| v11 | index.html | 2.36 | بحث أذكى، 72 صفة في «مين أنا؟» | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v11.html) |
+| v12 | كبسولة روحية (9).html | 2.38 | أرشيف المناسبات الكنسية (12 مناسبة) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v12.html) |
+| v13 | كبسولة روحية (10).html | 2.38 | ألوان هوية رحلة الإصحاح (كحلي وذهبي وعاجي) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v13.html) |
+| v14 | رحلة الإصحاح.html | 2.38 | اسم «رحلة الإصحاح» وعدّاد اليوم وروابط القناتين | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v14.html) |
+| v15 | كبسولة روحية × رحلة الإصحاح.html | 2.88 | اسم الموقع المشترك، أقسام رحلة الإصحاح بصورها، 20 مناسبة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v15.html) |
+| v16 | كبسولة روحية × رحلة الإصحاح (1).html | 2.88 | تقسيم الأقسام إلى مجموعتين | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v16.html) |
+| v17 | كبسولة روحية × رحلة الإصحاح (2).html | 2.93 | لوجو رحلة الإصحاح، «ردود على أسئلتكم» بعرض كامل | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v17.html) |
+| v18 | كبسولة روحية × رحلة الإصحاح (3).html | 2.93 | ميزة «كلمة من القلب» | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v18.html) |
+| v19 | كبسولة روحية × رحلة الإصحاح (4).html | 2.94 | تحسين تفاعل «كلمة من القلب» ومرجع الآية | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v19.html) |
+| v20 | كبسولة روحية × رحلة الإصحاح (5).html | 2.94 | استجابة للشاشات وأداء أفضل | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v20.html) |
+| v21 | كبسولة روحية × رحلة الإصحاح (6).html | 3.03 | +41 كبسولة (111)، قسم الآيات، روابط وخط عريض داخل النص | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v21.html) |
+| v22 | index(1).html | 3.05 | أول شريط تنقل بقائمة جانبية وقائمة الألعاب | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v22.html) |
+| v23 | كبسولة روحية × رحلة الإصحاح (7).html | 3.04 | شريط علوي مبسّط وقائمة جانبية، توثيق صفات «مين أنا؟» | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v23.html) |
+| v24 | كبسولة روحية × رحلة الإصحاح (8).html | 3.07 | +8 كبسولات (119)، 26 مناسبة، صفحة المناسبة والتاريخ القبطي | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v24.html) |
+| v25 | كبسولة روحية × رحلة الإصحاح (10).html | 3.10 | +4 كبسولات (123)، 38 مناسبة، اختيار نوع المناسبات | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v25.html) |
+| v26 | كبسولة روحية × رحلة الإصحاح (11).html | 3.10 | تنقل بين الأشهر القبطية والمناسبات، 36 مناسبة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v26.html) |
+| v27 | — | 3.12 | +2 كبسولة (125) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v27.html) |
+| v28 | V28.html | 3.12 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v28.html) |
+| v29 | رحلة الإصحاح (1).html | 3.18 | +2 صورة (111) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v29.html) |
+| v30 | رحلة الإصحاح (2).html | 3.18 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v30.html) |
+| v31 | index.html | 3.18 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v31.html) |
+| v32 | index.html | 3.19 | تعديل 17 كبسولة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v32.html) |
 | v33 | v33.html | 3.19 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v33.html) |
 
 ## التفاصيل
