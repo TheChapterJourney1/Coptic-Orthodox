@@ -4,9 +4,17 @@
 
 ### À propos du projet
 
-**Voyage du Chapitre** est la chaîne principale et son site compagnon. Elle invite à parcourir la Bible chapitre après chapitre, à découvrir les événements, les personnages, le contexte et les messages spirituels des Écritures, puis à relier cette Parole à la vie quotidienne dans la perspective de l’Église copte orthodoxe.
+**Voyage du Chapitre (رحلة الإصحاح)** est un projet copte orthodoxe fondé sur une idée simple : lire un chapitre de la Bible chaque jour. Son message est de former une habitude quotidienne avec la Parole de Dieu et d’aider chacun à comprendre l’Écriture de façon progressive et cohérente, en suivant l’ordre des livres et des chapitres, avec le recours aux commentaires des Pères de l’Église et à l’enseignement de l’Église copte orthodoxe.
 
-**Capsule Spirituelle** a commencé comme une chaîne WhatsApp indépendante. Elle est devenue une rubrique importante de Voyage du Chapitre, où son contenu spirituel et éducatif se poursuit aux côtés des autres rubriques de la chaîne. Plus de 440 abonnés prennent part à ce parcours.
+**Le contenu repose sur :**
+- la lecture quotidienne des chapitres de la Bible ;
+- le suivi de l’enchaînement des livres, des événements et des personnages bibliques ;
+- la compréhension du texte, de son contexte et de son sens ;
+- la méditation des messages spirituels tirés de chaque chapitre.
+
+**Lien avec Capsule Spirituelle (كبسولة روحية).** Capsule Spirituelle était notre identité précédente. Nous y avons partagé des contenus courts et variés sur la foi et la doctrine, la Bible, l’histoire de l’Église et les saints, ainsi que d’autres sujets spirituels et ecclésiaux, sous forme de capsules isolées et parfois de séries en plusieurs parties. Nous avons ensuite rejoint la chaîne Voyage du Chapitre, qui existait déjà : notre activité s’inscrit désormais dans son cadre et son projet plus larges. Nous n’avons pas créé une nouvelle chaîne, et il ne s’agit pas d’un simple changement de nom. La diversité des capsules précédentes continue d’enrichir le projet sans effacer son idée centrale : le voyage quotidien à travers la Bible, chapitre après chapitre.
+
+**Le rôle de ce site.** Le site est l’espace qui rassemble le contenu, les archives et les outils interactifs. Le contenu de Capsule Spirituelle n’est ni perdu ni abandonné : il reste conservé ici afin que les abonnés puissent y revenir à tout moment.
 
 ### ✨ Explorer le contenu
 - **Capsules spirituelles :** parcourez une bibliothèque de courts contenus sur la foi et la vie chrétienne.
