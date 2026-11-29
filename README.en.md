@@ -4,9 +4,17 @@
 
 ### About the Project
 
-**Chapter Journey** is the main Bible-reading channel and its companion website, guiding readers through Scripture one chapter at a time. It explores biblical events, people, context, and spiritual messages from a Coptic Orthodox perspective, helping connect the biblical text with everyday life.
+**The Chapter Journey (رحلة الإصحاح)** is a Coptic Orthodox project built around one simple idea: reading one chapter of the Bible every day. Its message is to form a daily habit with the word of God and to help followers understand Scripture gradually and coherently, following the sequence of the books and chapters with reference to the commentaries of the Church Fathers and the teaching of the Coptic Orthodox Church.
 
-**Spiritual Capsule** began as an independent WhatsApp channel and has become an important feature within Chapter Journey. It continues as a dedicated space for short spiritual and educational content alongside the channel's other sections. More than 440 followers are part of the journey.
+**The content is built on:**
+- Daily reading of Bible chapters.
+- Following the sequence of the books, events, and biblical characters.
+- Understanding the text, its context, and its meaning.
+- Reflecting on the spiritual messages drawn from each chapter.
+
+**Relation to Spiritual Capsule (كبسولة روحية).** Spiritual Capsule was our previous identity. Through it we shared short, varied content on faith and doctrine, the Bible, Church history and the saints, and other spiritual and Church topics, as single capsules and sometimes as multi-part series. We then joined the already existing Chapter Journey channel, so our activity now belongs to its wider scope and project. We did not start a new channel, and this is not only a change of name. The variety of the earlier capsules continues to enrich the project without overshadowing its core idea: the daily journey through the Bible, chapter after chapter.
+
+**The role of this website.** The website is the space that gathers the content, the archive, and the interactive tools. The earlier Spiritual Capsule content is not lost or discontinued; it stays preserved here so followers can return to it at any time.
 
 ### ✨ Explore the Content
 - **Spiritual Capsules:** Browse a library of short-form content on faith and Christian life.
