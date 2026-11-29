@@ -46,6 +46,7 @@
 | v31 | index.html | 3.18 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v31.html) |
 | v32 | index.html | 3.19 | تعديل 17 كبسولة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v32.html) |
 | v33 | v33.html | 3.19 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v33.html) |
+| v34 | index (3).html | 3.20 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v34.html) |
 
 ## التفاصيل
 
@@ -246,6 +247,14 @@
 ### v33 — رفع تلقائي من تيليجرام
 - الملف المرفوع: v33.html (3,340,769 بايت).
 - الحجم: +25 بايت عن v32.
+- الكبسولات: 125 ← 125.
+  - بدون تغيير.
+- الصور (WebP): 111 ← 111.
+- هذا الوصف آلي من الأرقام فقط. تغييرات الواجهة والوظائف ما اتحلّلتش، والنسخة ما اتفتحتش في متصفح.
+
+### v34 — رفع تلقائي من تيليجرام
+- الملف المرفوع: index (3).html (3,355,266 بايت).
+- الحجم: +14,497 بايت عن v33.
 - الكبسولات: 125 ← 125.
   - بدون تغيير.
 - الصور (WebP): 111 ← 111.
