@@ -1,57 +1,36 @@
-# ✝️ Coptic Orthodox — English
+# ✝️ The Chapter Journey (رحلة الإصحاح)
 
-## 🇬🇧 English
+[العربية](README.ar.md) · [English](README.en.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-### About the Project
+**The Chapter Journey** is a Coptic Orthodox website that goes with the «Chapter Journey» WhatsApp channel, which reads one chapter of the Bible with you every day. The site brings Bible verses and short spiritual reflections, a church occasions archive, games and a personal notebook together in one place.
 
-**The Chapter Journey (رحلة الإصحاح)** is a Coptic Orthodox project built around one simple idea: reading one chapter of the Bible every day. Its message is to form a daily habit with the word of God and to help followers understand Scripture gradually and coherently, following the sequence of the books and chapters with reference to the commentaries of the Church Fathers and the teaching of the Coptic Orthodox Church.
+🌐 **Website:** https://thechapterjourney1.github.io/Coptic-Orthodox/
+💬 **WhatsApp channel:** https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N
 
-**The content is built on:**
-- Daily reading of Bible chapters.
-- Following the sequence of the books, events, and biblical characters.
-- Understanding the text, its context, and its meaning.
-- Reflecting on the spiritual messages drawn from each chapter.
+## What you will find
 
-**Relation to Spiritual Capsule (كبسولة روحية).** Spiritual Capsule was our previous identity. Through it we shared short, varied content on faith and doctrine, the Bible, Church history and the saints, and other spiritual and Church topics, as single capsules and sometimes as multi-part series. We then joined the already existing Chapter Journey channel, so our activity now belongs to its wider scope and project. We did not start a new channel, and this is not only a change of name. The variety of the earlier capsules continues to enrich the project without overshadowing its core idea: the daily journey through the Bible, chapter after chapter.
+- **Home:** a counter ("Today is day N of the Chapter Journey"), the Coptic date, a "Today in the Church" card for the current occasion or fast (for example the Nativity Fast, day 9 of 43), and a "Message from Heaven" button that gives you a random message.
+- **Sections:** Everything About the Bible (stories, parables, verses), Doctrine & Rites, Series (including the Book of the Fifty Days), Church History (Coptic language, icon stories, church history), and "Whoever asks won't get lost" (questions from followers with replies).
+- **Church Occasions Archive:** major and minor feasts of the Lord, church fasts and other occasions, browsed as an image carousel or a monthly calendar, with search, Coptic and Gregorian dates and notes on movable feasts.
+- **Games:** the Knowledge Challenge (10 questions, 10 points per correct answer, plus 3 if you answer in under 8 seconds, with an explanation and a reference) and "Who Am I?" (think of a character and the game tries to guess it; 60 characters in its database for now).
+- **My Journey Notebook:** a private place for your reflections, verses and questions. Everything you write stays on your device only.
+- **Favorites and search:** save what you like on your device and search all content from the search bar.
+- **Look and feel:** dark and light modes, a navy and gold design, and a layout that works on phones, tablets and computers.
 
-**The role of this website.** The website is the space that gathers the content, the archive, and the interactive tools. The earlier Spiritual Capsule content is not lost or discontinued; it stays preserved here so followers can return to it at any time.
+## Languages
 
-### ✨ Explore the Content
-- **Spiritual Capsules:** Browse a library of short-form content on faith and Christian life.
-- **Multi-part Series:** Follow connected topics in order, from the series introduction through its individual parts.
-- **Dedicated Sections:** Explore *Doctrine in a Hymn*, *Book in the Fifty Days*, *A Liturgical Moment*, *The Story Behind an Icon*, *Coptic Language*, *Ask and Learn*, and *A Message from Heaven*.
-- **Bible and Faith:** Biblical stories and parables, selected verses and reflections, doctrinal topics, questions, and answers.
-- **Rites and Tradition:** Content about prayer, the Divine Liturgy, sacraments, incense, icons, and fasting.
-- **Church History:** People, Church figures, councils, and important moments in Church history.
+The interface comes in four languages: Arabic, English, French and German, switched from the language button at the top. The content texts (verses, reflections, questions and game questions) are in Arabic only for now.
 
-### 🗓️ Church Occasions Archive
-Explore Church feasts, fasts, and commemorations in one organized archive:
-- Feasts of the Lord, Church fasts, and Holy Week.
-- Saints’ commemorations, Coptic occasions, and other observances.
-- Browse by category, chronological order, or name, and search for a specific occasion.
-- View Coptic and Gregorian dates, with notes for movable feasts connected to the date of Easter.
-- Find related Spiritual Capsules when content is available for an occasion.
+## Screenshots
 
-### 🎮 Interactive Games and Challenges
-- **Knowledge Challenge:** A 10-question round covering the Bible, Orthodox faith, and Church history.
-- Each answer is followed by the correct answer, an explanation, and a reference.
-- Scoring: 10 points for each correct answer, plus 3 bonus points for a correct answer submitted within the first 8 seconds.
-- Every round offers a fresh set of questions, followed by a results summary showing correct and incorrect answers and the best score saved on the device.
-- **“Who Am I?”:** Think of a biblical character or a figure from Orthodox Christian history. Answer the questions and let the game try to identify the person. Available responses include Yes, Probably, Probably Not, No, and I Don’t Know.
+| Home | Sections | Occasions archive |
+|:---:|:---:|:---:|
+| ![Home](assets/IMG-20261203-WA0011.jpg) | ![Sections](assets/IMG-20261203-WA0012.jpg) | ![Occasions archive](assets/IMG-20261203-WA0013.jpg) |
 
-### 🎨 Appearance and Personalization
-- **Four interface languages:** 🇪🇬 Arabic, 🇬🇧 English, 🇫🇷 French, and 🇩🇪 German, selectable from the language menu.
-- **Dark and Light Modes:** Switch between the two appearances whenever you like.
-- **Distinct Color Identity:** Dark mode uses a deep navy background with gold accents; light mode uses a bright background with purple and gold accents.
-- **Favorites:** Save capsules to revisit later. Favorites are stored locally on your device.
-- **Search:** Find content by capsule title or keywords.
-- **Random Capsule:** Let the site choose a capsule when you are not sure what to read.
-- **Simple Navigation:** Browse sections and move between views with navigation designed to respect right-to-left Arabic layout.
-- **Responsive Design:** Built for comfortable use on phones, tablets, and desktop computers.
+| Knowledge Challenge | Who Am I? | My Journey Notebook |
+|:---:|:---:|:---:|
+| ![Knowledge Challenge](assets/IMG-20261203-WA0014.jpg) | ![Who Am I?](assets/IMG-20261203-WA0015.jpg) | ![My Journey Notebook](assets/IMG-20261203-WA0016.jpg) |
 
-### 🤝 Follow and Get in Touch
-The site links to the **Spiritual Capsule** WhatsApp channel for new capsules and the **Chapter Journey** channel for a daily Bible chapter. It also provides ways to send a question or feedback and get in touch.
+> The images on the site are imaginary and AI-generated. The screenshots above are from the mobile layout, taken on December 3, 2026.
 
-> **Language note:** The interface is available in the four languages listed above. The published capsule and biblical content is primarily in Arabic; changing the interface language does not mean every content text has been fully translated.
-
----
+— By Rafael Tarek

@@ -1,9 +1,11 @@
 <div align="center">
 
-# ✝️ Coptic Orthodox
-### The Chapter Journey · رحلة الإصحاح
+# ✝️ رحلة الإصحاح · The Chapter Journey
 
-*A Coptic Orthodox daily journey through the Bible, one chapter at a time. Spiritual Capsule (كبسولة روحية) lives on as its own section of this site.*
+*موقع قبطي أرثوذكسي بيمشي مع قناة «رحلة الإصحاح»: إصحاح من الكتاب المقدس كل يوم.*
+*A Coptic Orthodox website that goes with the Chapter Journey channel: one Bible chapter every day.*
+
+🌐 [https://thechapterjourney1.github.io/Coptic-Orthodox/](https://thechapterjourney1.github.io/Coptic-Orthodox/) · 💬 [WhatsApp](https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N)
 
 **🌍 اختر لغتك · Choose your language · Choisissez votre langue · Sprache wählen**
 
@@ -15,71 +17,18 @@
 
 ---
 
-## ✨ About the project
+## What is in the site
 
-**The Chapter Journey (رحلة الإصحاح)** is a Coptic Orthodox project built around one simple idea: reading one chapter of the Bible every day. Its message is to form a daily habit with the word of God and to help followers understand Scripture gradually and coherently, following the sequence of the books and chapters with reference to the commentaries of the Church Fathers and the teaching of the Coptic Orthodox Church.
+Home with a day counter and a "Today in the Church" card · Sections (Bible, doctrine and rites, series, church history, questions and answers) · Church occasions archive (feasts, fasts, calendar) · Games (Knowledge Challenge, Who Am I?) · My Journey Notebook (private, stored on your device) · Favorites and search · Dark and light modes · Interface in Arabic, English, French and German (content texts are in Arabic only for now).
 
-**The content is built on:**
+## Screenshots
 
-- Daily reading of Bible chapters.
-- Following the sequence of the books, events, and biblical characters.
-- Understanding the text, its context, and its meaning.
-- Reflecting on the spiritual messages drawn from each chapter.
+| 🇪🇬 العربية | 🇬🇧 English | 🇫🇷 Français | 🇩🇪 Deutsch |
+|:---:|:---:|:---:|:---:|
+| ![ar](assets/IMG-20261203-WA0005.jpg) | ![en](assets/IMG-20261203-WA0011.jpg) | ![fr](assets/IMG-20261203-WA0017.jpg) | ![de](assets/IMG-20261203-WA0023.jpg) |
+| ![ar](assets/IMG-20261203-WA0007.jpg) | ![en](assets/IMG-20261203-WA0013.jpg) | ![fr](assets/IMG-20261203-WA0019.jpg) | ![de](assets/IMG-20261203-WA0025.jpg) |
 
-**Relation to Spiritual Capsule (كبسولة روحية).** The Chapter Journey is the main identity of the project and of this website. Spiritual Capsule is a standalone section within it, with its own name, content, and character. It shares short, varied content on faith and doctrine, the Bible, Church history and the saints, and other spiritual and Church topics, as single capsules and sometimes as multi-part series. The team joined the already existing Chapter Journey channel, so its activity belongs to the channel's wider scope and project; we did not start a new channel. The variety of the capsules continues to enrich the project without overshadowing its core idea: the daily journey through the Bible, chapter after chapter.
-
-**The role of this website.** The website is the space that gathers the content, the archive, and the interactive tools. The Spiritual Capsule content is preserved here and stays available, so followers can return to it at any time.
-
-## 🌿 What you'll find
-
-| | |
-|---|---|
-| 📅 **Today in the Church** | The home page shows today's occasion or fast, a short note about it, and the capsules related to it |
-| 📚 **Capsules** | Spiritual capsules in themed sections, with connected series |
-| 📖 **Bible & faith** | Biblical stories, doctrine, Church history, rites, and tradition |
-| 🗓️ **Feast archive** | Church feasts, fasts, and commemorations on an interactive timeline |
-| 🎮 **Games** | A Bible knowledge challenge and the "Who Am I?" game |
-| 🔎 **Search** | Quick search across the capsules |
-| ❤️ **Favorites** | Save capsules on your own device and come back to them |
-| 🖼️ **Share as image** | Turn any capsule into a ready-to-share picture |
-| 🎲 **Random capsule** | Discover something new with one tap |
-| 🌗 **Light & dark** | Two themes in navy and gold, with purple accents in the light theme |
-| 📱 **Any screen** | Designed for phones first, and for tablets and desktops too |
-
-## 🌐 Languages
-
-The interface is available in **Arabic, English, French, and German**.
-The published capsule and Bible content is primarily in Arabic. See each language page for details.
-
----
-
-## 🖼️ Screenshots (لقطات من الموقع)
-
-The same pages in each of the four languages.
-
-### 🇪🇬 العربية (Arabic)
-
-| Home, dark (الرئيسية) | Sections, light (الأقسام) | Occasions archive (أرشيف المناسبات) |
-|:---:|:---:|:---:|
-| ![Arabic home](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A4%D9%A3%D9%A3_Brave.jpg) | ![Arabic sections](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A0%D9%A1%D9%A6_Brave.jpg) | ![Arabic archive](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A3%D9%A4%D9%A2_Brave.jpg) |
-
-### 🇬🇧 English
-
-| Home, dark | Sections, light | Occasions archive |
-|:---:|:---:|:---:|
-| ![English home](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A4%D9%A7%D9%A3%D9%A6_Brave.jpg) | ![English sections](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A4%D9%A9%D9%A5%D9%A0_Brave.jpg) | ![English archive](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A2%D9%A3%D9%A3_Brave.jpg) |
-
-### 🇫🇷 Français (French)
-
-| Home, dark | Sections, light | Occasions archive |
-|:---:|:---:|:---:|
-| ![French home](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A4%D9%A8%D9%A0%D9%A8_Brave.jpg) | ![French sections](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A0%D9%A4%D9%A5_Brave.jpg) | ![French archive](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A2%D9%A5%D9%A1_Brave.jpg) |
-
-### 🇩🇪 Deutsch (German)
-
-| Home, dark | Sections, light | Occasions archive |
-|:---:|:---:|:---:|
-| ![German home](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A4%D9%A8%D9%A3%D9%A5_Brave.jpg) | ![German sections](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A1%D9%A0%D9%A6_Brave.jpg) | ![German archive](assets/Screenshot_%D9%A2%D9%A0%D9%A2%D9%A6%D9%A1%D9%A1%D9%A2%D9%A6_%D9%A0%D9%A2%D9%A5%D9%A3%D9%A0%D9%A6_Brave.jpg) |
+More screenshots are on each language page.
 
 ---
 
@@ -146,3 +95,4 @@ Just click **Open** in the row you want. The page opens in your browser and work
 ✝️ *A daily journey through the word of God, one chapter at a time.*
 
 </div>
+

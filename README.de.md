@@ -1,56 +1,36 @@
-# ✝️ Coptic Orthodox — Deutsch
+# ✝️ Die Kapitelreise (رحلة الإصحاح)
 
-## 🇩🇪 Deutsch
+[العربية](README.ar.md) · [English](README.en.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-### Über das Projekt
+**Die Kapitelreise** ist eine koptisch-orthodoxe Website zum WhatsApp-Kanal „Kapitelreise“, der jeden Tag ein Kapitel der Bibel mit dir liest. Die Seite bringt Bibelverse und kurze geistliche Gedanken, ein Archiv der kirchlichen Anlässe, Spiele und ein persönliches Tagebuch an einem Ort zusammen.
 
-**Die Kapitelreise (رحلة الإصحاح)** ist ein koptisch-orthodoxes Projekt mit einer einfachen Grundidee: jeden Tag ein Kapitel der Bibel zu lesen. Ihre Botschaft ist es, eine tägliche Gewohnheit mit dem Wort Gottes aufzubauen und dabei zu helfen, die Heilige Schrift schrittweise und zusammenhängend zu verstehen – entlang der Reihenfolge der Bücher und Kapitel, unter Bezugnahme auf die Auslegungen der Kirchenväter und die Lehre der koptisch-orthodoxen Kirche.
+🌐 **Website:** https://thechapterjourney1.github.io/Coptic-Orthodox/
+💬 **WhatsApp-Kanal:** https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N
 
-**Die Inhalte beruhen auf:**
-- dem täglichen Lesen von Bibelkapiteln;
-- dem Verfolgen der Abfolge der Bücher, Ereignisse und biblischen Personen;
-- dem Verständnis des Textes, seines Zusammenhangs und seiner Bedeutung;
-- dem Nachdenken über die geistlichen Botschaften, die sich aus jedem Kapitel ergeben.
+## Was du findest
 
-**Verhältnis zur Geistlichen Kapsel (كبسولة روحية).** Die Geistliche Kapsel war unsere frühere Identität. Darüber haben wir kurze, abwechslungsreiche Inhalte zu Glaube und Lehre, zur Bibel, zur Kirchengeschichte und zu den Heiligen sowie zu weiteren geistlichen und kirchlichen Themen geteilt – als einzelne Kapseln und manchmal als mehrteilige Reihen. Anschließend sind wir dem bereits bestehenden Kanal Kapitelreise beigetreten, sodass unser Wirken nun in dessen weiterem Rahmen und Projekt steht. Wir haben keinen neuen Kanal gegründet, und es handelt sich nicht nur um eine Namensänderung. Die Vielfalt der früheren Kapseln bereichert das Projekt weiterhin, ohne seine Grundidee zu überlagern: die tägliche Reise durch die Bibel, Kapitel für Kapitel.
+- **Startseite:** ein Zähler („Heute ist Tag N der Kapitelreise“), das koptische Datum, eine Karte „Heute in der Kirche“ mit dem aktuellen Anlass oder der Fastenzeit (zum Beispiel das Fasten der Geburt Christi, Tag 9 von 43) und eine Schaltfläche „Botschaft vom Himmel“, die dir eine zufällige Botschaft zeigt.
+- **Bereiche:** Rund um die Bibel (Geschichten, Gleichnisse, Verse), Lehre und Riten, Serien (darunter das Buch der fünfzig Tage), Kirchengeschichte (koptische Sprache, Ikonengeschichten, Kirchengeschichte) und „Wer fragt, verirrt sich nicht“ (Fragen von Abonnenten mit Antworten).
+- **Archiv der kirchlichen Anlässe:** hohe und kleine Herrenfeste, Fastenzeiten und weitere Anlässe, durchsuchbar als Bildkarussell oder Monatskalender, mit Suche, koptischen und gregorianischen Daten und Hinweisen zu beweglichen Festen.
+- **Spiele:** die Wissens-Challenge (10 Fragen, 10 Punkte pro richtiger Antwort, plus 3, wenn du in unter 8 Sekunden antwortest, mit Erklärung und Beleg) und „Wer bin ich?“ (denk an eine Person, das Spiel versucht sie zu erraten; derzeit 60 Personen in der Datenbank).
+- **Mein Reisetagebuch:** ein privater Ort für deine Gedanken, Verse und Fragen. Alles, was du schreibst, bleibt nur auf deinem Gerät.
+- **Favoriten und Suche:** speichere, was dir gefällt, auf deinem Gerät und durchsuche alle Inhalte über die Suchleiste.
+- **Darstellung:** Dunkel- und Hellmodus, Design in Dunkelblau und Gold, geeignet für Smartphone, Tablet und Computer.
 
-**Die Rolle dieser Website.** Die Website ist der Raum, der Inhalte, Archiv und interaktive Werkzeuge zusammenführt. Die früheren Inhalte der Geistlichen Kapsel gehen nicht verloren und werden nicht eingestellt; sie bleiben hier erhalten, damit Follower jederzeit darauf zurückgreifen können.
+## Sprachen
 
-### ✨ Inhalte entdecken
-- **Geistliche Impulse:** Entdecke eine Sammlung kurzer Beiträge über Glauben und christliches Leben.
-- **Mehrteilige Reihen:** Verfolge zusammenhängende Themen in der richtigen Reihenfolge – von der Einführung bis zu den einzelnen Teilen.
-- **Thematische Rubriken:** Dazu gehören „Glaubenslehre im Kirchenlied“, „Ein Buch in den fünfzig Tagen“, „Ein liturgischer Moment“, „Die Geschichte einer Ikone“, „Koptische Sprache“, „Fragen und Antworten“ und „Eine Botschaft vom Himmel“.
-- **Bibel und Glaube:** Biblische Geschichten und Gleichnisse, ausgewählte Bibelverse und Betrachtungen, Glaubensthemen sowie Fragen und Antworten.
-- **Ritus und Tradition:** Inhalte über Gebet, Göttliche Liturgie, Sakramente, Weihrauch, Ikonen und Fastenzeiten.
-- **Kirchengeschichte:** Kirchliche Persönlichkeiten, Konzilien und wichtige Stationen der Kirchengeschichte.
+Die Oberfläche gibt es in vier Sprachen: Arabisch, Englisch, Französisch und Deutsch, umschaltbar über die Sprachschaltfläche oben. Die Inhaltstexte (Verse, Gedanken, Fragen und Spielfragen) sind vorerst nur auf Arabisch verfügbar.
 
-### 🗓️ Kirchenjahr-Archiv
-Entdecke kirchliche Feste, Fastenzeiten und Gedenktage in einem übersichtlichen Archiv:
-- Herrenfeste, kirchliche Fastenzeiten und die Karwoche.
-- Gedenktage der Heiligen, koptische Festtage und weitere Anlässe.
-- Durchsuche die Einträge nach Kategorie, chronologischer Reihenfolge oder Namen.
-- Sieh koptische und gregorianische Datumsangaben sowie Hinweise zu beweglichen Festen, die vom Osterdatum abhängen.
-- Finde passende geistliche Beiträge, sofern Inhalte zum jeweiligen Anlass vorhanden sind.
+## Screenshots
 
-### 🎮 Interaktive Spiele und Herausforderungen
-- **Wissens-Challenge:** Eine Runde mit 10 Fragen zur Bibel, zum orthodoxen Glauben und zur Kirchengeschichte.
-- Nach jeder Antwort werden die richtige Lösung, eine Erklärung und eine Quellenangabe angezeigt.
-- Punktesystem: 10 Punkte für jede richtige Antwort und 3 Zusatzpunkte, wenn sie innerhalb der ersten 8 Sekunden gegeben wird.
-- Jede Runde enthält neue Fragen. Anschließend werden Ergebnis, richtige und falsche Antworten sowie der auf dem Gerät gespeicherte Bestwert angezeigt.
-- **„Wer bin ich?“:** Denke an eine biblische Person oder eine Persönlichkeit der orthodoxen Kirchengeschichte. Beantworte die Fragen und lass das Spiel versuchen, die Person zu erraten. Mögliche Antworten sind Ja, Wahrscheinlich, Eher nicht, Nein und Ich weiß es nicht.
+| Startseite | Bereiche | Anlässe-Archiv |
+|:---:|:---:|:---:|
+| ![Startseite](assets/IMG-20261203-WA0023.jpg) | ![Bereiche](assets/IMG-20261203-WA0024.jpg) | ![Anlässe-Archiv](assets/IMG-20261203-WA0025.jpg) |
 
-### 🎨 Darstellung und Personalisierung
-- **Vier Oberflächensprachen:** 🇪🇬 Arabisch, 🇬🇧 Englisch, 🇫🇷 Französisch und 🇩🇪 Deutsch; auswählbar über das Sprachmenü.
-- **Dunkel- und Hellmodus:** Wechsle jederzeit zwischen beiden Darstellungen.
-- **Eigenständige Farbgestaltung:** Der Dunkelmodus nutzt einen tief dunkelblauen Hintergrund mit goldenen Akzenten. Der helle Modus kombiniert einen hellen Hintergrund mit violetten und goldenen Akzenten.
-- **Favoriten:** Speichere Beiträge zum späteren Lesen. Favoriten werden lokal auf deinem Gerät gespeichert.
-- **Suche:** Finde Inhalte über Titel oder Stichwörter.
-- **Zufälliger Beitrag:** Lass die Website einen Beitrag für dich auswählen.
-- **Einfache Navigation:** Durchsuche Rubriken und Ansichten; die Benutzeroberfläche berücksichtigt auch die Rechts-nach-links-Schreibrichtung des Arabischen.
-- **Responsives Design:** Für Smartphones, Tablets und Desktop-Computer geeignet.
+| Wissens-Challenge | Wer bin ich? | Mein Reisetagebuch |
+|:---:|:---:|:---:|
+| ![Wissens-Challenge](assets/IMG-20261203-WA0026.jpg) | ![Wer bin ich?](assets/IMG-20261203-WA0027.jpg) | ![Mein Reisetagebuch](assets/IMG-20261203-WA0028.jpg) |
 
-### 🤝 Folgen und Kontakt
-Die Website verlinkt zum WhatsApp-Kanal **Geistliche Kapsel** sowie zum Kanal **Kapitelreise**, der täglich ein Bibelkapitel begleitet. Außerdem gibt es Möglichkeiten, Fragen, Rückmeldungen und Nachrichten zu senden.
+> Die Bilder auf der Seite sind frei erfunden und KI-generiert. Die Screenshots oben zeigen die mobile Ansicht, aufgenommen am 3. Dezember 2026.
 
-> **Sprachenhinweis:** Die Benutzeroberfläche ist in den vier genannten Sprachen verfügbar. Die veröffentlichten geistlichen Beiträge und biblischen Inhalte liegen überwiegend auf Arabisch vor. Ein Wechsel der Oberflächensprache bedeutet daher nicht, dass sämtliche Inhalte vollständig übersetzt sind.
-
+— By Rafael Tarek
