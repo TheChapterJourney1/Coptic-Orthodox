@@ -88,6 +88,7 @@ Just click **Open** in the row you want. The page opens in your browser and work
 | v42 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [Open](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v42.html) |
 | v43 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [Open](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v43.html) |
 | v44 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [Open](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v44.html) |
+| v45 | تغييرات في الكود فقط، أعداد الكبسولات والصور ثابتة | [Open](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v45.html) |
 
 > Older versions are kept as they were, so they may look or behave differently from the current site. (النسخ القديمة محفوظة كما كانت، فقد تختلف في الشكل والسلوك عن الموقع الحالي.)
 
