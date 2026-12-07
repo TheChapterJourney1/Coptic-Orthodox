@@ -1682,7 +1682,7 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
     function normalizeBibleSearch(value){
       return String(value || "")
         .normalize("NFC")
-        .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "")
+        .replace(/[\u061C\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u00AD\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g, "")
         .replace(/[أإآٱ]/g, "ا")
         .replace(/ى/g, "ي")
         .toLowerCase()
