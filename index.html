@@ -1657,6 +1657,19 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
     h.textContent = bookData.name + " — " + (chObj.title || ("الإصحاح " + (curChapIdx + 1)));
     card.appendChild(h);
 
+    if (chObj.subtitle) {
+      const sub = document.createElement("p");
+      sub.style.cssText = "margin:-4px 0 6px;color:var(--gold);font-weight:700;line-height:1.7";
+      sub.textContent = chObj.subtitle;
+      card.appendChild(sub);
+    }
+    if (chObj.intro) {
+      const intro = document.createElement("p");
+      intro.style.cssText = "margin:0 0 14px;opacity:.85;line-height:1.8";
+      intro.textContent = chObj.intro;
+      card.appendChild(intro);
+    }
+
     const versesWrap = document.createElement("div");
     const verses = chObj.verses || [];
     function renderVerses(qText){
