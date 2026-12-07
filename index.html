@@ -1677,6 +1677,12 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
       const qt = (qText || "").trim();
       verses.forEach(v => {
         if (qt && v.t.indexOf(qt) === -1) return;
+        if (v.section) {
+          const sectionEl = document.createElement("p");
+          sectionEl.style.cssText = "margin:16px 0 8px;color:var(--gold);font-weight:700;font-family:var(--fh);line-height:1.7";
+          sectionEl.textContent = v.section;
+          versesWrap.appendChild(sectionEl);
+        }
         const pEl = document.createElement("p");
         pEl.className = "kr-v";
         const num = document.createElement("span");
