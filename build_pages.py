@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Static SEO page, sitemap.xml, and robots.txt generator for رحلة الإصحاح.
 
-Reads index.html using Python standard library only (no external packages),
-and generates crawlable, self-canonical HTML pages for:
+Python standard library only. Reads index.html and generates self-canonical,
+crawlable static HTML pages for:
   - Capsules:  capsule/<n>/index.html
   - Sections:  section/<id>/index.html  (including BGR section groups)
   - Occasions: occasion/<id>/index.html
-  - Heaven:    heaven/index.html        (رسالة من السما — 15 Bible verses)
-  - Sitemap:   sitemap.xml              (with real per-URL lastmod)
+  - Heaven:    heaven/index.html        (رسالة من السما)
+  - Sitemap:   sitemap.xml              (per-URL real lastmod, no changefreq/priority)
   - Robots:    robots.txt
 """
 
@@ -16,8 +16,8 @@ from __future__ import annotations
 import datetime as dt
 import html as html_lib
 import json
-import os
 import re
+import struct
 import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -31,11 +31,10 @@ SITE_NAME = "رحلة الإصحاح"
 
 
 # ---------------------------------------------------------------------------
-# Helpers: JS literal extraction from index.html (stdlib only)
+# JS literal extraction (stdlib only)
 # ---------------------------------------------------------------------------
 
 def _find_balanced(text: str, start_idx: int, open_ch: str, close_ch: str) -> str:
-    """Return balanced [...] or {...} slice starting at start_idx."""
     depth = 0
     in_str: str | None = None
     escape = False
@@ -64,7 +63,6 @@ def _find_balanced(text: str, start_idx: int, open_ch: str, close_ch: str) -> st
 
 
 def _js_to_json(js_expr: str) -> str:
-    """Convert a simple JS object/array literal (single quotes, unquoted keys) to JSON."""
     out: list[str] = []
     last_non_ws = ""
     i = 0
@@ -84,7 +82,7 @@ def _js_to_json(js_expr: str) -> str:
                             buf.append("'")
                         elif nxt == '"':
                             buf.append('\\"')
-                        elif nxt in ('\\', '/', 'b', 'f', 'n', 'r', 't', 'u'):
+                        elif nxt in ("\\", "/", "b", "f", "n", "r", "t", "u"):
                             buf.append("\\" + nxt)
                         else:
                             buf.append(nxt)
@@ -109,7 +107,6 @@ def _js_to_json(js_expr: str) -> str:
             last_non_ws = '"'
             continue
 
-        # Unquoted object key after { or ,
         if (ch.isalpha() or ch == "_") and last_non_ws in ("", "{", ","):
             m = re.match(r"[A-Za-z_][A-Za-z0-9_]*", js_expr[i:])
             if m:
@@ -145,13 +142,16 @@ def extract_ar_locale(html_text: str) -> dict[str, Any]:
         raise ValueError("Could not find const L={ in index.html")
     l_obj_start = html_text.find("{", idx)
     l_raw = _find_balanced(html_text, l_obj_start, "{", "}")
-    # Extract ar:{...} block
     ar_m = re.search(r"\bar\s*:\s*\{", l_raw)
     if not ar_m:
         raise ValueError("Could not find ar:{} inside const L")
     ar_raw = _find_balanced(l_raw, ar_m.end() - 1, "{", "}")
     return json.loads(_js_to_json(ar_raw))
 
+
+# ---------------------------------------------------------------------------
+# Description, Image MIME & Real Dimension Helpers
+# ---------------------------------------------------------------------------
 
 def clean_desc(text: str, max_len: int = 158) -> str:
     flat = re.sub(r"\s+", " ", text).strip()
@@ -161,12 +161,120 @@ def clean_desc(text: str, max_len: int = 158) -> str:
     return f"{cut}…"
 
 
+_BANNER_RE = re.compile(
+    r"^(?:✝️?\s*)?(?:كَبْسُولَةٌ?\s*رُوحِيَّةٌ?|كبسولة\s*روحية|معلومة\s*أرثوذكسية|"
+    r"معلومة\s*كتابية|آية\s*وتأمل|تأمل\s*روحي|رسالة\s*من\s*السما)(?:\s*🌿)?(?:\s*✝️)?$",
+    re.IGNORECASE,
+)
+
+
+def capsule_body_lines(c: dict[str, Any]) -> list[str]:
+    """Extract clean content lines from capsule c['t'] (primary text) and c['p']."""
+    raw_t = (c.get("t") or "").strip()
+    lines = [ln.strip() for ln in raw_t.splitlines() if ln.strip()]
+    filtered: list[str] = []
+    for i, ln in enumerate(lines):
+        # Strip leading decorative cross/leaf banner on line 0
+        no_emoji = re.sub(r"[✝️🌿🕊️📖💬📜📅⛪🎨🤍🤔🎼]+", "", ln).strip()
+        if i == 0 and (_BANNER_RE.match(no_emoji) or not no_emoji):
+            continue
+        filtered.append(ln)
+    if not filtered and lines:
+        filtered = lines
+    return filtered
+
+
+def capsule_description(c: dict[str, Any]) -> str:
+    """Build a genuine, unique meta description from the capsule's actual text."""
+    lines = capsule_body_lines(c)
+    title_norm = re.sub(r"\s+", " ", (c.get("h") or "")).strip()
+    # Skip a leading line if it simply repeats the exact title
+    if len(lines) > 1 and re.sub(r"\s+", " ", lines[0]).strip() == title_norm:
+        lines = lines[1:]
+    body_text = " ".join(lines).strip()
+    if not body_text:
+        body_text = (c.get("t") or c.get("p") or c.get("h") or "").strip()
+    return clean_desc(body_text)
+
+
 def abs_asset_url(rel_or_abs: str | None) -> str:
     if not rel_or_abs:
         return DEFAULT_OG_IMAGE
     if rel_or_abs.startswith(("http://", "https://")):
         return rel_or_abs
     return f"{SITE_URL}{rel_or_abs.lstrip('/')}"
+
+
+def image_mime_from_url(url: str) -> str:
+    low = url.lower().split("?", 1)[0]
+    if low.endswith(".webp"):
+        return "image/webp"
+    if low.endswith((".jpg", ".jpeg")):
+        return "image/jpeg"
+    if low.endswith(".png"):
+        return "image/png"
+    if low.endswith(".gif"):
+        return "image/gif"
+    return "image/png"
+
+
+def read_image_dimensions(root: Path, url: str) -> tuple[int, int] | None:
+    """Read real width/height from local PNG/JPEG/WebP file headers (stdlib only)."""
+    if not url.startswith(SITE_URL):
+        return None
+    rel = url[len(SITE_URL) :].lstrip("/")
+    p = root / rel
+    if not p.is_file():
+        return None
+    try:
+        data = p.read_bytes()
+    except OSError:
+        return None
+
+    # PNG
+    if len(data) >= 24 and data[:8] == b"\x89PNG\r\n\x1a\n":
+        w, h = struct.unpack(">II", data[16:24])
+        return (w, h) if w > 0 and h > 0 else None
+
+    # WebP (RIFF....WEBP)
+    if len(data) >= 30 and data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        chunk = data[12:16]
+        if chunk == b"VP8 " and len(data) >= 30:
+            w = struct.unpack("<H", data[26:28])[0] & 0x3FFF
+            h = struct.unpack("<H", data[28:30])[0] & 0x3FFF
+            return (w, h) if w > 0 and h > 0 else None
+        if chunk == b"VP8L" and len(data) >= 25:
+            b0, b1, b2, b3 = data[21:25]
+            w = 1 + (((b1 & 0x3F) << 8) | b0)
+            h = 1 + (((b3 & 0xF) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6))
+            return (w, h) if w > 0 and h > 0 else None
+        if chunk == b"VP8X" and len(data) >= 30:
+            w = 1 + int.from_bytes(data[24:27], "little")
+            h = 1 + int.from_bytes(data[27:30], "little")
+            return (w, h) if w > 0 and h > 0 else None
+
+    # JPEG
+    if len(data) >= 4 and data[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(data):
+            if data[i] != 0xFF:
+                i += 1
+                continue
+            marker = data[i + 1]
+            if marker in (0xD8, 0xD9, 0x00):
+                i += 2
+                continue
+            if i + 4 > len(data):
+                break
+            seg_len = struct.unpack(">H", data[i + 2 : i + 4])[0]
+            if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                if i + 9 <= len(data):
+                    h, w = struct.unpack(">HH", data[i + 5 : i + 9])
+                    return (w, h) if w > 0 and h > 0 else None
+            if seg_len < 2:
+                break
+            i += 2 + seg_len
+    return None
 
 
 # ---------------------------------------------------------------------------
@@ -205,14 +313,7 @@ def git_last_commit_iso(rel_path: str) -> str | None:
         return None
 
 
-def normalize_lastmod(raw_date: str | None, fallback_iso: str) -> str:
-    if not raw_date:
-        return fallback_iso
-    return raw_date.strip()
-
-
 def write_if_changed(target: Path, content: str) -> bool:
-    """Write file only when content changed. Returns True if written/changed."""
     target.parent.mkdir(parents=True, exist_ok=True)
     if target.exists():
         try:
@@ -225,22 +326,23 @@ def write_if_changed(target: Path, content: str) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# Head rewriting & SSR block injection (keeps exact site design + self-canonical)
+# Head rewriting & SSR block injection
 # ---------------------------------------------------------------------------
 
 def build_head_html(
     base_head: str,
     *,
+    root: Path,
     title: str,
     description: str,
     canonical_url: str,
     og_type: str,
     og_image: str,
+    og_image_alt: str,
     json_ld_list: list[dict[str, Any]],
 ) -> str:
     h = base_head
 
-    # Ensure <base href="/Coptic-Orthodox/"> right after <meta charset="utf-8">
     if '<base href="' not in h:
         h = h.replace(
             '<meta charset="utf-8">',
@@ -252,6 +354,9 @@ def build_head_html(
     esc_desc = html_lib.escape(description, quote=True)
     esc_url = html_lib.escape(canonical_url, quote=True)
     esc_img = html_lib.escape(og_image, quote=True)
+    esc_img_alt = html_lib.escape(og_image_alt, quote=True)
+    mime_type = image_mime_from_url(og_image)
+    dims = read_image_dimensions(root, og_image)
     ld_json = json.dumps(json_ld_list, ensure_ascii=False, separators=(",", ":"))
 
     h = re.sub(r"<title>.*?</title>", f"<title>{esc_title}</title>", h, count=1, flags=re.S)
@@ -294,12 +399,39 @@ def build_head_html(
     )
     h = re.sub(
         r'<meta\s+property="og:image"\s+content="[^"]*">',
-        f'<meta property="og:image" content="{esc_img}">',
+        f'<meta property="og:image" content="{esc_img}">\n<meta property="og:image:alt" content="{esc_img_alt}">',
         h,
         count=1,
     )
     h = re.sub(
+        r'<meta\s+property="og:image:type"\s+content="[^"]*">',
+        f'<meta property="og:image:type" content="{mime_type}">',
+        h,
+        count=1,
+    )
+    # Remove inherited static dimensions if real dimensions cannot be verified
+    if dims is not None:
+        w, ht = dims
+        h = re.sub(
+            r'<meta\s+property="og:image:width"\s+content="[^"]*">',
+            f'<meta property="og:image:width" content="{w}">',
+            h,
+            count=1,
+        )
+        h = re.sub(
+            r'<meta\s+property="og:image:height"\s+content="[^"]*">',
+            f'<meta property="og:image:height" content="{ht}">',
+            h,
+            count=1,
+        )
+    else:
+        h = re.sub(r'\s*<meta\s+property="og:image:width"\s+content="[^"]*">', "", h)
+        h = re.sub(r'\s*<meta\s+property="og:image:height"\s+content="[^"]*">', "", h)
+
+    h = re.sub(
         r'<meta\s+name="twitter:image"\s+content="[^"]*">',
+        f'<meta name="twitter:title" content="{esc_title}">\n'
+        f'<meta name="twitter:description" content="{esc_desc}">\n'
         f'<meta name="twitter:image" content="{esc_img}">',
         h,
         count=1,
@@ -316,11 +448,13 @@ def build_head_html(
 def render_page(
     index_html: str,
     *,
+    root: Path,
     title: str,
     description: str,
     canonical_url: str,
     og_type: str,
     og_image: str,
+    og_image_alt: str,
     json_ld_list: list[dict[str, Any]],
     ssr_html: str,
     init_js: str,
@@ -330,25 +464,22 @@ def render_page(
         raise ValueError("Missing <head> in index.html")
     new_head = build_head_html(
         head_m.group(0),
+        root=root,
         title=title,
         description=description,
         canonical_url=canonical_url,
         og_type=og_type,
         og_image=og_image,
+        og_image_alt=og_image_alt,
         json_ld_list=json_ld_list,
     )
     out = index_html[: head_m.start()] + new_head + index_html[head_m.end() :]
 
-    # Inject crawlable static HTML article + internal links inside <main>
-    out = out.replace(
-        "<main>",
-        f"<main>\n{ssr_html}",
-        1,
-    )
+    # Remove homepage-only static SEO directory from subpages so it does not duplicate
+    out = re.sub(r'<nav id="seo-home-links".*?</nav>', "", out, flags=re.S)
 
-    # Inject non-destructive hydration script before </body>
-    # - Preserves the page's self-referencing <link rel="canonical"> and <title>
-    # - Opens the exact SPA view for human visitors while keeping the same design
+    out = out.replace("<main>", f"<main>\n{ssr_html}", 1)
+
     hydration = f"""
 <script>
 (function(){{
@@ -378,7 +509,7 @@ def render_page(
 
 
 # ---------------------------------------------------------------------------
-# SSR HTML builders (normal <a> links for crawlers + accessible content)
+# SSR HTML builders
 # ---------------------------------------------------------------------------
 
 def breadcrumb_nav(crumbs: list[tuple[str, str]]) -> str:
@@ -417,12 +548,7 @@ def breadcrumb_ld(crumbs: list[tuple[str, str]]) -> dict[str, Any]:
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": idx + 1,
-                "name": name,
-                "item": url,
-            }
+            {"@type": "ListItem", "position": idx + 1, "name": name, "item": url}
             for idx, (name, url) in enumerate(crumbs)
         ],
     }
@@ -460,21 +586,15 @@ def main() -> None:
     today_iso = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     fallback_iso = index_git_iso or today_iso
 
-    sitemap_entries: list[tuple[str, str]] = []
-    # Homepage entry
-    sitemap_entries.append(
-        (
-            SITE_URL,
-            normalize_lastmod(index_git_iso or existing_dates.get(SITE_URL), fallback_iso),
-        )
-    )
+    sitemap_entries: list[tuple[str, str]] = [
+        (SITE_URL, (index_git_iso or existing_dates.get(SITE_URL) or fallback_iso).strip())
+    ]
 
     cap_by_n: dict[int, dict[str, Any]] = {int(c["n"]): c for c in capsules}
     caps_by_sec: dict[str, list[dict[str, Any]]] = {}
     for c in capsules:
         caps_by_sec.setdefault(c["c"], []).append(c)
 
-    # All main sections nav links for crawlability
     all_sec_links: list[tuple[str, str]] = [
         (ar_secs[sid][0], f"{BASE_PATH}section/{sid}/")
         for sid in sec_map
@@ -489,34 +609,31 @@ def main() -> None:
         generated_count += 1
         rel_str = rel_file.as_posix()
         if changed:
+            # Content actually changed in this build -> use index.html commit timestamp or now
             lastmod = fallback_iso
         else:
-            lastmod = normalize_lastmod(
-                git_last_commit_iso(rel_str) or existing_dates.get(url),
-                fallback_iso,
-            )
+            # Unchanged file -> keep existing sitemap date or git commit date
+            lastmod = (
+                existing_dates.get(url)
+                or git_last_commit_iso(rel_str)
+                or fallback_iso
+            ).strip()
         sitemap_entries.append((url, lastmod))
 
-    # -----------------------------------------------------------------------
-    # 1. Capsules: capsule/<n>/index.html
-    # -----------------------------------------------------------------------
+    # 1. Capsules
     for idx, c in enumerate(capsules):
         n = int(c["n"])
         sec_id = c["c"]
         sec_title = ar_secs.get(sec_id, [sec_id, ""])[0]
         title = f"{c['h']} — {SITE_NAME}"
-        desc = clean_desc(f"{c['p']} {c.get('s', '')}".strip() or c["h"])
+        desc = capsule_description(c)
         canonical_url = f"{SITE_URL}capsule/{n}/"
         sec_url = f"{SITE_URL}section/{sec_id}/"
 
         imgs = c.get("im") or []
         og_img = abs_asset_url(imgs[0] if imgs else simg_map.get(sec_id))
 
-        crumbs_abs = [
-            (SITE_NAME, SITE_URL),
-            (sec_title, sec_url),
-            (c["h"], canonical_url),
-        ]
+        crumbs_abs = [(SITE_NAME, SITE_URL), (sec_title, sec_url), (c["h"], canonical_url)]
         article_ld: dict[str, Any] = {
             "@context": "https://schema.org",
             "@type": "Article",
@@ -527,19 +644,12 @@ def main() -> None:
             "inLanguage": "ar",
             "articleSection": sec_title,
             "image": og_img,
-            "publisher": {
-                "@type": "Organization",
-                "name": SITE_NAME,
-                "url": SITE_URL,
-            },
+            "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
         }
 
-        paragraphs = "".join(
-            f"<p>{html_lib.escape(line)}</p>"
-            for line in c["p"].split("\n")
-            if line.strip()
-        )
-        ref_html = (
+        body_lines = capsule_body_lines(c)
+        paragraphs = "".join(f"<p>{html_lib.escape(ln)}</p>" for ln in body_lines)
+        sub_html = (
             f'<p class="seo-ref"><strong>{html_lib.escape(c["s"])}</strong></p>'
             if c.get("s")
             else ""
@@ -552,7 +662,6 @@ def main() -> None:
             else ""
         )
 
-        # Related links in same section + prev/next capsules
         same_sec = caps_by_sec.get(sec_id, [])
         rel_links: list[tuple[str, str]] = [
             (f"قسم: {sec_title}", f"{BASE_PATH}section/{sec_id}/"),
@@ -577,10 +686,9 @@ def main() -> None:
                 ]
             )
             + f"<h1>{html_lib.escape(c['h'])}</h1>"
-            + f"<p><small>{html_lib.escape(c.get('t', sec_title))}</small></p>"
+            + sub_html
             + img_html
             + paragraphs
-            + ref_html
             + links_list("موضوعات ذات صلة", rel_links)
         )
 
@@ -597,27 +705,27 @@ def main() -> None:
 
         page_html = render_page(
             index_html,
+            root=root,
             title=title,
             description=desc,
             canonical_url=canonical_url,
             og_type="article",
             og_image=og_img,
+            og_image_alt=c["h"],
             json_ld_list=[article_ld, breadcrumb_ld(crumbs_abs)],
             ssr_html=wrap_ssr(ssr_inner),
             init_js=init_js,
         )
         register_page(root / "capsule" / str(n) / "index.html", canonical_url, page_html)
 
-    # -----------------------------------------------------------------------
-    # 2. Sections & Section Groups: section/<id>/index.html
-    # -----------------------------------------------------------------------
+    # 2. Sections & Groups
     for sec_id in sec_map:
         if sec_id == "heaven":
             continue
         sec_info = ar_secs.get(sec_id, [sec_id, ""])
         sec_title, sec_desc = sec_info[0], (sec_info[1] if len(sec_info) > 1 else "")
         title = f"{sec_title} — {SITE_NAME}"
-        desc = clean_desc(sec_desc or f"{sec_title} في موقع {SITE_NAME}")
+        desc = clean_desc(sec_desc or f"موضوعات وكبسولات قسم {sec_title} في موقع {SITE_NAME}")
         canonical_url = f"{SITE_URL}section/{sec_id}/"
         og_img = abs_asset_url(simg_map.get(sec_id))
 
@@ -634,12 +742,9 @@ def main() -> None:
         }
 
         cap_links = [(c["h"], f"{BASE_PATH}capsule/{c['n']}/") for c in sec_caps]
-        # Extra series / occasions links where relevant
         extra_links: list[tuple[str, str]] = [("الصفحة الرئيسية", BASE_PATH)]
         if sec_id == "feasts":
-            extra_links.extend(
-                (ev["n"][0], f"{BASE_PATH}occasion/{ev['id']}/") for ev in ev_list[:12]
-            )
+            extra_links.extend((ev["n"][0], f"{BASE_PATH}occasion/{ev['id']}/") for ev in ev_list[:12])
         extra_links.extend(all_sec_links)
 
         ssr_inner = (
@@ -649,7 +754,6 @@ def main() -> None:
             + links_list(f"محتويات {sec_title}", cap_links)
             + links_list("أقسام الموقع", extra_links)
         )
-
         init_js = (
             f"history.replaceState(null, '', window.location.pathname + window.location.search + '#{sec_id}');"
             "if (typeof route === 'function') route();"
@@ -657,25 +761,26 @@ def main() -> None:
 
         page_html = render_page(
             index_html,
+            root=root,
             title=title,
             description=desc,
             canonical_url=canonical_url,
             og_type="website",
             og_image=og_img,
+            og_image_alt=sec_title,
             json_ld_list=[col_ld, breadcrumb_ld(crumbs_abs)],
             ssr_html=wrap_ssr(ssr_inner),
             init_js=init_js,
         )
         register_page(root / "section" / sec_id / "index.html", canonical_url, page_html)
 
-    # Section Groups (BGR: hist, bib, doc, ser)
     ar_bg = bg_titles.get("ar", {})
     ar_bgd = bgd_descs.get("ar", {})
     for grp_id, child_secs in bgr_map.items():
         grp_title = ar_bg.get(grp_id, grp_id)
         grp_desc = ar_bgd.get(grp_id, "")
         title = f"{grp_title} — {SITE_NAME}"
-        desc = clean_desc(grp_desc or f"{grp_title} — {SITE_NAME}")
+        desc = clean_desc(grp_desc or f"مجموعة {grp_title} في موقع {SITE_NAME}")
         canonical_url = f"{SITE_URL}section/{grp_id}/"
         img_key = "history" if grp_id == "hist" else ("bible" if grp_id == "bib" else ("series" if grp_id == "ser" else "worship"))
         og_img = abs_asset_url(bimg_map.get(img_key) or simg_map.get(child_secs[0]))
@@ -690,10 +795,7 @@ def main() -> None:
             "inLanguage": "ar",
             "image": og_img,
         }
-        sub_links = [
-            (ar_secs.get(cs, [cs])[0], f"{BASE_PATH}section/{cs}/")
-            for cs in child_secs
-        ]
+        sub_links = [(ar_secs.get(cs, [cs])[0], f"{BASE_PATH}section/{cs}/") for cs in child_secs]
         ssr_inner = (
             breadcrumb_nav([(SITE_NAME, BASE_PATH), (grp_title, f"{BASE_PATH}section/{grp_id}/")])
             + f"<h1>{html_lib.escape(grp_title)}</h1>"
@@ -707,23 +809,22 @@ def main() -> None:
         )
         page_html = render_page(
             index_html,
+            root=root,
             title=title,
             description=desc,
             canonical_url=canonical_url,
             og_type="website",
             og_image=og_img,
+            og_image_alt=grp_title,
             json_ld_list=[col_ld, breadcrumb_ld(crumbs_abs)],
             ssr_html=wrap_ssr(ssr_inner),
             init_js=init_js,
         )
         register_page(root / "section" / grp_id / "index.html", canonical_url, page_html)
 
-    # -----------------------------------------------------------------------
-    # 3. Church Occasions: occasion/<id>/index.html
-    # -----------------------------------------------------------------------
+    # 3. Church Occasions
     feasts_url = f"{SITE_URL}section/feasts/"
     feasts_title = ar_secs.get("feasts", ["أعياد وتقويم قبطي"])[0]
-
     for ev_idx, ev in enumerate(ev_list):
         ev_id = ev["id"]
         ev_name = ev["n"][0]
@@ -736,11 +837,7 @@ def main() -> None:
         ev_rel_img = evimg_map.get(ev_id)
         og_img = abs_asset_url(ev_rel_img or simg_map.get("feasts"))
 
-        crumbs_abs = [
-            (SITE_NAME, SITE_URL),
-            (feasts_title, feasts_url),
-            (ev_name, canonical_url),
-        ]
+        crumbs_abs = [(SITE_NAME, SITE_URL), (feasts_title, feasts_url), (ev_name, canonical_url)]
         art_ld = {
             "@context": "https://schema.org",
             "@type": "Article",
@@ -753,7 +850,6 @@ def main() -> None:
             "image": og_img,
             "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL},
         }
-
         ev_img_html = (
             f'<p><img src="{html_lib.escape(ev_rel_img, quote=True)}" '
             f'alt="{html_lib.escape(ev_name, quote=True)}" loading="lazy" '
@@ -766,16 +862,9 @@ def main() -> None:
             meta_bits.append(f"التقويم القبطي: {ev_cop}")
         if ev_sc:
             meta_bits.append(f"القراءة الإنجيلية: {ev_sc}")
-        meta_html = (
-            f"<p><small>{html_lib.escape(' • '.join(meta_bits))}</small></p>"
-            if meta_bits
-            else ""
-        )
+        meta_html = f"<p><small>{html_lib.escape(' • '.join(meta_bits))}</small></p>" if meta_bits else ""
 
-        rel_links: list[tuple[str, str]] = [
-            (feasts_title, f"{BASE_PATH}section/feasts/"),
-            ("الصفحة الرئيسية", BASE_PATH),
-        ]
+        rel_links: list[tuple[str, str]] = [(feasts_title, f"{BASE_PATH}section/feasts/"), ("الصفحة الرئيسية", BASE_PATH)]
         for cn in ev.get("caps") or []:
             c_obj = cap_by_n.get(int(cn))
             if c_obj:
@@ -789,11 +878,7 @@ def main() -> None:
 
         ssr_inner = (
             breadcrumb_nav(
-                [
-                    (SITE_NAME, BASE_PATH),
-                    (feasts_title, f"{BASE_PATH}section/feasts/"),
-                    (ev_name, f"{BASE_PATH}occasion/{ev_id}/"),
-                ]
+                [(SITE_NAME, BASE_PATH), (feasts_title, f"{BASE_PATH}section/feasts/"), (ev_name, f"{BASE_PATH}occasion/{ev_id}/")]
             )
             + f"<h1>{html_lib.escape(ev_name)}</h1>"
             + meta_html
@@ -801,31 +886,29 @@ def main() -> None:
             + f"<p>{html_lib.escape(ev_desc)}</p>"
             + links_list("روابط وموضوعات مرتبطة", rel_links)
         )
-
         init_js = (
             f"history.replaceState(null, '', window.location.pathname + window.location.search + '#arch-{ev_id}');"
             "if (typeof route === 'function') route();"
         )
-
         page_html = render_page(
             index_html,
+            root=root,
             title=title,
             description=desc,
             canonical_url=canonical_url,
             og_type="article",
             og_image=og_img,
+            og_image_alt=ev_name,
             json_ld_list=[art_ld, breadcrumb_ld(crumbs_abs)],
             ssr_html=wrap_ssr(ssr_inner),
             init_js=init_js,
         )
         register_page(root / "occasion" / ev_id / "index.html", canonical_url, page_html)
 
-    # -----------------------------------------------------------------------
-    # 4. Heaven Verses («رسالة من السما»): heaven/index.html
-    # -----------------------------------------------------------------------
+    # 4. Heaven
     heaven_info = ar_secs.get("heaven", ["رسالة من السما", "رسالة قصيرة من السما لليوم."])
     heaven_title = heaven_info[0]
-    heaven_desc = clean_desc(heaven_info[1] if len(heaven_info) > 1 else site_desc)
+    heaven_desc = clean_desc(f"{heaven_info[1]} ({len(mqs)} آية مختارة من الكتاب المقدس)".strip())
     heaven_url = f"{SITE_URL}heaven/"
     heaven_img = abs_asset_url(simg_map.get("heaven"))
 
@@ -855,20 +938,20 @@ def main() -> None:
     )
     heaven_page = render_page(
         index_html,
+        root=root,
         title=f"{heaven_title} — {SITE_NAME}",
         description=heaven_desc,
         canonical_url=heaven_url,
         og_type="website",
         og_image=heaven_img,
+        og_image_alt=heaven_title,
         json_ld_list=[heaven_ld, breadcrumb_ld([(SITE_NAME, SITE_URL), (heaven_title, heaven_url)])],
         ssr_html=wrap_ssr(ssr_heaven),
         init_js=heaven_init_js,
     )
     register_page(root / "heaven" / "index.html", heaven_url, heaven_page)
 
-    # -----------------------------------------------------------------------
-    # 5. sitemap.xml (with real per-page lastmod)
-    # -----------------------------------------------------------------------
+    # 5. sitemap.xml
     sm_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -881,9 +964,7 @@ def main() -> None:
     sm_lines.append("</urlset>\n")
     write_if_changed(root / "sitemap.xml", "\n".join(sm_lines))
 
-    # -----------------------------------------------------------------------
     # 6. robots.txt
-    # -----------------------------------------------------------------------
     robots_txt = (
         "User-agent: *\n"
         "Allow: /\n\n"
