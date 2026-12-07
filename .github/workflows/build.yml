@@ -6,6 +6,7 @@ on:
     paths:
       - index.html
       - build_pages.py
+      - seo_check.py
       - .github/workflows/build.yml
   workflow_dispatch:
 
@@ -28,6 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Generate SEO pages, sitemap, and robots.txt
         run: python build_pages.py
+      - name: Run automated SEO verification gate
+        run: python seo_check.py
       - name: Commit changes (only if something changed)
         run: |
           git config user.name "github-actions[bot]"
