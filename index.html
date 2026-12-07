@@ -1672,11 +1672,25 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
 
     const versesWrap = document.createElement("div");
     const verses = chObj.verses || [];
+    function normalizeBibleSearch(value){
+      return String(value || "")
+        .normalize("NFC")
+        .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, "")
+        .replace(/[أإآٱ]/g, "ا")
+        .replace(/ى/g, "ي")
+        .toLowerCase()
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+    const searchableVerses = verses.map(v => ({
+      verse: v,
+      normalizedText: normalizeBibleSearch(v.t)
+    }));
     function renderVerses(qText){
       versesWrap.innerHTML = "";
-      const qt = (qText || "").trim();
-      verses.forEach(v => {
-        if (qt && v.t.indexOf(qt) === -1) return;
+      const qt = normalizeBibleSearch(qText);
+      searchableVerses.forEach(({verse: v, normalizedText}) => {
+        if (qt && !normalizedText.includes(qt)) return;
         if (v.section) {
           const sectionEl = document.createElement("p");
           sectionEl.style.cssText = "margin:16px 0 8px;color:var(--gold);font-weight:700;font-family:var(--fh);line-height:1.7";
@@ -1687,7 +1701,7 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
         pEl.className = "kr-v";
         const num = document.createElement("span");
         num.className = "kr-vn";
-        num.textContent = String(v.n);
+        num.textContent = String(v.label || v.n);
         pEl.append(num, document.createTextNode(v.t));
         versesWrap.appendChild(pEl);
       });
