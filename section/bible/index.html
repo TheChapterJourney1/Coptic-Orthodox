@@ -1708,7 +1708,7 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
         pEl.className = "kr-v";
         const num = document.createElement("span");
         num.className = "kr-vn";
-        num.textContent = String(v.n);
+        num.textContent = String(v.label || v.n);
         pEl.append(num, document.createTextNode(v.t));
         versesWrap.appendChild(pEl);
       });
