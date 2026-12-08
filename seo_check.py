@@ -7,6 +7,7 @@ Exits with code 1 and clear file-level diagnostics if any check fails.
 
 from __future__ import annotations
 
+import datetime as dt
 import json
 import re
 import sys
@@ -150,7 +151,35 @@ def main() -> int:
         loc = loc_el.text.strip()
         if mod_el is None or not (mod_el.text or "").strip():
             errors.append(f"sitemap.xml: {loc} missing <lastmod>")
+        else:
+            lastmod = (mod_el.text or "").strip()
+            try:
+                if len(lastmod) == 10:
+                    dt.date.fromisoformat(lastmod)
+                else:
+                    dt.datetime.fromisoformat(lastmod.replace("Z", "+00:00"))
+            except ValueError:
+                errors.append(f"sitemap.xml: {loc} has invalid ISO <lastmod> {lastmod!r}")
         locs.append(loc)
+
+    # robots.txt must expose the sitemap and must not block public crawling.
+    robots_path = root / "robots.txt"
+    if not robots_path.is_file():
+        errors.append("robots.txt is missing")
+    else:
+        robots_txt = robots_path.read_text(encoding="utf-8")
+        if not re.search(r"(?im)^User-agent:\\s*\\*\\s*$", robots_txt):
+            errors.append("robots.txt: missing User-agent: *")
+        if not re.search(r"(?im)^Allow:\\s*/\\s*$", robots_txt):
+            errors.append("robots.txt: missing Allow: /")
+        sitemap_lines = re.findall(r"(?im)^Sitemap:\\s*(\\S+)\\s*$", robots_txt)
+        expected_robots_sitemap = [f"{SITE_URL}sitemap.xml"]
+        if sitemap_lines != expected_robots_sitemap:
+            errors.append(
+                f"robots.txt: expected sitemap {expected_robots_sitemap}, found {sitemap_lines}"
+            )
+        if re.search(r"(?im)^Disallow:\\s*/\\s*$", robots_txt):
+            errors.append("robots.txt: Disallow: / blocks the entire site")
 
     # 2. Check duplicate URLs in sitemap
     seen: set[str] = set()
