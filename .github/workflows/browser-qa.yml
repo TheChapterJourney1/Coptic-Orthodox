@@ -81,6 +81,14 @@ jobs:
                   return a.get("displayValue", "n/a")
               print(f"Lighthouse {label}: performance={score('performance')}, accessibility={score('accessibility')}, best-practices={score('best-practices')}, SEO={score('seo')}")
               print(f"  FCP={metric('first-contentful-paint')}; LCP={metric('largest-contentful-paint')}; CLS={metric('cumulative-layout-shift')}; TBT={metric('total-blocking-time')}")
+              lcp = audits.get("largest-contentful-paint-element", {}).get("details", {}).get("items", [])
+              for item in lcp[:3]:
+                  node = item.get("node", {})
+                  print(f"  LCP element: {node.get('snippet', 'n/a')} | selector={node.get('selector', 'n/a')}")
+              for audit_key in ("render-blocking-resources", "font-display", "uses-responsive-images", "uses-optimized-images", "offscreen-images"):
+                  audit = audits.get(audit_key, {})
+                  details = audit.get("details", {})
+                  print(f"  Diagnostic: {audit_key} | {audit.get('title', '')} | {audit.get('displayValue', '')} | savings_bytes={details.get('overallSavingsBytes', 0) or 0}")
               opportunities = []
               for key, audit in audits.items():
                   details = audit.get("details", {})
