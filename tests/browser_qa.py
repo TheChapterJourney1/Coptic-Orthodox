@@ -181,6 +181,10 @@ def main() -> int:
             failures.append("who-am-I game: question screen disappeared after an answer")
         page.evaluate("location.hash = 'arch'")
         page.locator("#arBox").wait_for(state="visible", timeout=10000)
+        # Opening the archive intentionally presents an occasion-type dialog.
+        # Close that modal before testing the separate daily-message dialog.
+        page.locator("#apk.on .x").wait_for(state="visible", timeout=5000)
+        page.locator("#apk.on .x").click()
 
         # Daily verse prompt opens and closes.
         page.evaluate("location.hash = ''")
