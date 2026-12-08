@@ -128,3 +128,32 @@ jobs:
         env:
           SITE_URL: https://thechapterjourney1.github.io/Coptic-Orthodox/
         run: python tests/browser_qa.py
+      - name: Measure published-site performance with Lighthouse
+        env:
+          SITE_URL: https://thechapterjourney1.github.io/Coptic-Orthodox/
+        run: |
+          npm install --global lighthouse
+          CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          lighthouse "$SITE_URL" --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=/tmp/production-mobile.json --quiet
+          lighthouse "$SITE_URL" --preset=desktop --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=/tmp/production-desktop.json --quiet
+          python - <<'PY'
+          import json
+          for label, path in [("production mobile", "/tmp/production-mobile.json"), ("production desktop", "/tmp/production-desktop.json")]:
+              with open(path, encoding="utf-8") as f:
+                  report = json.load(f)
+              categories = report.get("categories", {})
+              audits = report.get("audits", {})
+              score = categories.get("performance", {}).get("score")
+              score = "n/a" if score is None else f"{score * 100:.0f}/100"
+              def metric(key):
+                  return audits.get(key, {}).get("displayValue", "n/a")
+              print(f"{label}: performance={score}; FCP={metric('first-contentful-paint')}; LCP={metric('largest-contentful-paint')}; TBT={metric('total-blocking-time')}; CLS={metric('cumulative-layout-shift')}")
+          PY
+      - name: Upload published-site Lighthouse reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-production-mobile-desktop
+          path: |
+            /tmp/production-mobile.json
+            /tmp/production-desktop.json
+          if-no-files-found: error
