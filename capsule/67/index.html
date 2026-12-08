@@ -1513,260 +1513,327 @@ new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 
+<style id="krbs">
+.krm{position:fixed;inset:0;z-index:46;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(var(--ov-rgb),.78);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);overscroll-behavior:contain}
+.krm .pn{position:relative;width:min(100%,420px);max-height:calc(100% - 20px);overflow-y:auto;padding:28px 20px 20px;border-radius:22px;border:1px solid var(--line);background:var(--pn);box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.krm h2{margin:0 0 18px;padding:0 36px;text-align:center;font:700 22px/1.5 var(--fh);color:var(--light)}
+.krm .opts{display:grid;gap:12px}
+.krm .opts button{appearance:none;display:flex;align-items:center;justify-content:center;min-height:62px;padding:0 16px;border-radius:16px;border:1.5px solid var(--line);background:rgba(var(--g-rgb),.08);color:var(--cream);font:700 17px/1.5 var(--fb);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s,color .2s}
+.krm .opts button:hover,.krm .opts button:focus-visible{border-color:var(--gold);background:rgba(var(--g-rgb),.18);color:var(--light);outline:none}
+.krm .opts button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.krm .x{position:absolute;top:12px;inset-inline-end:12px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--light);cursor:pointer;padding:0}
+.krm .x:hover,.krm .x:focus-visible{border-color:var(--gold);outline:none}
+.krm .x svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+.kr-h{margin:6px 0 4px;font:700 20px/1.5 var(--fh);color:var(--light)}
+.kr-bks{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px;margin:12px 0 24px}
+.kr-bk,.kr-cn{appearance:none;display:flex;align-items:center;justify-content:center;text-align:center;min-height:50px;padding:6px 8px;border-radius:14px;border:1px solid var(--line);background:rgba(var(--pn-rgb),.84);color:var(--cream);font:600 15.5px/1.5 var(--fb);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s,color .2s}
+.kr-bk:hover,.kr-bk:focus-visible,.kr-cn:hover,.kr-cn:focus-visible{border-color:var(--gold);background:rgba(var(--g-rgb),.16);color:var(--light);outline:none}
+.kr-bk:focus-visible,.kr-cn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.kr-cns{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:8px;margin:12px 0 24px}
+.kr-cn{font-size:16px;font-weight:700;padding:0}
+.kr-crumb{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 6px}
+.kr-bar{align-items:center}
+.kr-grp{display:flex;gap:8px;align-items:center}
+.kr-fb{appearance:none;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;padding:0;border-radius:12px;border:1px solid var(--line);background:rgba(var(--g-rgb),.14);color:var(--light);font-family:var(--fb);font-weight:700;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
+.kr-fb:hover:not(:disabled),.kr-fb:focus-visible{border-color:var(--gold);background:rgba(var(--g-rgb),.26);outline:none}
+.kr-fb:disabled{opacity:.4;cursor:default}
+.kr-fs{font-size:15px}.kr-fl{font-size:26px}
+.kr-seg button{appearance:none;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--cream);font-size:16px;font-weight:600;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,border-color .2s}
+.kr-seg button:hover,.kr-seg button:focus-visible{border-color:var(--gold);outline:none}
+.kr-seg button.on{background:var(--gold);color:var(--on);border-color:var(--gold)}
+.kr-v{padding:2px 8px;border-radius:8px;border-inline-start:3px solid transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s}
+.kr-v:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.kr-v.sel{outline:2px solid var(--gold);outline-offset:2px}
+.kr-card .kr-v{font-family:var(--kr-ff,var(--fh))}
+.kr-v.h1{background:rgba(242,201,76,.30);border-inline-start-color:#F2C94C}
+.kr-v.h2{background:rgba(111,207,151,.28);border-inline-start-color:#6FCF97}
+.kr-v.h3{background:rgba(86,204,242,.28);border-inline-start-color:#56CCF2}
+.kr-v.h4{background:rgba(247,143,179,.30);border-inline-start-color:#F78FB3}
+.kr-v.h5{background:rgba(183,148,244,.30);border-inline-start-color:#B794F4}
+.kr-hl{position:fixed;inset-inline:0;bottom:0;z-index:17;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:12px 14px calc(12px + env(safe-area-inset-bottom,0px));background:var(--pn);border-top:1px solid var(--line);box-shadow:0 -10px 30px rgba(0,0,0,.35)}
+.kr-sw{appearance:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:var(--c);cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+.kr-sw[aria-pressed=true]{border-color:var(--cream);box-shadow:0 0 0 3px var(--gold)}
+.kr-sw:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.kr-hx{appearance:none;min-height:44px;min-width:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--cream);font:600 14.5px var(--fb);cursor:pointer}
+.kr-hx:hover:not(:disabled),.kr-hx:focus-visible{border-color:var(--gold);outline:none}
+.kr-hx:disabled{opacity:.4;cursor:default}
+html.krhl #body{padding-bottom:110px}
+html.krhl #fab{display:none}
+.kr-bk,.kr-cn{min-height:48px}
+</style>
 <script>
 (function(){
-  let booksIndex = null;
-  const bookCache = {};
-  let curFilter = "all";
-  let curBookId = "01";
-  let curChapIdx = 0;
-  let bfs = 20;
-  try {
-    const sfs = parseInt(localStorage.getItem("kr_bfs"), 10);
-    if (sfs >= 15 && sfs <= 32) bfs = sfs;
-  } catch(e){}
+  const KT={
+    ar:{fa:'أميري',fc:'القاهرة',fnt:'الخط',med:'تأمل في الإصحاح',hlt:'تلوين الآية',hrm:'إزالة التلوين',hdn:'تم',cn:['أصفر','أخضر','أزرق','وردي','بنفسجي'], title:'الكتاب المقدس',pick:'اختار القسم اللي عايز تقراه',ot:'العهد القديم',nt:'العهد الجديد',deu:'الأسفار القانونية الثانية',close:'إغلاق',books:'اختار السفر',chaps:'اختار الإصحاح',back:'رجوع',ch:'الإصحاح',prev:'الإصحاح السابق',next:'الإصحاح التالي',load:'جاري التحميل...',err:'تعذّر تحميل ملفات الكتاب المقدس. حدّث الصفحة وجرّب تاني.',srch:'ابحث عن كلمة داخل هذا الإصحاح...',fm:'تصغير الخط',fp:'تكبير الخط'},
+    en:{fa:'Amiri',fc:'Cairo',fnt:'Font',med:'Reflect on this chapter',hlt:'Highlight verse',hrm:'Remove highlight',hdn:'Done',cn:['Yellow','Green','Blue','Pink','Purple'], title:'The Holy Bible',pick:'Choose what you want to read',ot:'Old Testament',nt:'New Testament',deu:'Deuterocanonical Books',close:'Close',books:'Choose a book',chaps:'Choose a chapter',back:'Back',ch:'Chapter',prev:'Previous chapter',next:'Next chapter',load:'Loading...',err:'Could not load the Bible files. Refresh the page and try again.',srch:'Search for a word in this chapter...',fm:'Smaller text',fp:'Larger text'},
+    fr:{fa:'Amiri',fc:'Cairo',fnt:'Police',med:'Méditer ce chapitre',hlt:'Surligner le verset',hrm:'Retirer le surlignage',hdn:'OK',cn:['Jaune','Vert','Bleu','Rose','Violet'], title:'La Sainte Bible',pick:'Choisissez ce que vous voulez lire',ot:'Ancien Testament',nt:'Nouveau Testament',deu:'Livres deutérocanoniques',close:'Fermer',books:'Choisissez un livre',chaps:'Choisissez un chapitre',back:'Retour',ch:'Chapitre',prev:'Chapitre précédent',next:'Chapitre suivant',load:'Chargement...',err:'Impossible de charger les fichiers de la Bible. Actualisez la page et réessayez.',srch:'Rechercher un mot dans ce chapitre...',fm:'Texte plus petit',fp:'Texte plus grand'},
+    de:{fa:'Amiri',fc:'Cairo',fnt:'Schrift',med:'Über dieses Kapitel nachdenken',hlt:'Vers markieren',hrm:'Markierung entfernen',hdn:'Fertig',cn:['Gelb','Grün','Blau','Rosa','Violett'], title:'Die Heilige Bibel',pick:'Was möchtest du lesen?',ot:'Altes Testament',nt:'Neues Testament',deu:'Deuterokanonische Bücher',close:'Schließen',books:'Buch wählen',chaps:'Kapitel wählen',back:'Zurück',ch:'Kapitel',prev:'Vorheriges Kapitel',next:'Nächstes Kapitel',load:'Wird geladen...',err:'Die Bibeldateien konnten nicht geladen werden. Seite aktualisieren und erneut versuchen.',srch:'Wort in diesem Kapitel suchen...',fm:'Kleinerer Text',fp:'Größerer Text'}
+  };
+  const K=k=>((KT[lang]&&KT[lang][k]!==undefined)?KT[lang][k]:KT.ar[k]);
+  let booksIndex=null;
+  const bookCache={};
+  let tok=0,pk=null,pkLast=null;
+  let bfs=20;
+  try{const s=parseInt(localStorage.getItem("kr_bfs"),10);if(s>=15&&s<=32)bfs=s}catch(e){}
 
+  let ffk="amiri";
+  try{const f=localStorage.getItem("kr_bff");if(f==="amiri"||f==="cairo")ffk=f}catch(e){}
+  const FF={amiri:"'Amiri','Cormorant Garamond',Georgia,serif",cairo:"'Cairo',system-ui,sans-serif"};
+  const HC=["#F2C94C","#6FCF97","#56CCF2","#F78FB3","#B794F4"];
+  function hlLoad(){try{const o=JSON.parse(localStorage.getItem("kr_hl")||"{}");if(o&&typeof o==="object"&&!Array.isArray(o)){const r={};Object.keys(o).forEach(k=>{const c=o[k];if(Number.isInteger(c)&&c>=1&&c<=5)r[k]=c});return r}}catch(e){}return {}}
+  let HL=hlLoad(),selEl=null,hlBar=null;
+  function hlSave(){try{localStorage.setItem("kr_hl",JSON.stringify(HL))}catch(e){}}
+  function paint(p){for(let i=1;i<=5;i++)p.classList.remove("h"+i);const c=HL[p.dataset.k];if(c>=1&&c<=5)p.classList.add("h"+c)}
+  function closeHl(){
+    if(selEl){selEl.classList.remove("sel");selEl.setAttribute("aria-pressed","false");selEl=null}
+    if(hlBar){hlBar.remove();hlBar=null}
+    document.documentElement.classList.remove("krhl");
+  }
+  function pickVerse(p){
+    if(selEl===p){closeHl();return}
+    closeHl();selEl=p;p.classList.add("sel");p.setAttribute("aria-pressed","true");
+    hlBar=mk("div","kr-hl");hlBar.setAttribute("role","toolbar");hlBar.setAttribute("aria-label",K("hlt"));
+    const sws=[],names=K("cn");
+    const rm=mk("button","kr-hx","✕ "+K("hrm"));rm.type="button";
+    function sync(){const c=HL[p.dataset.k]||0;sws.forEach((b,i)=>b.setAttribute("aria-pressed",String(c===i+1)));rm.disabled=!c}
+    HC.forEach((col,i)=>{
+      const b=mk("button","kr-sw");b.type="button";b.style.setProperty("--c",col);b.setAttribute("aria-label",names[i]);b.title=names[i];
+      b.addEventListener("click",()=>{const k=p.dataset.k;if(HL[k]===i+1)delete HL[k];else HL[k]=i+1;hlSave();paint(p);sync()});
+      sws.push(b);hlBar.append(b);
+    });
+    rm.addEventListener("click",()=>{delete HL[p.dataset.k];hlSave();paint(p);sync()});
+    const dn=mk("button","kr-hx",K("hdn"));dn.type="button";dn.addEventListener("click",closeHl);
+    hlBar.append(rm,dn);document.body.append(hlBar);
+    document.documentElement.classList.add("krhl");sync();
+  }
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&hlBar)closeHl()});
   async function loadIndex(){
-    if (booksIndex) return booksIndex;
-    const r = await fetch("data/bible/books.json", {cache:"force-cache"});
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    booksIndex = await r.json();
+    if(booksIndex)return booksIndex;
+    const r=await fetch("data/bible/books.json",{cache:"force-cache"});
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    booksIndex=await r.json();
     return booksIndex;
   }
-
   async function loadBook(bid){
-    if (bookCache[bid]) return bookCache[bid];
-    const r = await fetch("data/bible/" + bid + ".json", {cache:"force-cache"});
-    if (!r.ok) throw new Error("HTTP " + r.status);
-    const data = await r.json();
-    bookCache[bid] = data;
-    return data;
+    if(bookCache[bid])return bookCache[bid];
+    const r=await fetch("data/bible/"+bid+".json",{cache:"force-cache"});
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    const d=await r.json();
+    bookCache[bid]=d;
+    return d;
+  }
+  const tOf=b=>b.deu?"deu":b.testament;
+  const mk=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+  const go=h=>{location.hash=h};
+  const arrow=(p)=>rtl()?(p?"› ":" ‹"):(p?"‹ ":" ›");
+
+  /* النافذة: اختيار القسم */
+  function pkKey(e){
+    if(!pk)return;
+    if(e.key==="Escape"){e.preventDefault();go("secs");return}
+    if(e.key!=="Tab")return;
+    const f=[...pk.querySelectorAll("button")];if(!f.length)return;
+    const a=f[0],z=f[f.length-1];
+    if(!pk.contains(document.activeElement)){e.preventDefault();a.focus()}
+    else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}
+    else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+  }
+  document.addEventListener("keydown",pkKey);
+  function closePk(){
+    if(!pk)return;
+    pk.remove();pk=null;document.documentElement.classList.remove("nolock");
+    if(pkLast&&document.contains(pkLast)){try{pkLast.focus({preventScroll:true})}catch(e){}}
+    pkLast=null;
+  }
+  function openPk(){
+    closePk();
+    pkLast=document.activeElement;
+    pk=mk("div","krm");pk.setAttribute("role","dialog");pk.setAttribute("aria-modal","true");pk.setAttribute("aria-labelledby","krpkt");
+    const pn=mk("div","pn");
+    const x=mk("button","x");x.type="button";x.setAttribute("aria-label",K("close"));x.title=K("close");
+    x.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+    x.addEventListener("click",()=>go("secs"));
+    const h=mk("h2",null,K("pick"));h.id="krpkt";
+    const opts=mk("div","opts");
+    ["ot","nt","deu"].forEach(t=>{const b=mk("button",null,K(t));b.type="button";b.addEventListener("click",()=>go("holy-bible/"+t));opts.append(b)});
+    pn.append(x,h,opts);pk.append(pn);
+    pk.addEventListener("click",e=>{if(e.target===pk)go("secs")});
+    document.body.append(pk);
+    document.documentElement.classList.add("nolock");
+    opts.querySelector("button").focus({preventScroll:true});
   }
 
-  async function renderBibleView(){
-    if (typeof view !== "function") return;
-    view("📖 الكتاب المقدس", "73 سفرًا بالتشكيل الكامل — العهد القديم والجديد والأسفار القانونية الثانية.", true);
-    const box = document.getElementById("body");
-    if (!box) return;
+  function crumbBack(box,label,target){
+    const b=mk("button","kr-btn",arrow(true)+label);b.type="button";b.addEventListener("click",()=>go(target));
+    const w=mk("div","kr-crumb");w.append(b);box.append(w);
+  }
 
-    const loading = document.createElement("p");
-    loading.textContent = "جاري التحميل...";
-    box.appendChild(loading);
-
-    let idx, bookData;
-    try {
-      idx = await loadIndex();
-      if (!idx.some(b => b.id === curBookId)) curBookId = idx[0].id;
-      bookData = await loadBook(curBookId);
-    } catch(err) {
-      loading.remove();
-      const errBox = document.createElement("div");
-      errBox.className = "kr-card";
-      errBox.innerHTML =
-        "<p style='margin:0'>تعذّر تحميل ملفات الكتاب المقدس. تأكد من رفع مجلد <code dir='ltr'>data/bible/</code> داخل المستودع.</p>";
-      box.appendChild(errBox);
-      return;
+  /* الشاشات */
+  async function render(parts){
+    const my=++tok;
+    closePk();closeHl();
+    const t=parts[1]||"",bid=parts[2]||"",cn=parseInt(parts[3],10)||0;
+    if(!t||!["ot","nt","deu"].includes(t)){
+      view(K("title"),"",true);openPk();window.scrollTo(0,0);return;
     }
+    view(K("title"),K(t),true);
+    const box=document.getElementById("body");
+    const loading=mk("p",null,K("load"));box.append(loading);
+    let idx;
+    try{idx=await loadIndex()}catch(e){
+      if(my!==tok)return;
+      loading.remove();box.append(mk("p","kr-card",K("err")));return;
+    }
+    if(my!==tok)return;
     loading.remove();
+    const list=idx.filter(b=>tOf(b)===t).sort((a,b)=>a.num-b.num);
 
-    const chaps = bookData.chapters || [];
-    if (curChapIdx >= chaps.length) curChapIdx = 0;
+    /* قائمة الأسفار */
+    if(!bid){
+      crumbBack(box,K("back"),"holy-bible");
+      box.append(mk("h3","kr-h",K("books")));
+      const g=mk("div","kr-bks");
+      list.forEach(b=>{const x=mk("button","kr-bk",b.name);x.type="button";x.dir="rtl";x.addEventListener("click",()=>go("holy-bible/"+t+"/"+b.id));g.append(x)});
+      box.append(g);window.scrollTo(0,0);return;
+    }
+    const bk=idx.find(b=>b.id===bid&&tOf(b)===t);
+    if(!bk){go("holy-bible/"+t);return}
 
-    const bar = document.createElement("div");
-    bar.className = "kr-bar";
+    /* قائمة الإصحاحات */
+    if(!cn){
+      crumbBack(box,K("books"),"holy-bible/"+t);
+      box.append(mk("h3","kr-h",bk.name+" — "+K("chaps")));
+      box.lastChild.dir="rtl";
+      const g=mk("div","kr-cns");
+      for(let i=1;i<=bk.chapters;i++){const x=mk("button","kr-cn",String(i));x.type="button";x.addEventListener("click",()=>go("holy-bible/"+t+"/"+bid+"/"+i));g.append(x)}
+      box.append(g);window.scrollTo(0,0);return;
+    }
+    if(cn<1||cn>bk.chapters){go("holy-bible/"+t+"/"+bid);return}
 
-    const selTest = document.createElement("select");
-    selTest.className = "kr-sel";
-    selTest.setAttribute("aria-label", "التقسيم");
-    selTest.innerHTML =
-      "<option value='all'>كل الأسفار (73)</option>" +
-      "<option value='ot'>العهد القديم (46)</option>" +
-      "<option value='nt'>العهد الجديد (27)</option>";
-    selTest.value = curFilter;
+    /* القراءة */
+    let bookData;
+    const l2=mk("p",null,K("load"));box.append(l2);
+    try{bookData=await loadBook(bid)}catch(e){
+      if(my!==tok)return;
+      l2.remove();box.append(mk("p","kr-card",K("err")));return;
+    }
+    if(my!==tok)return;
+    l2.remove();
+    const chaps=bookData.chapters||[];
+    const chObj=chaps[cn-1]||{title:"",verses:[]};
 
-    const selBook = document.createElement("select");
-    selBook.className = "kr-sel";
-    selBook.setAttribute("aria-label", "السفر");
-    const filtered = idx.filter(b => curFilter === "all" || b.testament === curFilter);
-    filtered.forEach(b => {
-      const opt = document.createElement("option");
-      opt.value = b.id;
-      opt.textContent = b.name;
-      if (b.id === curBookId) opt.selected = true;
-      selBook.appendChild(opt);
+    crumbBack(box,bk.name,"holy-bible/"+t+"/"+bid);
+    box.lastChild.lastChild.dir="rtl";
+
+    const bar=mk("div","kr-bar");
+    const sg=mk("div","kr-grp");sg.dir="ltr";
+    const bS=mk("button","kr-fb kr-fs","a"),bL=mk("button","kr-fb kr-fl","A");
+    bS.type=bL.type="button";
+    bS.setAttribute("aria-label",K("fm"));bS.title=K("fm");bL.setAttribute("aria-label",K("fp"));bL.title=K("fp");
+    sg.append(bS,bL);
+    const fg=mk("div","kr-grp kr-seg");fg.setAttribute("role","group");fg.setAttribute("aria-label",K("fnt"));
+    const fbs=[["amiri",K("fa")],["cairo",K("fc")]].map(f=>{
+      const x=mk("button",null,f[1]);x.type="button";x.style.fontFamily=FF[f[0]];
+      x.addEventListener("click",()=>{ffk=f[0];try{localStorage.setItem("kr_bff",ffk)}catch(e){}card.style.setProperty("--kr-ff",FF[ffk]);mark()});
+      fg.append(x);return [f[0],x];
     });
+    function mark(){fbs.forEach(o=>{o[1].classList.toggle("on",o[0]===ffk);o[1].setAttribute("aria-pressed",String(o[0]===ffk))})}
+    bar.append(sg,fg);box.append(bar);
 
-    const selChap = document.createElement("select");
-    selChap.className = "kr-sel";
-    selChap.setAttribute("aria-label", "الإصحاح");
-    chaps.forEach((ch, ci) => {
-      const opt = document.createElement("option");
-      opt.value = String(ci);
-      opt.textContent = ch.title || ("الإصحاح " + (ci + 1));
-      if (ci === curChapIdx) opt.selected = true;
-      selChap.appendChild(opt);
+    const rb=mk("button","kr-btn","✎ "+K("med"));rb.type="button";
+    rb.addEventListener("click",()=>{
+      try{JDR={tab:0,t:K("med")+": "+bookData.name+" "+cn+"\n",r:""}}catch(e){}
+      go("journal");
     });
+    const rw=mk("div","kr-bar");rw.append(rb);box.append(rw);
 
-    const btnMinus = document.createElement("button");
-    btnMinus.type = "button"; btnMinus.className = "kr-btn"; btnMinus.textContent = "أ-";
-    btnMinus.onclick = () => {
-      bfs = Math.max(15, bfs - 2);
-      try { localStorage.setItem("kr_bfs", String(bfs)); } catch(e){}
-      card.style.setProperty("--kr-bfs", bfs + "px");
-    };
+    const inp=mk("input","kr-inp");inp.type="search";inp.style.width="100%";inp.placeholder=K("srch");inp.setAttribute("aria-label",K("srch"));
+    box.append(inp);
 
-    const btnPlus = document.createElement("button");
-    btnPlus.type = "button"; btnPlus.className = "kr-btn"; btnPlus.textContent = "أ+";
-    btnPlus.onclick = () => {
-      bfs = Math.min(32, bfs + 2);
-      try { localStorage.setItem("kr_bfs", String(bfs)); } catch(e){}
-      card.style.setProperty("--kr-bfs", bfs + "px");
-    };
+    const card=mk("div","kr-card");card.style.setProperty("--kr-bfs",bfs+"px");card.style.setProperty("--kr-ff",FF[ffk]);mark();
+    bS.onclick=()=>{bfs=Math.max(15,bfs-2);try{localStorage.setItem("kr_bfs",String(bfs))}catch(e){}card.style.setProperty("--kr-bfs",bfs+"px");bS.disabled=bfs<=15;bL.disabled=bfs>=32};
+    bL.onclick=()=>{bfs=Math.min(32,bfs+2);try{localStorage.setItem("kr_bfs",String(bfs))}catch(e){}card.style.setProperty("--kr-bfs",bfs+"px");bS.disabled=bfs<=15;bL.disabled=bfs>=32};
+    bS.disabled=bfs<=15;bL.disabled=bfs>=32;
 
-    selTest.onchange = () => {
-      curFilter = selTest.value;
-      const list = idx.filter(b => curFilter === "all" || b.testament === curFilter);
-      if (list.length && !list.some(b => b.id === curBookId)) {
-        curBookId = list[0].id;
-        curChapIdx = 0;
-      }
-      renderBibleView();
-    };
-    selBook.onchange = () => {
-      curBookId = selBook.value;
-      curChapIdx = 0;
-      renderBibleView();
-      window.scrollTo(0, 0);
-    };
-    selChap.onchange = () => {
-      curChapIdx = parseInt(selChap.value, 10) || 0;
-      renderBibleView();
-      window.scrollTo(0, 0);
-    };
-
-    bar.append(selTest, selBook, selChap, btnMinus, btnPlus);
-    box.appendChild(bar);
-
-    const searchInp = document.createElement("input");
-    searchInp.type = "search";
-    searchInp.className = "kr-inp";
-    searchInp.style.width = "100%";
-    searchInp.placeholder = "ابحث عن كلمة داخل هذا الإصحاح...";
-    box.appendChild(searchInp);
-
-    const card = document.createElement("div");
-    card.className = "kr-card";
-    card.style.setProperty("--kr-bfs", bfs + "px");
-
-    const chObj = chaps[curChapIdx] || {title: "", verses: []};
-    const h = document.createElement("h3");
-    h.style.cssText = "margin:0 0 14px;color:var(--gold);font-family:var(--fh);font-size:24px";
-    h.textContent = bookData.name + " — " + (chObj.title || ("الإصحاح " + (curChapIdx + 1)));
-    card.appendChild(h);
-
-    if (chObj.subtitle) {
-      const sub = document.createElement("p");
-      sub.style.cssText = "margin:-4px 0 6px;color:var(--gold);font-weight:700;line-height:1.7";
-      sub.textContent = chObj.subtitle;
-      card.appendChild(sub);
+    const h=mk("h3");
+    h.style.cssText="margin:0 0 14px;color:var(--gold);font-family:var(--fh);font-size:24px";
+    h.textContent=bookData.name+" — "+(chObj.title||(K("ch")+" "+cn));h.dir="rtl";
+    card.append(h);
+    if(chObj.subtitle){
+      const s=mk("p",null,chObj.subtitle);s.style.cssText="margin:-4px 0 6px;color:var(--gold);font-weight:700;line-height:1.7";card.append(s);
     }
-    if (chObj.intro) {
-      const intro = document.createElement("p");
-      intro.style.cssText = "margin:0 0 14px;opacity:.85;line-height:1.8";
-      intro.textContent = chObj.intro;
-      card.appendChild(intro);
+    if(chObj.intro){
+      const s=mk("p",null,chObj.intro);s.style.cssText="margin:0 0 14px;opacity:.85;line-height:1.8";card.append(s);
     }
-
-    const versesWrap = document.createElement("div");
-    const verses = chObj.verses || [];
-    function normalizeBibleSearch(value){
-      return String(value || "")
-        .normalize("NFC")
-        .replace(/[\u061C\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u00AD\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g, "")
-        .replace(/[أإآٱ]/g, "ا")
-        .replace(/ى/g, "ي")
-        .toLowerCase()
-        .replace(/\s+/g, " ")
-        .trim();
-    }
-    const searchableVerses = verses.map(v => ({
-      verse: v,
-      normalizedText: normalizeBibleSearch(v.t)
-    }));
-    function renderVerses(qText){
-      versesWrap.innerHTML = "";
-      const qt = normalizeBibleSearch(qText);
-      searchableVerses.forEach(({verse: v, normalizedText}) => {
-        if (qt && !normalizedText.includes(qt)) return;
-        if (v.section) {
-          const sectionEl = document.createElement("p");
-          sectionEl.style.cssText = "margin:16px 0 8px;color:var(--gold);font-weight:700;font-family:var(--fh);line-height:1.7";
-          sectionEl.textContent = v.section;
-          versesWrap.appendChild(sectionEl);
+    const vw=mk("div");vw.dir="rtl";
+    const verses=chObj.verses||[];
+    const norm=v=>String(v||"").normalize("NFC")
+      .replace(/[\u061C\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u00AD\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g,"")
+      .replace(/[أإآٱ]/g,"ا").replace(/ى/g,"ي").toLowerCase().replace(/\s+/g," ").trim();
+    const sv=verses.map(v=>({verse:v,n:norm(v.t)}));
+    function rv(q){
+      vw.textContent="";closeHl();
+      const qt=norm(q);
+      sv.forEach(o=>{
+        const v=o.verse;
+        if(qt&&!o.n.includes(qt))return;
+        if(v.section){
+          const s=mk("p",null,v.section);
+          s.style.cssText="margin:16px 0 8px;color:var(--gold);font-weight:700;font-family:var(--fh);line-height:1.7";
+          vw.append(s);
         }
-        const pEl = document.createElement("p");
-        pEl.className = "kr-v";
-        const num = document.createElement("span");
-        num.className = "kr-vn";
-        num.textContent = String(v.label || v.n);
-        pEl.append(num, document.createTextNode(v.t));
-        versesWrap.appendChild(pEl);
+        const p=mk("p","kr-v");
+        p.tabIndex=0;p.setAttribute("role","button");p.setAttribute("aria-pressed","false");
+        p.dataset.k=bid+":"+cn+":"+String(v.n)+(v.label?"|"+v.label:"");
+        p.append(mk("span","kr-vn",String(v.label||v.n)),document.createTextNode(v.t));
+        paint(p);vw.append(p);
       });
     }
-    renderVerses("");
-    searchInp.oninput = () => renderVerses(searchInp.value);
-    card.appendChild(versesWrap);
-    box.appendChild(card);
+    vw.addEventListener("click",e=>{
+      const p=e.target.closest(".kr-v");if(!p)return;
+      const sel=window.getSelection?String(window.getSelection()):"";
+      if(sel&&sel.length>0)return;
+      pickVerse(p);
+    });
+    vw.addEventListener("keydown",e=>{
+      if(e.key!=="Enter"&&e.key!==" ")return;
+      const p=e.target.closest&&e.target.closest(".kr-v");if(!p)return;
+      e.preventDefault();pickVerse(p);
+    });
+    rv("");inp.oninput=()=>rv(inp.value);
+    card.append(vw);box.append(card);
 
-    const navBar = document.createElement("div");
-    navBar.className = "kr-bar";
-    navBar.style.justifyContent = "space-between";
-
-    const bPos = idx.findIndex(b => b.id === curBookId);
-    const prevB = document.createElement("button");
-    prevB.type = "button"; prevB.className = "kr-btn"; prevB.textContent = "‹ الإصحاح السابق";
-    prevB.disabled = (bPos <= 0 && curChapIdx <= 0);
-    prevB.onclick = async () => {
-      if (curChapIdx > 0) {
-        curChapIdx--;
-      } else if (bPos > 0) {
-        curBookId = idx[bPos - 1].id;
-        const pb = await loadBook(curBookId);
-        curChapIdx = Math.max(0, (pb.chapters || []).length - 1);
-      }
-      renderBibleView();
-      window.scrollTo(0, 0);
-    };
-
-    const nextB = document.createElement("button");
-    nextB.type = "button"; nextB.className = "kr-btn"; nextB.textContent = "الإصحاح التالي ›";
-    nextB.disabled = (bPos >= idx.length - 1 && curChapIdx >= chaps.length - 1);
-    nextB.onclick = () => {
-      if (curChapIdx + 1 < chaps.length) {
-        curChapIdx++;
-      } else if (bPos + 1 < idx.length) {
-        curBookId = idx[bPos + 1].id;
-        curChapIdx = 0;
-      }
-      renderBibleView();
-      window.scrollTo(0, 0);
-    };
-
-    navBar.append(prevB, nextB);
-    box.appendChild(navBar);
+    /* السابق / التالي (يعبر بين الأسفار والأقسام) */
+    const all=idx.slice().sort((a,b)=>a.num-b.num);
+    const pos=all.findIndex(b=>b.id===bid);
+    let prevH=null,nextH=null;
+    if(cn>1)prevH=t+"/"+bid+"/"+(cn-1);
+    else if(pos>0){const p=all[pos-1];prevH=tOf(p)+"/"+p.id+"/"+p.chapters}
+    if(cn<bk.chapters)nextH=t+"/"+bid+"/"+(cn+1);
+    else if(pos<all.length-1){const n=all[pos+1];nextH=tOf(n)+"/"+n.id+"/1"}
+    const nav=mk("div","kr-bar");nav.style.justifyContent="space-between";
+    const pb=mk("button","kr-btn",arrow(true)+K("prev")),nb=mk("button","kr-btn",K("next")+arrow(false));
+    pb.type=nb.type="button";
+    if(prevH)pb.onclick=()=>go("holy-bible/"+prevH);else pb.disabled=true;
+    if(nextH)nb.onclick=()=>go("holy-bible/"+nextH);else nb.disabled=true;
+    nav.append(pb,nb);box.append(nav);
+    window.scrollTo(0,0);
   }
 
-  if (typeof route === "function") {
-    const _origRoute = route;
-    route = function(){
-      if (location.hash.slice(1) === "holy-bible") {
-        renderBibleView();
-        if (typeof fab === "function") fab();
+  if(typeof route==="function"){
+    const _o=route;
+    route=function(){
+      const h=location.hash.slice(1);
+      const q=document.getElementById("q");
+      if((h==="holy-bible"||h.indexOf("holy-bible/")===0)&&!(q&&q.value.trim())){
+        render(h.split("/"));
+        if(typeof fab==="function")fab();
         return;
       }
-      return _origRoute.apply(this, arguments);
+      tok++;closePk();closeHl();
+      return _o.apply(this,arguments);
     };
-    if (location.hash.slice(1) === "holy-bible") route();
+    if(location.hash.slice(1).indexOf("holy-bible")===0)route();
   }
 })();
 </script>
