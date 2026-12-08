@@ -44,6 +44,8 @@ jobs:
           python validate_javascript.py
           python build_pages.py
           python seo_check.py
+      - name: Report repository and asset sizes
+        run: python tests/size_audit.py
       - name: Start local site server
         run: |
           python -m http.server 8000 --bind 127.0.0.1 > /tmp/coptic-site.log 2>&1 &
