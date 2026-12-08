@@ -165,8 +165,24 @@ def main() -> int:
         if "document.write" in txt:
             errors.append(f"{rel}: forbidden document.write found")
 
-    # Also check homepage static links if present
+    # Also validate homepage metadata; generated-page checks alone do not cover it.
     idx_txt = (root / "index.html").read_text(encoding="utf-8")
+    home_title = re.search(r"<title>(.*?)</title>", idx_txt, re.S)
+    if not home_title or not home_title.group(1).strip():
+        errors.append("index.html: empty or missing <title>")
+    home_desc = re.search(r'<meta\\s+name="description"\\s+content="([^"]*)"', idx_txt)
+    if not home_desc or len(home_desc.group(1).strip()) < 10:
+        errors.append("index.html: missing or too-short meta description")
+    home_canon = re.findall(r'<link\\s+rel="canonical"\\s+href="([^"]*)"', idx_txt)
+    if home_canon != [SITE_URL]:
+        errors.append(f"index.html: expected one canonical URL {SITE_URL}, found {home_canon}")
+    for prop in ("og:type", "og:title", "og:description", "og:url", "og:image", "og:image:alt"):
+        if not re.search(rf'<meta\\s+property="{re.escape(prop)}"\\s+content="[^"]+"', idx_txt):
+            errors.append(f"index.html: missing {prop}")
+    for name in ("twitter:card", "twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"):
+        if not re.search(rf'<meta\\s+name="{re.escape(name)}"\\s+content="[^"]+"', idx_txt):
+            errors.append(f"index.html: missing {name}")
+
     nav_m = re.search(r'<nav id="seo-home-links".*?</nav>', idx_txt, re.S)
     if nav_m:
         for href in re.findall(r'<a\s+href="([^"]+)"', nav_m.group(0)):
