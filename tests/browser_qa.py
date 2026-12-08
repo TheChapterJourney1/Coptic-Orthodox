@@ -123,8 +123,10 @@ def main() -> int:
         page.locator("#q").fill("")
 
         # A capsule can be opened, favorited, and closed.
-        page.locator("#verses").click() if page.locator("#verses").count() else page.locator("#tiles .tile").first.click()
+        capsule_section = page.evaluate("CAPSULES.find(c => c.t && c.h && SEC[c.c]).c")
+        page.evaluate("(section) => { location.hash = section; }", capsule_section)
         page.locator("#secView").wait_for(state="visible", timeout=10000)
+        page.locator(".card").first.wait_for(state="visible", timeout=10000)
         if page.locator(".card").count():
             page.locator(".card").first.click()
             page.locator("#reader").wait_for(state="visible", timeout=10000)
