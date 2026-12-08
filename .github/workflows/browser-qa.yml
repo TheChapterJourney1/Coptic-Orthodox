@@ -110,3 +110,21 @@ jobs:
             /tmp/lighthouse-mobile.json
             /tmp/lighthouse-desktop.json
           if-no-files-found: error
+
+  production-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test the published GitHub Pages site
+        env:
+          SITE_URL: https://thechapterjourney1.github.io/Coptic-Orthodox/
+        run: python tests/browser_qa.py
