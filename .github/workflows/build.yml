@@ -10,6 +10,13 @@ on:
       - validate_bible.py
       - validate_javascript.py
       - data/bible/**
+      - assets/**
+      - section/**
+      - capsule/**
+      - occasion/**
+      - heaven/**
+      - robots.txt
+      - sitemap.xml
       - .github/workflows/build.yml
   workflow_dispatch:
 
