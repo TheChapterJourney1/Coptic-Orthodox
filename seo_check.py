@@ -168,17 +168,17 @@ def main() -> int:
         errors.append("robots.txt is missing")
     else:
         robots_txt = robots_path.read_text(encoding="utf-8")
-        if not re.search(r"(?im)^User-agent:\\s*\\*\\s*$", robots_txt):
+        if not re.search(r"(?im)^User-agent:\s*\*\s*$", robots_txt):
             errors.append("robots.txt: missing User-agent: *")
-        if not re.search(r"(?im)^Allow:\\s*/\\s*$", robots_txt):
+        if not re.search(r"(?im)^Allow:\s*/\s*$", robots_txt):
             errors.append("robots.txt: missing Allow: /")
-        sitemap_lines = re.findall(r"(?im)^Sitemap:\\s*(\\S+)\\s*$", robots_txt)
+        sitemap_lines = re.findall(r"(?im)^Sitemap:\s*(\S+)\s*$", robots_txt)
         expected_robots_sitemap = [f"{SITE_URL}sitemap.xml"]
         if sitemap_lines != expected_robots_sitemap:
             errors.append(
                 f"robots.txt: expected sitemap {expected_robots_sitemap}, found {sitemap_lines}"
             )
-        if re.search(r"(?im)^Disallow:\\s*/\\s*$", robots_txt):
+        if re.search(r"(?im)^Disallow:\s*/\s*$", robots_txt):
             errors.append("robots.txt: Disallow: / blocks the entire site")
 
     # 2. Check duplicate URLs in sitemap
