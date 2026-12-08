@@ -56,9 +56,10 @@ jobs:
           done
           cat /tmp/coptic-site.log
           exit 1
-      - name: Test mobile, tablet, desktop, theme, language, and browser runtime
+      - name: Test mobile, tablet, desktop, theme, language, privacy page, and browser runtime
         env:
           SITE_URL: http://127.0.0.1:8000/
+          CHECK_PRIVACY_PAGE: "1"
         run: python tests/browser_qa.py
       - name: Measure mobile and desktop performance with Lighthouse
         run: |
