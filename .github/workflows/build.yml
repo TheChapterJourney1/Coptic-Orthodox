@@ -5,6 +5,7 @@ on:
     branches: [main, "audit/**"]
     paths:
       - index.html
+      - optimize_hero.py
       - build_pages.py
       - seo_check.py
       - validate_bible.py
@@ -38,6 +39,10 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Install image optimization dependency
+        run: python -m pip install Pillow
+      - name: Generate responsive hero image
+        run: python optimize_hero.py
       - name: Validate Bible JSON structure
         run: python validate_bible.py
       - name: Check inline JavaScript syntax
@@ -46,12 +51,18 @@ jobs:
         run: python build_pages.py
       - name: Run automated SEO verification gate
         run: python seo_check.py
+      - name: Upload optimized hero asset
+        uses: actions/upload-artifact@v4
+        with:
+          name: optimized-hero-asset
+          path: assets/img/hero-small.webp
+          if-no-files-found: error
       - name: Commit generated SEO files on main only
         if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A capsule section occasion heaven sitemap.xml robots.txt
+          git add -A capsule section occasion heaven privacy sitemap.xml robots.txt assets/img/hero-small.webp
           if git diff --cached --quiet; then
             echo "no changes"
           else
