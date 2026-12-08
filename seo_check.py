@@ -10,6 +10,8 @@ from __future__ import annotations
 import json
 import re
 import sys
+from html.parser import HTMLParser
+from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -34,6 +36,59 @@ def href_to_file(root: Path, href: str) -> Path | None:
         rel = href[len(BASE_PATH) :].strip("/")
         return root / rel / "index.html"
     return None
+
+
+
+class LocalResourceParser(HTMLParser):
+    """Collect browser-loaded local resources, not navigation links."""
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.resources: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = {key.lower(): value for key, value in attrs}
+        tag = tag.lower()
+        if tag in {"img", "script", "source", "audio", "video", "iframe", "embed", "input"}:
+            value = values.get("src")
+            if value:
+                self.resources.append(value)
+        if tag == "video" and values.get("poster"):
+            self.resources.append(values["poster"])
+        if tag == "link":
+            rel = set((values.get("rel") or "").lower().split())
+            if rel.intersection({"stylesheet", "icon", "manifest", "preload", "modulepreload"}):
+                value = values.get("href")
+                if value:
+                    self.resources.append(value)
+        if tag == "img" and values.get("srcset"):
+            for candidate in values["srcset"].split(","):
+                candidate = candidate.strip().split()
+                if candidate:
+                    self.resources.append(candidate[0])
+
+
+def check_local_resources(root: Path, page: Path, errors: list[str]) -> int:
+    parser = LocalResourceParser()
+    parser.feed(page.read_text(encoding="utf-8"))
+    parser.close()
+    checked = 0
+    for raw_url in parser.resources:
+        parts = urlsplit(raw_url.strip())
+        if parts.scheme or parts.netloc or not parts.path:
+            continue
+        resource_path = unquote(parts.path)
+        if resource_path.startswith(BASE_PATH):
+            relative = resource_path[len(BASE_PATH):]
+        elif resource_path.startswith("/"):
+            errors.append(f"{page.as_posix()}: local resource outside site base: {raw_url}")
+            continue
+        else:
+            relative = resource_path
+        target = root / relative
+        checked += 1
+        if not target.is_file():
+            errors.append(f"{page.as_posix()}: missing local resource {raw_url} -> {target}")
+    return checked
 
 
 def main() -> int:
@@ -183,6 +238,13 @@ def main() -> int:
         if not re.search(rf'<meta\s+name="{re.escape(name)}"\s+content="[^"]+"', idx_txt):
             errors.append(f"index.html: missing {name}")
 
+    # Check local assets loaded by the homepage and every generated page.
+    resource_count = 0
+    pages_to_check = [root / "index.html", *gen_files]
+    for page in pages_to_check:
+        if page.is_file():
+            resource_count += check_local_resources(root, page, errors)
+
     nav_m = re.search(r'<nav id="seo-home-links".*?</nav>', idx_txt, re.S)
     if nav_m:
         for href in re.findall(r'<a\s+href="([^"]+)"', nav_m.group(0)):
@@ -198,7 +260,7 @@ def main() -> int:
 
     print(
         f"SEO CHECK PASSED: {len(gen_files)} pages, {len(locs)} sitemap URLs, "
-        "0 errors across generated-page and homepage checks."
+        f"0 errors; {resource_count} local resource references checked."
     )
     return 0
 
