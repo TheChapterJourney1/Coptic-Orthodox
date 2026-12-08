@@ -495,7 +495,7 @@ def render_page(
   lockSeo();
   {init_js}
   var ssr = document.getElementById('seo-ssr');
-  ${hide_ssr_js}
+  {hide_ssr_js}
   lockSeo();
   if ('MutationObserver' in window) {{
     var obs = new MutationObserver(function(){{ lockSeo(); }});
