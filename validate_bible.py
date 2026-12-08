@@ -14,6 +14,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent
 BIBLE_DIR = ROOT / "data" / "bible"
 EXPECTED_BOOKS = 73
+EXPECTED_DEUTEROCANONICAL_NUMS = {17, 18, 25, 26, 30, 45, 46}
 
 
 class DuplicateJSONKey(ValueError):
@@ -92,6 +93,12 @@ def main() -> int:
         errors.append("books.json num values must be ordered consecutively from 1 to 73")
     if len(set(ids)) != len(ids):
         errors.append("books.json contains duplicate book ids")
+    actual_deu_nums = {num for num, meta in indexed.items() if meta.get("deu") is True}
+    if actual_deu_nums != EXPECTED_DEUTEROCANONICAL_NUMS:
+        errors.append(
+            "deuterocanonical flags do not match the expected indexed books "
+            f"{sorted(EXPECTED_DEUTEROCANONICAL_NUMS)}; found {sorted(actual_deu_nums)}"
+        )
 
     expected_files = {f"{n:02d}.json" for n in range(1, EXPECTED_BOOKS + 1)}
     actual_files = {p.name for p in BIBLE_DIR.glob("*.json") if p.name != "books.json"}
@@ -154,6 +161,7 @@ def main() -> int:
 
             seen: set[int] = set()
             previous: int | None = None
+            previous_verse: dict[str, Any] | None = None
             gaps: list[int] = []
             for position, verse in enumerate(verses, 1):
                 if not isinstance(verse, dict):
@@ -171,8 +179,13 @@ def main() -> int:
                     if n <= previous:
                         errors.append(f"{where}: verse numbers are not strictly increasing at {n}")
                     elif n > previous + 1:
-                        gaps.extend(range(previous + 1, n))
+                        has_combined_label = bool(
+                            (previous_verse and previous_verse.get("label")) or verse.get("label")
+                        )
+                        if not has_combined_label:
+                            gaps.extend(range(previous + 1, n))
                 previous = n
+                previous_verse = verse
                 if not isinstance(text, str) or not text.strip():
                     errors.append(f"{where} verse {n}: text is missing or empty")
                 if "label" in verse and (not isinstance(verse["label"], str) or not verse["label"].strip()):
@@ -181,7 +194,7 @@ def main() -> int:
 
             # Gaps can be legitimate edition-specific combined/split numbering.
             # Report them for human review; never silently renumber Scripture.
-            if gaps and not any(isinstance(item, dict) and item.get("label") for item in verses):
+            if gaps:
                 warnings.append(
                     f"{where}: non-consecutive verse numbering {gaps[:12]}"
                     + (" ..." if len(gaps) > 12 else "")
