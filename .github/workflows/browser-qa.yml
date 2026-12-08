@@ -85,10 +85,13 @@ jobs:
               for item in lcp[:3]:
                   node = item.get("node", {})
                   print(f"  LCP element: {node.get('snippet', 'n/a')} | selector={node.get('selector', 'n/a')}")
-              for audit_key in ("render-blocking-resources", "font-display", "uses-responsive-images", "uses-optimized-images", "offscreen-images"):
+              for audit_key in ("render-blocking-insight", "image-delivery-insight", "unused-javascript", "unused-css-rules"):
                   audit = audits.get(audit_key, {})
                   details = audit.get("details", {})
                   print(f"  Diagnostic: {audit_key} | {audit.get('title', '')} | {audit.get('displayValue', '')} | savings_bytes={details.get('overallSavingsBytes', 0) or 0}")
+                  for item in details.get("items", [])[:5]:
+                      node = item.get("node", {})
+                      print(f"    Resource: {item.get('url', 'n/a')} | wasted_bytes={item.get('wastedBytes', 0)} | wasted_ms={item.get('wastedMs', 0)} | selector={node.get('selector', 'n/a')}")
               opportunities = []
               for key, audit in audits.items():
                   details = audit.get("details", {})
