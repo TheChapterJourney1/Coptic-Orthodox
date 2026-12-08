@@ -143,22 +143,40 @@ def main() -> int:
         page.locator(".jta").wait_for(state="visible", timeout=10000)
         page.locator(".jta").fill("اختبار المتصفح الآلي")
         page.locator(".jsv").click()
-        page.locator(".jitem").filter(has_text="اختبار المتصفح الآلي").wait_for(state="visible", timeout=10000)
+        journal_ok = True
+        try:
+            page.locator(".jitem").filter(has_text="اختبار المتصفح الآلي").wait_for(state="visible", timeout=10000)
+        except Exception as exc:
+            journal_ok = False
+            debug = page.evaluate("""() => ({
+                hash: location.hash,
+                status: document.querySelector('.jst')?.textContent || '',
+                textarea: document.querySelector('.jta')?.value || '',
+                saved: localStorage.getItem('kr_journal'),
+                items: document.querySelectorAll('.jitem').length,
+                listText: document.querySelector('.jlist')?.innerText || '',
+                visibleText: document.body.innerText.slice(-1200)
+            })""")
+            failures.append(
+                "journal save: entry did not appear; "
+                + json.dumps({"error": str(exc), "debug": debug, "page_errors": interaction_errors}, ensure_ascii=False)
+            )
 
         # User-authored journal text must remain text, never become executable markup.
-        payload = '<svg onload="window.__journalXss=1"></svg>'
-        page.evaluate("window.__journalXss = 0")
-        page.locator(".jta").fill(payload)
-        page.locator(".jsv").click()
-        entry = page.locator(".jitem").filter(has_text=payload).first
-        entry.wait_for(state="visible", timeout=10000)
-        journal_text = entry.locator(".jtx")
-        if journal_text.evaluate("(el) => el.querySelector('svg') !== null"):
-            failures.append("journal security: user text was interpreted as SVG markup")
-        if page.evaluate("window.__journalXss") != 0:
-            failures.append("journal security: user-authored event handler executed")
-        if journal_text.evaluate("(el) => el.textContent") != payload:
-            failures.append("journal security: saved text did not round-trip literally")
+        if journal_ok:
+            payload = '<svg onload="window.__journalXss=1"></svg>'
+            page.evaluate("window.__journalXss = 0")
+            page.locator(".jta").fill(payload)
+            page.locator(".jsv").click()
+            entry = page.locator(".jitem").filter(has_text=payload).first
+            entry.wait_for(state="visible", timeout=10000)
+            journal_text = entry.locator(".jtx")
+            if journal_text.evaluate("(el) => el.querySelector('svg') !== null"):
+                failures.append("journal security: user text was interpreted as SVG markup")
+            if page.evaluate("window.__journalXss") != 0:
+                failures.append("journal security: user-authored event handler executed")
+            if journal_text.evaluate("(el) => el.textContent") != payload:
+                failures.append("journal security: saved text did not round-trip literally")
 
         # The quiz starts and accepts an answer.
         page.evaluate("location.hash = 'game'")
