@@ -458,6 +458,7 @@ def render_page(
     json_ld_list: list[dict[str, Any]],
     ssr_html: str,
     init_js: str,
+    hide_ssr: bool = True,
 ) -> str:
     head_m = re.search(r"<head>.*?</head>", index_html, re.S)
     if not head_m:
@@ -480,6 +481,7 @@ def render_page(
 
     out = out.replace("<main>", f"<main>\n{ssr_html}", 1)
 
+    hide_ssr_js = "if (ssr) ssr.hidden = true;" if hide_ssr else ""
     hydration = f"""
 <script>
 (function(){{
@@ -493,7 +495,7 @@ def render_page(
   lockSeo();
   {init_js}
   var ssr = document.getElementById('seo-ssr');
-  if (ssr) ssr.hidden = true;
+  ${hide_ssr_js}
   lockSeo();
   if ('MutationObserver' in window) {{
     var obs = new MutationObserver(function(){{ lockSeo(); }});
@@ -994,7 +996,8 @@ def main() -> None:
         og_image_alt=SITE_NAME,
         json_ld_list=[privacy_ld, breadcrumb_ld(privacy_crumbs)],
         ssr_html=wrap_ssr(privacy_inner),
-        init_js="",
+        init_js="document.getElementById('hero')?.setAttribute('hidden', ''); document.getElementById('homeView')?.setAttribute('hidden', '');",
+        hide_ssr=False,
     )
     register_page(root / "privacy" / "index.html", privacy_url, privacy_page)
 
