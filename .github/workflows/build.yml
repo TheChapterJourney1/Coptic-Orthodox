@@ -8,6 +8,7 @@ on:
       - build_pages.py
       - seo_check.py
       - validate_bible.py
+      - validate_javascript.py
       - data/bible/**
       - .github/workflows/build.yml
   workflow_dispatch:
