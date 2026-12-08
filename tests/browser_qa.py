@@ -99,6 +99,89 @@ def main() -> int:
                 }
             )
             context.close()
+
+        # Exercise core journeys once in a clean mobile-sized browser context.
+        context = browser.new_context(
+            viewport={"width": 390, "height": 844},
+            reduced_motion="reduce",
+        )
+        page = context.new_page()
+        interaction_errors: list[str] = []
+        page.on("pageerror", lambda exc: interaction_errors.append(str(exc)))
+        page.route(
+            re.compile(r"^https://(www\.googletagmanager\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)/"),
+            lambda route: route.abort(),
+        )
+        page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
+        page.locator("#homeView").wait_for(state="visible", timeout=30000)
+
+        # Search results render without breaking the home shell.
+        page.locator("#q").fill("يسوع")
+        page.wait_for_timeout(350)
+        if page.locator("#secView").is_hidden():
+            failures.append("search: results view did not open")
+        page.locator("#q").fill("")
+
+        # A capsule can be opened, favorited, and closed.
+        page.locator("#verses").click() if page.locator("#verses").count() else page.locator("#tiles .tile").first.click()
+        page.locator("#secView").wait_for(state="visible", timeout=10000)
+        if page.locator(".card").count():
+            page.locator(".card").first.click()
+            page.locator("#reader").wait_for(state="visible", timeout=10000)
+            page.locator("#rfav").click()
+            if page.locator("#rfav").get_attribute("aria-pressed") != "true":
+                failures.append("favorites: favorite button did not toggle")
+            page.locator("#rx").click()
+            page.locator("#reader").wait_for(state="hidden", timeout=10000)
+        else:
+            failures.append("capsules: no capsule cards rendered in the first populated section")
+
+        # Journal data can be saved locally and appears in the entry list.
+        page.evaluate("location.hash = 'journal'")
+        page.locator(".jta").wait_for(state="visible", timeout=10000)
+        page.locator(".jta").fill("اختبار المتصفح الآلي")
+        page.locator(".jsv").click()
+        page.locator(".jitem").filter(has_text="اختبار المتصفح الآلي").wait_for(state="visible", timeout=10000)
+
+        # The quiz starts and accepts an answer.
+        page.evaluate("location.hash = 'game'")
+        page.locator("#gw .btn.solid").wait_for(state="visible", timeout=10000)
+        page.locator("#gw .btn.solid").click()
+        page.locator(".gopt button").first.wait_for(state="visible", timeout=10000)
+        page.locator(".gopt button").first.click()
+        page.locator("[role='status']").wait_for(state="visible", timeout=10000)
+
+        # Bible navigation loads the book index, chapter list, and verse records.
+        page.evaluate("location.hash = 'holy-bible'")
+        page.locator(".krm .opts button").first.wait_for(state="visible", timeout=10000)
+        page.locator(".krm .opts button").first.click()
+        page.locator(".kr-bk").first.wait_for(state="visible", timeout=15000)
+        page.locator(".kr-bk").first.click()
+        page.locator(".kr-cn").first.wait_for(state="visible", timeout=10000)
+        page.locator(".kr-cn").first.click()
+        page.locator(".kr-v").first.wait_for(state="visible", timeout=15000)
+        page.locator(".kr-v").first.click()
+        page.locator(".kr-hl").wait_for(state="visible", timeout=10000)
+        page.locator(".kr-sw").first.click()
+        if page.locator(".kr-sw").first.get_attribute("aria-pressed") != "true":
+            failures.append("Bible reader: verse highlight control did not activate")
+        page.keyboard.press("Escape")
+
+        if interaction_errors:
+            failures.extend(f"interaction journey: JavaScript exception: {e}" for e in interaction_errors)
+        results.append(
+            {
+                "interaction_journeys": [
+                    "search",
+                    "capsule and favorites",
+                    "journal save",
+                    "quiz answer",
+                    "Bible book/chapter/verse/highlight",
+                ],
+                "javascript_exceptions": len(interaction_errors),
+            }
+        )
+        context.close()
         browser.close()
 
     print(json.dumps({"results": results, "failures": failures}, ensure_ascii=False, indent=2))
