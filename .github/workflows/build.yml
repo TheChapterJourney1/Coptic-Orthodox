@@ -2,11 +2,13 @@ name: build-pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, "audit/**"]
     paths:
       - index.html
       - build_pages.py
       - seo_check.py
+      - validate_bible.py
+      - data/bible/**
       - .github/workflows/build.yml
   workflow_dispatch:
 
@@ -14,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: build-pages
+  group: build-pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -27,11 +29,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate Bible JSON structure
+        run: python validate_bible.py
       - name: Generate SEO pages, sitemap, and robots.txt
         run: python build_pages.py
       - name: Run automated SEO verification gate
         run: python seo_check.py
-      - name: Commit changes (only if something changed)
+      - name: Commit generated SEO files on main only
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
