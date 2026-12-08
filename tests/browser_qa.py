@@ -115,6 +115,28 @@ def main() -> int:
         page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
         page.locator("#homeView").wait_for(state="visible", timeout=30000)
 
+        if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
+            if page.locator('a[href="/Coptic-Orthodox/privacy/"]').count() == 0:
+                failures.append("privacy: homepage does not link to the privacy policy")
+            privacy_page = context.new_page()
+            privacy_page.route(
+                re.compile(r"^https://(www\\.googletagmanager\\.com|fonts\\.googleapis\\.com|fonts\\.gstatic\\.com)/"),
+                lambda route: route.abort(),
+            )
+            privacy_page.goto(BASE_URL.rstrip("/") + "/privacy/", wait_until="domcontentloaded", timeout=60000)
+            privacy_page.locator("#seo-ssr h1").wait_for(state="visible", timeout=10000)
+            if privacy_page.locator("#seo-ssr h1").inner_text().strip() != "سياسة الخصوصية":
+                failures.append("privacy: policy heading is missing or incorrect")
+            if privacy_page.locator("#seo-ssr").is_hidden():
+                failures.append("privacy: server-rendered policy content was hidden after hydration")
+            if privacy_page.locator("#homeView").is_visible():
+                failures.append("privacy: homepage content is visible instead of the policy page")
+            policy_text = privacy_page.locator("#seo-ssr").inner_text()
+            for required in ("Google Tag Manager", "localStorage", "الروابط الخارجية"):
+                if required not in policy_text:
+                    failures.append(f"privacy: policy is missing required disclosure: {required}")
+            privacy_page.close()
+
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
         page.wait_for_timeout(350)
