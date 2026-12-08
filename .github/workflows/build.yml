@@ -15,6 +15,7 @@ on:
       - capsule/**
       - occasion/**
       - heaven/**
+      - privacy/**
       - robots.txt
       - sitemap.xml
       - .github/workflows/build.yml
