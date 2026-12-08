@@ -44,10 +44,16 @@ class LocalResourceParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.resources: list[str] = []
+        self.links: list[str] = []
+        self.images_missing_alt: int = 0
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = {key.lower(): value for key, value in attrs}
         tag = tag.lower()
+        if tag == "a" and values.get("href"):
+            self.links.append(values["href"])
+        if tag == "img" and "alt" not in values:
+            self.images_missing_alt += 1
         if tag in {"img", "script", "source", "audio", "video", "iframe", "embed", "input"}:
             value = values.get("src")
             if value:
@@ -88,6 +94,32 @@ def check_local_resources(root: Path, page: Path, errors: list[str]) -> int:
         checked += 1
         if not target.is_file():
             errors.append(f"{page.as_posix()}: missing local resource {raw_url} -> {target}")
+    return checked
+
+
+
+def check_local_links(root: Path, page: Path, parser: LocalResourceParser, errors: list[str]) -> int:
+    checked = 0
+    for raw_url in parser.links:
+        parts = urlsplit(raw_url.strip())
+        if parts.scheme or parts.netloc or not parts.path:
+            continue
+        path = unquote(parts.path)
+        if path.startswith(BASE_PATH):
+            relative = path[len(BASE_PATH):]
+        elif path.startswith("/"):
+            errors.append(f"{page.as_posix()}: local link outside site base: {raw_url}")
+            continue
+        else:
+            relative = path
+        target = root / relative
+        if not relative or relative.endswith("/"):
+            target = target / "index.html" if relative else root / "index.html"
+        elif not target.is_file() and (root / relative / "index.html").is_file():
+            target = root / relative / "index.html"
+        checked += 1
+        if not target.is_file():
+            errors.append(f"{page.as_posix()}: broken local link {raw_url} -> {target}")
     return checked
 
 
@@ -241,9 +273,18 @@ def main() -> int:
     # Check local assets loaded by the homepage and every generated page.
     resource_count = 0
     pages_to_check = [root / "index.html", *gen_files]
+    link_count = 0
+    missing_alt_count = 0
     for page in pages_to_check:
         if page.is_file():
             resource_count += check_local_resources(root, page, errors)
+            parser = LocalResourceParser()
+            parser.feed(page.read_text(encoding="utf-8"))
+            parser.close()
+            link_count += check_local_links(root, page, parser, errors)
+            if parser.images_missing_alt:
+                missing_alt_count += parser.images_missing_alt
+                errors.append(f"{page.as_posix()}: {parser.images_missing_alt} image(s) missing alt attribute")
 
     nav_m = re.search(r'<nav id="seo-home-links".*?</nav>', idx_txt, re.S)
     if nav_m:
@@ -260,7 +301,7 @@ def main() -> int:
 
     print(
         f"SEO CHECK PASSED: {len(gen_files)} pages, {len(locs)} sitemap URLs, "
-        f"0 errors; {resource_count} local resource references checked."
+        f"0 errors; {resource_count} local resources, {link_count} local links checked; {missing_alt_count} images missing alt."
     )
     return 0
 
