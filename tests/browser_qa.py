@@ -145,6 +145,21 @@ def main() -> int:
         page.locator(".jsv").click()
         page.locator(".jitem").filter(has_text="اختبار المتصفح الآلي").wait_for(state="visible", timeout=10000)
 
+        # User-authored journal text must remain text, never become executable markup.
+        payload = '<svg onload="window.__journalXss=1"></svg>'
+        page.evaluate("window.__journalXss = 0")
+        page.locator(".jta").fill(payload)
+        page.locator(".jsv").click()
+        entry = page.locator(".jitem").filter(has_text=payload).first
+        entry.wait_for(state="visible", timeout=10000)
+        journal_text = entry.locator(".jtx")
+        if journal_text.evaluate("(el) => el.querySelector('svg') !== null"):
+            failures.append("journal security: user text was interpreted as SVG markup")
+        if page.evaluate("window.__journalXss") != 0:
+            failures.append("journal security: user-authored event handler executed")
+        if journal_text.evaluate("(el) => el.textContent") != payload:
+            failures.append("journal security: saved text did not round-trip literally")
+
         # The quiz starts and accepts an answer.
         page.evaluate("location.hash = 'game'")
         page.locator("#gw .btn.solid").wait_for(state="visible", timeout=10000)
