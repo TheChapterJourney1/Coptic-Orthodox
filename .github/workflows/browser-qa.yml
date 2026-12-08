@@ -2,7 +2,7 @@ name: browser-qa
 
 on:
   push:
-    branches: [main, "audit/**"]
+    branches: [main]
     paths:
       - index.html
       - build_pages.py
