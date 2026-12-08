@@ -120,7 +120,7 @@ def main() -> int:
                 failures.append("privacy: homepage does not link to the privacy policy")
             privacy_page = context.new_page()
             privacy_page.route(
-                re.compile(r"^https://(www\\.googletagmanager\\.com|fonts\\.googleapis\\.com|fonts\\.gstatic\\.com)/"),
+                re.compile(r"^https://(www\.googletagmanager\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)/"),
                 lambda route: route.abort(),
             )
             privacy_page.goto(BASE_URL.rstrip("/") + "/privacy/", wait_until="domcontentloaded", timeout=60000)
