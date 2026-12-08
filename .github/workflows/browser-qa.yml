@@ -38,6 +38,10 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+      - name: Install image optimization dependency
+        run: python -m pip install Pillow
+      - name: Generate responsive hero image
+        run: python optimize_hero.py
       - name: Generate SEO pages and run static validators
         run: |
           python validate_bible.py
