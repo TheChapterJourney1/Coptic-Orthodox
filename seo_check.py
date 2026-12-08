@@ -190,7 +190,7 @@ def main() -> int:
 
     # 3. Count generated HTML pages on disk
     gen_files: list[Path] = []
-    for folder in ("capsule", "section", "occasion", "heaven"):
+    for folder in ("capsule", "section", "occasion", "heaven", "privacy"):
         d = root / folder
         if d.is_dir():
             gen_files.extend(sorted(d.rglob("index.html")))
