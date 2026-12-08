@@ -31,6 +31,8 @@ jobs:
           python-version: "3.12"
       - name: Validate Bible JSON structure
         run: python validate_bible.py
+      - name: Check inline JavaScript syntax
+        run: python validate_javascript.py
       - name: Generate SEO pages, sitemap, and robots.txt
         run: python build_pages.py
       - name: Run automated SEO verification gate
