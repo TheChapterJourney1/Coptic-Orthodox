@@ -80,8 +80,9 @@ def main() -> int:
         ids.append(str(book_id))
         if not isinstance(name, str) or not name.strip():
             errors.append(f"book {num}: name is missing or empty")
-        if book.get("testament") not in ("ot", "nt"):
-            errors.append(f"book {num}: testament must be 'ot' or 'nt'")
+        expected_testament = "ot" if num <= 46 else "nt"
+        if book.get("testament") != expected_testament:
+            errors.append(f"book {num}: testament must be {expected_testament!r} for this 73-book order")
         if not isinstance(book.get("deu"), bool):
             errors.append(f"book {num}: deu must be boolean")
         if not isinstance(book.get("chapters"), int) or book.get("chapters", 0) < 1:
@@ -174,11 +175,13 @@ def main() -> int:
                 previous = n
                 if not isinstance(text, str) or not text.strip():
                     errors.append(f"{where} verse {n}: text is missing or empty")
+                if "label" in verse and (not isinstance(verse["label"], str) or not verse["label"].strip()):
+                    errors.append(f"{where} verse {n}: label must be a non-empty string when present")
                 total_verses += 1
 
             # Gaps can be legitimate edition-specific combined/split numbering.
             # Report them for human review; never silently renumber Scripture.
-            if gaps:
+            if gaps and not any(isinstance(item, dict) and item.get("label") for item in verses):
                 warnings.append(
                     f"{where}: non-consecutive verse numbering {gaps[:12]}"
                     + (" ..." if len(gaps) > 12 else "")
