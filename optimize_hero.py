@@ -11,8 +11,8 @@ from PIL import Image
 
 SOURCE = Path("assets/img/hero.webp")
 OUTPUT = Path("assets/img/hero-small.webp")
-MAX_WIDTH = 600
-QUALITY = 76
+MAX_WIDTH = 480
+QUALITY = 72
 
 
 def main() -> None:
