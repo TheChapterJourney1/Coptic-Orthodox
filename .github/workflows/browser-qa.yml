@@ -81,4 +81,21 @@ jobs:
                   return a.get("displayValue", "n/a")
               print(f"Lighthouse {label}: performance={score('performance')}, accessibility={score('accessibility')}, best-practices={score('best-practices')}, SEO={score('seo')}")
               print(f"  FCP={metric('first-contentful-paint')}; LCP={metric('largest-contentful-paint')}; CLS={metric('cumulative-layout-shift')}; TBT={metric('total-blocking-time')}")
+              opportunities = []
+              for key, audit in audits.items():
+                  details = audit.get("details", {})
+                  savings_ms = details.get("overallSavingsMs", 0) or 0
+                  savings_bytes = details.get("overallSavingsBytes", 0) or 0
+                  if audit.get("score") is not None and audit.get("score") < 1 and (savings_ms or savings_bytes):
+                      opportunities.append((savings_ms, savings_bytes, key, audit.get("title", ""), audit.get("displayValue", "")))
+              for ms, size, key, title, value in sorted(opportunities, reverse=True)[:12]:
+                  print(f"  Opportunity: {key} | {title} | savings_ms={ms} | savings_bytes={size} | {value}")
           PY
+      - name: Upload Lighthouse reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-mobile-desktop
+          path: |
+            /tmp/lighthouse-mobile.json
+            /tmp/lighthouse-desktop.json
+          if-no-files-found: error
