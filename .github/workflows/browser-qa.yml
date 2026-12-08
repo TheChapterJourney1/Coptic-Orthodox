@@ -58,3 +58,25 @@ jobs:
         env:
           SITE_URL: http://127.0.0.1:8000/
         run: python tests/browser_qa.py
+      - name: Measure mobile and desktop performance with Lighthouse
+        run: |
+          npm install --global lighthouse
+          CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          lighthouse http://127.0.0.1:8000/ --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=/tmp/lighthouse-mobile.json --quiet
+          lighthouse http://127.0.0.1:8000/ --preset=desktop --chrome-path="$CHROME_PATH" --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" --output=json --output-path=/tmp/lighthouse-desktop.json --quiet
+          python - <<'PY'
+          import json
+          for label, path in [("mobile", "/tmp/lighthouse-mobile.json"), ("desktop", "/tmp/lighthouse-desktop.json")]:
+              with open(path, encoding="utf-8") as f:
+                  report = json.load(f)
+              cats = report.get("categories", {})
+              audits = report.get("audits", {})
+              def score(key):
+                  value = cats.get(key, {}).get("score")
+                  return "n/a" if value is None else f"{value * 100:.0f}/100"
+              def metric(key):
+                  a = audits.get(key, {})
+                  return a.get("displayValue", "n/a")
+              print(f"Lighthouse {label}: performance={score('performance')}, accessibility={score('accessibility')}, best-practices={score('best-practices')}, SEO={score('seo')}")
+              print(f"  FCP={metric('first-contentful-paint')}; LCP={metric('largest-contentful-paint')}; CLS={metric('cumulative-layout-shift')}; TBT={metric('total-blocking-time')}")
+          PY
