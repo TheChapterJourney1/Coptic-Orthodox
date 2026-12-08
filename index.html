@@ -1716,8 +1716,11 @@ html.krhl #fab{display:none}
     }
     if(my!==tok)return;
     l2.remove();
-    const chaps=bookData.chapters||[];
-    const chObj=chaps[cn-1]||{title:"",verses:[]};
+    const chaps=Array.isArray(bookData.chapters)?bookData.chapters:[];
+    const chObj=chaps[cn-1];
+    if(!chObj||!Array.isArray(chObj.verses)||!chObj.verses.length){
+      box.append(mk("p","kr-card",K("err")));return;
+    }
 
     crumbBack(box,bk.name,"holy-bible/"+t+"/"+bid);
     box.lastChild.lastChild.dir="rtl";
