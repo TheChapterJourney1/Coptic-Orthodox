@@ -150,6 +150,7 @@ def main() -> int:
         page.locator("#gw .btn.solid").wait_for(state="visible", timeout=10000)
         page.locator("#gw .btn.solid").click()
         page.locator(".gopt button").first.wait_for(state="visible", timeout=10000)
+        page.wait_for_timeout(500)  # quiz briefly locks answers after rendering
         page.locator(".gopt button").first.click()
         page.locator(".gx").wait_for(state="visible", timeout=10000)
 
