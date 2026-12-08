@@ -170,17 +170,17 @@ def main() -> int:
     home_title = re.search(r"<title>(.*?)</title>", idx_txt, re.S)
     if not home_title or not home_title.group(1).strip():
         errors.append("index.html: empty or missing <title>")
-    home_desc = re.search(r'<meta\\s+name="description"\\s+content="([^"]*)"', idx_txt)
+    home_desc = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', idx_txt)
     if not home_desc or len(home_desc.group(1).strip()) < 10:
         errors.append("index.html: missing or too-short meta description")
-    home_canon = re.findall(r'<link\\s+rel="canonical"\\s+href="([^"]*)"', idx_txt)
+    home_canon = re.findall(r'<link\s+rel="canonical"\s+href="([^"]*)"', idx_txt)
     if home_canon != [SITE_URL]:
         errors.append(f"index.html: expected one canonical URL {SITE_URL}, found {home_canon}")
     for prop in ("og:type", "og:title", "og:description", "og:url", "og:image", "og:image:alt"):
-        if not re.search(rf'<meta\\s+property="{re.escape(prop)}"\\s+content="[^"]+"', idx_txt):
+        if not re.search(rf'<meta\s+property="{re.escape(prop)}"\s+content="[^"]+"', idx_txt):
             errors.append(f"index.html: missing {prop}")
     for name in ("twitter:card", "twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"):
-        if not re.search(rf'<meta\\s+name="{re.escape(name)}"\\s+content="[^"]+"', idx_txt):
+        if not re.search(rf'<meta\s+name="{re.escape(name)}"\s+content="[^"]+"', idx_txt):
             errors.append(f"index.html: missing {name}")
 
     nav_m = re.search(r'<nav id="seo-home-links".*?</nav>', idx_txt, re.S)
@@ -198,7 +198,7 @@ def main() -> int:
 
     print(
         f"SEO CHECK PASSED: {len(gen_files)} pages, {len(locs)} sitemap URLs, "
-        "0 errors across all 15 checks."
+        "0 errors across generated-page and homepage checks."
     )
     return 0
 
