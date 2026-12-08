@@ -149,7 +149,7 @@ def main() -> int:
         page.locator("#gw .btn.solid").click()
         page.locator(".gopt button").first.wait_for(state="visible", timeout=10000)
         page.locator(".gopt button").first.click()
-        page.locator("[role='status']").wait_for(state="visible", timeout=10000)
+        page.locator(".gx").wait_for(state="visible", timeout=10000)
 
         # Bible navigation loads the book index, chapter list, and verse records.
         page.evaluate("location.hash = 'holy-bible'")
@@ -166,6 +166,25 @@ def main() -> int:
         if page.locator(".kr-sw").first.get_attribute("aria-pressed") != "true":
             failures.append("Bible reader: verse highlight control did not activate")
         page.keyboard.press("Escape")
+
+        # Character-identification game and church calendar archive render.
+        page.evaluate("location.hash = 'who'")
+        page.locator("#gw .btn.solid").wait_for(state="visible", timeout=10000)
+        page.locator("#gw .btn.solid").click()
+        page.locator(".wans button").first.wait_for(state="visible", timeout=10000)
+        page.locator(".wans button").first.click()
+        page.wait_for_timeout(300)
+        if not page.locator("#gw").is_visible():
+            failures.append("who-am-I game: question screen disappeared after an answer")
+        page.evaluate("location.hash = 'arch'")
+        page.locator("#arBox").wait_for(state="visible", timeout=10000)
+
+        # Daily verse prompt opens and closes.
+        page.evaluate("location.hash = ''")
+        page.locator("#mqb").click()
+        page.locator("#mq").wait_for(state="visible", timeout=10000)
+        page.locator("#mqx").click()
+        page.locator("#mq").wait_for(state="hidden", timeout=10000)
 
         if interaction_errors:
             failures.extend(f"interaction journey: JavaScript exception: {e}" for e in interaction_errors)
