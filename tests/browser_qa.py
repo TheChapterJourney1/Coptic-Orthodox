@@ -137,11 +137,17 @@ def main() -> int:
                     failures.append(f"privacy: policy is missing required disclosure: {required}")
             privacy_page.close()
 
+        # Search indexes are built only when search is first used.
+        if page.evaluate("'a1' in CAPSULES[0] or 'a2' in CAPSULES[0]"):
+            failures.append("search: capsule index was eagerly built during initial page load")
+
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
         page.wait_for_timeout(350)
         if page.locator("#secView").is_hidden():
             failures.append("search: results view did not open")
+        if not page.evaluate("'a1' in CAPSULES[0] and 'a2' in CAPSULES[0]"):
+            failures.append("search: deferred capsule index was not prepared on first search")
         page.locator("#q").fill("")
 
         # A capsule can be opened, favorited, and closed.
