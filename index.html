@@ -643,7 +643,8 @@ const N=s=>s.replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'�
 const TK=x=>N(x).split(/[^\u0621-\u063A\u0641-\u064Aa-z0-9\u00C0-\u024F]+/).filter(Boolean);
 const ST=w=>{if(/^[وفبك]?ا?لله$/.test(w))return'الله';w=w.replace(/^(وال|بال|فال|كال|لل|ال)(?=.{2,})/,'');return w.length>3?w.replace(/ه$/,''):w};
 const STOP=new Set('في من علي الي عن ان انه انها ما ماذا هل لا لم لن مش هو هي هم ده دي دا ليه ايه اي ازاي يعني كان كانت كل بس لكن او و مع بعد قبل عند حتي انا انت احنا هذا هذه ذلك تي الذي ثم قد كما اذا لما لو كبسوله كبسول روحيه the a an of and to in is de la le et der die das und'.split(' '));
-CAPSULES.forEach(c=>{c.a1=new Set(TK(c.h).map(ST));c.a2=new Set(TK(c.s).map(ST));c.a3=new Set(TK(c.k).map(ST));c.a4=Array.from(new Set(TK(c.t).map(ST)));c.ph=' '+TK(c.h).join(' ')+' ';c.pt=' '+TK(c.t).join(' ')+' '});
+let capsuleSearchIndexReady=false;
+function prepareCapsuleSearchIndex(){if(capsuleSearchIndexReady)return;CAPSULES.forEach(c=>{c.a1=new Set(TK(c.h).map(ST));c.a2=new Set(TK(c.s).map(ST));c.a3=new Set(TK(c.k).map(ST));c.a4=Array.from(new Set(TK(c.t).map(ST)));c.ph=' '+TK(c.h).join(' ')+' ';c.pt=' '+TK(c.t).join(' ')});capsuleSearchIndexReady=true}
 const io=typeof IntersectionObserver==='function'?new IntersectionObserver(es=>es.forEach(e=>{const t=e.target;if(e.isIntersecting)t.classList.add('in');else if(e.boundingClientRect.top>0)t.classList.remove('in')}),{threshold:.1,rootMargin:'0px 0px -6% 0px'}):null;
 function rv(el,i){if(!io)return;el.classList.add('rv');el.style.transitionDelay=(Math.max(i,0)%6)*70+'ms';io.observe(el)}
 function ap(el,s){const r=/\*([^*\n]+)\*/g;let k=0,m;while((m=r.exec(s))){if(m.index>k)el.append(s.slice(k,m.index));const b=document.createElement('strong');b.textContent=m[1];el.append(b);k=m.index+m[0].length}if(k<s.length)el.append(s.slice(k))}
@@ -651,7 +652,7 @@ function linkify(t,el){const re=/https?:\/\/[^\s]+/g;let i=0,m;while((m=re.exec(
 function ptag(c){if(c.c==='answers')return T('qa');if(!c.p)return'';return c.p==='مقدمة'?T('intro'):T('of').replace('{i}',c.p.split('/')[0])}
 function mt(set,w){let r=0;for(const d of set){if(d===w)return 2;if(w.length>=3&&d.length>w.length&&d.startsWith(w))r=1}return r}
 function ed1(a,b){const la=a.length,lb=b.length;if(Math.abs(la-lb)>1)return false;let i=0;while(i<la&&i<lb&&a[i]===b[i])i++;if(la===lb)return a.slice(i+1)===b.slice(i+1);if(la>lb)return a.slice(i+1)===b.slice(i);return a.slice(i)===b.slice(i+1)}
-function search(v){const raw=TK(v);const q=[...new Set(raw.filter(w=>!STOP.has(w)).map(ST).filter(w=>w.length>=2&&!STOP.has(w)))];if(!q.length)return null;
+function search(v){const raw=TK(v);const q=[...new Set(raw.filter(w=>!STOP.has(w)).map(ST).filter(w=>w.length>=2&&!STOP.has(w)))];if(!q.length)return null;prepareCapsuleSearchIndex();
 const phrase=raw.filter(w=>!STOP.has(w)).join(' ');
 const sc=CAPSULES.map(c=>{let all=true,tot=0,hd=0;q.forEach(w=>{const a=mt(c.a1,w),b=mt(c.a2,w),k=mt(c.a3,w),x=mt(c.a4,w);const t=(a?(a===2?10:7):0)+(b?(b===2?5:3):0)+(k?(k===2?6:4):0)+(x?(x===2?2:1):0);if(!t)all=false;else tot+=t;if(a||b||k)hd++});
 if(phrase&&phrase.indexOf(' ')>0){if(c.ph.includes(' '+phrase))tot+=25;else if(c.ph.includes(phrase))tot+=15;if(c.pt.includes(' '+phrase+' '))tot+=6}
