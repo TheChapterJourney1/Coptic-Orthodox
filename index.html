@@ -1565,9 +1565,9 @@ html.krhl #fab{display:none}
 .kr-crumb .kr-btn:hover:not(:disabled),.kr-bar .kr-btn:hover:not(:disabled),.kr-bar .kr-btn:focus-visible{border-color:var(--gold);background:rgba(var(--g-rgb),.26);outline:none}
 .kr-bar .kr-btn:disabled{opacity:.4}
 .kr-bar .kr-fb{box-sizing:border-box;width:46px;height:46px;border-radius:12px}
-.kr-ft{flex:1 1 90px;max-width:200px}
+.kr-ft,.kr-vm{flex:1 1 120px;max-width:220px}
 .kr-rb{flex:0 1 auto}
-@media (max-width:600px){.kr-ft{max-width:none}.kr-rb{flex:1 1 100%}}
+@media (max-width:600px){.kr-ft,.kr-vm{max-width:none}.kr-rb{flex:1 1 120px}}
 .kr-rs{box-sizing:border-box;width:100%;height:46px;padding:0 16px;border-radius:12px;font-size:15px;margin:2px 0 4px}
 .kr-nav .kr-btn{flex:1 1 0}
 .kr-ftabs{margin:4px 0 8px}
@@ -1603,6 +1603,11 @@ html.krhl #fab{display:none}
 .tcp-b{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;height:62px;padding:6px 2px;border-radius:12px;border:1px solid var(--line);background:rgba(var(--g-rgb),.08)}
 .tcp-v{font:700 clamp(18px,5.6vw,24px)/1 var(--fb);color:var(--light);font-variant-numeric:tabular-nums}
 .tcp-l{font:600 11.5px/1.2 var(--fb);color:var(--cream);opacity:.85}
+.kr-bar .kr-btn.kr-vm[aria-pressed=true],.kr-bar .kr-btn.kr-vm[aria-pressed=true]:hover:not(:disabled){background:var(--gold);color:var(--on);border-color:var(--gold)}
+.kr-vw.run{text-align:justify;font-family:var(--kr-ff,var(--fh));font-size:var(--kr-bfs,20px);line-height:2.1;color:var(--cream)}
+.kr-vw.run .kr-v{display:inline;margin:0;padding:1px 2px;border-radius:4px;border-inline-start:0;line-height:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kr-vw.run .kr-v::after{content:" "}
+.kr-vw.run .kr-vn{display:inline;min-width:0;margin:0 .15em 0 .3em;font-size:.58em;line-height:0;vertical-align:super}
 </style>
 <script>
 (function(){
@@ -1613,10 +1618,10 @@ html.krhl #fab{display:none}
     de:{fa:'Amiri',fc:'Cairo',fnt:'Schrift',med:'Über dieses Kapitel nachdenken',hlt:'Vers markieren',hrm:'Markierung entfernen',hdn:'Fertig',cn:['Gelb','Grün','Blau','Rosa','Violett'], title:'Die Heilige Bibel',pick:'Was möchtest du lesen?',ot:'Altes Testament',nt:'Neues Testament',deu:'Deuterokanonische Bücher',close:'Schließen',books:'Buch wählen',chaps:'Kapitel wählen',back:'Zurück',ch:'Kapitel',prev:'Vorheriges Kapitel',next:'Nächstes Kapitel',load:'Wird geladen...',err:'Die Bibeldateien konnten nicht geladen werden. Seite aktualisieren und erneut versuchen.',srch:'Wort in diesem Kapitel suchen...',fm:'Kleinerer Text',fp:'Größerer Text'}
   };
   const K=k=>((KT[lang]&&KT[lang][k]!==undefined)?KT[lang][k]:KT.ar[k]);
-  Object.assign(KT.ar,{vfadd:'أضف للمفضلة',vfon:'في المفضلة (إزالة)',favTitle:'المفضلة',fsw:'بدّل الخط',favcS:'فقرات رحلة الإصحاح والآيات اللي حفظتها — على جهازك بس.',favDesc:'فقرات رحلة الإصحاح والآيات اللي حفظتها. محفوظة على جهازك بس.',favC:'فقرات رحلة الإصحاح',favCn:'لسه ما أضفتش فقرات للمفضلة. افتح أي فقرة واضغط على القلب ♡ عشان تحفظها هنا.',favV:'الآيات',vfnone:'لسه ما حفظتش آيات. افتح أي إصحاح، دوس على آية، واختار «أضف للمفضلة».',vfopen:'افتح الإصحاح',vfrm:'إزالة'});
-  Object.assign(KT.en,{vfadd:'Add to favorites',vfon:'In favorites (remove)',favTitle:'Favorites',fsw:'Switch font',favcS:'Your saved posts and verses — on this device only.',favDesc:'The Chapter Journey posts and verses you saved. Kept on this device only.',favC:'Chapter Journey posts',favCn:'You have not saved any post yet. Open one and tap the heart ♡ to save it here.',favV:'Verses',vfnone:'No saved verses yet. Open a chapter, tap a verse, then choose “Add to favorites”.',vfopen:'Open chapter',vfrm:'Remove'});
-  Object.assign(KT.fr,{vfadd:'Ajouter aux favoris',vfon:'Dans les favoris (retirer)',favTitle:'Favoris',fsw:'Changer de police',favcS:'Vos publications et versets enregistrés — sur cet appareil uniquement.',favDesc:'Les publications et versets que vous avez enregistrés. Conservés sur cet appareil uniquement.',favC:'Publications',favCn:'Vous n’avez encore enregistré aucune publication. Ouvrez-en une et touchez le cœur ♡ pour la garder ici.',favV:'Versets',vfnone:'Aucun verset enregistré. Ouvrez un chapitre, touchez un verset, puis choisissez « Ajouter aux favoris ».',vfopen:'Ouvrir le chapitre',vfrm:'Retirer'});
-  Object.assign(KT.de,{vfadd:'Zu Favoriten hinzufügen',vfon:'In Favoriten (entfernen)',favTitle:'Favoriten',fsw:'Schrift wechseln',favcS:'Deine gespeicherten Beiträge und Verse — nur auf diesem Gerät.',favDesc:'Die gespeicherten Beiträge und Verse. Nur auf diesem Gerät gespeichert.',favC:'Beiträge',favCn:'Du hast noch keinen Beitrag gespeichert. Öffne einen und tippe auf das Herz ♡, um ihn hier zu speichern.',favV:'Verse',vfnone:'Noch keine Verse gespeichert. Öffne ein Kapitel, tippe auf einen Vers und wähle „Zu Favoriten hinzufügen“.',vfopen:'Kapitel öffnen',vfrm:'Entfernen'});
+  Object.assign(KT.ar,{vfadd:'أضف للمفضلة',vfon:'في المفضلة (إزالة)',favTitle:'المفضلة',vmode:'آيات متصلة',fsw:'بدّل الخط',favcS:'فقرات رحلة الإصحاح والآيات اللي حفظتها — على جهازك بس.',favDesc:'فقرات رحلة الإصحاح والآيات اللي حفظتها. محفوظة على جهازك بس.',favC:'فقرات رحلة الإصحاح',favCn:'لسه ما أضفتش فقرات للمفضلة. افتح أي فقرة واضغط على القلب ♡ عشان تحفظها هنا.',favV:'الآيات',vfnone:'لسه ما حفظتش آيات. افتح أي إصحاح، دوس على آية، واختار «أضف للمفضلة».',vfopen:'افتح الإصحاح',vfrm:'إزالة'});
+  Object.assign(KT.en,{vfadd:'Add to favorites',vfon:'In favorites (remove)',favTitle:'Favorites',vmode:'Continuous verses',fsw:'Switch font',favcS:'Your saved posts and verses — on this device only.',favDesc:'The Chapter Journey posts and verses you saved. Kept on this device only.',favC:'Chapter Journey posts',favCn:'You have not saved any post yet. Open one and tap the heart ♡ to save it here.',favV:'Verses',vfnone:'No saved verses yet. Open a chapter, tap a verse, then choose “Add to favorites”.',vfopen:'Open chapter',vfrm:'Remove'});
+  Object.assign(KT.fr,{vfadd:'Ajouter aux favoris',vfon:'Dans les favoris (retirer)',favTitle:'Favoris',vmode:'Versets continus',fsw:'Changer de police',favcS:'Vos publications et versets enregistrés — sur cet appareil uniquement.',favDesc:'Les publications et versets que vous avez enregistrés. Conservés sur cet appareil uniquement.',favC:'Publications',favCn:'Vous n’avez encore enregistré aucune publication. Ouvrez-en une et touchez le cœur ♡ pour la garder ici.',favV:'Versets',vfnone:'Aucun verset enregistré. Ouvrez un chapitre, touchez un verset, puis choisissez « Ajouter aux favoris ».',vfopen:'Ouvrir le chapitre',vfrm:'Retirer'});
+  Object.assign(KT.de,{vfadd:'Zu Favoriten hinzufügen',vfon:'In Favoriten (entfernen)',favTitle:'Favoriten',vmode:'Fortlaufende Verse',fsw:'Schrift wechseln',favcS:'Deine gespeicherten Beiträge und Verse — nur auf diesem Gerät.',favDesc:'Die gespeicherten Beiträge und Verse. Nur auf diesem Gerät gespeichert.',favC:'Beiträge',favCn:'Du hast noch keinen Beitrag gespeichert. Öffne einen und tippe auf das Herz ♡, um ihn hier zu speichern.',favV:'Verse',vfnone:'Noch keine Verse gespeichert. Öffne ein Kapitel, tippe auf einen Vers und wähle „Zu Favoriten hinzufügen“.',vfopen:'Kapitel öffnen',vfrm:'Entfernen'});
   let booksIndex=null;
   const bookCache={};
   let tok=0,pk=null,pkLast=null;
@@ -1625,6 +1630,8 @@ html.krhl #fab{display:none}
 
   let ffk="amiri";
   try{const f=localStorage.getItem("kr_bff");if(f==="amiri"||f==="cairo")ffk=f}catch(e){}
+  let vmd="run";
+  try{const m=localStorage.getItem("kr_bvm");if(m==="run"||m==="sep")vmd=m}catch(e){}
   const FF={amiri:"'Amiri','Cormorant Garamond',Georgia,serif",cairo:"'Cairo',system-ui,sans-serif"};
   const HC=["#F2C94C","#6FCF97","#56CCF2","#F78FB3","#B794F4"];
   function hlLoad(){try{const o=JSON.parse(localStorage.getItem("kr_hl")||"{}");if(o&&typeof o==="object"&&!Array.isArray(o)){const r={};Object.keys(o).forEach(k=>{const c=o[k];if(Number.isInteger(c)&&c>=1&&c<=5)r[k]=c});return r}}catch(e){}return {}}
@@ -1793,7 +1800,11 @@ html.krhl #fab{display:none}
     const ft=mk("button","kr-btn kr-ft");ft.type="button";
     function mark(){const l=K("fsw");ft.textContent=l;ft.setAttribute("aria-label",l);ft.title=l}
     ft.addEventListener("click",()=>{ffk=ffk==="amiri"?"cairo":"amiri";try{localStorage.setItem("kr_bff",ffk)}catch(e){}card.style.setProperty("--kr-ff",FF[ffk]);mark()});
-    bar.append(sg,ft);
+    const vb=mk("button","kr-btn kr-vm");vb.type="button";
+    function vmark(){const l=K("vmode");vb.textContent=l;vb.title=l;vb.setAttribute("aria-pressed",String(vmd==="run"))}
+    vb.addEventListener("click",()=>{vmd=vmd==="run"?"sep":"run";try{localStorage.setItem("kr_bvm",vmd)}catch(e){}vw.classList.toggle("run",vmd==="run");vmark()});
+    vmark();
+    bar.append(sg,ft,vb);
 
     const rb=mk("button","kr-btn kr-rb","✎ "+K("med"));rb.type="button";
     rb.addEventListener("click",()=>{
@@ -1820,7 +1831,7 @@ html.krhl #fab{display:none}
     if(chObj.intro){
       const s=mk("p",null,chObj.intro);s.style.cssText="margin:0 0 14px;opacity:.85;line-height:1.8";card.append(s);
     }
-    const vw=mk("div");vw.dir="rtl";
+    const vw=mk("div","kr-vw"+(vmd==="run"?" run":""));vw.dir="rtl";
     const verses=chObj.verses||[];
     const norm=v=>String(v||"").normalize("NFC")
       .replace(/[\u061C\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u00AD\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g,"")
