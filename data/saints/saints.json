@@ -1,0 +1,681 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "قاعدة بيانات القديسين والشخصيات الكنسية",
+  "language": "ar",
+  "tradition": "Coptic Orthodox",
+  "batch": "initial-01",
+  "recordCount": 7,
+  "editorialPolicy": {
+    "sourceRule": "لا تُدرج معلومة إلا مع صفحة مصدر مفتوحة وشاهد حرفي قصير لا يتجاوز 15 كلمة.",
+    "classification": [
+      "fact",
+      "tradition",
+      "scripture",
+      "quote",
+      "commentary",
+      "reflection"
+    ],
+    "caution": "الروايات السيرية التي لا يمكن تثبيتها تاريخيًا تُوسم كتقليد كنسي، والتعارضات تُذكر ولا تُحسم بالتخمين.",
+    "images": "لا تُدرج صورة إلا بعد توثيق مصدرها وحقوق استخدامها؛ لذلك imageCandidates فارغة في هذه الدفعة."
+  },
+  "records": [
+    {
+      "index": {
+        "id": "mark_the_evangelist",
+        "name": "القديس مار مرقس الرسول",
+        "aka": [
+          "يوحنا الملقب مرقس",
+          "مارمرقس الإنجيلي",
+          "كاروز الديار المصرية"
+        ],
+        "category": "رسول | مبشر | شهيد",
+        "blurb": "أحد رسل المسيح والإنجيليين الأربعة، وترتبط به بداية الكرازة المسيحية في الإسكندرية وتأسيس كنيستها بحسب التقليد القبطي.",
+        "highlights": [
+          "كاتب الإنجيل المعروف باسمه",
+          "كاروز الإسكندرية ومؤسس كرسيها بحسب التقليد الكنسي",
+          "استشهد في الإسكندرية بحسب السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "كاروز الديار المصرية والإنجيلي",
+        "intro": "تكرّم الكنيسة القبطية القديس مار مرقس رسولًا وكارزًا ومبشرًا، وترتبط به نشأة كرسي الإسكندرية.",
+        "sections": [
+          {
+            "title": "الاسم والخدمة الرسولية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر صفحة السيرة أن اسمه يوحنا، وأنه لُقّب مرقس، وتعرض خدمته مع بطرس وبولس وبرنابا في الكرازة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "هو يوحنا الملقب مرقس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الكرازة في مصر",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "بحسب السيرة الكنسية المنشورة، وصل مار مرقس إلى الإسكندرية وبدأ الكرازة فيها، وارتبطت خدمته بتأسيس الكنيسة هناك ورسامة أنيانوس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "سافر إلى مصر وأسس كنيسة الإسكندرية"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الإنجيل",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تنسب إليه الكنيسة الإنجيل الثاني في ترتيب الأناجيل، المعروف بإنجيل مرقس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "القديس مرقس هو كاتب الإنجيل الذي يحمل اسمه"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة الكنسية أنه استشهد في الإسكندرية في أواخر شهر برمودة سنة 68م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "في آخر شهر برمودة سنة 68 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس مرقس الرسول والشهيد",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُضف تاريخ التذكار القبطي في هذا السجل؛ يلزم تثبيته من صفحة سنكسار مفتوحة ومباشرة."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "anthony_the_great",
+        "name": "القديس الأنبا أنطونيوس الكبير",
+        "aka": [
+          "أب الرهبان",
+          "أنطونيوس المصري"
+        ],
+        "category": "راهب | ناسك",
+        "blurb": "من أبرز آباء الرهبنة المصرية، وتصفه المصادر القبطية بأنه أب الأسرة الرهبانية وأحد أهم مؤسسي الحركة الرهبانية في العالم.",
+        "highlights": [
+          "أب الرهبنة في التقليد القبطي",
+          "عاش حياة الوحدة في برية مصر",
+          "تتلمذ على سيرته أجيال من الرهبان"
+        ]
+      },
+      "detail": {
+        "title": "أب الرهبان",
+        "feast": {
+          "text": "22 طوبة – تذكار نياحته بحسب السنكسار القبطي المنشور.",
+          "refs": [
+            "r2"
+          ]
+        },
+        "intro": "يُكرَّم الأنبا أنطونيوس باعتباره أحد أعمدة الرهبنة المصرية، وتربط سيرته بين حياة الوحدة والإرشاد الروحي.",
+        "sections": [
+          {
+            "title": "النشأة والدعوة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر سيرته أنه وُلد في قمن العروس ببني سويف نحو سنة 251م، وأنه اتجه إلى حياة التكريس بعد سماع قراءة الإنجيل في الكنيسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                  "snippet": "وُلد القديس في بلدة قمن العروس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الحياة الرهبانية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه السيرة بأنه أب الأسرة الرهبانية ومؤسس الحركة الرهبانية، مع التنبيه إلى وجود حركات رهبانية سابقة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                  "snippet": "أب الأسرة الرهبانية"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "يُدرج السنكسار تذكار نياحة الأنبا أنطونيوس في اليوم الثاني والعشرين من شهر طوبة.",
+                "refs": [
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-05-Toba.html",
+                  "snippet": "22 طوبة | نياحة القديس العظيم انبا آنطونيوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس أنطونيوس الكبير أب الرهبان",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r2",
+            "title": "شهر طوبة – فهرس أعياد السنكسار",
+            "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-05-Toba.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تفاصيل المعجزات أو الحروب الروحية؛ تحتاج كل رواية إلى توثيق مستقل قبل إدراجها."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "pachomius_the_great",
+        "name": "القديس الأنبا باخوميوس الكبير",
+        "aka": [
+          "الأنبا باخوم",
+          "أب الشركة"
+        ],
+        "category": "راهب | مؤسس نظام الشركة الرهبانية",
+        "blurb": "أحد كبار آباء الرهبنة المصرية، ارتبط اسمه بتأسيس نظام الحياة الرهبانية المشتركة وتنظيم حياة الجماعة داخل الأديرة.",
+        "highlights": [
+          "أب نظام الشركة الرهبانية",
+          "وُلد في صعيد مصر نحو 292م بحسب السيرة",
+          "أسس أديرة ونظم حياة الرهبان"
+        ]
+      },
+      "detail": {
+        "title": "أب الشركة الرهبانية",
+        "intro": "يُعرف الأنبا باخوميوس في التراث القبطي بدوره المحوري في تنظيم الرهبنة الجماعية، إلى جانب تقليد الرهبنة الفردية.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد في الصعيد الأعلى نحو سنة 292م من أبوين وثنيين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "وُلد بالصعيد الأقصى من والدين وثنيين"
+                }
+              }
+            ]
+          },
+          {
+            "title": "نظام الشركة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه السيرة بأنه أب نظام الشركة، وتوضح أن الرهبان عاشوا داخل الدير في حياة مشتركة في العبادة والتدبير.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "يُعتبر أب نظام الشركة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "تأسيس الأديرة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة تأسيسه ديرًا في طبانسين، ثم اتساع النظام الرهباني وظهور أديرة أخرى مرتبطة بخدمته.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "أسس القديس باخوميوس أول دير له"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس باخوميوس الكبير – أب الشركة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُضف التذكار القبطي؛ تاريخ 9 مايو الوارد بعنوان الصفحة ليس بديلًا عن تاريخ السنكسار القبطي."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "athanasius_the_apostolic",
+        "name": "البابا أثناسيوس الرسولي",
+        "aka": [
+          "أثناسيوس الكبير",
+          "البابا العشرون",
+          "حامي الإيمان"
+        ],
+        "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+        "blurb": "البطريرك العشرون للكنيسة القبطية، واشتهر بدفاعه عن الإيمان بألوهية المسيح في مواجهة الفكر الأريوسي.",
+        "highlights": [
+          "البابا العشرون",
+          "شارك في مجمع نيقية بحسب سيرته",
+          "من أبرز المدافعين عن الإيمان النيقاوي"
+        ]
+      },
+      "detail": {
+        "title": "حامي الإيمان",
+        "intro": "يحتل البابا أثناسيوس مكانة بارزة في تاريخ الكنيسة بسبب دفاعه اللاهوتي عن إيمان الكنيسة بألوهية الابن.",
+        "sections": [
+          {
+            "title": "النشأة والتكوين",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد غالبًا في صعيد مصر، ثم انتقلت أسرته إلى الإسكندرية، حيث ارتبط بالبابا ألكسندروس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "فقد وُلد أثناسيوس غالبًا في صعيد مصر"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الدفاع عن الإيمان",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تربط السيرة دوره الكنسي بالدفاع عن إيمان الكنيسة الجامعة بخصوص لاهوت السيد المسيح ومقاومة الأريوسية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "محافظًا على إيمان الكنيسة الجامعة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه صار أسقفًا للإسكندرية وبابا للكرازة المرقسية بعد نياحة البابا ألكسندروس، ويُعد البابا العشرين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "بابا الإسكندرية البابا العشرون"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "البابا أثناسيوس الرسولي البابا العشرون",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "تاريخ الميلاد غير محسوم في المصدر نفسه؛ لذلك لم يُدرج كتاريخ ثابت.",
+        "لم يُضف التذكار القبطي لعدم التحقق منه في مصدر سنكساري مفتوح."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "george_the_roman",
+        "name": "الشهيد مار جرجس الروماني",
+        "aka": [
+          "مارجرجس",
+          "أمير الشهداء"
+        ],
+        "category": "شهيد",
+        "blurb": "من أشهر الشهداء في التقليد القبطي، وتحتفل الكنيسة بتذكار استشهاده في 23 برمودة.",
+        "highlights": [
+          "تذكار استشهاده 23 برمودة",
+          "ترتبط سيرته بالشهادة أمام الإمبراطور دقلديانوس",
+          "له حضور واسع في العبادة والتقليد القبطي"
+        ]
+      },
+      "detail": {
+        "title": "أمير الشهداء",
+        "feast": {
+          "text": "23 برمودة – تذكار استشهاد مار جرجس الروماني بحسب السنكسار القبطي.",
+          "refs": [
+            "r2"
+          ]
+        },
+        "intro": "مار جرجس من الشهداء المعروفين في الكنيسة القبطية، وتُقرأ سيرته في إطار التقليد السنكساري الكنسي.",
+        "sections": [
+          {
+            "title": "السيرة والاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة الكنسية اعترافه بالإيمان المسيحي أمام دقلديانوس ورفضه إنكار المسيح، ثم نواله إكليل الشهادة.",
+                "refs": [
+                  "r1",
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+                  "snippet": "استشهاد مار جرجس الرومانى (23 برمودة)"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "يخصص السنكسار يوم 23 برمودة لتذكار استشهاد مار جرجس الروماني.",
+                "refs": [
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+                  "snippet": "23 شهر برموده"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد العظيم مار جرجس الروماني",
+            "url": "https://st-takla.org/Saints/Saint-George_.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r2",
+            "title": "23 برمودة – استشهاد مار جرجس الروماني",
+            "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [
+        "تختلف تفاصيل السيرة بين صفحة السيرة وصفحة السنكسار؛ فصفحة السيرة تذكر مولده في كبادوكية سنة 280م، بينما السنكسار يذكر سنة استشهاده 307م وتفاصيل مختلفة عن أسرته. لم ندمج هذه التفاصيل في سجل واحد كحقائق محسومة."
+      ],
+      "unverified": [
+        "لا تُدرج تفاصيل التعذيب أو المعجزات التفصيلية قبل مراجعة مصادر كنسية إضافية ومقارنة الروايات."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "mina_the_wonderworker",
+        "name": "القديس الشهيد مار مينا العجائبي",
+        "aka": [
+          "مارمينا",
+          "مينا المصري",
+          "مار مينا العجائبي"
+        ],
+        "category": "شهيد",
+        "blurb": "شهيد مصري مشهور في الكنيسة القبطية، ارتبط اسمه بمريوط وبالدير المعروف باسمه، ويُحتفل بتذكاره في 15 هاتور.",
+        "highlights": [
+          "تذكار استشهاده 15 هاتور",
+          "من أشهر الشهداء المصريين",
+          "ارتبط اسمه بمنطقة مريوط وديره"
+        ]
+      },
+      "detail": {
+        "title": "الشهيد المصري العجائبي",
+        "feast": {
+          "text": "15 هاتور – عيد القديس مار مينا بحسب صفحة سيرته.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "يحتل مار مينا مكانة بارزة في الذاكرة القبطية، وتوثق سيرته انتشار تكريمه وارتباط اسمه بمريوط.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنه وُلد نحو سنة 285م في نقيوس، وأنه خدم ضابطًا في الجيش قبل اتجاهه إلى حياة النسك.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "وُلد حوالي سنة 285 م. ببلدة نقيوس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة أنه أعلن إيمانه بالمسيح في زمن الاضطهاد، ونال إكليل الشهادة بعد رفضه عبادة الأوثان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "أعلن الراهب إيمانه بشجاعة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تحدد صفحة السيرة عيده في الخامس عشر من شهر هاتور.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "العيد: 15 هاتور"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الارتباط بمريوط",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن دير مارمينا الحالي أُعيد بناؤه في عصر البابا كيرلس السادس في منطقة مريوط.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "تم بناء دير مارمينا الحالي"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد مارمينا العجائبي",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "تفاصيل المعجزات المنسوبة إليه لم تُدرج في هذه الدفعة؛ تحتاج إلى تدقيق مستقل."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cyril_vi",
+        "name": "البابا كيرلس السادس",
+        "aka": [
+          "البابا كيرلس السادس",
+          "القمص مينا المتوحد",
+          "البابا رقم 116"
+        ],
+        "category": "بابا الإسكندرية | قديس",
+        "blurb": "البابا السادس عشر بعد المائة للكنيسة القبطية، عُرف بحياة الصلاة والوحدة، وخدم الكنيسة في مرحلة مهمة من تاريخها الحديث.",
+        "highlights": [
+          "البابا رقم 116",
+          "تولى الكرسي البابوي سنة 1959",
+          "شهد عهده استرجاع رفات مار مرقس سنة 1986 بحسب السيرة المنشورة"
+        ]
+      },
+      "detail": {
+        "title": "بابا الصلاة",
+        "intro": "تقدم السيرة المنشورة البابا كيرلس السادس بوصفه راهبًا متوحدًا صار بابا الإسكندرية، وتوثق محطات من خدمته البابوية.",
+        "sections": [
+          {
+            "title": "النشأة والرهبنة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن اسمه قبل الرهبنة كان عازر، وأنه وُلد في 2 أغسطس 1902م، ثم دخل دير البراموس سنة 1927م واتخذ اسم الراهب مينا.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "وُلد الطفل عازر في 2 أغسطس سنة 1902 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "اختير القمص مينا المتوحد بالقرعة الهيكلية في أبريل 1959م، وتمت سيامته بابا للإسكندرية في 10 مايو 1959م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "وفي يوم الأحد 10 مايو تمت مراسيم السيامة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "خدمة الكنيسة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن رفات القديس مار مرقس الرسول عادت إلى مصر في 23 يونيو 1986م خلال حبريته.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "استرجاع رفات كاروز الديار المصرية القديس مار مرقس الرسول يوم 23 يونيو سنة 1986 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "النياحة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة نياحته في 9 مارس 1971م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "في 9 مارس سنة 1971 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "البابا كيرلس السادس البابا المائة والسادس عشر",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُدرج تذكار قبطي محدد؛ تاريخ 9 مارس المذكور هو تاريخ النياحة الميلادي كما ورد بالمصدر."
+      ],
+      "imageCandidates": []
+    }
+  ]
+}
