@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "timezone": "Africa/Cairo",
+  "note": "أضف الدفعات الجديدة هنا في آخر القايمة. لا تغيّر ترتيب الدفعات القديمة.",
+  "batches": [
+    {
+      "id": "batch-01",
+      "file": "data/saints/batch-01.json"
+    }
+  ]
+}

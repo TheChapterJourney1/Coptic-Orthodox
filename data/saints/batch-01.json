@@ -1,0 +1,32 @@
+{
+  "batch": 1,
+  "saints": [
+    {
+      "id": "saint_david",
+      "order": 1,
+      "revealDate": "2026-12-11",
+      "status": "researching",
+      "name": "داود النبي",
+      "category": "نبي",
+      "hasDetail": false
+    },
+    {
+      "id": "saint_anthony_the_great",
+      "order": 2,
+      "revealDate": "2026-12-12",
+      "status": "researching",
+      "name": "الأنبا أنطونيوس",
+      "category": "أب الرهبان",
+      "hasDetail": false
+    },
+    {
+      "id": "saint_athanasius_the_apostolic",
+      "order": 3,
+      "revealDate": "2026-12-13",
+      "status": "researching",
+      "name": "البابا أثناسيوس الرسولي",
+      "category": "بطريرك",
+      "hasDetail": false
+    }
+  ]
+}
