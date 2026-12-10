@@ -4,7 +4,7 @@
   "language": "ar",
   "tradition": "Coptic Orthodox",
   "batch": "initial-01",
-  "recordCount": 7,
+  "recordCount": 9,
   "editorialPolicy": {
     "sourceRule": "لا تُدرج معلومة إلا مع صفحة مصدر مفتوحة وشاهد حرفي قصير لا يتجاوز 15 كلمة.",
     "classification": [
@@ -674,6 +674,203 @@
       "conflicts": [],
       "unverified": [
         "لم يُدرج تذكار قبطي محدد؛ تاريخ 9 مارس المذكور هو تاريخ النياحة الميلادي كما ورد بالمصدر."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cyril_of_alexandria",
+        "name": "القديس كيرلس الكبير",
+        "aka": [
+          "كيرلس عمود الدين",
+          "البابا كيرلس الأول",
+          "كيرلس الإسكندري"
+        ],
+        "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+        "blurb": "البابا الرابع والعشرون للإسكندرية، ومن أبرز آباء الكنيسة ولاهوتييها، ارتبط اسمه بالدفاع عن الإيمان المستقيم في مواجهة نسطور.",
+        "highlights": [
+          "البابا الرابع والعشرون",
+          "قاد مجمع أفسس سنة 431م بحسب سيرته",
+          "اشتهر بلقب عمود الدين"
+        ]
+      },
+      "detail": {
+        "title": "عمود الدين",
+        "feast": {
+          "text": "3 أبيب – تذكار نياحته بحسب السيرة المنشورة.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "يُعد القديس كيرلس الكبير من أبرز آباء الإسكندرية، وتُعرف كتاباته بدورها في شرح الإيمان المسيحي والدفاع عنه.",
+        "sections": [
+          {
+            "title": "النشأة والتعليم",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد ما بين سنتي 375 و380م، وتلقى علومًا كلاسيكية ولاهوتية في الإسكندرية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "وُلد كيرلس ما بين سنتي 375 و380 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "جلس على كرسي الإسكندرية في 21 بابة سنة 412م، خلفًا للبابا ثيؤفيلس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "فجلس على الكرسي في 21 بابة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الدفاع عن الإيمان",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "ارتبط اسمه بمجمع أفسس سنة 431م وبالدفاع عن لقب والدة الإله، في سياق الرد على تعليم نسطور.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "قاد إلى عقد المجمع المسكوني الثاني في أفسس عام 431"
+                }
+              }
+            ]
+          },
+          {
+            "title": "النياحة والتذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه تنيح في 3 أبيب سنة 444م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "تنيح بسلام في 3 أبيب"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس كيرلس عمود الدين – البابا كيرلس الكبير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "توجد تفاصيل كثيرة في السيرة حول الجدل التاريخي في عصره؛ لم تُدرج إلا النقاط الأساسية المختصرة في هذه الدفعة."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "demiana_the_martyr",
+        "name": "القديسة دميانة",
+        "aka": [
+          "الشهيدة دميانة",
+          "دميانة والأربعون عذراء"
+        ],
+        "category": "شهيدة | عذراء",
+        "blurb": "شهيدة مصرية تكرمها الكنيسة القبطية مع الأربعين عذراء اللواتي ارتبطن بسيرتها، وتُذكر سيرتها في السنكسار والتراث الكنسي.",
+        "highlights": [
+          "تذكارها 13 طوبة بحسب سيرتها المنشورة",
+          "ترتبط سيرتها بالأربعين عذراء",
+          "من الشهيدات المعروفات في التقليد القبطي"
+        ]
+      },
+      "detail": {
+        "title": "الشهيدة دميانة والأربعون عذراء",
+        "feast": {
+          "text": "13 طوبة – تذكار استشهاد القديسة دميانة بحسب السيرة المنشورة.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "تقدم السيرة الكنسية القديسة دميانة مثالًا للثبات في الإيمان والحياة النسكية، وتربطها بمجموعة الأربعين عذراء الشهيدات.",
+        "sections": [
+          {
+            "title": "النشأة والحياة النسكية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنها وُلدت في أواخر القرن الثالث لأبوين مسيحيين، وأن أربعين عذراء اجتمعن حولها في حياة نسكية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وُلدت من أبوين مسيحيين تقيين في أواخر القرن الثالث"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الثبات في الإيمان",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "بحسب الرواية الكنسية، واجهت دميانة الاضطهاد وتمسكت بإيمانها بالمسيح مع العذارى اللواتي عشن معها.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "أنا ومن معي مستعدات أن نموت من أجل اسمه"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد والتذكار",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تختم السيرة روايتها باستشهاد دميانة والعذارى معها، وتحدد التذكار في 13 طوبة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وكان ذلك في 13 طوبة"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدة دميانة والأربعون عذراء الشهيدات",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "التفاصيل السردية الدقيقة عن أحداث الاستشهاد لم تُنقل؛ اكتُفي بالملخص العام حتى تتوفر مقارنة مع مصدر كنسي آخر."
       ],
       "imageCandidates": []
     }
