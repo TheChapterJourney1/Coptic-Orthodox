@@ -1,0 +1,2996 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "قاعدة بيانات القديسين والشخصيات الكنسية",
+  "language": "ar",
+  "tradition": "Coptic Orthodox",
+  "batch": "initial-01-expanded-to-50",
+  "recordCount": 50,
+  "editorialPolicy": {
+    "sourceRule": "لا تُدرج معلومة إلا مع صفحة مصدر مفتوحة وشاهد حرفي قصير لا يتجاوز 15 كلمة.",
+    "classification": [
+      "fact",
+      "tradition",
+      "scripture",
+      "quote",
+      "commentary",
+      "reflection"
+    ],
+    "caution": "الروايات السيرية التي لا يمكن تثبيتها تاريخيًا تُوسم كتقليد كنسي، والتعارضات تُذكر ولا تُحسم بالتخمين.",
+    "images": "لا تُدرج صورة إلا بعد توثيق مصدرها وحقوق استخدامها؛ لذلك imageCandidates فارغة في هذه الدفعة.",
+    "lastExpansion": "أضيفت 41 بطاقة جديدة اعتمادًا على صفحات سير مفتوحة من St-Takla.org. لم تُضف تواريخ أعياد غير مثبتة، وأُبقيت الروايات السيرِيّة التقليدية موسومة كتقليد كنسي."
+  },
+  "records": [
+    {
+      "index": {
+        "id": "mark_the_evangelist",
+        "name": "القديس مار مرقس الرسول",
+        "aka": [
+          "يوحنا الملقب مرقس",
+          "مارمرقس الإنجيلي",
+          "كاروز الديار المصرية"
+        ],
+        "category": "رسول | مبشر | شهيد",
+        "blurb": "أحد رسل المسيح والإنجيليين الأربعة، وترتبط به بداية الكرازة المسيحية في الإسكندرية وتأسيس كنيستها بحسب التقليد القبطي.",
+        "highlights": [
+          "كاتب الإنجيل المعروف باسمه",
+          "كاروز الإسكندرية ومؤسس كرسيها بحسب التقليد الكنسي",
+          "استشهد في الإسكندرية بحسب السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "كاروز الديار المصرية والإنجيلي",
+        "intro": "تكرّم الكنيسة القبطية القديس مار مرقس رسولًا وكارزًا ومبشرًا، وترتبط به نشأة كرسي الإسكندرية.",
+        "sections": [
+          {
+            "title": "الاسم والخدمة الرسولية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر صفحة السيرة أن اسمه يوحنا، وأنه لُقّب مرقس، وتعرض خدمته مع بطرس وبولس وبرنابا في الكرازة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "هو يوحنا الملقب مرقس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الكرازة في مصر",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "بحسب السيرة الكنسية المنشورة، وصل مار مرقس إلى الإسكندرية وبدأ الكرازة فيها، وارتبطت خدمته بتأسيس الكنيسة هناك ورسامة أنيانوس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "سافر إلى مصر وأسس كنيسة الإسكندرية"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الإنجيل",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تنسب إليه الكنيسة الإنجيل الثاني في ترتيب الأناجيل، المعروف بإنجيل مرقس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "القديس مرقس هو كاتب الإنجيل الذي يحمل اسمه"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة الكنسية أنه استشهد في الإسكندرية في أواخر شهر برمودة سنة 68م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                  "snippet": "في آخر شهر برمودة سنة 68 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس مرقس الرسول والشهيد",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُضف تاريخ التذكار القبطي في هذا السجل؛ يلزم تثبيته من صفحة سنكسار مفتوحة ومباشرة."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "anthony_the_great",
+        "name": "القديس الأنبا أنطونيوس الكبير",
+        "aka": [
+          "أب الرهبان",
+          "أنطونيوس المصري"
+        ],
+        "category": "راهب | ناسك",
+        "blurb": "من أبرز آباء الرهبنة المصرية، وتصفه المصادر القبطية بأنه أب الأسرة الرهبانية وأحد أهم مؤسسي الحركة الرهبانية في العالم.",
+        "highlights": [
+          "أب الرهبنة في التقليد القبطي",
+          "عاش حياة الوحدة في برية مصر",
+          "تتلمذ على سيرته أجيال من الرهبان"
+        ]
+      },
+      "detail": {
+        "title": "أب الرهبان",
+        "feast": {
+          "text": "22 طوبة – تذكار نياحته بحسب السنكسار القبطي المنشور.",
+          "refs": [
+            "r2"
+          ]
+        },
+        "intro": "يُكرَّم الأنبا أنطونيوس باعتباره أحد أعمدة الرهبنة المصرية، وتربط سيرته بين حياة الوحدة والإرشاد الروحي.",
+        "sections": [
+          {
+            "title": "النشأة والدعوة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر سيرته أنه وُلد في قمن العروس ببني سويف نحو سنة 251م، وأنه اتجه إلى حياة التكريس بعد سماع قراءة الإنجيل في الكنيسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                  "snippet": "وُلد القديس في بلدة قمن العروس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الحياة الرهبانية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه السيرة بأنه أب الأسرة الرهبانية ومؤسس الحركة الرهبانية، مع التنبيه إلى وجود حركات رهبانية سابقة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                  "snippet": "أب الأسرة الرهبانية"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "يُدرج السنكسار تذكار نياحة الأنبا أنطونيوس في اليوم الثاني والعشرين من شهر طوبة.",
+                "refs": [
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-05-Toba.html",
+                  "snippet": "22 طوبة | نياحة القديس العظيم انبا آنطونيوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس أنطونيوس الكبير أب الرهبان",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r2",
+            "title": "شهر طوبة – فهرس أعياد السنكسار",
+            "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-05-Toba.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تفاصيل المعجزات أو الحروب الروحية؛ تحتاج كل رواية إلى توثيق مستقل قبل إدراجها."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "pachomius_the_great",
+        "name": "القديس الأنبا باخوميوس الكبير",
+        "aka": [
+          "الأنبا باخوم",
+          "أب الشركة"
+        ],
+        "category": "راهب | مؤسس نظام الشركة الرهبانية",
+        "blurb": "أحد كبار آباء الرهبنة المصرية، ارتبط اسمه بتأسيس نظام الحياة الرهبانية المشتركة وتنظيم حياة الجماعة داخل الأديرة.",
+        "highlights": [
+          "أب نظام الشركة الرهبانية",
+          "وُلد في صعيد مصر نحو 292م بحسب السيرة",
+          "أسس أديرة ونظم حياة الرهبان"
+        ]
+      },
+      "detail": {
+        "title": "أب الشركة الرهبانية",
+        "intro": "يُعرف الأنبا باخوميوس في التراث القبطي بدوره المحوري في تنظيم الرهبنة الجماعية، إلى جانب تقليد الرهبنة الفردية.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد في الصعيد الأعلى نحو سنة 292م من أبوين وثنيين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "وُلد بالصعيد الأقصى من والدين وثنيين"
+                }
+              }
+            ]
+          },
+          {
+            "title": "نظام الشركة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه السيرة بأنه أب نظام الشركة، وتوضح أن الرهبان عاشوا داخل الدير في حياة مشتركة في العبادة والتدبير.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "يُعتبر أب نظام الشركة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "تأسيس الأديرة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة تأسيسه ديرًا في طبانسين، ثم اتساع النظام الرهباني وظهور أديرة أخرى مرتبطة بخدمته.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                  "snippet": "أسس القديس باخوميوس أول دير له"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس باخوميوس الكبير – أب الشركة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُضف التذكار القبطي؛ تاريخ 9 مايو الوارد بعنوان الصفحة ليس بديلًا عن تاريخ السنكسار القبطي."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "athanasius_the_apostolic",
+        "name": "البابا أثناسيوس الرسولي",
+        "aka": [
+          "أثناسيوس الكبير",
+          "البابا العشرون",
+          "حامي الإيمان"
+        ],
+        "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+        "blurb": "البطريرك العشرون للكنيسة القبطية، واشتهر بدفاعه عن الإيمان بألوهية المسيح في مواجهة الفكر الأريوسي.",
+        "highlights": [
+          "البابا العشرون",
+          "شارك في مجمع نيقية بحسب سيرته",
+          "من أبرز المدافعين عن الإيمان النيقاوي"
+        ]
+      },
+      "detail": {
+        "title": "حامي الإيمان",
+        "intro": "يحتل البابا أثناسيوس مكانة بارزة في تاريخ الكنيسة بسبب دفاعه اللاهوتي عن إيمان الكنيسة بألوهية الابن.",
+        "sections": [
+          {
+            "title": "النشأة والتكوين",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد غالبًا في صعيد مصر، ثم انتقلت أسرته إلى الإسكندرية، حيث ارتبط بالبابا ألكسندروس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "فقد وُلد أثناسيوس غالبًا في صعيد مصر"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الدفاع عن الإيمان",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تربط السيرة دوره الكنسي بالدفاع عن إيمان الكنيسة الجامعة بخصوص لاهوت السيد المسيح ومقاومة الأريوسية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "محافظًا على إيمان الكنيسة الجامعة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه صار أسقفًا للإسكندرية وبابا للكرازة المرقسية بعد نياحة البابا ألكسندروس، ويُعد البابا العشرين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                  "snippet": "بابا الإسكندرية البابا العشرون"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "البابا أثناسيوس الرسولي البابا العشرون",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "تاريخ الميلاد غير محسوم في المصدر نفسه؛ لذلك لم يُدرج كتاريخ ثابت.",
+        "لم يُضف التذكار القبطي لعدم التحقق منه في مصدر سنكساري مفتوح."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "george_the_roman",
+        "name": "الشهيد مار جرجس الروماني",
+        "aka": [
+          "مارجرجس",
+          "أمير الشهداء"
+        ],
+        "category": "شهيد",
+        "blurb": "من أشهر الشهداء في التقليد القبطي، وتحتفل الكنيسة بتذكار استشهاده في 23 برمودة.",
+        "highlights": [
+          "تذكار استشهاده 23 برمودة",
+          "ترتبط سيرته بالشهادة أمام الإمبراطور دقلديانوس",
+          "له حضور واسع في العبادة والتقليد القبطي"
+        ]
+      },
+      "detail": {
+        "title": "أمير الشهداء",
+        "feast": {
+          "text": "23 برمودة – تذكار استشهاد مار جرجس الروماني بحسب السنكسار القبطي.",
+          "refs": [
+            "r2"
+          ]
+        },
+        "intro": "مار جرجس من الشهداء المعروفين في الكنيسة القبطية، وتُقرأ سيرته في إطار التقليد السنكساري الكنسي.",
+        "sections": [
+          {
+            "title": "السيرة والاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة الكنسية اعترافه بالإيمان المسيحي أمام دقلديانوس ورفضه إنكار المسيح، ثم نواله إكليل الشهادة.",
+                "refs": [
+                  "r1",
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+                  "snippet": "استشهاد مار جرجس الرومانى (23 برمودة)"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "يخصص السنكسار يوم 23 برمودة لتذكار استشهاد مار جرجس الروماني.",
+                "refs": [
+                  "r2"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+                  "snippet": "23 شهر برموده"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد العظيم مار جرجس الروماني",
+            "url": "https://st-takla.org/Saints/Saint-George_.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r2",
+            "title": "23 برمودة – استشهاد مار جرجس الروماني",
+            "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/23-Bermodah.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [
+        "تختلف تفاصيل السيرة بين صفحة السيرة وصفحة السنكسار؛ فصفحة السيرة تذكر مولده في كبادوكية سنة 280م، بينما السنكسار يذكر سنة استشهاده 307م وتفاصيل مختلفة عن أسرته. لم ندمج هذه التفاصيل في سجل واحد كحقائق محسومة."
+      ],
+      "unverified": [
+        "لا تُدرج تفاصيل التعذيب أو المعجزات التفصيلية قبل مراجعة مصادر كنسية إضافية ومقارنة الروايات."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "mina_the_wonderworker",
+        "name": "القديس الشهيد مار مينا العجائبي",
+        "aka": [
+          "مارمينا",
+          "مينا المصري",
+          "مار مينا العجائبي"
+        ],
+        "category": "شهيد",
+        "blurb": "شهيد مصري مشهور في الكنيسة القبطية، ارتبط اسمه بمريوط وبالدير المعروف باسمه، ويُحتفل بتذكاره في 15 هاتور.",
+        "highlights": [
+          "تذكار استشهاده 15 هاتور",
+          "من أشهر الشهداء المصريين",
+          "ارتبط اسمه بمنطقة مريوط وديره"
+        ]
+      },
+      "detail": {
+        "title": "الشهيد المصري العجائبي",
+        "feast": {
+          "text": "15 هاتور – عيد القديس مار مينا بحسب صفحة سيرته.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "يحتل مار مينا مكانة بارزة في الذاكرة القبطية، وتوثق سيرته انتشار تكريمه وارتباط اسمه بمريوط.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنه وُلد نحو سنة 285م في نقيوس، وأنه خدم ضابطًا في الجيش قبل اتجاهه إلى حياة النسك.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "وُلد حوالي سنة 285 م. ببلدة نقيوس"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة أنه أعلن إيمانه بالمسيح في زمن الاضطهاد، ونال إكليل الشهادة بعد رفضه عبادة الأوثان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "أعلن الراهب إيمانه بشجاعة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تحدد صفحة السيرة عيده في الخامس عشر من شهر هاتور.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "العيد: 15 هاتور"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الارتباط بمريوط",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن دير مارمينا الحالي أُعيد بناؤه في عصر البابا كيرلس السادس في منطقة مريوط.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                  "snippet": "تم بناء دير مارمينا الحالي"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد مارمينا العجائبي",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "تفاصيل المعجزات المنسوبة إليه لم تُدرج في هذه الدفعة؛ تحتاج إلى تدقيق مستقل."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cyril_vi",
+        "name": "البابا كيرلس السادس",
+        "aka": [
+          "البابا كيرلس السادس",
+          "القمص مينا المتوحد",
+          "البابا رقم 116"
+        ],
+        "category": "بابا الإسكندرية | قديس",
+        "blurb": "البابا السادس عشر بعد المائة للكنيسة القبطية، عُرف بحياة الصلاة والوحدة، وخدم الكنيسة في مرحلة مهمة من تاريخها الحديث.",
+        "highlights": [
+          "البابا رقم 116",
+          "تولى الكرسي البابوي سنة 1959",
+          "شهد عهده استرجاع رفات مار مرقس سنة 1986 بحسب السيرة المنشورة"
+        ]
+      },
+      "detail": {
+        "title": "بابا الصلاة",
+        "intro": "تقدم السيرة المنشورة البابا كيرلس السادس بوصفه راهبًا متوحدًا صار بابا الإسكندرية، وتوثق محطات من خدمته البابوية.",
+        "sections": [
+          {
+            "title": "النشأة والرهبنة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن اسمه قبل الرهبنة كان عازر، وأنه وُلد في 2 أغسطس 1902م، ثم دخل دير البراموس سنة 1927م واتخذ اسم الراهب مينا.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "وُلد الطفل عازر في 2 أغسطس سنة 1902 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "اختير القمص مينا المتوحد بالقرعة الهيكلية في أبريل 1959م، وتمت سيامته بابا للإسكندرية في 10 مايو 1959م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "وفي يوم الأحد 10 مايو تمت مراسيم السيامة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "خدمة الكنيسة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن رفات القديس مار مرقس الرسول عادت إلى مصر في 23 يونيو 1986م خلال حبريته.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "استرجاع رفات كاروز الديار المصرية القديس مار مرقس الرسول يوم 23 يونيو سنة 1986 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "النياحة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة نياحته في 9 مارس 1971م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "في 9 مارس سنة 1971 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "البابا كيرلس السادس البابا المائة والسادس عشر",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم يُدرج تذكار قبطي محدد؛ تاريخ 9 مارس المذكور هو تاريخ النياحة الميلادي كما ورد بالمصدر."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cyril_of_alexandria",
+        "name": "القديس كيرلس الكبير",
+        "aka": [
+          "كيرلس عمود الدين",
+          "البابا كيرلس الأول",
+          "كيرلس الإسكندري"
+        ],
+        "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+        "blurb": "البابا الرابع والعشرون للإسكندرية، ومن أبرز آباء الكنيسة ولاهوتييها، ارتبط اسمه بالدفاع عن الإيمان المستقيم في مواجهة نسطور.",
+        "highlights": [
+          "البابا الرابع والعشرون",
+          "قاد مجمع أفسس سنة 431م بحسب سيرته",
+          "اشتهر بلقب عمود الدين"
+        ]
+      },
+      "detail": {
+        "title": "عمود الدين",
+        "feast": {
+          "text": "3 أبيب – تذكار نياحته بحسب السيرة المنشورة.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "يُعد القديس كيرلس الكبير من أبرز آباء الإسكندرية، وتُعرف كتاباته بدورها في شرح الإيمان المسيحي والدفاع عنه.",
+        "sections": [
+          {
+            "title": "النشأة والتعليم",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد ما بين سنتي 375 و380م، وتلقى علومًا كلاسيكية ولاهوتية في الإسكندرية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "وُلد كيرلس ما بين سنتي 375 و380 م."
+                }
+              }
+            ]
+          },
+          {
+            "title": "البابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "جلس على كرسي الإسكندرية في 21 بابة سنة 412م، خلفًا للبابا ثيؤفيلس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "فجلس على الكرسي في 21 بابة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الدفاع عن الإيمان",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "ارتبط اسمه بمجمع أفسس سنة 431م وبالدفاع عن لقب والدة الإله، في سياق الرد على تعليم نسطور.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "قاد إلى عقد المجمع المسكوني الثاني في أفسس عام 431"
+                }
+              }
+            ]
+          },
+          {
+            "title": "النياحة والتذكار",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه تنيح في 3 أبيب سنة 444م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                  "snippet": "تنيح بسلام في 3 أبيب"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس كيرلس عمود الدين – البابا كيرلس الكبير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "توجد تفاصيل كثيرة في السيرة حول الجدل التاريخي في عصره؛ لم تُدرج إلا النقاط الأساسية المختصرة في هذه الدفعة."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "demiana_the_martyr",
+        "name": "القديسة دميانة",
+        "aka": [
+          "الشهيدة دميانة",
+          "دميانة والأربعون عذراء"
+        ],
+        "category": "شهيدة | عذراء",
+        "blurb": "شهيدة مصرية تكرمها الكنيسة القبطية مع الأربعين عذراء اللواتي ارتبطن بسيرتها، وتُذكر سيرتها في السنكسار والتراث الكنسي.",
+        "highlights": [
+          "تذكارها 13 طوبة بحسب سيرتها المنشورة",
+          "ترتبط سيرتها بالأربعين عذراء",
+          "من الشهيدات المعروفات في التقليد القبطي"
+        ]
+      },
+      "detail": {
+        "title": "الشهيدة دميانة والأربعون عذراء",
+        "feast": {
+          "text": "13 طوبة – تذكار استشهاد القديسة دميانة بحسب السيرة المنشورة.",
+          "refs": [
+            "r1"
+          ]
+        },
+        "intro": "تقدم السيرة الكنسية القديسة دميانة مثالًا للثبات في الإيمان والحياة النسكية، وتربطها بمجموعة الأربعين عذراء الشهيدات.",
+        "sections": [
+          {
+            "title": "النشأة والحياة النسكية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنها وُلدت في أواخر القرن الثالث لأبوين مسيحيين، وأن أربعين عذراء اجتمعن حولها في حياة نسكية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وُلدت من أبوين مسيحيين تقيين في أواخر القرن الثالث"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الثبات في الإيمان",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "بحسب الرواية الكنسية، واجهت دميانة الاضطهاد وتمسكت بإيمانها بالمسيح مع العذارى اللواتي عشن معها.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "أنا ومن معي مستعدات أن نموت من أجل اسمه"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد والتذكار",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تختم السيرة روايتها باستشهاد دميانة والعذارى معها، وتحدد التذكار في 13 طوبة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وكان ذلك في 13 طوبة"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدة دميانة والأربعون عذراء الشهيدات",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "التفاصيل السردية الدقيقة عن أحداث الاستشهاد لم تُنقل؛ اكتُفي بالملخص العام حتى تتوفر مقارنة مع مصدر كنسي آخر."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "moses_the_black",
+        "name": "القديس الأنبا موسى الأسود",
+        "aka": [
+          "موسى الحبشي",
+          "موسى القوي"
+        ],
+        "category": "راهب | ناسك | شهيد",
+        "blurb": "من آباء البرية الذين تقدم الصفحة سيرتهم من الإيمان والرهبنة إلى الاستشهاد.",
+        "highlights": [
+          "من آباء البرية",
+          "تتناول سيرته التوبة والرهبنة",
+          "تصفه الصفحة بالشهيد"
+        ]
+      },
+      "detail": {
+        "title": "الراهب الشهيد",
+        "intro": "تخصص صفحة السيرة أقسامًا لنشأته وإيمانه ورهبنته وجهاده واستشهاده، دون الحاجة إلى إعادة سرد تفاصيل غير موثقة هنا.",
+        "sections": [
+          {
+            "title": "مسيرة الإيمان والرهبنة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تعرض السيرة مراحل إيمانه بالمسيح ورهبنته ثم استشهاده ضمن سير قديسي الكنيسة القبطية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "القديس الشهيد الأنبا موسى الأسود"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد الأنبا موسى الأسود",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "samuel_the_confessor",
+        "name": "القديس الأنبا صموئيل المعترف",
+        "aka": [
+          "أنبا صموئيل القلموني"
+        ],
+        "category": "راهب | معترف",
+        "blurb": "راهب قبطي ارتبطت سيرته بدير القلمون وباحتمال الاضطهاد.",
+        "highlights": [
+          "وُلد في مليج",
+          "اختار الحياة الرهبانية",
+          "تصفه الكنيسة بالمعترف"
+        ]
+      },
+      "detail": {
+        "title": "المعترف القلموني",
+        "intro": "تذكر سيرته نشأته ورهبنته وسبيه ومحاولات إبعاده عن الحياة الرهبانية ثم عودته إلى ديره.",
+        "sections": [
+          {
+            "title": "النشأة والرهبنة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة أنه وُلد في مليج نحو سنة 597م، ثم اتجه إلى الرهبنة وخدم في الحياة النسكية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+                  "snippet": "وُلد هذا القديس حوالي سنة 597 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا صموئيل المعترف",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "abraam_bishop_fayoum",
+        "name": "القديس الأنبا أبرآم أسقف الفيوم",
+        "aka": [
+          "بولس غبريال",
+          "بولس المحرقي",
+          "أبرآم الفيومي"
+        ],
+        "category": "أسقف | راهب | قديس",
+        "blurb": "أسقف قبطي عُرف بخدمة الفقراء وبفتح المطرانية لاحتياجاتهم.",
+        "highlights": [
+          "من أبناء دير المحرق",
+          "رُسم أسقفًا سنة 1881م",
+          "حوّل الأسقفية إلى مأوى للفقراء"
+        ]
+      },
+      "detail": {
+        "title": "أسقف المحبة والرحمة",
+        "intro": "تقدم السيرة انتقاله من الحياة الرهبانية إلى الأسقفية، وتبرز خدمته العملية للفقراء.",
+        "sections": [
+          {
+            "title": "الخدمة الأسقفية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه رُسم أسقفًا على الفيوم وبني سويف والجيزة باسم الأنبا أبرآم سنة 1881م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_22.html",
+                  "snippet": "وفي عام 1881 رُسِمَ أسقفًا على الفيوم"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا أبرآم أسقف الفيوم",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_22.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "paul_the_first_hermit",
+        "name": "القديس الأنبا بولا أول السواح",
+        "aka": [
+          "بولا الطيبي",
+          "بولا رئيس السواح"
+        ],
+        "category": "ناسك | راهب",
+        "blurb": "من أشهر نساك الكنيسة، وتربط سيرته لقاءه بالأنبا أنطونيوس.",
+        "highlights": [
+          "يُعرف بأول السواح",
+          "عاش حياة الوحدة في البرية",
+          "زار الأنبا أنطونيوس بحسب السيرة"
+        ]
+      },
+      "detail": {
+        "title": "أول السواح",
+        "intro": "تقدم السيرة الأنبا بولا بوصفه سابقًا في حياة الوحدة، وتروي لقاءه بالأنبا أنطونيوس.",
+        "sections": [
+          {
+            "title": "حياة الوحدة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصفه السيرة بأنه رئيس المتوحدين الذي سبَق الأنبا أنطونيوس بسنوات في حياة رهبانية خفية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+                  "snippet": "برئيس المتوحدين الذي سبقه بسنوات طويلة"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا بولا أول السواح",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "shenouda_archimandrite",
+        "name": "القديس الأنبا شنودة رئيس المتوحدين",
+        "aka": [
+          "شنودة الأرشمندريت",
+          "شنوده رئيس الدير الأبيض"
+        ],
+        "category": "رئيس دير | أب رهباني | كاتب قبطي",
+        "blurb": "أحد أبرز آباء الرهبنة القبطية، وارتبط اسمه بالأدب القبطي والحياة الرهبانية المشتركة.",
+        "highlights": [
+          "الأرشمندريت",
+          "من أعلام الأدب القبطي",
+          "ارتبط بالرهبنة الجماعية في مصر"
+        ]
+      },
+      "detail": {
+        "title": "الأرشمندريت وزعيم الأدب القبطي",
+        "intro": "تصفه السيرة بأنه شخصية محورية في الرهبنة المصرية بعد الأنبا باخوميوس، وتربط اسمه بالحياة المشتركة والنسك.",
+        "sections": [
+          {
+            "title": "مكانته الرهبانية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تعده الصفحة أهم شخصية تمثل رهبنة الشركة في مصر بعد القديس باخوميوس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+                  "snippet": "أهم شخصية تمثل رهبنة الشركة في مصر بعد القديس باخوميوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا شنودة رئيس المتوحدين",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "bishoy_the_great",
+        "name": "القديس الأنبا بيشوي",
+        "aka": [
+          "بيشوي حبيب المسيح",
+          "البار الرجل الكامل"
+        ],
+        "category": "راهب | ناسك",
+        "blurb": "من آباء البرية المعروفين في التراث القبطي، وتصفه سيرته بحبيب المسيح.",
+        "highlights": [
+          "من قديسي برية شيهيت",
+          "ارتبط اسمه بالأنبا بموا",
+          "يُعرف بحبيب المسيح"
+        ]
+      },
+      "detail": {
+        "title": "حبيب المسيح",
+        "intro": "تقدم السيرة الأنبا بيشوي نموذجًا للحياة الرهبانية البسيطة، وتذكر ألقابه وصلته بآباء البرية.",
+        "sections": [
+          {
+            "title": "الحياة الرهبانية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصفه السيرة بأنه يمثل الحياة البسيطة المجاهدة في الرب.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_639.html",
+                  "snippet": "يمثل قديسنا العظيم الأنبا بيشوي الحياة البسيطة المجاهدة في الرب"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا بيشوي",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_639.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "gregory_nazianzen",
+        "name": "القديس غريغوريوس النزينزي",
+        "aka": [
+          "غريغوريوس الثيؤلوغوس",
+          "غريغوريوس الناطق بالإلهيات"
+        ],
+        "category": "أب من آباء الكنيسة | لاهوتي",
+        "blurb": "أحد آباء الكنيسة الكبادوك، واشتهر بلقب الناطق بالإلهيات.",
+        "highlights": [
+          "من آباء الكبادوك",
+          "اشتهر بلقب الثيؤلوغوس",
+          "كتب في الإيمان بالثالوث"
+        ]
+      },
+      "detail": {
+        "title": "الناطق بالإلهيات",
+        "intro": "تشرح السيرة مكانته بين آباء الكبادوك ودوره اللاهوتي، وتذكر صلته بالقديس باسيليوس الكبير.",
+        "sections": [
+          {
+            "title": "اللقب والمكانة اللاهوتية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر الصفحة أنه أحد آباء الكبادوك العظام، مع باسيليوس الكبير وغريغوريوس أسقف نيصص.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_245.html",
+                  "snippet": "أحد الثلاثة آباء الكبادوك العظام"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس غريغوريوس النزينزي",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_245.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "basil_the_great",
+        "name": "القديس باسيليوس الكبير",
+        "aka": [
+          "باسيليوس القيصري",
+          "باسليوس أسقف قيصرية"
+        ],
+        "category": "أب من آباء الكنيسة | أسقف",
+        "blurb": "أحد آباء الكنيسة المعروفين، ارتبطت سيرته بالتعليم اللاهوتي والرعاية الأسقفية.",
+        "highlights": [
+          "أسقف قيصرية الكبادوك",
+          "صديق غريغوريوس النزينزي",
+          "من آباء الكنيسة الكبار"
+        ]
+      },
+      "detail": {
+        "title": "باسيليوس الكبير",
+        "intro": "تتناول سيرته دراسته وتكوينه العلمي وعلاقته بغريغوريوس النزينزي ثم خدمته الأسقفية.",
+        "sections": [
+          {
+            "title": "الدراسة والخدمة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة لقاءه بالقديس غريغوريوس النزينزي في قيصرية ثم اجتماعهما في أثينا للدراسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_458.html",
+                  "snippet": "تعرف على أشخاصٍ من بينهم القديس غريغوريوس النزينزي"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس باسيليوس الكبير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_458.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "john_chrysostom",
+        "name": "القديس يوحنا ذهبي الفم",
+        "aka": [
+          "يوحنا فم الذهب",
+          "يوحنا خريسوستوم"
+        ],
+        "category": "أب من آباء الكنيسة | بطريرك",
+        "blurb": "أحد آباء الكنيسة المشهورين بالعظات والتعليم، وخدم بطريركًا للقسطنطينية.",
+        "highlights": [
+          "بطريرك القسطنطينية",
+          "اشتهر بالعظات",
+          "من آباء الكنيسة الجامعة"
+        ]
+      },
+      "detail": {
+        "title": "ذهبي الفم",
+        "intro": "تقدم الصفحة سيرته باعتباره بطريرك القسطنطينية، وتعرض عظاته وكتاباته وخدمته الكنسية.",
+        "sections": [
+          {
+            "title": "الخدمة الكنسية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تعرفه الصفحة بيوحنا الذهبي الفم بطريرك القسطنطينية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+                  "snippet": "القديس يوحنا الذهبي الفم بطريرك القسطنطينية"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس يوحنا الذهبي الفم",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "isidore_of_alexandria",
+        "name": "القديس الأنبا إيسيذورس الإسكندري",
+        "aka": [
+          "إيسيذورس الإسكندري"
+        ],
+        "category": "راهب | أب من آباء البرية",
+        "blurb": "راهب مصري ارتبط ببرية نتريا وخدم بيت الضيافة بالإسكندرية.",
+        "highlights": [
+          "تتلمذ في نتريا",
+          "ارتبط بالأنبا آمون الكبير",
+          "خدم بيت الضيافة بالإسكندرية"
+        ]
+      },
+      "detail": {
+        "title": "إيسيذورس الإسكندري",
+        "intro": "تذكر السيرة نشأته وتكريسه حياته للعبادة وخدمته في بيت الضيافة بالإسكندرية.",
+        "sections": [
+          {
+            "title": "النشأة والخدمة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه وُلد نحو سنة 318م، ثم التحق بإقليم نتريا تحت رعاية القديس آمون الكبير.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_413.html",
+                  "snippet": "ولد حوالي عام 318 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس إيسيذورس الإسكندري",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_413.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "philopater_mercurius",
+        "name": "الشهيد فيلوباتير مرقوريوس أبو سيفين",
+        "aka": [
+          "أبو سيفين",
+          "مرقوريوس"
+        ],
+        "category": "شهيد | جندي",
+        "blurb": "شهيد معروف في الكنيسة القبطية، ويُعرف باسم أبي سيفين.",
+        "highlights": [
+          "اسمه فيلوباتير",
+          "يُعرف بأبي سيفين",
+          "تورد السيرة نشأته وخدمته العسكرية"
+        ]
+      },
+      "detail": {
+        "title": "أبو سيفين",
+        "intro": "تقدم السيرة نشأته وتذكر الاسم الذي دُعي به وسبب ارتباطه بلقب أبي سيفين.",
+        "sections": [
+          {
+            "title": "الاسم والنشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+                  "snippet": "ولد حوالي سنة 224 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد فيلوباتير مرقوريوس أبو سيفين",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "gregory_of_nyssa",
+        "name": "القديس غريغوريوس أسقف نيصص",
+        "aka": [
+          "غريغوريوس النيصي",
+          "غريغوريوس النيسي"
+        ],
+        "category": "أب من آباء الكنيسة | أسقف",
+        "blurb": "أحد آباء الكنيسة الكبار، واشتهر بالتعليم اللاهوتي والكتابات الروحية.",
+        "highlights": [
+          "أسقف نيصص",
+          "من آباء الكنيسة الكبار",
+          "من آباء الكبادوك"
+        ]
+      },
+      "detail": {
+        "title": "غريغوريوس النيصي",
+        "intro": "تقدم الصفحة سيرته ومكانته بين آباء الكنيسة، وتذكر ألقابه وأعماله.",
+        "sections": [
+          {
+            "title": "مكانته الكنسية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه الصفحة بأنه أحد الآباء العظام، وتذكر لقب معلم المسكونة المنسوب إليه.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                  "snippet": "أحد الآباء العظام"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس غريغوريوس أسقف نيصص",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "abanoub_alnahisi",
+        "name": "الشهيد أبانوب النهيسي",
+        "aka": [
+          "أبانوب",
+          "أبانوب نهيسة"
+        ],
+        "category": "شهيد | طفل",
+        "blurb": "شهيد مصري من قرية نهيسة، وتعرض سيرته ثباته في الإيمان في سن مبكرة.",
+        "highlights": [
+          "من قرية نهيسة",
+          "من شهداء الاضطهاد",
+          "تذكر سيرته انتقال جسده"
+        ]
+      },
+      "detail": {
+        "title": "الشهيد أبانوب النهيسي",
+        "intro": "تذكر السيرة نشأته في نهيسة وفقدانه والديه صغيرًا، ثم اعترافه بإيمانه أمام الوالي.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر الصفحة أنه وُلد بقرية نهيسة في القرن الرابع من أبوين تقيين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+                  "snippet": "ولد بقرية نهيسة (مركز طلخا) في القرن الرابع"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد أبانوب النهيسي",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "marina_the_martyr",
+        "name": "القديسة الشهيدة مارينا",
+        "aka": [
+          "مرجريت العذراء الأنطاكية",
+          "مارينة"
+        ],
+        "category": "شهيدة | عذراء",
+        "blurb": "شهيدة عذراء ارتبطت سيرتها بمدينة أنطاكية بيسيدية.",
+        "highlights": [
+          "عذراء شهيدة",
+          "من أنطاكية بيسيدية",
+          "تُذكر في سير القديسات"
+        ]
+      },
+      "detail": {
+        "title": "الشهيدة مارينا",
+        "intro": "تقدم السيرة نشأتها ومراحل ثباتها في الإيمان، وتوضح المدينة التي ارتبطت بها.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن القديسة مارينا نشأت بمدينة أنطاكية بيسيدية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+                  "snippet": "نشأت القديسة مارينا"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدة مارينا",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "poemen_the_great",
+        "name": "القديس بيمن المتوحد",
+        "aka": [
+          "بيمين",
+          "أبّا بيمن"
+        ],
+        "category": "راهب | أب من آباء البرية",
+        "blurb": "من آباء البرية الذين حفظت أقوالهم وتعاليمهم في التراث الرهباني.",
+        "highlights": [
+          "من آباء البرية",
+          "عاش في القرن الرابع والخامس",
+          "تُنسب إليه أقوال نسكية"
+        ]
+      },
+      "detail": {
+        "title": "أبّا بيمن",
+        "intro": "تقدم السيرة عائلته الرهبانية وأقواله وتعاليمه في النسك والمحبة والتعامل مع الآخرين.",
+        "sections": [
+          {
+            "title": "الحياة النسكية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تحدد الصفحة زمنه بأنه من أواخر القرن الرابع الميلادي حتى نحو سنة 460م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_651.html",
+                  "snippet": "أواخر القرن الرابع الميلادي - 460 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس بيمن المتوحد",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_651.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "macarius_the_great",
+        "name": "القديس الأنبا مقاريوس الكبير",
+        "aka": [
+          "مقار الكبير",
+          "مكاريوس الكبير",
+          "أبو مقار"
+        ],
+        "category": "راهب | أب من آباء البرية",
+        "blurb": "من كبار آباء الرهبنة المصرية، وارتبط اسمه ببرية الإسقيط.",
+        "highlights": [
+          "أحد الثلاث مقارات",
+          "من مؤسسي الحياة الرهبانية بالإسقيط",
+          "أب من آباء البرية"
+        ]
+      },
+      "detail": {
+        "title": "أبو مقار الكبير",
+        "intro": "توضح السيرة تمييزه عن مقاريوس الإسكندري ومقار الأسقف، وتربطه بتأسيس الرهبنة في الإسقيط.",
+        "sections": [
+          {
+            "title": "مكانته في برية الإسقيط",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه مؤسس الرهبنة في برية الإسقيط.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+                  "snippet": "هو مؤسس الرهبنة في برية الإسقيط"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس مقاريوس الكبير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "isaac_the_syrian",
+        "name": "القديس إسحق السرياني",
+        "aka": [
+          "مار إسحق النينوي",
+          "إسحق أسقف نينوى"
+        ],
+        "category": "أسقف | أب روحي",
+        "blurb": "أب روحي ارتبط اسمه بكتابات الوحدة والسكون والحياة النسكية.",
+        "highlights": [
+          "أسقف نينوى بحسب لقبه",
+          "من آباء الحياة الروحية",
+          "كتب عن الوحدة والسكون"
+        ]
+      },
+      "detail": {
+        "title": "إسحق السرياني",
+        "intro": "تذكر السيرة شهرته بحياة الوحدة وكتاباته الروحية التي انتشرت في ترجمات متعددة.",
+        "sections": [
+          {
+            "title": "الكتابات الروحية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر الصفحة أنه وضع أربعة كتب عن الوحدة والسكون.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_151.html",
+                  "snippet": "وضع أربعة كتب عن الوحدة والسكون"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس إسحق السرياني",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_151.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "didymus_the_blind",
+        "name": "القديس ديديموس الضرير",
+        "aka": [
+          "ديديموس الإسكندري"
+        ],
+        "category": "لاهوتي | مدير مدرسة الإسكندرية",
+        "blurb": "معلم قبطي ارتبط بمدرسة الإسكندرية اللاهوتية وبالدراسة رغم فقدانه البصر.",
+        "highlights": [
+          "مدير مدرسة الإسكندرية",
+          "فقد بصره صغيرًا",
+          "حفظ الكتاب المقدس والتعاليم الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "المعلم ديديموس الضرير",
+        "intro": "تقدم السيرة نشأته وتعليمه ونسكه، وتذكر دوره في مدرسة الإسكندرية.",
+        "sections": [
+          {
+            "title": "النشأة والتعليم",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر الصفحة أنه وُلد نحو سنة 313م وفقد بصره في الرابعة من عمره.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_937.html",
+                  "snippet": "ولد القديس ديديموس حوالي عام 313 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس ديديموس الضرير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_937.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "mary_of_egypt",
+        "name": "القديسة مريم المصرية",
+        "aka": [
+          "مريم التائبة"
+        ],
+        "category": "قديسة | ناسكة",
+        "blurb": "قديسة ارتبطت سيرتها بالتوبة العميقة والحياة النسكية في البرية.",
+        "highlights": [
+          "مصرية من الإسكندرية بحسب سيرتها",
+          "تُذكر في التقليد النسكي",
+          "ارتبطت سيرتها بالتوبة"
+        ]
+      },
+      "detail": {
+        "title": "مريم المصرية",
+        "intro": "تعرض السيرة روايتها عن انتقالها من حياة سابقة إلى التوبة ثم حياة النسك والوحدة.",
+        "sections": [
+          {
+            "title": "الأصل والتوبة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة على لسانها أنها مصرية من الإسكندرية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "قالت أنها مصرية من الإسكندرية"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة مريم المصرية",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "karas_the_hermit",
+        "name": "القديس الأنبا كاراس السائح",
+        "aka": [
+          "كاراس الناسك"
+        ],
+        "category": "ناسك | راهب",
+        "blurb": "ناسك من القرن الرابع، وتصف سيرته حياة طويلة من الوحدة في البرية.",
+        "highlights": [
+          "من قديسي القرن الرابع",
+          "عاش حياة الوحدة",
+          "ارتبطت سيرته بالأنبا بموا"
+        ]
+      },
+      "detail": {
+        "title": "السائح كاراس",
+        "intro": "تقدم السيرة حياته في الوحدة وتذكر زيارة الأنبا بموا له في أواخر حياته.",
+        "sections": [
+          {
+            "title": "حياة الوحدة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنه عاش نحو سبع وخمسين سنة دون أن يرى وجه إنسان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1410.html",
+                  "snippet": "عاش أنبا كاراس حوالي 57 سنة لم يرَ وجه إنسان"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا كاراس السائح",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1410.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cosmas_the_martyr",
+        "name": "القديس الشهيد قزمان",
+        "aka": [
+          "قزمان الطبيب",
+          "كوزماس"
+        ],
+        "category": "شهيد | طبيب بلا أجر",
+        "blurb": "أحد الأخوين الشهيدين قزمان ودميان، واشتهر مع أخيهما بعلاج المرضى بلا أجر بحسب السيرة.",
+        "highlights": [
+          "طبيب بلا أجر",
+          "استشهد مع أخيه دميان",
+          "من الشهداء المعروفين"
+        ]
+      },
+      "detail": {
+        "title": "قزمان الطبيب",
+        "intro": "تذكر السيرة أن قزمان ودميان تعلما الطب وكانا يخدمان المرضى دون مقابل.",
+        "sections": [
+          {
+            "title": "الخدمة الطبية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن قزمان ودميان تعلما صناعة الطب وكانا يعالجان المرضى بلا أجر.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+                  "snippet": "تعلّم قزمان ودميان صناعة الطب، وكانا يعالجان المرضى بلا أجر"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدان قزمان ودميان وأسرتهما",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "damian_the_martyr",
+        "name": "القديس الشهيد دميان",
+        "aka": [
+          "دميان الطبيب",
+          "دميانوس"
+        ],
+        "category": "شهيد | طبيب بلا أجر",
+        "blurb": "أحد الأخوين الشهيدين قزمان ودميان، واشتهر بخدمة المرضى دون مقابل بحسب السيرة.",
+        "highlights": [
+          "طبيب بلا أجر",
+          "استشهد مع أخيه قزمان",
+          "من الشهداء المعروفين"
+        ]
+      },
+      "detail": {
+        "title": "دميان الطبيب",
+        "intro": "تذكر السيرة اشتراكه مع أخيه قزمان في تعلم الطب وخدمة المرضى دون مقابل.",
+        "sections": [
+          {
+            "title": "الخدمة الطبية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن دميان وقزمان كانا يعالجان المرضى بلا أجر.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+                  "snippet": "كانا يعالجان المرضى بلا أجر"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدان قزمان ودميان وأسرتهما",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "theodota_mother_of_cosmas",
+        "name": "القديسة ثاؤذوتي أم قزمان ودميان",
+        "aka": [
+          "ثيؤدوتا",
+          "ثيؤدوره"
+        ],
+        "category": "شهيدة | أم الشهداء",
+        "blurb": "والدة القديسين قزمان ودميان وإخوتهما، وتصفها السيرة بالتقوى والرحمة.",
+        "highlights": [
+          "أم قزمان ودميان",
+          "ربّت أبناءها على الإيمان",
+          "استشهدت بحسب السيرة"
+        ]
+      },
+      "detail": {
+        "title": "الأم ثاؤذوتي",
+        "intro": "تقدم السيرة الأم ثاؤذوتي باعتبارها أرملة ربّت أبناءها على مخافة الله ومحبة الفضيلة.",
+        "sections": [
+          {
+            "title": "الأمومة والتربية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصف السيرة ثاؤذوتي بأنها أم محبة للغرباء ورحيمة، اهتمت بتربية أولادها في الرب.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+                  "snippet": "فكانت تتقي الله، مُحبة للغرباء، رحومة"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدان قزمان ودميان وأسرتهما",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_904.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "john_the_dwarf",
+        "name": "القديس يوأنس القصير",
+        "aka": [
+          "يحنس القصير",
+          "يوحنا القصير"
+        ],
+        "category": "راهب | أب من آباء البرية",
+        "blurb": "من آباء برية شيهيت، وارتبط اسمه بالأنبا بيشوي والأنبا بموا.",
+        "highlights": [
+          "راهب ببرية شيهيت",
+          "الأخ الروحي للأنبا بيشوي",
+          "تتلمذ على الأنبا بموا"
+        ]
+      },
+      "detail": {
+        "title": "يوأنس القصير",
+        "intro": "توضح السيرة تمييزه عن آباء آخرين حملوا اسم يوأنس، وتذكر علاقته بالأنبا بيشوي.",
+        "sections": [
+          {
+            "title": "العلاقات الرهبانية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه الأخ الروحي للقديس أنبا بيشوي وأنهما تتلمذا على الأنبا بموا.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+                  "snippet": "القديس يحنس القصير هو الأخ الروحي للقديس أنبا بيشوي"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس يوأنس القصير",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "serabamon_bishop_niciu",
+        "name": "الشهيد الأنبا صرابامون أسقف نقيوس",
+        "aka": [
+          "سمعان أسقف نقيوس"
+        ],
+        "category": "أسقف | شهيد",
+        "blurb": "أسقف نقيوس، وتعرض سيرته انتقاله من اسم سمعان إلى الإيمان والخدمة الكنسية.",
+        "highlights": [
+          "أسقف نقيوس",
+          "تذكر السيرة اسمه الأول سمعان",
+          "شهيد بحسب عنوان السيرة"
+        ]
+      },
+      "detail": {
+        "title": "أسقف نقيوس الشهيد",
+        "intro": "تقدم السيرة رواية مسيحيته ورهبنته وخدمته الأسقفية.",
+        "sections": [
+          {
+            "title": "الخدمة الأسقفية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تعرف الصفحة القديس بأنه أسقف نقيوس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1214.html",
+                  "snippet": "هو أسقف نقيوس Nikiû"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد صرابامون أسقف نقيوس",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1214.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "serabamon_abu_tarha",
+        "name": "القديس الأنبا صرابامون أبو طرحة",
+        "aka": [
+          "الأنبا صرابامون أسقف المنوفية"
+        ],
+        "category": "أسقف | قديس",
+        "blurb": "أسقف قبطي من القرن التاسع عشر، ويذكر المصدر الاعتراف بقداسته في المجمع المقدس.",
+        "highlights": [
+          "أسقف المنوفية",
+          "خدم في القرن التاسع عشر",
+          "اعترف المجمع المقدس بقداسته سنة 1963م"
+        ]
+      },
+      "detail": {
+        "title": "أبو طرحة",
+        "intro": "تسجل السيرة نشأته وخدمته الأسقفية، وتذكر الاعتراف الكنسي بقداسته.",
+        "sections": [
+          {
+            "title": "الاعتراف بقداسته",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر الصفحة أن المجمع المقدس اعترف بقداسته سنة 1963م برئاسة البابا كيرلس السادس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1213.html",
+                  "snippet": "تم الاعتراف بقداسته في جلسة المجمع المقدس عام 1963 م."
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا صرابامون أبو طرحة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1213.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "bambo_of_nitria",
+        "name": "القديس الأنبا بموا",
+        "aka": [
+          "بامبو",
+          "بامويه",
+          "بامو"
+        ],
+        "category": "راهب | أب من آباء البرية",
+        "blurb": "أحد آباء البرية في نتريا، وارتبط اسمه بالأنبا مقاريوس والأنبا آمون.",
+        "highlights": [
+          "عاش في القرن الرابع",
+          "من آباء نتريا",
+          "تتلمذ عليه بيشوي ويوأنس القصير بحسب السيرة"
+        ]
+      },
+      "detail": {
+        "title": "أبّا بموا",
+        "intro": "تذكر السيرة نشأته في سخا وخروجه إلى نتريا، وتعرض خدمته الرهبانية وتعليمه.",
+        "sections": [
+          {
+            "title": "مكانته في البرية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تصفه الصفحة بأنه أحد آباء البرية العظام في نتريا في القرن الرابع.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_476.html",
+                  "snippet": "أحد آباء البرية العظام في نتريا في القرن الرابع"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الأنبا بموا الأب",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_476.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "ambrose_of_milan",
+        "name": "القديس أمبروسيوس أسقف ميلان",
+        "aka": [
+          "أمبروز",
+          "أمبروسيوس"
+        ],
+        "category": "أسقف | أب من آباء الكنيسة",
+        "blurb": "أسقف ميلان وأحد آباء الكنيسة، ارتبطت سيرته بالرعاية والكتابات اللاهوتية.",
+        "highlights": [
+          "أسقف ميلان",
+          "من آباء الكنيسة",
+          "ارتبطت سيرته بمعمودية أغسطينوس"
+        ]
+      },
+      "detail": {
+        "title": "راعي ميلان",
+        "intro": "تعرض السيرة نشأته وخدمته الأسقفية وكتاباته، وتبرز دفاعه عن الإيمان ورعايته للشعب.",
+        "sections": [
+          {
+            "title": "الخدمة الأسقفية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تقدم الصفحة أمبروسيوس بوصفه أسقف ميلان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_218.html",
+                  "snippet": "القديس أمبروسيوس أسقف ميلان"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس أمبروسيوس أسقف ميلان",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_218.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "augustine_of_hippo",
+        "name": "القديس أغسطينوس أسقف هيبو",
+        "aka": [
+          "أوغسطينوس",
+          "ابن الدموع"
+        ],
+        "category": "أسقف | أب من آباء الكنيسة",
+        "blurb": "أحد آباء الكنيسة المعروفين بكتاباته اللاهوتية، وتذكر سيرته توبته ومعموديته على يد أمبروسيوس.",
+        "highlights": [
+          "أسقف هيبو",
+          "من أشهر كتاباته الاعترافات",
+          "اعتمد على يد أمبروسيوس بحسب السيرة"
+        ]
+      },
+      "detail": {
+        "title": "أغسطينوس ابن الدموع",
+        "intro": "تقدم السيرة مسيرته إلى الإيمان وخدمته الأسقفية وكتاباته.",
+        "sections": [
+          {
+            "title": "العودة إلى الإيمان",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أنه اعتمد على يدي الأسقف أمبروسيوس في ميلان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_246.html",
+                  "snippet": "اعتمد على يدي الأسقف إمبروسيوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس أغسطينوس أسقف هيبو",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_246.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "rebecca_the_martyr",
+        "name": "القديسة رفقة الشهيدة",
+        "aka": [
+          "ربيكا"
+        ],
+        "category": "شهيدة | أم الشهداء",
+        "blurb": "أم مصرية استشهدت مع أبنائها الخمسة بحسب السيرة الكنسية المنشورة.",
+        "highlights": [
+          "من قامولا قرب الأقصر",
+          "أم لخمسة أبناء",
+          "استشهدت مع أبنائها بحسب الرواية"
+        ]
+      },
+      "detail": {
+        "title": "رفقة وأولادها",
+        "intro": "تذكر السيرة رفقة وأبناءها الخمسة، وتبرز اهتمامها بتربيتهم في الإيمان.",
+        "sections": [
+          {
+            "title": "الأسرة والشهادة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن رفقة كانت أمًا لخمسة أبناء وأن موطنهم قامولا بمحافظة قنا.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "ترمّلت هذه السيدة وكانت أمًا لخمسة أبناء"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "agathon_son_of_rebecca",
+        "name": "القديس أغاثون ابن القديسة رفقة",
+        "aka": [
+          "أغاثون الشهيد"
+        ],
+        "category": "شهيد",
+        "blurb": "أحد أبناء القديسة رفقة الخمسة الذين تذكر السيرة استشهادهم معها.",
+        "highlights": [
+          "ابن القديسة رفقة",
+          "من شهداء الأسرة",
+          "ورد اسمه في السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "أغاثون",
+        "intro": "تذكر السيرة أسماء أبناء رفقة الخمسة، وتضم أغاثون بينهم.",
+        "sections": [
+          {
+            "title": "الانتماء إلى أسرة الشهداء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تسمي السيرة أغاثون ضمن أبناء القديسة رفقة الخمسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "أغاثون وبطرس ويوحنا وآمون وأمونه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "peter_son_of_rebecca",
+        "name": "القديس بطرس ابن القديسة رفقة",
+        "aka": [
+          "بطرس الشهيد"
+        ],
+        "category": "شهيد",
+        "blurb": "أحد أبناء القديسة رفقة الخمسة الذين تذكر السيرة استشهادهم معها.",
+        "highlights": [
+          "ابن القديسة رفقة",
+          "من شهداء الأسرة",
+          "ورد اسمه في السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "بطرس",
+        "intro": "تذكر السيرة أسماء أبناء رفقة الخمسة، وتضم بطرس بينهم.",
+        "sections": [
+          {
+            "title": "الانتماء إلى أسرة الشهداء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تسمي السيرة بطرس ضمن أبناء القديسة رفقة الخمسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "أغاثون وبطرس ويوحنا وآمون وأمونه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "john_son_of_rebecca",
+        "name": "القديس يوحنا ابن القديسة رفقة",
+        "aka": [
+          "يوحنا الشهيد"
+        ],
+        "category": "شهيد",
+        "blurb": "أحد أبناء القديسة رفقة الخمسة الذين تذكر السيرة استشهادهم معها.",
+        "highlights": [
+          "ابن القديسة رفقة",
+          "من شهداء الأسرة",
+          "ورد اسمه في السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "يوحنا",
+        "intro": "تذكر السيرة أسماء أبناء رفقة الخمسة، وتضم يوحنا بينهم.",
+        "sections": [
+          {
+            "title": "الانتماء إلى أسرة الشهداء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تسمي السيرة يوحنا ضمن أبناء القديسة رفقة الخمسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "أغاثون وبطرس ويوحنا وآمون وأمونه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "amon_son_of_rebecca",
+        "name": "القديس آمون ابن القديسة رفقة",
+        "aka": [
+          "آمون الشهيد"
+        ],
+        "category": "شهيد",
+        "blurb": "أحد أبناء القديسة رفقة الخمسة الذين تذكر السيرة استشهادهم معها.",
+        "highlights": [
+          "ابن القديسة رفقة",
+          "من شهداء الأسرة",
+          "ورد اسمه في السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "آمون",
+        "intro": "تذكر السيرة أسماء أبناء رفقة الخمسة، وتضم آمون بينهم.",
+        "sections": [
+          {
+            "title": "الانتماء إلى أسرة الشهداء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تسمي السيرة آمون ضمن أبناء القديسة رفقة الخمسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "أغاثون وبطرس ويوحنا وآمون وأمونه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "amouna_daughter_of_rebecca",
+        "name": "القديسة أمونه ابنة القديسة رفقة",
+        "aka": [
+          "أمونة الشهيدة"
+        ],
+        "category": "شهيدة",
+        "blurb": "إحدى أبناء القديسة رفقة الخمسة الذين تذكر السيرة استشهادهم معها.",
+        "highlights": [
+          "ابنة القديسة رفقة",
+          "من شهيدات الأسرة",
+          "ورد اسمها في السيرة الكنسية"
+        ]
+      },
+      "detail": {
+        "title": "أمونه",
+        "intro": "تذكر السيرة أسماء أبناء رفقة الخمسة، وتضم أمونه بينهم.",
+        "sections": [
+          {
+            "title": "الانتماء إلى أسرة الشهداء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تسمي السيرة أمونه ضمن أبناء القديسة رفقة الخمسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+                  "snippet": "أغاثون وبطرس ويوحنا وآمون وأمونه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديسة رفقة وأولادها الخمسة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_977.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "james_intercisus",
+        "name": "الشهيد يعقوب المقطع",
+        "aka": [
+          "يعقوب الفارسي"
+        ],
+        "category": "شهيد",
+        "blurb": "شهيد فارسي اشتهر بلقب المقطع، وتقدم سيرته ثباته في الإيمان.",
+        "highlights": [
+          "من الشهداء الفرس",
+          "يُعرف باسم يعقوب المقطع",
+          "تتناول السيرة نشأته واستشهاده"
+        ]
+      },
+      "detail": {
+        "title": "يعقوب المقطع",
+        "intro": "تقدم السيرة نشأته وإيمانه، وتشرح سبب اللقب الذي عُرف به.",
+        "sections": [
+          {
+            "title": "الاسم واللقب",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصف الصفحة القديس يعقوب المقطع بأنه من أشهر الشهداء الفارسيين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1938.html",
+                  "snippet": "من أشهر الشهداء الفارسيين"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد يعقوب المقطع",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1938.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "abakir_the_martyr",
+        "name": "الشهيد أباكير",
+        "aka": [
+          "أباكير الطبيب"
+        ],
+        "category": "شهيد",
+        "blurb": "شهيد مصري من دمنهور، استشهد مع رفقائه بحسب السيرة والسنكسار.",
+        "highlights": [
+          "من دمنهور",
+          "استشهد مع فيلبس وكاهنين",
+          "تذكارهم 14 بؤونة بحسب المصدر"
+        ]
+      },
+      "detail": {
+        "title": "أباكير ورفقاؤه",
+        "intro": "تذكر السيرة أباكير وأخاه فيلبس وكاهنين هما يوحنا وأبطليماوس، وتورد تذكار استشهادهم.",
+        "sections": [
+          {
+            "title": "الاستشهاد مع الرفقاء",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن أباكير وُلد في دمنهور واتفق مع أخيه فيلبس وكاهنين على نيل إكليل الشهادة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_6.html",
+                  "snippet": "وُلد القديس أباكير في دمنهور"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد أباكير ورفقاؤه",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_6.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "thomas_the_apostle",
+        "name": "القديس توما الرسول",
+        "aka": [
+          "توما التوأم"
+        ],
+        "category": "رسول | شهيد",
+        "blurb": "أحد الاثني عشر رسولًا، وتقدم السيرة اختياره من السيد المسيح.",
+        "highlights": [
+          "من الاثني عشر رسولًا",
+          "يُعرف بالتوأم",
+          "تذكر سيرته خدمته الرسولية"
+        ]
+      },
+      "detail": {
+        "title": "توما الرسول",
+        "intro": "توضح السيرة اسمه ولقبه ومكانته بين الرسل الاثني عشر.",
+        "sections": [
+          {
+            "title": "الدعوة الرسولية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر الصفحة أن السيد المسيح اختار توما من جملة الاثني عشر رسولًا.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                  "snippet": "اختاره السيد المسيح من جملة الاثني عشر رسولًا"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيد توما الرسول",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "cyriacus_the_martyr",
+        "name": "الشهيد قرياقوس",
+        "aka": [
+          "قرياقص"
+        ],
+        "category": "شهيد | طفل",
+        "blurb": "طفل شهيد استشهد مع والدته يوليطة بحسب السيرة الكنسية.",
+        "highlights": [
+          "ابن القديسة يوليطة",
+          "استشهد معها بحسب السيرة",
+          "يُذكر مع شهداء الاضطهاد"
+        ]
+      },
+      "detail": {
+        "title": "قرياقوس ويوليطة",
+        "intro": "تقدم السيرة الأم وابنها، وتبرز تمسكهما بالإيمان في مواجهة الاضطهاد.",
+        "sections": [
+          {
+            "title": "الأم والابن",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصف الصفحة سيرة الشهيدين يوليطة وطفلها الصغير قرياقوس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1387.html",
+                  "snippet": "يوليطة وطفلها الصغير قرياقوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدان قرياقوس ويوليطة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1387.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "julitta_the_martyr",
+        "name": "القديسة يوليطة الشهيدة",
+        "aka": [
+          "يوليطا",
+          "جوليتا"
+        ],
+        "category": "شهيدة | أم الشهيد قرياقوس",
+        "blurb": "أم الشهيد قرياقوس، وتقدم سيرتهما معًا مثالًا للثبات في الإيمان.",
+        "highlights": [
+          "والدة قرياقوس",
+          "استشهدت معه بحسب السيرة",
+          "من الشهيدات المذكورات في السنكسار"
+        ]
+      },
+      "detail": {
+        "title": "يوليطة وقرياقوس",
+        "intro": "تروي السيرة قصة يوليطة وابنها قرياقوس في زمن الاضطهاد.",
+        "sections": [
+          {
+            "title": "الثبات في الإيمان",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تقدم الصفحة يوليطة مع طفلها قرياقوس ضمن سيرة الشهيدين.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1387.html",
+                  "snippet": "الشهيدين يوليطة وطفلها الصغير قرياقوس"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "الشهيدان قرياقوس ويوليطة",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1387.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "theodore_of_tabennesi",
+        "name": "القديس تادرس الطابنسيني",
+        "aka": [
+          "تادرس تلميذ الأنبا باخوميوس"
+        ],
+        "category": "راهب | تلميذ الأنبا باخوميوس",
+        "blurb": "من أقرب تلاميذ الأنبا باخوميوس، وارتبط اسمه بخلافته في تدبير الأديرة.",
+        "highlights": [
+          "تلميذ للأنبا باخوميوس",
+          "ارتبط بإدارة الأديرة",
+          "من آباء الرهبنة الجماعية"
+        ]
+      },
+      "detail": {
+        "title": "تادرس الطابنسيني",
+        "intro": "توضح السيرة صلته بالأنبا باخوميوس ومكانته بين تلاميذه.",
+        "sections": [
+          {
+            "title": "التلمذة الرهبانية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تصف الصفحة تادرس بأنه أقرب تلاميذ القديس باخوميوس إلى نفسه.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_678.html",
+                  "snippet": "هو أقرب تلاميذ القديس باخوميوس أب الشركة إلى نفسه"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "القديس تادرس الطابنسيني",
+            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_678.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    }
+  ]
+}
