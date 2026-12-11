@@ -636,7 +636,7 @@ nav .bw .brand{margin:0}
 .saints-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
 .saint-day-card{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;padding:18px 16px;border:1px solid var(--line);border-radius:17px;background:rgba(var(--pn-rgb),.72);text-align:center}
 .saint-day-icon{display:grid;place-items:center;width:112px;height:112px;border:1.5px solid var(--gold);border-radius:50%;background:radial-gradient(circle,rgba(var(--g-rgb),.16),transparent 72%);color:var(--gold);font:400 48px/1 var(--fh);overflow:hidden}
-.saint-day-icon img{width:100%;height:100%;object-fit:cover}
+.saint-day-icon img{width:100%;height:100%;object-fit:cover}.saint-image-credit{display:block;margin-top:-6px;color:var(--gold);font:400 11px/1.5 var(--fb);text-decoration:underline;text-underline-offset:3px}
 .saint-day-card h3{margin:0;color:var(--light);font:700 20px/1.65 var(--fh);overflow-wrap:anywhere}
 .saint-day-kind{margin:0;color:var(--gold);font:600 12px/1.6 var(--fb)}
 .saint-day-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;width:100%;margin-top:auto;padding:10px 16px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(var(--g-rgb),.12);color:var(--gold);font:700 14px/1.6 var(--fb);text-decoration:none}
@@ -2041,6 +2041,7 @@ html.krhl #fab{display:none}
 
 <script type="module">
 import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/calendar.mjs";
+import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/profile.mjs";
 
 (() => {
   const root = document.documentElement;
@@ -2103,11 +2104,11 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
         const image = (images.images || []).find(item =>
           item.recordKey === record.recordKey &&
           ["approved", "public-domain-verified"].includes(item.permissionStatus) &&
-          item.path
+          isAllowedSaintImage(item.path)
         );
         if (image) {
           const img = make("img");
-          img.src = image.path;
+          img.src = isAllowedSaintImage(image.path);
           img.alt = image.alt || record.name;
           img.loading = "lazy";
           iconWrap.append(img);
@@ -2126,6 +2127,13 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
           link.href = hasLocalProfile ? "./saint.html?recordKey=" + encodeURIComponent(record.recordKey) : source;
           if (!hasLocalProfile) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
           card.append(link);
+        }
+        if (image && isAllowedSaintSource(image.sourcePage)) {
+          const credit = make("a", "saint-image-credit", "مصدر الصورة");
+          credit.href = isAllowedSaintSource(image.sourcePage);
+          credit.target = "_blank";
+          credit.rel = "noopener noreferrer";
+          card.append(credit);
         }
         list.append(card);
       });
