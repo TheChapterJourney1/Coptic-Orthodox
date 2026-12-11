@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 27);
+  assert.equal(data.profiles.length, 33);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -56,6 +56,12 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "2-20-1-20-baba-the-departure-of-the-great-st-john-colobos-the-sho"));
   assert.ok(getSaintProfile(data, "9-13-1-13-bashans-ar-1"));
   assert.ok(getSaintProfile(data, "11-23-2-23-epep-the-martyrdom-of-st-marina-of-antioch"));
+  assert.ok(getSaintProfile(data, "1-14-1-14-tout-the-departure-of-st-agathon-the-stylite"));
+  assert.ok(getSaintProfile(data, "2-23-1-23-baba-the-departure-of-st-yousab-52nd-pope-of-alexandria"));
+  assert.ok(getSaintProfile(data, "4-6-1-6-kiahk-the-departure-of-pope-abraam-abraham-the-62nd-patr"));
+  assert.ok(getSaintProfile(data, "2-7-1-7-baba-the-departure-of-st-paul-of-tamouh"));
+  assert.ok(getSaintProfile(data, "5-6-6-6-toba-the-departure-of-st-basil-the-great-bishop-of-caes"));
+  assert.ok(getSaintProfile(data, "1-24-2-24-tout-ar-2"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
