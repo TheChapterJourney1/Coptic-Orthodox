@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 120);
+  assert.equal(data.profiles.length, 130);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -145,6 +145,16 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
   assert.ok(getSaintProfile(data, "11-11-1-11-epep-the-martyrdom-of-sts-john-and-simon-his-cousin"));
   assert.ok(getSaintProfile(data, "11-10-2-10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale"));
+  assert.ok(getSaintProfile(data, "12-7-2-7-mesra-the-departure-of-st-timothy-ii-timotheos-26th-pope"));
+  assert.ok(getSaintProfile(data, "12-15-1-15-mesra-the-commemoration-of-the-departure-of-st-mary-know"));
+  assert.ok(getSaintProfile(data, "12-17-1-17-mesra-the-martyrdom-of-st-james-the-soldier"));
+  assert.ok(getSaintProfile(data, "12-21-1-21-mesra-the-departure-of-st-irene-eirene"));
+  assert.ok(getSaintProfile(data, "12-22-2-22-mesra-ar-2"));
+  assert.ok(getSaintProfile(data, "12-24-1-24-mesra-the-departure-of-st-takla-haymanot-the-ethiopian"));
+  assert.ok(getSaintProfile(data, "12-25-1-25-mesra-the-departure-of-st-bessarion-the-great"));
+  assert.ok(getSaintProfile(data, "12-25-2-25-mesra-the-departure-of-st-macarius-iii-114th-pope-of-ale"));
+  assert.ok(getSaintProfile(data, "12-26-1-26-mesra-the-martyrdom-of-st-moses-moisees-and-his-sister-s"));
+  assert.ok(getSaintProfile(data, "12-30-1-30-mesra-the-departure-of-st-malachi-the-prophet"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
