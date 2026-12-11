@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 80);
+  assert.equal(data.profiles.length, 87);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -109,6 +109,13 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "6-23-1-23-amshir-the-martyrdom-of-st-eusebius-son-of-basilides-the-"));
   assert.ok(getSaintProfile(data, "6-24-1-24-amshir-the-departure-of-st-agapetus-agapius-the-bishop"));
   assert.ok(getSaintProfile(data, "6-24-2-24-amshir-the-martyrdom-of-st-timothy-and-st-matthias"));
+  assert.ok(getSaintProfile(data, "6-25-1-25-amshir-the-martyrdom-of-sts-archippus-philemon-and-lycia-"));
+  assert.ok(getSaintProfile(data, "6-25-2-25-amshir-the-martyrdom-of-st-quona-kona-and-st-mina"));
+  assert.ok(getSaintProfile(data, "6-26-1-26-amshir-the-departure-of-st-hosea-the-prophet"));
+  assert.ok(getSaintProfile(data, "6-26-2-26-amshir-the-martyrdom-of-st-zadok-and-the-128-who-were-wit"));
+  assert.ok(getSaintProfile(data, "6-27-1-27-amshir-the-departure-of-st-eustathius-patriarch-of-antioc"));
+  assert.ok(getSaintProfile(data, "6-28-1-28-amshir-the-martyrdom-of-st-theodore-the-roman"));
+  assert.ok(getSaintProfile(data, "6-29-1-29-amshir-the-martyrdom-of-st-polycarp-bishop-of-smyrna"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
