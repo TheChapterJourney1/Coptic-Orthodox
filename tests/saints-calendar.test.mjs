@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 75);
+  assert.equal(data.profiles.length, 80);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -104,6 +104,11 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "6-14-2-14-amshir-the-departure-of-st-james-yacobus-50th-pope-of-ale"));
   assert.ok(getSaintProfile(data, "6-21-3-21-amshir-the-martyrdom-of-st-onesimus-the-disciple-of-st-pa"));
   assert.ok(getSaintProfile(data, "6-21-4-21-amshir-the-departure-of-st-gabriel-57th-pope-of-alexandri"));
+  assert.ok(getSaintProfile(data, "6-21-2-21-amshir-the-departure-of-st-zacharias-bishop-of-sakha"));
+  assert.ok(getSaintProfile(data, "6-22-1-22-amshir-the-departure-of-st-maruta-maruthas-the-bishop"));
+  assert.ok(getSaintProfile(data, "6-23-1-23-amshir-the-martyrdom-of-st-eusebius-son-of-basilides-the-"));
+  assert.ok(getSaintProfile(data, "6-24-1-24-amshir-the-departure-of-st-agapetus-agapius-the-bishop"));
+  assert.ok(getSaintProfile(data, "6-24-2-24-amshir-the-martyrdom-of-st-timothy-and-st-matthias"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
