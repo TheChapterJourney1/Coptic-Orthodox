@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 54);
+  assert.equal(data.profiles.length, 57);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -83,6 +83,9 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "5-8-3-8-toba-departure-of-pope-benjamin-i"));
   assert.ok(getSaintProfile(data, "2-3-2-3-baba-the-martyrdom-of-st-john-the-soldier"));
   assert.ok(getSaintProfile(data, "7-14-3-14-baramhat-the-departure-of-anba-kyrellos-cyril-the-seventy-f"));
+  assert.ok(getSaintProfile(data, "4-1-3-1-kiahk-ar-3"));
+  assert.ok(getSaintProfile(data, "10-25-2-25-paona-the-departure-of-st-peter-the-fourth-34th-pope-of-"));
+  assert.ok(getSaintProfile(data, "5-25-1-25-toba-the-departure-of-st-peter-the-worshipper"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
