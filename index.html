@@ -2071,13 +2071,15 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
     box.querySelector(".saints-note")?.remove();
     box.setAttribute("aria-busy", "true");
     try {
-      const [calendarResponse, imagesResponse] = await Promise.all([
+      const [calendarResponse, imagesResponse, profilesResponse] = await Promise.all([
         fetch("./data/saints/calendar/index.json"),
-        fetch("./data/saints/images/manifest.json")
+        fetch("./data/saints/images/manifest.json"),
+        fetch("./data/saints/profiles/index.json").catch(() => null)
       ]);
       if (!calendarResponse.ok) throw new Error("calendar");
       const calendar = await calendarResponse.json();
       const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
+      const profileData = profilesResponse?.ok ? await profilesResponse.json() : { profiles: [] };
       const copticDate = getCopticDate(new Date());
       const saints = getSaintsForCopticDate(calendar, copticDate);
       dateLabel.textContent = root.lang === "en"
@@ -2110,12 +2112,12 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
         const name = make("h3", "", record.name);
         name.dir = "auto";
         const source = validSource(record.sourceUrl);
+        const hasLocalProfile = (profileData.profiles || []).some(profile => profile.recordKey === record.recordKey);
         card.append(iconWrap, kind, name);
-        if (source) {
+        if (hasLocalProfile || source) {
           const link = make("a", "saint-day-link", lang.more);
-          link.href = source;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
+          link.href = hasLocalProfile ? "./saint.html?recordKey=" + encodeURIComponent(record.recordKey) : source;
+          if (!hasLocalProfile) { link.target = "_blank"; link.rel = "noopener noreferrer"; }
           card.append(link);
         }
         list.append(card);

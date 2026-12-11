@@ -23,3 +23,27 @@ test("returns every saint for a Coptic date and excludes review/non-saint entrie
   assert.deepEqual(getSaintsForCopticDate(calendar, { monthIndex: 4, day: 1 }).map(x => x.recordKey), ["a", "b"]);
   assert.equal(getSaintByKey(calendar, "b").recordKey, "b");
 });
+
+
+import { readFile } from "node:fs/promises";
+import { getSaintProfile, isAllowedSaintSource } from "../js/features/saints/profile.mjs";
+
+test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
+  const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
+  assert.equal(data.profiles.length, 11);
+  for (const profile of data.profiles) {
+    assert.ok(profile.recordKey);
+    assert.ok(profile.sections.length >= 4);
+    assert.ok(profile.sections.every(section => section.blocks.length > 0));
+    assert.ok(profile.sources.length >= 2);
+    assert.ok(getSaintProfile(data, profile.recordKey));
+  }
+  assert.equal(getSaintProfile(data, "unknown-record"), null);
+});
+
+test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
+  assert.match(isAllowedSaintSource("https://st-takla.org/Saints/example.html"), /^https:/);
+  assert.match(isAllowedSaintSource("https://copticchurch.net/synaxarium"), /^https:/);
+  assert.equal(isAllowedSaintSource("http://st-takla.org/example"), "");
+  assert.equal(isAllowedSaintSource("https://example.com/"), "");
+});
