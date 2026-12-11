@@ -1946,6 +1946,657 @@
           "site": "St-Takla.org"
         }
       ]
+    },
+    {
+      "recordKey": "4-8-2-8-kiahk-the-martyrdom-of-the-saints-barbara-and-juliana",
+      "id": "barbara_and_juliana",
+      "name": "القديستان بربارة ويوليانة",
+      "aliases": [
+        "الشهيدة بربارة",
+        "الشهيدة يوليانة"
+      ],
+      "category": "شهيدتان",
+      "summary": "شهيدتان تذكرهما الكنيسة القبطية معًا في 8 كيهك، وتعرض المصادر سيرة بربارة وثبات يوليانة معها.",
+      "highlights": [
+        "تحتفل الكنيسة بتذكارهما في 8 كيهك.",
+        "تذكر السيرة أن يوليانة تشجعت بإيمان بربارة.",
+        "ترتبط سيرتهما بالشهادة والثبات على الإيمان."
+      ],
+      "intro": "هذا الملف يجمع التذكار السنكساري المشترك للقديستين، مع تجنب إضافة تفاصيل غير موثقة عن يوليانة.",
+      "feast": {
+        "month": "كيهك",
+        "day": 8,
+        "label": "8 كيهك",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة القبطية الشهيدتين بربارة ويوليانة معًا في تذكار 8 كيهك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_506.html",
+                "heading": "الشهيدة بربارة",
+                "snippet": "تعيد لهما الكنيسة القبطية في 8 كيهك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "نشأة القديسة بربارة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن بربارة نشأت في بيئة وثنية، لكنها اتجهت إلى التأمل في الخليقة والبحث عن الخالق.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_506.html",
+                "heading": "نشأتها",
+                "snippet": "كانت محبة للتأمل، إذ اعتادت أن ترفع نظرها نحو السماء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإيمان والثبات",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تعرض السيرة تمسك بربارة بإيمانها بالمسيح رغم معارضة المحيطين بها، وتذكر أن يوليانة تشجعت على الإيمان بها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_506.html",
+                "heading": "الشهيدة بربارة",
+                "snippet": "بسبب ثباتها آمنت القديسة يوليانة بالسيد المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر استشهاد بربارة ويوليانة، وتحتفظ الكنيسة بتذكارهما المشترك في السنكسار.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar",
+                "heading": "السنكسار – 8 كيهك",
+                "snippet": "استشهاد القديسة بربارة ويوليانة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تلفت السيرة النظر إلى أثر الثبات في الإيمان وتشجيع الآخرين على التمسك بالمسيح. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_506.html",
+                "heading": "الشهيدة بربارة",
+                "snippet": "بسبب ثباتها آمنت القديسة يوليانة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيدة بربارة – سيرة القديسة",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_506.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-8-3-8-kiahk-the-departure-of-st-samuel-the-abbot-of-el-qualamo",
+      "id": "samuel_the_confessor",
+      "name": "القديس الأنبا صموئيل المعترف",
+      "aliases": [
+        "أنبا صموئيل القلموني",
+        "صموئيل المعترف"
+      ],
+      "category": "راهب | معترف",
+      "summary": "أب رهباني قبطي ارتبط اسمه بدير القلمون، وتصف المصادر سيرته بالنسك والتعليم والثبات في الإيمان.",
+      "highlights": [
+        "وُلد في أواخر القرن السادس بحسب السيرة.",
+        "اختار الحياة الرهبانية منذ شبابه.",
+        "اشتهر بالثبات في الإيمان ومقاومة الضغوط الكنسية."
+      ],
+      "intro": "تعرض السيرة حياة الأنبا صموئيل من نشأته إلى رهبنته وخدمته، وتذكار نياحته في 8 كيهك.",
+      "feast": {
+        "month": "كيهك",
+        "day": 8,
+        "label": "8 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد نحو سنة 597م في بلدة مليج النصارى، وكان والده القس سيلاس مهتمًا بتربيته مسيحيًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+                "heading": "نشأته",
+                "snippet": "ولد هذا القديس حوالي سنة 597 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرغبة في الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه منذ صغره كان مواظبًا على الصلاة وأصوام الكنيسة، ثم اختار الرهبنة بدلًا من الزواج.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+                "heading": "نشأته",
+                "snippet": "أراد والداه أن يزوجاه لكنه أبى وصارحهما بأنه يريد أن يكون راهبًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تربط السيرة اسمه بدير القلمون، وتعرض حياته كراهب ناسك وأب روحي للرهبان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+                "heading": "القديس الأنبا صموئيل المعترف",
+                "snippet": "أنبا صموئيل القلموني."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة موقفه الرافض للضغوط التي تعارض الإيمان الأرثوذكسي، ولذلك عُرف بلقب المعترف.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+                "heading": "القديس الأنبا صموئيل المعترف",
+                "snippet": "القديس الأنبا صموئيل المعترف."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة الأنبا صموئيل المعترف في 8 كيهك.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar",
+                "heading": "السنكسار – 8 كيهك",
+                "snippet": "نياحة القديس أنبا صموئيل المعترف."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا صموئيل المعترف",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1222.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-25-1-25-hator-the-martyrdom-of-st-mercurius-known-as-the-saint-w",
+      "id": "philopater_mercorius",
+      "name": "الشهيد فيلوباتير مرقوريوس (أبو سيفين)",
+      "aliases": [
+        "أبو سيفين",
+        "مرقوريوس",
+        "فيلوباتير مرقوريوس"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي معروف بلقب أبي سيفين، وتربط سيرته بين الخدمة العسكرية والإيمان المسيحي والشهادة.",
+      "highlights": [
+        "اشتهر بلقب أبي سيفين في التقليد الكنسي.",
+        "تذكر السيرة نشأته في القرن الثالث الميلادي.",
+        "تحتفل الكنيسة بتذكار استشهاده في 25 هاتور."
+      ],
+      "intro": "يعرض هذا الملف سيرة فيلوباتير مرقوريوس بحسب المصادر القبطية، مع تجنب الخلط بينه وبين قديسين آخرين يحملون اسم مرقوريوس.",
+      "feast": {
+        "month": "هاتور",
+        "day": 25,
+        "label": "25 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_25.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الاسم والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين، ثم اعتنقت أسرته المسيحية بحسب الرواية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+                "heading": "نشأته",
+                "snippet": "ولد حوالي سنة 224 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تصف السيرة مرقوريوس بأنه جندي شجاع، وتربط لقبه أبي سيفين بظهور ملاك الرب له في الرواية الكنسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+                "heading": "أبو سيفين",
+                "snippet": "لُقب بأبي سيفين لأنه ظهر له ملاك الرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإيمان المسيحي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن مرقوريوس أعلن إيمانه بالمسيح، ولم يتراجع عنه رغم ما واجهه من ضغوط.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+                "heading": "استشهاده",
+                "snippet": "وقف يصلي بحرارة راجيًا من الرب يسوع أن يقبله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد والتذكار",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة استشهاده في 25 هاتور سنة 250م، وتحتفل الكنيسة القبطية بتذكاره في هذا اليوم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+                "heading": "استشهاده",
+                "snippet": "وكان ذلك في الخامس والعشرين من شهر هاتور سنة 250 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة مثالًا للثبات في الإيمان وعدم جعل المكانة أو القوة سببًا للتخلي عن الالتزام بالمسيح. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_25.html?lang=ar",
+                "heading": "السنكسار – 25 هاتور",
+                "snippet": "استشهاد القديس مرقوريوس أبي سيفين."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد فيلوباتير مرقوريوس أبو سيفين",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "8-23-1-23-baramouda-the-martyrdom-of-st-george-prince-of-the-martyrs",
+      "id": "george_the_roman",
+      "name": "الشهيد مار جرجس الروماني",
+      "aliases": [
+        "مارجرجس",
+        "أمير الشهداء",
+        "جاورجيوس"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد مشهور في التقليد القبطي، وتعرض المصادر سيرته بوصفه مثالًا للشهادة والثبات على الإيمان.",
+      "highlights": [
+        "تكرمه الكنيسة في 23 برمودة.",
+        "تربط السيرة نشأته بمنطقة الكبادوك.",
+        "اشتهر في التقليد الكنسي بلقب أمير الشهداء."
+      ],
+      "intro": "يراعي هذا الملف التمييز بين الروايات المختلفة عن زمن القديس مار جرجس، ويعرض ما تورده المصادر القبطية مع الإشارة إلى اختلاف الروايات.",
+      "feast": {
+        "month": "برمودة",
+        "day": 23,
+        "label": "23 برمودة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/8_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر إحدى الروايات القبطية أنه وُلد في الكبادوك من أبوين مسيحيين تقيين، وأن أسرته ارتبطت بفلسطين أيضًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+                "heading": "نشأته",
+                "snippet": "وُلد هذا القديس في الكبادوك بآسيا الصغرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والمكانة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تصف السيرة مار جرجس بأنه تقلد قيادة عسكرية، ثم أعلن إيمانه بالمسيح في وقت اضطهاد المسيحيين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+                "heading": "الأمير جاورجيوس الروماني",
+                "snippet": "صار قائدًا ومدبرًا للجيش."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تروي السيرة أنه رفض التخلي عن إيمانه رغم الوعود والضغوط، ووزع ممتلكاته على الفقراء استعدادًا للشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+                "heading": "غيرة الأمير جاورجيوس",
+                "snippet": "باع كل ما ورثه من والديه ... وقدم ثمنها للفقراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد والتذكار",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر صفحة السيرة القبطية استشهاده في 23 برمودة، كما تشير إلى وجود اختلاف بين المخطوطات في تحديد العصر الذي عاش فيه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+                "heading": "زمن استشهاده",
+                "snippet": "المخطوطات القبطية ... تختلف في تحديد عصره."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة مار جرجس مثالًا للثبات على الإيمان والسخاء مع المحتاجين. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+                "heading": "الشهيد مارجرجس الروماني",
+                "snippet": "قدم ثمن ممتلكاته للفقراء وتهيأ للاستشهاد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد مارجرجس الروماني – سيرة القديس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_785.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 برمودة",
+          "url": "https://www.copticchurch.net/synaxarium/8_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-7-1-7-epep-the-departure-of-st-shenouda-shenoute-the-archiman",
+      "id": "shenouda_the_archimandrite",
+      "name": "القديس الأنبا شنودة رئيس المتوحدين",
+      "aliases": [
+        "شنودة الأرشمندريت",
+        "شنودة الكبير",
+        "رئيس المتوحدين"
+      ],
+      "category": "رئيس دير | أب رهباني",
+      "summary": "أحد أبرز آباء الرهبنة القبطية في الصعيد، واشتهر بدوره الرهباني وكتاباته القبطية وتعليمه.",
+      "highlights": [
+        "ارتبط بالدير الأبيض في سوهاج.",
+        "كان من أبرز قادة الرهبنة القبطية بعد الأنبا باخوميوس.",
+        "ترك كتابات وخطبًا باللغة القبطية الصعيدية."
+      ],
+      "intro": "تعرض المصادر الأنبا شنودة بوصفه أبًا رهبانيًا ومعلمًا وواحدًا من أبرز الشخصيات في تاريخ الكنيسة القبطية.",
+      "feast": {
+        "month": "أبيب",
+        "day": 7,
+        "label": "7 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد من أبوين مسيحيين تقيين في صعيد مصر، وبدأ منذ صغره حياة الصلاة والعمل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+                "heading": "القديس الأنبا شنودة رئيس المتوحدين",
+                "snippet": "وُلد شنودة من أبوين مسيحيين تقيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ارتبط بالدير الأحمر، ثم صار رئيسًا للرهبان بعد انتقال الأنبا بيجول، واشتهر بلقب الأرشمندريت ورئيس المتوحدين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+                "heading": "الأرشمندريت",
+                "snippet": "انتخبوا شنودة خلفًا له."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والكتابة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه المصادر بأنه من أبرز كتّاب الأدب القبطي، وقد استخدم اللهجة الصعيدية في كتاباته وخطبه وتعليمه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+                "heading": "الأرشمندريت",
+                "snippet": "لم يستعمل غير اللهجة الصعيدية في كتاباته وخطبه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمته الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة اهتمامه بتعليم الرهبان والزائرين وتثبيتهم في الإيمان الأرثوذكسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+                "heading": "النشأة",
+                "snippet": "كان يجمعهم حوله ويعلمهم مثبتًا إياهم على الإيمان الأرثوذكسي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا شنودة رئيس المتوحدين في 7 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar",
+                "heading": "السنكسار – 7 أبيب",
+                "snippet": "نياحة القديس شنودة رئيس المتوحدين."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا شنودة رئيس المتوحدين",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1171.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-6-2-6-bashans-the-departure-of-st-macarius-of-alexandria",
+      "id": "macarius_of_alexandria",
+      "name": "القديس مقاريوس السكندري",
+      "aliases": [
+        "مقاريوس الصغير",
+        "الأنبا مقار الإسكندري"
+      ],
+      "category": "راهب | أب رهباني",
+      "summary": "أحد الآباء الرهبان المعروفين باسم مقاريوس، واشتهر بخدمته الرهبانية وإرشاده للرهبان في القلالي والإسقيط.",
+      "highlights": [
+        "وُلد في الإسكندرية نحو سنة 306م بحسب السيرة.",
+        "تتلمذ للقديس أنطونيوس وترهب في وادي النطرون.",
+        "عُرف بإرشاده للرهبان وخدمته للكنيسة."
+      ],
+      "intro": "هذا الملف يخص مقاريوس السكندري أو الصغير، وليس مقاريوس الكبير؛ فالمصادر تميز بين القديسين.",
+      "feast": {
+        "month": "بشنس",
+        "day": 6,
+        "label": "6 بشنس",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/9_6.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التمييز بين القديسين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "توضح المصادر أن مقاريوس السكندري معاصر لمقاريوس الكبير، ولذلك عُرف بمقاريوس الصغير، وهو أحد الثلاثة المعروفين باسم مقاريوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+                "heading": "القديس مقاريوس السكندري",
+                "snippet": "كان هذا الأب معاصرًا للقديس مقاريوس الكبير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد بالإسكندرية نحو سنة 306م من والدين فقيرين، وعمل خبازًا في شبابه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+                "heading": "نشأته",
+                "snippet": "ولد بالإسكندرية حوالي عام 306 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة والنسك",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه تعمد في الأربعين من عمره، ثم ترك العالم وتتلمذ للقديس أنطونيوس وترهب في وادي النطرون.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+                "heading": "نشأته",
+                "snippet": "ذهب إلى القديس أنطونيوس وتتلمذ له وترهب بوادي النطرون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإرشاد الرهباني",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "صار أبًا ومرشدًا للرهبان في القلالي، ثم ارتبط بالإسقيط، وتذكر السيرة علاقته بالقديس باخوميوس ورهبانه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+                "heading": "إرشاده الباخوميين بالعمل",
+                "snippet": "ذهب إلى الدير ... وطلب أن يقبله في الدير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النهاية والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة نياحته سنة 404م، وتحدد عيده في 6 بشنس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+                "heading": "نفيه ونياحته",
+                "snippet": "وتنيح بسلام سنة 404 م."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس مقاريوس السكندري",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1684.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 بشنس",
+          "url": "https://www.copticchurch.net/synaxarium/9_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
