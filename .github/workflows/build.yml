@@ -5,6 +5,7 @@ on:
     branches: [main, "audit/**", "feature/**"]
     paths:
       - index.html
+      - saint.html
       - optimize_hero.py
       - build_pages.py
       - seo_check.py
