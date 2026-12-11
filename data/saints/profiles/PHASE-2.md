@@ -1,6 +1,6 @@
 # Saint profile research — phase 2
 
-This branch extends the first 100 curated profiles with the next research batch. The registry currently contains 120 profiles.
+This branch extends the first 100 curated profiles with the next research batch. The registry currently contains 130 profiles.
 
 The same verification rules apply:
 - exact Synaxarium record-key mapping;
