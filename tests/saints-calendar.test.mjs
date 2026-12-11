@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 33);
+  assert.equal(data.profiles.length, 40);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -62,6 +62,13 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "2-7-1-7-baba-the-departure-of-st-paul-of-tamouh"));
   assert.ok(getSaintProfile(data, "5-6-6-6-toba-the-departure-of-st-basil-the-great-bishop-of-caes"));
   assert.ok(getSaintProfile(data, "1-24-2-24-tout-ar-2"));
+  assert.ok(getSaintProfile(data, "5-23-2-23-toba-the-departure-of-pope-cyril-iv-kyrillos-110th-pope"));
+  assert.ok(getSaintProfile(data, "3-26-2-26-hator-the-commemoration-of-st-gregory-bishop-of-nyssa"));
+  assert.ok(getSaintProfile(data, "3-21-1-21-hator-the-departure-of-saint-gregory-the-wonder-worker"));
+  assert.ok(getSaintProfile(data, "2-22-1-22-baba-the-martyrdom-of-saint-luke-the-evangelist"));
+  assert.ok(getSaintProfile(data, "9-26-1-26-bashans-the-martyrdom-of-st-thomas-the-apostle"));
+  assert.ok(getSaintProfile(data, "5-1-1-1-toba-the-martyrdom-of-st-stephen-the-archdeacon"));
+  assert.ok(getSaintProfile(data, "2-29-1-29-baba-the-martyrdom-of-st-demetrius-of-thessalonica"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
