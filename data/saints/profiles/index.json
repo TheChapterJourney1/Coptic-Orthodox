@@ -14712,6 +14712,898 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "12-22-1-22-mesra-the-departure-of-micah-the-prophet",
+      "id": "micah_the_prophet",
+      "name": "القديس ميخا النبي",
+      "aliases": [
+        "ميخا المورشتي",
+        "النبي ميخا"
+      ],
+      "category": "نبي",
+      "summary": "أحد الأنبياء الصغار، دعا الشعب إلى العدل والرحمة والتواضع أمام الله.",
+      "highlights": [
+        "خدم في أيام يوتام وآحاز وحزقيا.",
+        "وبخ الظلم والعبادة الشكلية.",
+        "تنبأ عن موضع ميلاد المسيح في بيت لحم."
+      ],
+      "intro": "تعتمد السيرة على سفر ميخا والسنكسار القبطي في عرض رسالة النبي.",
+      "feast": {
+        "month": "مسرى",
+        "day": 22,
+        "label": "22 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "الخدمة النبوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر سفر ميخا أن النبي خدم في أيام يوتام وآحاز وحزقيا ملوك يهوذا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "نياحة ميخا النبي",
+                "snippet": "نياحة ميخا النبي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة إلى العدل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وبخ ميخا الظلم والرشوة واستغلال الضعفاء، ودعا إلى صنع الحق ومحبة الرحمة والسلوك بتواضع أمام الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "ميخا 6:6-8",
+                "snippet": "قد أخبرك أيها الإنسان ما هو صالح، وماذا يطلبه منك الرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النبوة عن بيت لحم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنبأ سفر ميخا عن خروج المتسلط على إسرائيل من بيت لحم أفراتة، وهو نص تقرأه الكنيسة في ضوء ميلاد المسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "ميخا 5:2",
+                "snippet": "أما أنت يا بيت لحم أفراتة... فمنك يخرج لي الذي يكون متسلطًا على إسرائيل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة ميخا النبي في 22 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+                "heading": "السنكسار – 22 مسرى",
+                "snippet": "نياحة ميخا النبي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كتابية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تلخص رسالة ميخا أن العبادة الحقيقية ترتبط بالعدل والرحمة والتواضع، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "ميخا 6:8",
+                "snippet": "أن تصنع الحق وتحب الرحمة وتسلك متواضعًا مع إلهك."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "ميخا 5:2",
+          "note": "النبوة عن بيت لحم."
+        },
+        {
+          "reference": "ميخا 6:8",
+          "note": "الدعوة إلى العدل والرحمة والتواضع."
+        }
+      ],
+      "sources": [
+        {
+          "title": "22 مسرى – نياحة ميخا النبي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سفر ميخا",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-22-3-22-mesra-the-martyrdom-of-st-hadid",
+      "id": "hadid_martyr",
+      "name": "الشهيد حديد",
+      "aliases": [
+        "القديس حديد الشهيد"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد تذكره الكنيسة في 22 مسرى، وتحدد المصادر السنكسارية تاريخ شهادته في أواخر القرن الرابع عشر.",
+      "highlights": [
+        "يحفظ السنكسار اسمه في 22 مسرى.",
+        "تذكر الرواية سنة 1387م.",
+        "المعلومات المتاحة موجزة ولا تقدم سيرة مطولة."
+      ],
+      "intro": "يحفظ الملف التذكار السنكساري للشهيد حديد دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 22,
+        "label": "22 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس حديد في 22 مسرى، ويحدد المصدر سنة 1103 للشهداء، الموافق 1387م.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "استشهاد القديس حديد",
+                "snippet": "استشهاد القديس حديد ... سنة 1103 ش.، 1387 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر لا يقدم تفاصيل كافية عن نشأته أو خدمته؛ لذلك لا نضيف سيرة تخمينية.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+                "heading": "السنكسار – 22 مسرى",
+                "snippet": "استشهاد القديس حديد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يوافق تذكار الشهيد حديد اليوم الثاني والعشرين من شهر مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "22 مسرى",
+                "snippet": "استشهاد القديس حديد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نحتفظ بالاسم كما ورد في سجل السنكسار ولا نربطه بشخصية أخرى تحمل اسمًا مشابهًا دون دليل.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+                "heading": "السنكسار – 22 مسرى",
+                "snippet": "تذكار الشهيد حديد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس حديد في 22 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "22 مسرى",
+                "snippet": "استشهاد القديس حديد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "22 مسرى – استشهاد القديس حديد",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-24-2-24-mesra-the-departure-of-st-thomas-bishop-of-marash-syria",
+      "id": "thomas_bishop_of_marash",
+      "name": "القديس توما أسقف مرعش بسوريا",
+      "aliases": [
+        "توما أسقف مرعش",
+        "الأنبا توما"
+      ],
+      "category": "أسقف | أب كنسي",
+      "summary": "أسقف يذكره السنكسار في 24 مسرى، ارتبطت خدمته بمدينة مرعش في سوريا.",
+      "highlights": [
+        "يحفظ السنكسار اسمه كأسقف لمرعش.",
+        "يرتبط تذكاره بيوم 24 مسرى.",
+        "المصدر المتاح موجز ويحتاج إلى استكمال بحث مستقل."
+      ],
+      "intro": "يحفظ الملف تذكار القديس توما أسقف مرعش كما ورد في السنكسار، دون إضافة تفاصيل غير متاحة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 24,
+        "label": "24 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار نياحة القديس توما أسقف مرعش بسوريا في 24 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/24-Mesraa.html",
+                "heading": "24 مسرى",
+                "snippet": "نياحة القديس توما أسقف مرعش بسوريا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الموطن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يربط التذكار خدمته بمدينة مرعش في سوريا، ولا يقدم النص المختصر تفاصيل إضافية عن حياته.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar",
+                "heading": "السنكسار – 24 مسرى",
+                "snippet": "توما أسقف مرعش بسوريا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لم تتوفر في المصدر السنكساري المختصر سيرة تفصيلية عن نشأته أو كتاباته أو خدمته؛ لذلك يبقى الملف موجزًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/24-Mesraa.html",
+                "heading": "24 مسرى",
+                "snippet": "تذكار نياحته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سجل السنكسار تذكار نياحته في اليوم الرابع والعشرين من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar",
+                "heading": "السنكسار – 24 مسرى",
+                "snippet": "نياحة القديس توما أسقف مرعش."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس توما أسقف مرعش في 24 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/24-Mesraa.html",
+                "heading": "24 مسرى",
+                "snippet": "نياحة القديس توما أسقف مرعش بسوريا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "24 مسرى – نياحة توما أسقف مرعش",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/24-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-26-2-26-mesra-the-martyrdom-of-st-agabius-the-soldier-and-his-si",
+      "id": "agapius_and_thecla",
+      "name": "الشهيدان أغابيوس الجندي وأخته البارة تكله",
+      "aliases": [
+        "أغابيوس وتكله",
+        "أغابيوس وأخته تكله"
+      ],
+      "category": "شهيدان",
+      "summary": "أخوان يذكرهما السنكسار في 26 مسرى، تمسكا بالإيمان المسيحي ونالا إكليل الشهادة.",
+      "highlights": [
+        "يحفظ السنكسار تذكار أغابيوس وأخته تكله معًا.",
+        "يصف أغابيوس بأنه جندي.",
+        "المصدر المتاح موجز ولا يقدم سيرتين مستقلتين."
+      ],
+      "intro": "يحفظ الملف التذكار المشترك كما ورد في السنكسار دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 26,
+        "label": "26 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد أغابيوس الجندي وأخته البارة تكله في 26 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "استشهاد القديس أغابيوس الجندي وأخته البارة تكله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "أغابيوس الجندي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار صفة أغابيوس كجندي، ويذكره مع أخته في سجل اليوم نفسه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+                "heading": "السنكسار – 26 مسرى",
+                "snippet": "أغابيوس الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تكله",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار تكله بوصفها أخت أغابيوس البارة، ويحفظ تذكارها معه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "أخته البارة تكله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا يقدم المصدر المختصر تفاصيل كافية عن النشأة أو الخدمة؛ لذلك لا نضيف أحداثًا غير موثقة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+                "heading": "السنكسار – 26 مسرى",
+                "snippet": "استشهاد أغابيوس وأخته تكله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أغابيوس الجندي وأخته تكله في 26 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "استشهاد القديس أغابيوس الجندي وأخته البارة تكله."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "26 مسرى – استشهاد أغابيوس وتكله",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-27-1-27-mesra-the-martyrdom-of-sts-benjamin-and-his-sister-eudex",
+      "id": "benjamin_and_eudoxia",
+      "name": "الشهيدان بنيامين وأودكسية أخته",
+      "aliases": [
+        "بنيامين وأودكسية",
+        "القديس بنيامين وأخته"
+      ],
+      "category": "شهيدان",
+      "summary": "أخوان يذكرهما السنكسار في 27 مسرى، وقدما اعترافهما بالإيمان معًا.",
+      "highlights": [
+        "يحفظ السنكسار اسمي بنيامين وأودكسية.",
+        "يرتبط تذكارهما بيوم 27 مسرى.",
+        "المصدر المتاح موجز ولا يقدم تفاصيل كثيرة."
+      ],
+      "intro": "يحفظ الملف تذكار الشهيدين كما ورد في السنكسار، دون اختلاق تفاصيل مستقلة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 27,
+        "label": "27 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسين بنيامين وأودكسية أخته في 27 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "استشهاد القديسين بنيامين وأودكسية أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العلاقة الأسرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار علاقة الأخوة بين بنيامين وأودكسية ويذكرهما معًا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+                "heading": "السنكسار – 27 مسرى",
+                "snippet": "بنيامين وأودكسية أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر لا يقدم تفاصيل كافية عن النشأة أو الخدمة؛ لذلك يظل الملف في حدود التذكار الموثق.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "تذكار الشهيدين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سجل السنكسار يضع تذكار بنيامين وأودكسية في 27 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+                "heading": "السنكسار – 27 مسرى",
+                "snippet": "استشهاد بنيامين وأودكسية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار الشهيدين في اليوم السابع والعشرين من شهر مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "استشهاد القديسين بنيامين وأودكسية أخته."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "27 مسرى – استشهاد بنيامين وأودكسية",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 27 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-27-2-27-mesra-the-martyrdom-of-st-mary-the-armenian",
+      "id": "mary_the_armenian",
+      "name": "الشهيدة مريم الأرمنية",
+      "aliases": [
+        "مريم من أرمينيا",
+        "القديسة مريم الأرمنية"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة يذكرها السنكسار في 27 مسرى، ويربط تذكارها بأرمينيا.",
+      "highlights": [
+        "يحفظ السنكسار اسمها بوصفها مريم الأرمنية.",
+        "يرتبط تذكارها بيوم 27 مسرى.",
+        "المعلومات المتاحة موجزة وتحتاج إلى بحث مستقل."
+      ],
+      "intro": "يحفظ الملف تذكار مريم الأرمنية كما ورد في السنكسار دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 27,
+        "label": "27 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسة مريم الأرمنية في 27 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "استشهاد القديسة مريم الأرمنية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الموطن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ اسمها ارتباطها بأرمينيا، ولا يورد المصدر المختصر تفاصيل إضافية عن نشأتها.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+                "heading": "السنكسار – 27 مسرى",
+                "snippet": "مريم الأرمنية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا تتوفر في النص المختصر تفاصيل موثقة عن خدمتها أو ظروف شهادتها؛ لذلك لم نضف رواية غير مثبتة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "تذكار مريم الأرمنية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نخلط بين هذه الشهيدة وبين قديسات أخريات يحملن اسم مريم؛ الملف مرتبط فقط بسجل 27 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+                "heading": "السنكسار – 27 مسرى",
+                "snippet": "القديسة مريم الأرمنية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديسة مريم الأرمنية في 27 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+                "heading": "27 مسرى",
+                "snippet": "استشهاد القديسة مريم الأرمنية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "27 مسرى – استشهاد مريم الأرمنية",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/27-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 27 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_27.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-28-1-28-mesra-the-father-of-the-tribes-jacob",
+      "id": "patriarchs_abraham_isaac_jacob",
+      "name": "الآباء إبراهيم وإسحق ويعقوب",
+      "aliases": [
+        "آباء الآباء",
+        "البطاركة الثلاثة"
+      ],
+      "category": "آباء | بطاركة",
+      "summary": "الآباء الذين حفظ الله معهم العهد، وصارت منهم أسباط إسرائيل، وتذكرهم الكنيسة في 28 مسرى.",
+      "highlights": [
+        "إبراهيم أبو المؤمنين وصاحب العهد.",
+        "إسحق ابن الموعد.",
+        "يعقوب أبو الأسباط الاثني عشر."
+      ],
+      "intro": "يجمع هذا الملف تذكار الآباء الثلاثة بحسب السنكسار والكتاب المقدس.",
+      "feast": {
+        "month": "مسرى",
+        "day": 28,
+        "label": "28 مسرى",
+        "eventType": "تذكار",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_28.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "إبراهيم أبو الآباء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دعا الله إبراهيم وقطع معه عهدًا، وصار مثالًا للإيمان والطاعة.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "تكوين 12 و15 و17",
+                "snippet": "دعوة إبراهيم والعهد الذي قطعه الله معه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "إسحق ابن الموعد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد إسحق بحسب وعد الله لإبراهيم وسارة، وحفظ الله معه عهد الآباء.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "تكوين 21 و26",
+                "snippet": "ميلاد إسحق وتجديد العهد معه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "يعقوب أبو الأسباط",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "صار يعقوب أبًا للأسباط الاثني عشر، ودعاه الله باسم إسرائيل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "تكوين 32 و35",
+                "snippet": "تغيير اسم يعقوب إلى إسرائيل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العهد والنسل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تربط الأسفار الثلاثة الآباء بوعد الله وإقامة شعب العهد، ويظهر ذلك في سفر التكوين.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "تكوين 12-50",
+                "snippet": "تاريخ الآباء إبراهيم وإسحق ويعقوب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار الآباء إبراهيم وإسحق ويعقوب في 28 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_28.html?lang=ar",
+                "heading": "السنكسار – 28 مسرى",
+                "snippet": "تذكار الآباء إبراهيم وإسحق ويعقوب."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "تكوين 12:1-3",
+          "note": "دعوة إبراهيم والوعد."
+        },
+        {
+          "reference": "تكوين 21:1-7",
+          "note": "ميلاد إسحق."
+        },
+        {
+          "reference": "تكوين 35:9-12",
+          "note": "تجديد العهد مع يعقوب وإعطاؤه اسم إسرائيل."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر التكوين",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 28 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_28.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-29-2-29-mesra-the-martyrdom-of-sts-athanasius-the-bishop-gerasim",
+      "id": "athanasius_bishop_and_two_boys",
+      "name": "الشهيد أثناسيوس الأسقف وغلاماه",
+      "aliases": [
+        "أثناسيوس الأسقف وغلاميه",
+        "القديس أثناسيوس ورفيقاه"
+      ],
+      "category": "شهداء",
+      "summary": "أسقف وشابان يذكرهم السنكسار في 29 مسرى، وحفظت الكنيسة تذكارهم المشترك.",
+      "highlights": [
+        "يحفظ السنكسار تذكار أثناسيوس الأسقف وغلاميه.",
+        "يرتبط تذكارهم بيوم 29 مسرى.",
+        "المصدر المختصر لا يقدم تفاصيل مستقلة عن كل واحد."
+      ],
+      "intro": "يحفظ الملف التذكار الجماعي كما ورد في السنكسار دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 29,
+        "label": "29 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_29.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس أثناسيوس الأسقف وغلاميه في 29 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/29-Mesraa.html",
+                "heading": "29 مسرى",
+                "snippet": "استشهاد القديس أثناسيوس الأسقف وغلاميه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأسقف أثناسيوس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار اسم أثناسيوس وصفته كأسقف، دون تفاصيل إضافية عن الإيبارشية أو خدمته.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_29.html?lang=ar",
+                "heading": "السنكسار – 29 مسرى",
+                "snippet": "أثناسيوس الأسقف."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رفيقاه",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار غلامين مع الأسقف أثناسيوس في التذكار نفسه، ولا يسرد المصدر المختصر سيرتهما بشكل منفصل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/29-Mesraa.html",
+                "heading": "29 مسرى",
+                "snippet": "أثناسيوس الأسقف وغلاميه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نضيف أسماء أو أحداثًا غير واردة في النص المختصر؛ ويظل الملف محدودًا حتى تتوفر مصادر مستقلة أوسع.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_29.html?lang=ar",
+                "heading": "السنكسار – 29 مسرى",
+                "snippet": "التذكار الجماعي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار الشهداء الثلاثة في 29 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/29-Mesraa.html",
+                "heading": "29 مسرى",
+                "snippet": "استشهاد أثناسيوس الأسقف وغلاميه."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "29 مسرى – استشهاد أثناسيوس الأسقف وغلاميه",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/29-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
