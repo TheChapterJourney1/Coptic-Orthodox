@@ -15604,6 +15604,1096 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "12-1-1-1-mesra-the-martyrdom-of-st-apoli-son-of-justus",
+      "id": "apali_son_of_justus",
+      "name": "الشهيد أبالى بن يسطس",
+      "aliases": [
+        "أبالي ابن يسطس",
+        "القديس أبالى"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد يذكره السنكسار في أول مسرى، ويحفظ اسمه وارتباطه بيسطس دون تفاصيل واسعة في المصادر المختصرة.",
+      "highlights": [
+        "يذكره السنكسار في 1 مسرى.",
+        "يرتبط اسمه بوالده يسطس.",
+        "تحتاج سيرته إلى مصادر تفصيلية إضافية."
+      ],
+      "intro": "يحفظ الملف تذكار أبالى بن يسطس كما ورد في السنكسار، دون توسيع الرواية بما لا يسنده مصدر.",
+      "feast": {
+        "month": "مسرى",
+        "day": 1,
+        "label": "1 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس أبالى بن يسطس في أول مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/01-Mesraa.html",
+                "heading": "1 مسرى",
+                "snippet": "استشهاد القديس أبالى بن يسطس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السجل اسمه مقرونًا باسم يسطس، ولا يقدم المصدر المختصر معلومات كافية عن النشأة أو الخدمة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar",
+                "heading": "السنكسار – 1 مسرى",
+                "snippet": "أبالى بن يسطس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لم نضف تفاصيل عن ظروف الاستشهاد أو حياته السابقة لعدم توفر نص مستقل مفصل في المصادر التي تم التحقق منها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/01-Mesraa.html",
+                "heading": "1 مسرى",
+                "snippet": "تذكار أبالى بن يسطس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكار أبالى بن يسطس في اليوم الأول من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar",
+                "heading": "السنكسار – 1 مسرى",
+                "snippet": "استشهاد القديس أبالى بن يسطس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس أبالى بن يسطس في 1 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/01-Mesraa.html",
+                "heading": "1 مسرى",
+                "snippet": "استشهاد القديس أبالى بن يسطس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "1 مسرى – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/01-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-2-1-2-mesra-the-departure-of-st-paesa-athanasia",
+      "id": "paesa_athanasia",
+      "name": "القديسة بائيسة",
+      "aliases": [
+        "بائيسة الناسكة",
+        "القديسة بائيسة التائبة"
+      ],
+      "category": "قديسة | تائبة",
+      "summary": "قديسة يذكرها السنكسار في 2 مسرى، وتعرض الرواية توبتها وتغيير حياتها.",
+      "highlights": [
+        "يحفظ السنكسار تذكارها في 2 مسرى.",
+        "تذكر الرواية انتقالها من حياة الترف إلى التوبة.",
+        "تحتاج بعض تفاصيل سيرتها إلى مراجعة مصادر مستقلة."
+      ],
+      "intro": "تعرض السيرة السنكسارية بائيسة بوصفها مثالًا للتوبة، مع عدم إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 2,
+        "label": "2 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_2.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديسة بائيسة في 2 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/02-Mesraa.html",
+                "heading": "نياحة القديسة بائيسة",
+                "snippet": "نياحة القديسة بائيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التوبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تقدم الرواية السنكسارية بائيسة مثالًا للتوبة والرجوع إلى الله بعد حياة سابقة مختلفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/02-Mesraa.html",
+                "heading": "نياحة القديسة بائيسة",
+                "snippet": "تذكار القديسة بائيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتاج بعض تفاصيل القصة إلى مقارنة بمصادر آبائية مستقلة قبل اعتمادها كسيرة تاريخية مفصلة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_2.html?lang=ar",
+                "heading": "السنكسار – 2 مسرى",
+                "snippet": "نياحة القديسة بائيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "يؤكد التذكار رجاء الكنيسة في التوبة وتغيير الحياة، وهذه قراءة روحية عامة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/02-Mesraa.html",
+                "heading": "نياحة القديسة بائيسة",
+                "snippet": "تذكار القديسة بائيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار بائيسة في اليوم الثاني من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_2.html?lang=ar",
+                "heading": "السنكسار – 2 مسرى",
+                "snippet": "القديسة بائيسة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "2 مسرى – نياحة القديسة بائيسة",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/02-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-3-2-3-mesra-the-departure-of-pope-abriamus-primus-fifth-patria",
+      "id": "pope_primus",
+      "name": "البابا إبريموس البطريرك الخامس",
+      "aliases": [
+        "البابا بريموس",
+        "أبريموس بابا الإسكندرية"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الخامس للكنيسة القبطية، تعمد على يد مارمرقس الرسول وكان من القسوس الذين خدموا الكنيسة الأولى.",
+      "highlights": [
+        "تعمد على يد القديس مارمرقس.",
+        "كان أحد القسوس الثلاثة الذين رسمهم مارمرقس.",
+        "جلس على الكرسي المرقسي من 106 إلى 118م."
+      ],
+      "intro": "تقدم المصادر البابا إبريموس بوصفه أحد الآباء البطاركة الأوائل المرتبطين بخدمة مارمرقس الرسول.",
+      "feast": {
+        "month": "مسرى",
+        "day": 3,
+        "label": "3 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_3.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التلمذة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه تعمد على يد مارمرقس الرسول، وكان أحد الثلاثة الذين رسمهم مارمرقس قسوسًا مع إنيانوس البطريرك الثاني.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/03-Mesraa-2-Ebrimous-Pope-5.html",
+                "heading": "نياحة البابا إبريموس",
+                "snippet": "وقد تعمد من يد مار مرقس الرسول وهو أحد الثلاثة الذين رسمهم مرقس الرسول قسوسًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تولى الكرسي المرقسي في 22 بؤونة سنة 106م، وصار البطريرك الخامس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-005-Pope-Primus_.html",
+                "heading": "البابا إبريموس",
+                "snippet": "تاريخ التقدمة 22 بؤونه - 16 يونيو 106 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه ناسك عفيف حسن الأفعال، وكانت الكنيسة في مدة رئاسته في سلام.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/03-Mesraa-2-Ebrimous-Pope-5.html",
+                "heading": "نياحة البابا إبريموس",
+                "snippet": "وكان ناسكا عفيفا حسن الأفعال وكانت الكنيسة في مدة رئاسته في سلام."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي ثلاث عشرة سنة وشهرًا واثني عشر يومًا بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-005-Pope-Primus_.html",
+                "heading": "البابا إبريموس",
+                "snippet": "مدة الإقامة على الكرسي 13 سنة وشهر و12 يومًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا إبريموس في 3 مسرى سنة 118م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_3.html?lang=ar",
+                "heading": "السنكسار – 3 مسرى",
+                "snippet": "نياحة البابا إبريموس البطريرك الخامس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا إبريموس – البطريرك رقم 5",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-005-Pope-Primus_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة البابا إبريموس – 3 مسرى",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/03-Mesraa-2-Ebrimous-Pope-5.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 3 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_3.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-5-1-5-mesra-the-departure-of-st-john-the-soldier",
+      "id": "john_the_soldier_mesra",
+      "name": "الشهيد يوحنا الجندي",
+      "aliases": [
+        "يوحنا الجندي في 5 مسرى",
+        "القديس يوحنا الجندي"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد مسيحي يذكره السنكسار في 5 مسرى، وتقدم المصادر تذكار شهادته دون تفاصيل موسعة.",
+      "highlights": [
+        "يحفظ السنكسار تذكار يوحنا الجندي في 5 مسرى.",
+        "يختلف عن شهداء آخرين يحملون اسم يوحنا الجندي.",
+        "المصادر المتاحة موجزة."
+      ],
+      "intro": "هذا الملف يخص يوحنا الجندي في 5 مسرى، ولا يخلطه مع يوحنا الجندي المذكور في تذكار آخر.",
+      "feast": {
+        "month": "مسرى",
+        "day": 5,
+        "label": "5 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_5.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس يوحنا الجندي في 5 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "استشهاد القديس يوحنا الجندي – 5 مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا التذكار يخص يوحنا الجندي في 5 مسرى، وليس أي قديس آخر يحمل اسمًا مشابهًا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_5.html?lang=ar",
+                "heading": "السنكسار – 5 مسرى",
+                "snippet": "استشهاد القديس يوحنا الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر الذي تم التحقق منه يثبت التذكار ولا يقدم سيرة تفصيلية؛ لذلك لم نضف قصة غير موثقة.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "تذكار يوحنا الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يوافق تذكار يوحنا الجندي اليوم الخامس من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_5.html?lang=ar",
+                "heading": "السنكسار – 5 مسرى",
+                "snippet": "يوحنا الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد يوحنا الجندي في 5 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "استشهاد القديس يوحنا الجندي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "تقويم شهر مسرى – 5 مسرى",
+          "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 5 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_5.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-6-1-6-mesra-the-martyrdom-of-st-julietta",
+      "id": "julitta_martyr_mesra",
+      "name": "القديسة يوليطة الشهيدة",
+      "aliases": [
+        "يوليطة",
+        "القديسة يوليتا"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة تذكرها الكنيسة في 6 مسرى، وتحفظ المصادر تذكارها في السنكسار والقطمارس.",
+      "highlights": [
+        "يوافق تذكارها 6 مسرى.",
+        "يحفظ السنكسار اسمها بوصفها شهيدة.",
+        "المصادر المختصرة لا تسرد تفاصيل كافية عن سيرتها."
+      ],
+      "intro": "يحفظ الملف تذكار القديسة يوليطة في 6 مسرى، مع عدم الخلط بينها وبين شهيدات أخريات يحملن اسمًا قريبًا.",
+      "feast": {
+        "month": "مسرى",
+        "day": 6,
+        "label": "6 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_6.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسة يوليطة في 6 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "استشهاد القديسة يوليطة – 6 مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا يقدم المصدر المختصر تفاصيل مستقلة عن نشأتها أو خدمتها؛ لذلك يظل الملف محدودًا بما ثبت في التذكار.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_6.html?lang=ar",
+                "heading": "السنكسار – 6 مسرى",
+                "snippet": "استشهاد القديسة يوليطة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا ندمجها مع القديسة يوليطة التي ترد في تذكارات أخرى دون دليل يثبت وحدة الشخصية.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "القديسة يوليطة في 6 مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكار القديسة يوليطة في اليوم السادس من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_6.html?lang=ar",
+                "heading": "السنكسار – 6 مسرى",
+                "snippet": "القديسة يوليطة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديسة يوليطة في 6 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+                "heading": "تقويم مسرى",
+                "snippet": "استشهاد القديسة يوليطة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "تقويم شهر مسرى – 6 مسرى",
+          "url": "https://st-takla.org/Feastes-%26-Special-Events/00-St-Takla.org_Orthodox-Monthly-Coptic-Calendar/2007-Coptic-Calendar/08-August-2007-Koptik-Natija.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-8-1-8-mesra-the-martyrdom-of-the-sts-lazarus-salomi-his-wife-a",
+      "id": "lazarus_salomi_family",
+      "name": "القديس اليعازر وزوجته سالومي وأولادهما",
+      "aliases": [
+        "أليعازر الشيخ وسالومي",
+        "شهداء أسرة اليعازر"
+      ],
+      "category": "شهداء",
+      "summary": "أسرة يهودية تقية تمسكت بشريعة الله في زمن أنطيوخس، وحفظ السنكسار تذكار شهادة أفرادها التسعة.",
+      "highlights": [
+        "كان اليعازر أحد معلمي الشريعة اليهودية.",
+        "شجعته سالومي زوجته وأولاده على الثبات.",
+        "يحفظ السنكسار تذكار تسعة شهداء من الأسرة."
+      ],
+      "intro": "تعرض السيرة الأسرة كما وردت في السنكسار، مع تجنب إعادة التفاصيل القاسية الواردة في النص القديم.",
+      "feast": {
+        "month": "مسرى",
+        "day": 8,
+        "label": "8 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_8.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الأسرة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان اليعازر أحد معلمي الشريعة اليهودية، وقد ربى أولاده على علوم الشريعة الموسوية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+                "heading": "استشهاد اليعازر وسالومي وأولادهما",
+                "snippet": "كان أليعازر أحد معلمي الشريعة اليهودية ... وقد أدب أليعازر أولاده بعلوم الشريعة الموسوية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات على الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أن الأسرة رفضت مخالفة شريعة الله رغم الضغط الذي تعرض له اليهود في أيام أنطيوخس.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+                "heading": "استشهاد اليعازر وسالومي وأولادهما",
+                "snippet": "ظلوا محافظين على الشريعة المعطاة لهم من الله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "دور سالومي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن سالومي شجعت أولادها على الثبات، وشاركتهم في التمسك بالإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+                "heading": "استشهاد اليعازر وسالومي وأولادهما",
+                "snippet": "وكانت البارة سالومي تشجعهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار استشهاد اليعازر وسالومي وأولادهما التسعة في 8 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+                "heading": "8 مسرى",
+                "snippet": "استشهد القديسون التسعة: أليعازر الشيخ وزوجته سالومي وأولادهما."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم الأسرة مثالًا للتربية على الإيمان والثبات المشترك، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+                "heading": "استشهاد اليعازر وسالومي وأولادهما",
+                "snippet": "تربية الأولاد على الشريعة وثبات الأسرة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد اليعازر وسالومي وأولادهما – 8 مسرى",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/08-Mesraa-1-Aliazr-Salomy.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-11-1-11-mesra-the-departure-of-st-moisis-bishop-of-ouseem",
+      "id": "moisis_bishop_of_ouseem",
+      "name": "القديس الأنبا مويسيس أسقف أوسيم",
+      "aliases": [
+        "مويسيس أسقف أوسيم",
+        "موسى أسقف أوسيم"
+      ],
+      "category": "أسقف | راهب | أب كنسي",
+      "summary": "أسقف مصري بدأ حياته راهبًا في برية شيهيت، واشتهر بالتواضع والصلاة والرعاية الصالحة لشعبه.",
+      "highlights": [
+        "كان بتولًا طاهرًا منذ صغره.",
+        "ترهب في برية شيهيت وخدم 18 سنة.",
+        "خدم أسقفًا لأوسيم أكثر من عشرين سنة."
+      ],
+      "intro": "تعرض السيرة الأنبا مويسيس أسقف أوسيم بوصفه راعيًا ناسكًا جمع بين الصلاة وخدمة الشعب.",
+      "feast": {
+        "month": "مسرى",
+        "day": 11,
+        "label": "11 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_11.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان بتولًا طاهرًا منذ صغره، ودرس علوم الكنيسة ورسم شماسًا قبل ذهابه إلى البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/11-Mesraa-1-Moisis-Osim.html",
+                "heading": "نياحة مويسيس أسقف أوسيم",
+                "snippet": "كان بتولا طاهرا منذ صغره وقد درس علوم الكنيسة ورسم شماسا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قصد برية شيهيت وترهب عند رجل قديس، وقضى في خدمته ثماني عشرة سنة مداومًا على الصلاة والصوم والاتضاع والمحبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/11-Mesraa-1-Moisis-Osim.html",
+                "heading": "نياحة مويسيس أسقف أوسيم",
+                "snippet": "وقضي في خدمته ثماني عشرة سنة مداوما علي الصلاة والصوم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "سيامته أسقفًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رسموه أسقفًا على كرسي أوسيم بعد الأنبا جمول، فسار سيرة فاضلة ورعى شعبه بأمانة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/11-Mesraa-1-Moisis-Osim.html",
+                "heading": "نياحة مويسيس أسقف أوسيم",
+                "snippet": "رسموه أسقفا لأوسيم بعد الأنبا جمول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية والفضيلة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان زاهدًا لا يقتني شيئًا، واهتم برعاية شعب المسيح، وتذكر السيرة أنه خدم الأسقفية أكثر من عشرين سنة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/11-Mesraa-1-Moisis-Osim.html",
+                "heading": "نياحة مويسيس أسقف أوسيم",
+                "snippet": "وكان زاهدا فلم يقتن شيئا ... بعد أن أقام على الكرسي نيفا وعشرين سنة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا مويسيس أسقف أوسيم في 11 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_11.html?lang=ar",
+                "heading": "السنكسار – 11 مسرى",
+                "snippet": "نياحة القديس مويسيس أسقف أوسيم."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة مويسيس أسقف أوسيم – 11 مسرى",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/12-Mesraa/11-Mesraa-1-Moisis-Osim.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-16-2-16-mesra-the-departure-of-st-mattias-iv-mattheos-102nd-patr",
+      "id": "pope_mattias_iv",
+      "name": "البابا متاؤس الرابع البابا الثاني بعد المائة",
+      "aliases": [
+        "متى الميري",
+        "جرجس قبل البطريركية"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني بعد المائة للكنيسة القبطية، خدم من 1660 إلى 1675م واشتهر بالوداعة والاهتمام بالأرامل والأيتام والأديرة.",
+      "highlights": [
+        "ولد في مير وكان اسمه جرجس.",
+        "ترهب بدير البراموس.",
+        "جلس على الكرسي المرقسي 14 سنة و8 أشهر."
+      ],
+      "intro": "تعرض السيرة البابا متاؤس الرابع وخدمته الرعوية في القرن السابع عشر.",
+      "feast": {
+        "month": "مسرى",
+        "day": 16,
+        "label": "16 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_16.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في مير من إقليم الأشمونين، وكان اسمه جرجس، وترهب بدير السيدة العذراء المعروف بالبراموس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-102-Pope-Matthew-IV_.html",
+                "heading": "البابا متاؤس الرابع",
+                "snippet": "يعرف باسم متى الميري ... ترهب بدير السيدة العذراء المعروف بالبراموس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا ورُسم في 30 هاتور سنة 1660م، وصار البطريرك رقم 102.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-102-Pope-Matthew-IV_.html",
+                "heading": "البابا متاؤس الرابع",
+                "snippet": "رسم بطريركًا في 30 هاتور سنة 1377 ش."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان يفتقد الأرامل والأيتام ويزور المحبوسين ويعتني بالرهبان المنقطعين بالأديرة، ويقضي احتياجاتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-102-Pope-Matthew-IV_.html",
+                "heading": "البابا متاؤس الرابع",
+                "snippet": "كان يفتقد الأرامل والأيتام وكان يزور المحبوسين في السجون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "محبة الأديرة والكنائس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان محبًا للأديرة والكنائس، وعمل على رعاية شؤونها وحفظها.",
+              "evidence": {
+                "url": "https://st-takla.org/books/fr-botros-elbaramosy/ebooks/pastoral-work/popes-of-alexandria-101-106.html",
+                "heading": "العمل الرعوي في حياة البابوات 101-106",
+                "snippet": "كان محبًا للأديرة والكنائس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا متاؤس الرابع في 16 مسرى سنة 1675م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-102-Pope-Matthew-IV_.html",
+                "heading": "البابا متاؤس الرابع",
+                "snippet": "تاريخ النياحة 16 مسرى سنة 1391 للشهداء."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا متاؤس الرابع – البطريرك رقم 102",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-102-Pope-Matthew-IV_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "العمل الرعوي في حياة البابوات 101-106",
+          "url": "https://st-takla.org/books/fr-botros-elbaramosy/ebooks/pastoral-work/popes-of-alexandria-101-106.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 16 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_16.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-18-1-18-mesra-the-departure-of-st-alexander-patriarch-of-constan",
+      "id": "alexander_patriarch_constantinople",
+      "name": "القديس ألكسندروس بطريرك القسطنطينية",
+      "aliases": [
+        "ألكسندروس القسطنطيني",
+        "القديس ألكسندر"
+      ],
+      "category": "بطريرك | أب كنسي",
+      "summary": "بطريرك القسطنطينية في القرن الرابع، دافع عن الإيمان النيقاوي وواجه تعليم أريوس.",
+      "highlights": [
+        "خدم بطريركًا للقسطنطينية.",
+        "كان حاضرًا في زمن مجمع نيقية.",
+        "اشتهر بالدفاع عن الإيمان ضد الأريوسية."
+      ],
+      "intro": "تعرض المصادر ألكسندروس بطريرك القسطنطينية بوصفه راعيًا مدافعًا عن الإيمان النيقاوي.",
+      "feast": {
+        "month": "مسرى",
+        "day": 18,
+        "label": "18 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه خدم بطريركًا للقسطنطينية في القرن الرابع، وكان حاضرًا في فترة الصراع مع التعليم الأريوسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+                "heading": "نياحة البابا ألكسندروس",
+                "snippet": "نياحة البابا ألكسندروس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ارتبط اسمه بالدفاع عن الإيمان النيقاوي ورفض تعليم أريوس، بالتعاون مع الآباء الأرثوذكس في ذلك العصر.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+                "heading": "السنكسار – 18 مسرى",
+                "snippet": "ألكسندروس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر السنكساري المختصر يثبت تذكار نياحته، ويحتاج الملف إلى مصادر تاريخية إضافية قبل توسيع تفاصيل سيرته.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+                "heading": "18 مسرى",
+                "snippet": "نياحة البابا ألكسندروس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا ألكسندروس بطريرك القسطنطينية، وليس البابا ألكسندروس الأول بابا الإسكندرية.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+                "heading": "السنكسار – 18 مسرى",
+                "snippet": "بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة ألكسندروس بطريرك القسطنطينية في 18 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+                "heading": "السنكسار – 18 مسرى",
+                "snippet": "نياحة البابا ألكسندروس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "18 مسرى – نياحة ألكسندروس بطريرك القسطنطينية",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 18 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-18-2-18-mesra-the-martyrdom-of-st-eudaemon-of-armant-el-armanti",
+      "id": "eudaemon_of_armant",
+      "name": "الشهيد ودامون الأرمنتي",
+      "aliases": [
+        "أودامون الأرمنتي",
+        "ودامون من أرمنت"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد من أرمنت يذكره السنكسار في 18 مسرى، ويحفظ اسمه وموطنه دون تفاصيل موسعة.",
+      "highlights": [
+        "يرتبط اسمه بمدينة أرمنت.",
+        "يذكره السنكسار في 18 مسرى.",
+        "المعلومات المتاحة موجزة."
+      ],
+      "intro": "يحفظ الملف تذكار ودامون الأرمنتي كما ورد في السنكسار دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 18,
+        "label": "18 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الاسم والموطن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس ودامون الأرمنتي، ويربط اسمه بمدينة أرمنت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+                "heading": "18 مسرى",
+                "snippet": "استشهاد القديس ودامون الأرمنتي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار استشهاده في 18 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+                "heading": "السنكسار – 18 مسرى",
+                "snippet": "استشهاد القديس ودامون الأرمنتي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر لا يقدم تفاصيل كافية عن نشأته أو خدمته أو ظروف شهادته؛ لذلك لا نضيف رواية تخمينية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+                "heading": "18 مسرى",
+                "snippet": "تذكار ودامون الأرمنتي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نحتفظ باسم ودامون الأرمنتي كما ورد في السجل، ولا نربطه بشخص آخر يحمل اسمًا قريبًا دون دليل.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+                "heading": "السنكسار – 18 مسرى",
+                "snippet": "القديس ودامون الأرمنتي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد ودامون الأرمنتي في 18 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+                "heading": "18 مسرى",
+                "snippet": "استشهاد القديس ودامون الأرمنتي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "18 مسرى – تذكار ودامون الأرمنتي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/18-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 18 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_18.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
