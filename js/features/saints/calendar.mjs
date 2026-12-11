@@ -53,6 +53,6 @@ export async function loadSaintsCalendar(fetchImpl = globalThis.fetch) {
 
 export function getSaintImage(imageManifest, recordKey) {
   return imageManifest?.images?.find(image =>
-    image.recordKey === recordKey && image.permissionStatus === "approved"
+    image.recordKey === recordKey && ["approved", "public-domain-verified"].includes(image.permissionStatus)
   ) ?? null;
 }
