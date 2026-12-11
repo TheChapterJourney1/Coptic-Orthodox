@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 130);
+  assert.equal(data.profiles.length, 138);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -155,6 +155,14 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "12-25-2-25-mesra-the-departure-of-st-macarius-iii-114th-pope-of-ale"));
   assert.ok(getSaintProfile(data, "12-26-1-26-mesra-the-martyrdom-of-st-moses-moisees-and-his-sister-s"));
   assert.ok(getSaintProfile(data, "12-30-1-30-mesra-the-departure-of-st-malachi-the-prophet"));
+  assert.ok(getSaintProfile(data, "12-22-1-22-mesra-the-departure-of-micah-the-prophet"));
+  assert.ok(getSaintProfile(data, "12-22-3-22-mesra-the-martyrdom-of-st-hadid"));
+  assert.ok(getSaintProfile(data, "12-24-2-24-mesra-the-departure-of-st-thomas-bishop-of-marash-syria"));
+  assert.ok(getSaintProfile(data, "12-26-2-26-mesra-the-martyrdom-of-st-agabius-the-soldier-and-his-si"));
+  assert.ok(getSaintProfile(data, "12-27-1-27-mesra-the-martyrdom-of-sts-benjamin-and-his-sister-eudex"));
+  assert.ok(getSaintProfile(data, "12-27-2-27-mesra-the-martyrdom-of-st-mary-the-armenian"));
+  assert.ok(getSaintProfile(data, "12-28-1-28-mesra-the-father-of-the-tribes-jacob"));
+  assert.ok(getSaintProfile(data, "12-29-2-29-mesra-the-martyrdom-of-sts-athanasius-the-bishop-gerasim"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
