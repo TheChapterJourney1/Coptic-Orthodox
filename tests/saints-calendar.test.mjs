@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 87);
+  assert.equal(data.profiles.length, 92);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -116,6 +116,11 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "6-27-1-27-amshir-the-departure-of-st-eustathius-patriarch-of-antioc"));
   assert.ok(getSaintProfile(data, "6-28-1-28-amshir-the-martyrdom-of-st-theodore-the-roman"));
   assert.ok(getSaintProfile(data, "6-29-1-29-amshir-the-martyrdom-of-st-polycarp-bishop-of-smyrna"));
+  assert.ok(getSaintProfile(data, "6-10-1-10-amshir-the-martyrdom-of-st-james-the-apostle-son-of-alpha"));
+  assert.ok(getSaintProfile(data, "3-18-1-18-hator-the-martyrdom-of-saint-philip-the-apostle"));
+  assert.ok(getSaintProfile(data, "7-17-3-17-baramhat-the-departure-of-st-basilius-bishop-of-jerusalem"));
+  assert.ok(getSaintProfile(data, "6-20-2-20-amshir-the-commemoration-of-sts-basil-theodore-and-timoth"));
+  assert.ok(getSaintProfile(data, "3-17-1-17-hator-the-departure-of-saint-john-chrysostom"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
