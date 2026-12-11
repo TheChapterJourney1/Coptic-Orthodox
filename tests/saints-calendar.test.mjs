@@ -30,6 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
+  const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
   assert.equal(data.profiles.length, 100);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
@@ -37,6 +38,7 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
     assert.ok(profile.sections.every(section => section.blocks.length > 0));
     assert.ok(profile.sources.length >= 2);
     assert.ok(getSaintProfile(data, profile.recordKey));
+    assert.ok(calendar.records.some(record => record.recordKey === profile.recordKey && record.classification === "saint" && record.displayInDailySaints === true), `profile must map to a displayed saint record: ${profile.recordKey}`);
   }
   assert.equal(getSaintProfile(data, "unknown-record"), null);
   assert.ok(getSaintProfile(data, "3-29-1-29-hator-the-martyrdom-of-st-peter-the-seal-of-the-martyrs-"));
