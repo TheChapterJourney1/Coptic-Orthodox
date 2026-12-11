@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 46);
+  assert.equal(data.profiles.length, 50);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -75,6 +75,10 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "12-1-2-1-mesra-the-departure-of-st-kyrillos-v-cyril-112th-pope-of"));
   assert.ok(getSaintProfile(data, "2-12-3-12-baba-the-departure-of-abba-demetrius-i-12th-pope-of-ale"));
   assert.ok(getSaintProfile(data, "5-17-2-17-toba-the-departure-of-anba-yusab-bishop-of-girga-known-"));
+  assert.ok(getSaintProfile(data, "4-1-4-1-kiahk-ar-4"));
+  assert.ok(getSaintProfile(data, "5-16-2-16-toba-the-departure-of-st-john-iv-48th-pope-of-alexandri"));
+  assert.ok(getSaintProfile(data, "1-4-2-4-tout-the-departure-of-st-macarius-69th-pope-of-alexandr"));
+  assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
