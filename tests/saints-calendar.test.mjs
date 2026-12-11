@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 92);
+  assert.equal(data.profiles.length, 100);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -39,6 +39,9 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
     assert.ok(getSaintProfile(data, profile.recordKey));
   }
   assert.equal(getSaintProfile(data, "unknown-record"), null);
+  assert.ok(getSaintProfile(data, "3-29-1-29-hator-the-martyrdom-of-st-peter-the-seal-of-the-martyrs-"));
+  assert.ok(getSaintProfile(data, "3-29-2-29-hator-the-martyrdom-of-st-clement-pope-of-rome"));
+  assert.ok(getSaintProfile(data, "3-29-3-29-hator-ar-3"));
   assert.ok(getSaintProfile(data, "4-2-1-2-kiahk-the-departure-of-the-saint-abba-hor-the-monk"));
   const hermina = getSaintProfile(data, "4-2-2-2-kiahk-ar-2");
   assert.ok(hermina.scriptureReferences.some(item => item.reference === "مرقس 10:29-30"));
