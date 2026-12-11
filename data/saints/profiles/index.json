@@ -6187,6 +6187,340 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "4-1-3-1-kiahk-ar-3",
+      "id": "pope_athanasius_iii",
+      "name": "البابا أثناسيوس الثالث ابن كليل البابا السادس والسبعون",
+      "aliases": [
+        "أثناسيوس الثالث",
+        "البابا أثناسيوس ابن كليل"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك السادس والسبعون للكنيسة القبطية، خدم الكرسي المرقسي بين 1250 و1261م.",
+      "highlights": [
+        "كان اسمه قبل البطريركية بولس.",
+        "كان من أبناء دير أبي مقار.",
+        "تذكر سجلات البطاركة خدمته بين 1250 و1261م."
+      ],
+      "intro": "يعرض الملف المعلومات التاريخية الأساسية المتاحة عن البابا أثناسيوس الثالث دون إضافة أحداث غير موثقة.",
+      "feast": {
+        "month": "كيهك",
+        "day": 1,
+        "label": "1 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "الاسم والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن البابا أثناسيوس الثالث كان يُدعى بولس قبل البطريركية، وكان من أبناء دير أبي مقار.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-076-Pope-Athanasius-III_.html",
+                "heading": "البابا أثناسيوس الثالث",
+                "snippet": "الاسم قبل البطريركية: بولس، ومن أبناء دير أبو مقار."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي بطريركًا رقم 76 سنة 1250م، واستمرت خدمته حتى 1261م بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-076-Pope-Athanasius-III_.html",
+                "heading": "البابا أثناسيوس الثالث",
+                "snippet": "1250 - 1261 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مكانته في تاريخ البطاركة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تضعه قوائم البطاركة ضمن بطاركة القرن الثالث عشر بعد البابا كيرلس الثالث ابن لقلق.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Coptic-Popes-History_000-index_Arranged-by-3-Centuries-13.html",
+                "heading": "بطاركة القرن الثالث عشر",
+                "snippet": "البابا أثناسيوس الثالث 1250 - 1261 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا أثناسيوس الثالث في 1 كيهك بحسب سجل السنكسار.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar",
+                "heading": "السنكسار – 1 كيهك",
+                "snippet": "نياحة البابا أثناسيوس الثالث."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصادر المتاحة في هذه المرحلة تقدم بيانات موجزة عن اسمه وفترة خدمته وتذكار نياحته؛ لذلك لم نضف تفاصيل تفصيلية غير مسندة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-076-Pope-Athanasius-III_.html",
+                "heading": "البابا أثناسيوس الثالث",
+                "snippet": "البيانات التاريخية الأساسية للبابا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا أثناسيوس الثالث – البطريرك رقم 76",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-076-Pope-Athanasius-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "بطاركة القرن الثالث عشر",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Coptic-Popes-History_000-index_Arranged-by-3-Centuries-13.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "10-25-2-25-paona-the-departure-of-st-peter-the-fourth-34th-pope-of-",
+      "id": "pope_peter_iv",
+      "name": "البابا بطرس الرابع البابا الرابع والثلاثون",
+      "aliases": [
+        "البابا بطرس الرابع",
+        "بطرس الرابع"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الرابع والثلاثون للكنيسة القبطية، ارتبطت خدمته بدير الزجاج وبالتمسك بوجود بطريرك قبطي شرعي.",
+      "highlights": [
+        "كان راهبًا بدير الزجاج.",
+        "اختير بطريركًا بعد نياحة البابا ثيؤدوسيوس في المنفى.",
+        "تذكر الكنيسة نياحته في 25 بؤونة."
+      ],
+      "intro": "تعرض المصادر سيرة البابا بطرس الرابع في سياق الصعوبات التي واجهت الكنيسة القبطية في القرن السادس.",
+      "feast": {
+        "month": "بؤونة",
+        "day": 25,
+        "label": "25 بؤونة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/10_25.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن بطرس كان من الإسكندرية، وأنه كان راهبًا بدير الزجاج قبل اختياره بطريركًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-034-Pope-Peter-IV_.html",
+                "heading": "البابا بطرس الرابع",
+                "snippet": "المدينة الأصلية له: الإسكندرية، ومن أبناء دير الزجاج."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا ثيؤدوسيوس في المنفى، اجتمع الأقباط واختاروا بطرس بطريركًا في دير الزجاج.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_552.html",
+                "heading": "القديس بطرس الرابع",
+                "snippet": "تمت سيامة البابا بطرس الرابع في دير الزجاج."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الكنيسة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن الشعب أصر على وجود بطريرك قبطي شرعي رغم الضغوط، وتمت سيامة بطرس بعد التشاور مع الأساقفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_552.html",
+                "heading": "القديس بطرس الرابع",
+                "snippet": "أصروا على سيامة بابا شرعي لهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر صفحة السنكسار نياحة البابا بطرس الرابع في 25 بؤونة سنة 569م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-034-Pope-Peter-IV_.html",
+                "heading": "البابا بطرس الرابع",
+                "snippet": "نياحته في 25 بؤونة سنة 569م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يعتمد الملف على سيرة البابا وسجل البطاركة، مع تجنب اختزال الخلافات التاريخية المعقدة في حكم واحد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_552.html",
+                "heading": "القديس بطرس الرابع",
+                "snippet": "السياق التاريخي لسيامته."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بطرس الرابع البابا الرابع والثلاثون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_552.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا بطرس الرابع – البطريرك رقم 34",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-034-Pope-Peter-IV_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 بؤونة",
+          "url": "https://www.copticchurch.net/synaxarium/10_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-25-1-25-toba-the-departure-of-st-peter-the-worshipper",
+      "id": "peter_the_worshipper",
+      "name": "القديس بطرس العابد",
+      "aliases": [
+        "بطرس العشار التائب",
+        "بطرس العابد في برية مقاريوس"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "قديس تائب ارتبطت سيرته بالتحول من القسوة ومحبة المال إلى حياة التوبة والنسك وخدمة الآخرين.",
+      "highlights": [
+        "بدأ حياته عشارًا بحسب السيرة.",
+        "تغير قلبه بعد موقف مع فقير.",
+        "صار راهبًا في برية القديس مقاريوس."
+      ],
+      "intro": "تقدم السيرة بطرس العابد مثالًا للتوبة وتغيير السلوك، مع التركيز على التحول الروحي الذي تعرضه الرواية الكنسية.",
+      "feast": {
+        "month": "طوبة",
+        "day": 25,
+        "label": "25 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_25.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الحياة الأولى",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن بطرس كان عشارًا معروفًا بقسوته ومحبة المال وعدم الرحمة بالمحتاجين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_564.html",
+                "heading": "القديس بطرس العابد",
+                "snippet": "عرف بطرس العشار بحبه الشديد للمال وقساوة قلبه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "بداية التوبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن موقفًا مع فقير جعله يراجع قلبه وسلوكه، وبدأت حياته تتغير نحو الرحمة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_564.html",
+                "heading": "حياته الجديدة",
+                "snippet": "شعر بطرس أن المجد يلاحقه فهرب مختفيًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هرب إلى برية القديس مقاريوس في الإسقيط وصار راهبًا يسلك حياة نسكية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_564.html",
+                "heading": "إلى برية القديس مقاريوس",
+                "snippet": "هرب مختفيًا إلى برية القديس مقاريوس بالإسقيط حيث صار راهبًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الإخوة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه صار محبوبًا بين الرهبان بسبب محبته وخدمته للآخرين مع جهاده التعبدي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_564.html",
+                "heading": "القديس بطرس العابد",
+                "snippet": "أحبه الرهبان جدًا وكانوا يتمثلون به في حبه وخدمته للآخرين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس بطرس العابد في 25 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_25.html?lang=ar",
+                "heading": "السنكسار – 25 طوبة",
+                "snippet": "نياحة القديس بطرس العابد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بطرس العابد",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_564.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
