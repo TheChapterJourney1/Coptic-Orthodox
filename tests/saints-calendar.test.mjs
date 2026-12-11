@@ -44,6 +44,7 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
   assert.match(isAllowedSaintSource("https://st-takla.org/Saints/example.html"), /^https:/);
   assert.match(isAllowedSaintSource("https://copticchurch.net/synaxarium"), /^https:/);
+  assert.match(isAllowedSaintSource("https://commons.wikimedia.org/wiki/File:StMarkcoptic.jpg"), /^https:/);
   assert.equal(isAllowedSaintSource("http://st-takla.org/example"), "");
   assert.equal(isAllowedSaintSource("https://example.com/"), "");
 });
