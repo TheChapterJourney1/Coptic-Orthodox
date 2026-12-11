@@ -13,7 +13,7 @@ keys = [r.get("recordKey") for r in records]
 if len(keys) != len(set(keys)): errors.append("recordKey values must be unique")
 for r in records:
     date = r.get("copticDate", {})
-    if not r.get("name") or not r.get("sourceUrl", "").startswith("https://www.copticchurch.net/synaxarium/"):
+    if not r.get("name") or not (r.get("sourceUrl", "").startswith("https://www.copticchurch.net/synaxarium/") or r.get("sourceUrl", "").startswith("https://copticchurch.net/synaxarium/")):
         errors.append(f"missing name/source URL: {r.get('recordKey')}")
     if not (1 <= date.get("monthIndex", 0) <= 13 and 1 <= date.get("day", 0) <= (6 if date.get("monthIndex") == 13 else 30)):
         errors.append(f"invalid Coptic date: {r.get('recordKey')}")
