@@ -1596,6 +1596,356 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "4-3-2-3-kiahk-ar-2",
+      "id": "salib_the_new_martyr",
+      "name": "القديس صليب الجديد (بستافروس)",
+      "aliases": [
+        "صليب الهوري",
+        "بستافروس الجديد",
+        "الشهيد صليب"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي من بلدة إبشادات القريبة من هور بمركز ملوي، تذكار استشهاده في 3 كيهك.",
+      "highlights": [
+        "نشأ في بيئة مسيحية وتعلّم علوم البيعة بحسب المصادر.",
+        "اختار وزوجته حياة البتولية بحسب السيرة الكنسية.",
+        "تمسّك باعترافه بالمسيح حتى نال إكليل الشهادة."
+      ],
+      "intro": "تجمع المصادر القبطية على تذكار صليب الجديد في 3 كيهك، وتعرض سيرته نموذجًا للثبات في الإيمان.",
+      "feast": {
+        "month": "كيهك",
+        "day": 3,
+        "label": "3 كيهك",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_3.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه وُلد في بلدة إبشادات القريبة من هور بمركز ملوي، وسُمّي صليبًا وتعلّم علوم البيعة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1218.html",
+                "heading": "نشأته",
+                "snippet": "ولد في بلدة هور مركز ملوي محافظة المنيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الزوجية والبتولية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن والديه زوجاه من إحدى قريباته، ثم اتفق هو وزوجته على عيش حياة البتولية.",
+              "evidence": {
+                "url": "https://copticplace.org/Saints_web/1_Synaxarium/04_Keyak/04-03-02.html",
+                "heading": "صليب الجديد بسطوروس",
+                "snippet": "اتفقا على ذلك وعاشا تحت سقف بيت الزوجية في بتولية كاملة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الصلاة وطلب الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الروايات أنه كان يقضي أوقاتًا مع الرهبان في الأديرة، مواظبًا على الصلاة ومتشفّعًا بالعذراء مريم.",
+              "evidence": {
+                "url": "https://www.avabishoy.com/katamaras/synaxarium/241",
+                "heading": "3 كيهك – استشهاد القديس صليب الجديد",
+                "snippet": "كان يقضي أكثر أوقاته مع الآباء الرهبان بالأديرة ... مداومًا الصلاة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالمسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه أُحضر أمام السلطات، فاعترف بإيمانه بالمسيح ولم يتراجع عنه، وصار تذكار استشهاده في 3 كيهك سنة 1229 للشهداء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1218.html",
+                "heading": "استشهاده",
+                "snippet": "وبعد جهاد مرير قطعت رأسه في 3 كيهك سنة 1229ش."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تسلّط السيرة الضوء على الثبات في الإيمان، وأمانة الصلاة، والاتفاق الروحي داخل الأسرة. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://copticplace.org/Saints_web/1_Synaxarium/04_Keyak/04-03-02.html",
+                "heading": "صليب الجديد بسطوروس",
+                "snippet": "كان دائم الطلبة للسيدة العذراء أن تعينه في جهاده."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد صليب الجديد – سيرة القديس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1218.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "صليب الجديد بسطوروس – 3 كيهك",
+          "url": "https://copticplace.org/Saints_web/1_Synaxarium/04_Keyak/04-03-02.html",
+          "site": "CopticPlace.org"
+        },
+        {
+          "title": "3 كيهك – استشهاد القديس صليب الجديد",
+          "url": "https://www.avabishoy.com/katamaras/synaxarium/241",
+          "site": "Avabishoy.com"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-4-1-4-kiahk-the-martyrdom-of-st-andrew-the-apostle-the-brother",
+      "id": "andrew_the_apostle",
+      "name": "القديس أندراوس الرسول",
+      "aliases": [
+        "أندراوس أخو بطرس",
+        "الشهيد أندراوس"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد الاثني عشر رسولًا وأخو بطرس الرسول، وتعيد الكنيسة القبطية باستشهاده في 4 كيهك.",
+      "highlights": [
+        "هو أخو سمعان بطرس ودُعي إلى اتباع المسيح.",
+        "خدم وبشّر في بلاد متعددة بحسب التقليد الكنسي.",
+        "تذكر السيرة استشهاده في 4 كيهك."
+      ],
+      "intro": "تعرض السيرة الكنسية خدمة أندراوس الرسول وكرازته، وتربط تذكار استشهاده بيوم 4 كيهك.",
+      "feast": {
+        "month": "كيهك",
+        "day": 4,
+        "label": "4 كيهك",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/04-Keyahk/04-Keyahk-1-Andrawis-Apostle.html"
+      },
+      "sections": [
+        {
+          "title": "دعوة أندراوس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أندراوس هو أخو سمعان بطرس، وكان من التلاميذ الذين تبعوا السيد المسيح. ويذكر إنجيل يوحنا دعوته وصلته ببطرس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_314.html",
+                "heading": "الشهيد أندراوس الرسول",
+                "snippet": "أندراوس هو أخو بطرس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة السنكسارية خدمته في اللد وبلاد أخرى، وتعليمه الناس وإرشادهم إلى الإيمان بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/04-Keyahk/04-Keyahk-1-Andrawis-Apostle.html",
+                "heading": "استشهاد القديس أندراوس",
+                "snippet": "دخل مدينة اللد ... ثم خرج من عندهم وأتى إلى بلاد الأكراد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة للحق",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أنه واصل الكرازة رغم مقاومة بعض معارضيها، وظل متمسكًا برسالته الرسولية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_314.html",
+                "heading": "الشهيد أندراوس الرسول",
+                "snippet": "وشاع ذكر الرسول في جميع تلك البلاد وآمن بالرب كثيرون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النياحة والتذكار",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "بحسب السنكسار، استشهد أندراوس الرسول بعد خدمته، وتعيد الكنيسة بتذكار استشهاده في 4 كيهك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_314.html",
+                "heading": "الشهيد أندراوس الرسول",
+                "snippet": "ويُعيَّد له في عيد استشهاده (4 كيهك)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة أندراوس مثالًا للتلمذة والخدمة والشهادة للمسيح. هذه قراءة روحية مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/04-Keyahk/04-Keyahk-1-Andrawis-Apostle.html",
+                "heading": "استشهاد القديس أندراوس",
+                "snippet": "صلاته تكون معنا."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "يوحنا 1:40-42",
+          "note": "يذكر الإنجيل أندراوس أخا سمعان بطرس وإحضاره أخاه إلى يسوع."
+        },
+        {
+          "reference": "متى 4:18-20",
+          "note": "دعوة أندراوس وبطرس لاتباع المسيح."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أندراوس الرسول – سيرة القديس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_314.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد القديس أندراوس الرسول – 4 كيهك",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/04-Keyahk/04-Keyahk-1-Andrawis-Apostle.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-5-2-5-kiahk-the-martyrdom-of-st-victor-boctor",
+      "id": "boctor_of_sho_assiut",
+      "name": "الشهيد بقطر شو بأسيوط",
+      "aliases": [
+        "القديس بقطر بأسيوط",
+        "الشهيد فيكتور بأسيوط"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي ارتبط تذكار استشهاده ببلدة شو ومدينة أسيوط، وتعيد الكنيسة بتذكاره في 5 كيهك.",
+      "highlights": [
+        "تذكر السيرة أنه خدم جنديًا في بلدة شو.",
+        "رفض السجود للأوثان وتمسك بإيمانه بالمسيح.",
+        "يرتبط اسمه بكنيسة الشهيد بقطر في موشا بمحافظة أسيوط."
+      ],
+      "intro": "هذه السيرة تخص بقطر شو بأسيوط، ويجب تمييزه عن قديسين آخرين يحملون اسم بقطر.",
+      "feast": {
+        "month": "كيهك",
+        "day": 5,
+        "label": "5 كيهك",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/05-Keyahk.html"
+      },
+      "sections": [
+        {
+          "title": "الاسم والتمييز بين القديسين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ينبّه موقع الأنبا تكلا إلى وجود أكثر من قديس باسم بقطر، ولذلك اعتمدنا هنا على سيرة بقطر شو المرتبطة بتذكار 5 كيهك، لا على سير القديسين الآخرين الذين يحملون الاسم نفسه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_573.html",
+                "heading": "الشهيد بقطر الجندي القائد",
+                "snippet": "هناك خلط بين بعض الشهداء الذين يحملون اسم بقطر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة في شو",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر رواية السنكسار أنه وُلد في إحدى بلاد أعمال أسيوط شرقي النيل، وعُيّن جنديًا في بلدة شو.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/05-Keyahk.html",
+                "heading": "استشهاد القديس بقطر شو بأسيوط",
+                "snippet": "ولد بإحدى البلاد من أعمال أسيوط شرقي البحر وعين جنديًا ببلدة شو."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أنه رفض السجود للأوثان رغم محاولات إقناعه، وشجعه والداه على الثبات في إيمانه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/05-Keyahk.html",
+                "heading": "استشهاد القديس بقطر شو بأسيوط",
+                "snippet": "حضر إليه والداه وشجعاه على الاستشهاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار والكنيسة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يرتبط تذكار استشهاده بيوم 5 كيهك، وتذكر صفحة كنيسة الشهيد بقطر في موشا أن عيد شفيعها هو استشهاد القديس فيكتور بأسيوط في هذا اليوم.",
+              "evidence": {
+                "url": "https://st-takla.org/Coptic-History/places/africa/egypt/assiout/saint-victor-church-mousha.html",
+                "heading": "كنيسة الشهيد بقطر شو",
+                "snippet": "أعياد شفيع الكنيسة: استشهاد القديس فيكتور بأسيوط (5 كيهك)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تُبرز السيرة ثبات القديس أمام الضغوط، وتشجيع أسرته له على الأمانة لإيمانه. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/05-Keyahk.html",
+                "heading": "استشهاد القديس بقطر شو بأسيوط",
+                "snippet": "تمسكه بإيمانه ورفضه السجود للأوثان."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديس بقطر شو بأسيوط – 5 كيهك",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/05-Keyahk.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "كنيسة الشهيد بقطر شو – موشا، أسيوط",
+          "url": "https://st-takla.org/Coptic-History/places/africa/egypt/assiout/saint-victor-church-mousha.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "الشهيد بقطر الجندي القائد – تنبيه تمييز الأسماء",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_573.html",
+          "site": "St-Takla.org"
+        }
+      ]
     }
   ]
 }
