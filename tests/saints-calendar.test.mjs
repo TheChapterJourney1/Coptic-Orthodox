@@ -143,6 +143,8 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "6-20-2-20-amshir-the-commemoration-of-sts-basil-theodore-and-timoth"));
   assert.ok(getSaintProfile(data, "3-17-1-17-hator-the-departure-of-saint-john-chrysostom"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
+  assert.ok(getSaintProfile(data, "11-11-1-11-epep-the-martyrdom-of-sts-john-and-simon-his-cousin"));
+  assert.ok(getSaintProfile(data, "11-10-2-10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
