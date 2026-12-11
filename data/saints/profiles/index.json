@@ -8526,6 +8526,566 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "6-21-2-21-amshir-the-departure-of-st-zacharias-bishop-of-sakha",
+      "id": "zacharias_bishop_of_sakha",
+      "name": "القديس الأنبا زخارياس أسقف سخا",
+      "aliases": [
+        "زخارياس أسقف سخا",
+        "زكريا أسقف سخا"
+      ],
+      "category": "أسقف | أب كنسي",
+      "summary": "أسقف سخا الذي جمع بين العلم والرهبنة والخدمة الرعوية، وترك مقالات ومواعظ وميامر بحسب المصادر.",
+      "highlights": [
+        "كان ابن كاتب اسمه يوحنا.",
+        "اختار الرهبنة مع صديقه أبلاطس والي سخا.",
+        "خدم أسقفًا على سخا نحو ثلاثين سنة."
+      ],
+      "intro": "تقدم المصادر الأنبا زخارياس أسقف سخا بوصفه رجل علم وراهبًا وراعيًا كنسيًا.",
+      "feast": {
+        "month": "أمشير",
+        "day": 21,
+        "label": "21 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان ابن كاتب اسمه يوحنا، وتلقى العلوم الأدبية والدينية، ثم عُيّن كاتبًا في ديوان الوزير.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1005.html",
+                "heading": "القديس الأنبا زخارياس أسقف سخا",
+                "snippet": "نشأ ابنه زخارياس يتعلم العلوم الأدبية والدينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختيار الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اتفق مع صديقه أبلاطس والي سخا على ترك العمل والذهاب إلى البرية للرهبنة، ثم انضما إلى دير القديس يحنس القصير.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1005.html",
+                "heading": "رهبنته",
+                "snippet": "اتفق مع صديق له يسمى أبلاطس أن يتركا عملهما ويذهبا إلى البرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "سيامته أسقفًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة أسقف سخا طلب الشعب زخارياس ليكون أسقفًا عليهم، فرسمه البطريرك رغمًا عنه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-2-Zacarias-Sacha.html",
+                "heading": "نياحة أنبا زخارياس أسقف سخا",
+                "snippet": "كتب الشعب إلى الأب البطريرك يطلبون زخارياس ليكون أسقفًا عليهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان فصيحًا ممتلئًا من النعمة، ووضع مقالات ومواعظ وميامر، وأقام على كرسيه ثلاثين سنة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1005.html",
+                "heading": "سيامته أسقفًا",
+                "snippet": "وضع مقالات كثيرة ومواعظ وميامر وأقام على كرسيه ثلاثين سنة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا زخارياس أسقف سخا في 21 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+                "heading": "السنكسار – 21 أمشير",
+                "snippet": "نياحة أنبا زخارياس أسقف سخا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا زخارياس أسقف سخا",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1005.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة أنبا زخارياس أسقف سخا – 21 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-2-Zacarias-Sacha.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-22-1-22-amshir-the-departure-of-st-maruta-maruthas-the-bishop",
+      "id": "maruta_bishop_of_maipherkat",
+      "name": "القديس ماروتا أسقف ميافرقين",
+      "aliases": [
+        "ماروثا الأسقف",
+        "ماروتا الميافرقيني"
+      ],
+      "category": "أسقف | أب كنسي",
+      "summary": "أسقف وعالم من القرن الخامس، خدم في العلاقات بين الإمبراطوريتين الرومانية والفارسية واهتم بجمع رفات الشهداء.",
+      "highlights": [
+        "كان رجلًا عالمًا فاضلًا.",
+        "أرسله ثيؤدوسيوس الكبير للتفاوض مع ملك الفرس.",
+        "جمع رفات شهداء وبنى لهم كنيسة."
+      ],
+      "intro": "تقدم المصادر ماروتا أسقف ميافرقين بوصفه أسقفًا وعالمًا خدم الكنيسة في ظروف سياسية معقدة.",
+      "feast": {
+        "month": "أمشير",
+        "day": 22,
+        "label": "22 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_22.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "العلم والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه المصادر بأنه رجل عالم فاضل، ولذلك اختاره الإمبراطور ثيؤدوسيوس الكبير للقيام بمهمة تفاوضية مع ملك الفرس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1593.html",
+                "heading": "القديس الأنبا ماروتا الأسقف",
+                "snippet": "كان ماروتا رجلًا عالمًا فاضلًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "المهمة إلى بلاد فارس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أرسله الإمبراطور إلى ملك الفرس للتفاوض بشأن هدنة بين الطرفين، فأكرمه الملك سابور.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/22-Amsheer.html",
+                "heading": "نياحة القديس ماروتا",
+                "snippet": "وقع اختيار الملك ثيؤدوسيوس لإرساله إلى ملك الفرس لمفاوضته في أمر الهدنة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "جمع رفات الشهداء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "طلب من ملك الفرس الإذن بنقل رفات الشهداء الذين استشهدوا في بلاده، فبنى لهم كنيسة وحصنًا لحفظها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1593.html",
+                "heading": "القديس الأنبا ماروتا الأسقف",
+                "snippet": "طلب من الملك أجساد القديسين الذين استشهدوا في بلاد فارس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العودة والنياحة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد إتمام مهمته عاد إلى الإمبراطور ثيؤدوسيوس، وتذكر السيرة أنه أقام بعد ذلك حتى تنيح في روما.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/22-Amsheer.html",
+                "heading": "نياحة القديس ماروتا",
+                "snippet": "عاد إلى الملك ثاؤدوسيوس وأقام إلى أن تنيح برومية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس ماروتا أسقف ميافرقين في 22 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_22.html?lang=ar",
+                "heading": "السنكسار – 22 أمشير",
+                "snippet": "نياحة القديس ماروتا أسقف ميافرقين."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا ماروتا الأسقف",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1593.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة القديس ماروتا – 22 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/22-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-23-1-23-amshir-the-martyrdom-of-st-eusebius-son-of-basilides-the-",
+      "id": "eusebius_son_of_basilides",
+      "name": "الشهيد أوساويوس ابن واسيليدس الوزير",
+      "aliases": [
+        "أوساويوس الشهيد",
+        "أوسابيوس ابن واسيليدس"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي من أسرة الوزير واسيليدس، تمسك بالإيمان المسيحي مع أقاربه ونال إكليل الشهادة في 23 أمشير.",
+      "highlights": [
+        "هو ابن القديس واسيليدس الوزير.",
+        "ارتبط اسمه بمجموعة من أقاربه الشهداء.",
+        "تذكر الكنيسة استشهاده في 23 أمشير."
+      ],
+      "intro": "تقدم المصادر سيرة أوساويوس في سياق مجموعة من الشهداء الذين رفضوا إنكار إيمانهم.",
+      "feast": {
+        "month": "أمشير",
+        "day": 23,
+        "label": "23 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والأسرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ابن القديس واسيليدس الوزير، وكان من أقاربه القديسون أبادير ويسطس وأقلاديوس وثاؤدورس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_373.html",
+                "heading": "الشهيد أوساويوس",
+                "snippet": "هو ابن القديس واسيليدس الوزير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد عودة الجنود من الحرب، رفض أوساويوس وأقاربه تقديم العبادة للأوثان وتمسكوا بإيمانهم بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/23-Amsheer.html",
+                "heading": "استشهاد القديس أوساويوس",
+                "snippet": "رفضوا جميعًا عبادة الأوثان وتمسكوا بالإيمان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية السنكسارية نفيه إلى مصر ثم استشهاده بعد ثباته على اعترافه بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_373.html",
+                "heading": "الشهيد أوساويوس",
+                "snippet": "نفي إلى مصر ونال إكليل الشهادة في 23 أمشير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أوساويوس ابن واسيليدس الوزير في 23 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_23.html?lang=ar",
+                "heading": "السنكسار – 23 أمشير",
+                "snippet": "استشهاد القديس أوساويوس ابن واسيليدس الوزير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تسلط السيرة الضوء على الثبات في الإيمان والتشجيع المتبادل بين أفراد الأسرة. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_373.html",
+                "heading": "الشهيد أوساويوس",
+                "snippet": "اجتمع مع أقاربه ليقدموا حياتهم من أجل الإيمان."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أوساويوس ابن واسيليدس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_373.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد أوساويوس – 23 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/23-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-24-1-24-amshir-the-departure-of-st-agapetus-agapius-the-bishop",
+      "id": "agapitus_bishop",
+      "name": "القديس الأنبا أغابيطوس الأسقف",
+      "aliases": [
+        "أغابيتوس الأسقف",
+        "أغابيطوس المعترف"
+      ],
+      "category": "أسقف | ناسك",
+      "summary": "أسقف قديس بدأ حياته راهبًا وناسكا، ثم خدم الكنيسة أسقفًا واشتهر بالتعليم والرعاية.",
+      "highlights": [
+        "نشأ في أسرة مسيحية في زمن دقلديانوس ومكسيميانوس.",
+        "أحب الحياة الرهبانية وخدم الشيوخ.",
+        "اختير أسقفًا بعد خدمته الكهنوتية."
+      ],
+      "intro": "تقدم المصادر أغابيطوس الأسقف بوصفه قديسًا جمع بين النسك والخدمة الرعوية.",
+      "feast": {
+        "month": "أمشير",
+        "day": 24,
+        "label": "24 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد من أبوين مسيحيين في زمن دقلديانوس ومكسيميانوس، ونشأ في تربية مسيحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_171.html",
+                "heading": "الأنبا أغابيطوس الأسقف",
+                "snippet": "ولد من أبوين مسيحيين في زمان الملكين دقلديانوس ومكسيميانوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أحب الحياة الرهبانية وكان يزور أحد الأديرة ويخدم الشيوخ، متدربًا على العبادة والنسك والسهر الروحي.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+                "heading": "نياحة القديس أغابيطوس الأسقف",
+                "snippet": "مضى إلى أحد الأديرة وخدم الشيوخ وتعلم منهم العبادة والنسك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكهنوتية والأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد عودته إلى حياة الوحدة رُسم كاهنًا، ثم اختير أسقفًا بعد نياحة أسقف بلده، ورعى شعبه بأمانة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_171.html",
+                "heading": "الأنبا أغابيطوس الأسقف",
+                "snippet": "بعد زمن رسم قسًا ثم اختير للأسقفية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان يبكت الخطاة ويهتم بتعليم الشعب، ويحث الكهنة على القيام بخدمتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+                "heading": "نياحة القديس أغابيطوس الأسقف",
+                "snippet": "كان يبكت الخطاة ويوبخ الكهنة على تركهم تعليم الشعب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس أغابيطوس الأسقف في 24 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar",
+                "heading": "السنكسار – 24 أمشير",
+                "snippet": "نياحة القديس أغابيطوس الأسقف."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا أغابيطوس الأسقف",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_171.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة القديس أغابيطوس الأسقف – 24 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-24-2-24-amshir-the-martyrdom-of-st-timothy-and-st-matthias",
+      "id": "timothy_and_matthias_amshir",
+      "name": "الشهيدان تيموثاوس بغزة ومتياس بقوص",
+      "aliases": [
+        "تيموثاوس الشهيد بغزة",
+        "متياس الشهيد بقوص"
+      ],
+      "category": "شهيدان",
+      "summary": "شهيدان تذكرهما الكنيسة معًا في 24 أمشير، أحدهما في غزة والآخر في مدينة قوص.",
+      "highlights": [
+        "تذكر الكنيسة تذكار تيموثاوس بغزة.",
+        "تذكر الكنيسة تذكار متياس بمدينة قوص.",
+        "يحفظ السنكسار تذكارهما في اليوم نفسه."
+      ],
+      "intro": "المصادر المتاحة تذكر الشهيدين في تذكار واحد موجز؛ لذلك لا نضيف تفاصيل مستقلة عن سيرتيهما دون سند إضافي.",
+      "feast": {
+        "month": "أمشير",
+        "day": 24,
+        "label": "24 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار في 24 أمشير استشهاد القديس تيموثاوس بغزة والقديس متياس بمدينة قوص.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+                "heading": "24 أمشير",
+                "snippet": "استشهاد القديس تيموثاوس بغزة والقديس متياس بمدينة قوص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تيموثاوس بغزة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار اسم تيموثاوس ويربط خدمته وشهادته بمدينة غزة، دون أن يقدم المصدر المختصر تفاصيل إضافية كافية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+                "heading": "24 أمشير",
+                "snippet": "القديس تيموثاوس بغزة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "متياس بمدينة قوص",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار اسم متياس ويربط شهادته بمدينة قوص، ولا نضيف تفاصيل أخرى لعدم توفر مصدر مستقل كافٍ في هذه المرحلة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+                "heading": "24 أمشير",
+                "snippet": "القديس متياس بمدينة قوص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا تتوفر في المصدر المختصر الذي تم التحقق منه تفاصيل عن النشأة أو الخدمة أو ظروف الاستشهاد؛ لذلك بقي الملف تعريفيًا ومقتصدًا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar",
+                "heading": "السنكسار – 24 أمشير",
+                "snippet": "تذكار الشهيدين في اليوم نفسه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار الشهيدين تيموثاوس بغزة ومتياس بقوص في 24 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar",
+                "heading": "السنكسار – 24 أمشير",
+                "snippet": "استشهاد القديس تيموثاوس بغزة والقديس متياس بمدينة قوص."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "24 أمشير – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/24-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
