@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Syntax-check inline JavaScript in index.html using Node.js."""
+"""Syntax-check inline JavaScript in root HTML pages using Node.js."""
 from __future__ import annotations
 import subprocess
 import sys
@@ -30,26 +30,29 @@ class InlineScripts(HTMLParser):
         self.parts = []
 
 def main() -> int:
-    source = Path("index.html")
-    if not source.is_file():
-        print("FAIL: index.html is missing", file=sys.stderr)
-        return 1
-    parser = InlineScripts()
-    parser.feed(source.read_text(encoding="utf-8"))
-    parser.close()
-    if not parser.scripts:
-        print("FAIL: no inline JavaScript blocks found", file=sys.stderr)
+    sources = sorted(Path(".").glob("*.html"))
+    if not sources:
+        print("FAIL: no root HTML pages found", file=sys.stderr)
         return 1
     failures = []
-    for number, (script_type, code) in enumerate(parser.scripts, 1):
-        suffix = ".mjs" if script_type == "module" else ".js"
-        with tempfile.NamedTemporaryFile("w", encoding="utf-8", suffix=suffix) as temp:
-            temp.write(code)
-            temp.flush()
-            result = subprocess.run(["node", "--check", temp.name], capture_output=True, text=True, check=False)
-        if result.returncode:
-            failures.append(f"inline script #{number}: {(result.stderr or result.stdout).strip()}")
-    print(f"Inline JavaScript blocks checked: {len(parser.scripts)}")
+    checked = 0
+    for source in sources:
+        parser = InlineScripts()
+        parser.feed(source.read_text(encoding="utf-8"))
+        parser.close()
+        for number, (script_type, code) in enumerate(parser.scripts, 1):
+            checked += 1
+            suffix = ".mjs" if script_type == "module" else ".js"
+            with tempfile.NamedTemporaryFile("w", encoding="utf-8", suffix=suffix) as temp:
+                temp.write(code)
+                temp.flush()
+                result = subprocess.run(["node", "--check", temp.name], capture_output=True, text=True, check=False)
+            if result.returncode:
+                failures.append(f"{source}: inline script #{number}: {(result.stderr or result.stdout).strip()}")
+    if not checked:
+        print("FAIL: no inline JavaScript blocks found", file=sys.stderr)
+        return 1
+    print(f"Inline JavaScript blocks checked across {len(sources)} root HTML pages: {checked}")
     if failures:
         for failure in failures:
             print(f"FAIL: {failure}", file=sys.stderr)
