@@ -1,5 +1,114 @@
 {
   "schemaVersion": 1,
-  "description": "Only images with explicit permission or verified public-domain status may be listed here.",
-  "images": []
+  "description": "صور من Wikimedia Commons فقط عندما تكون حالة الملكية العامة موثقة في صفحة الملف. تُحفظ بيانات المصدر والنسبة والترخيص بجوار كل صورة. الملفات خارج القائمة لا تُعرض.",
+  "images": [
+    {
+      "recordKey": "8-30-1-30-baramouda-the-martyrdom-of-the-great-saint-mark-the-apostle-",
+      "name": "القديس مار مرقس الرسول",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/6/67/StMarkcoptic.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:StMarkcoptic.jpg",
+      "creator": "Ldingley / Lanternix",
+      "license": "Public domain — author release",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة قبطية للقديس مار مرقس الرسول",
+      "attribution": "StMarkcoptic.jpg — Ldingley / Lanternix — released to the public domain."
+    },
+    {
+      "recordKey": "5-22-1-22-toba-the-departure-of-st-anthony-the-great-antonius",
+      "name": "القديس الأنبا أنطونيوس الكبير",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Saint_Anthony_the_Great_icon_%2816th_century%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Saint_Anthony_the_Great_icon_(16th_century).jpg",
+      "creator": "Unknown; 16th-century icon",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة تاريخية للقديس أنطونيوس الكبير",
+      "attribution": "Saint Anthony the Great icon (16th century).jpg — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "9-14-1-14-bashans-the-departure-of-st-pachomius-pakhom-the-father-of",
+      "name": "القديس الأنبا باخوميوس الكبير",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/3/39/StPakhom.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:StPakhom.jpg",
+      "creator": "Unknown",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة القديس الأنبا باخوميوس أب الشركة",
+      "attribution": "StPakhom.jpg — Wikimedia Commons — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "9-7-1-7-bashans-the-departure-of-st-athanasius-the-apostolic-the-2",
+      "name": "البابا أثناسيوس الرسولي",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Athanasius_I.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Athanasius_I.jpg",
+      "creator": "Unknown; Varna Archaeological Museum",
+      "license": "Public domain — 17th-century artwork",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة تاريخية للقديس أثناسيوس الرسولي",
+      "attribution": "Athanasius I.jpg — Varna Archaeological Museum — public-domain artwork."
+    },
+    {
+      "recordKey": "3-15-1-15-hator-the-martyrdom-of-saint-mari-mina-the-wonder-worker",
+      "name": "القديس الشهيد مار مينا العجائبي",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Menas.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Menas.jpg",
+      "creator": "Unknown; uploaded by Ghirlandajo",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة قبطية من باويط للسيد المسيح والقديس مار مينا",
+      "attribution": "Menas.jpg — 6th-century Bawit icon — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "11-3-1-3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t",
+      "name": "القديس كيرلس الكبير",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cyril_of_Alexandria.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cyril_of_Alexandria.jpg",
+      "creator": "Unknown; uploaded by Dodo78",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة تاريخية للقديس كيرلس الإسكندري",
+      "attribution": "Cyril of Alexandria.jpg — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "10-24-1-24-paona-martyrdom-of-the-great-saint-anba-moses-the-black",
+      "name": "القديس الأنبا موسى الأسود",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Moses_the_Black.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Moses_the_Black.jpg",
+      "creator": "Unknown; 13th-century fresco",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "فريسكو تاريخي للقديس الأنبا موسى الأسود",
+      "attribution": "Moses the Black.jpg — 13th-century fresco — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "8-6-2-6-baramouda-the-departure-of-st-mary-of-egypt",
+      "name": "القديسة مريم المصرية",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mary_of_Egypt.gif",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mary_of_Egypt.gif",
+      "creator": "Unknown; 18th-century icon",
+      "license": "Public Domain Mark 1.0 (PD-Art)",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة روسية تاريخية للقديسة مريم المصرية",
+      "attribution": "Mary of Egypt.gif — 18th-century icon — Public Domain Mark 1.0."
+    },
+    {
+      "recordKey": "4-23-1-23-kiahk-the-departure-of-david-the-prophet-and-king",
+      "name": "القديس داود النبي والملك",
+      "path": "https://upload.wikimedia.org/wikipedia/commons/0/0d/David-icon.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:David-icon.jpg",
+      "creator": "18th-century icon painter",
+      "license": "Public Domain Mark 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissionStatus": "public-domain-verified",
+      "alt": "أيقونة تاريخية للملك داود النبي",
+      "attribution": "David-icon.jpg — 18th-century icon — Public Domain Mark 1.0."
+    }
+  ]
 }
