@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 157);
+  assert.equal(data.profiles.length, 167);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -182,6 +182,16 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "1-4-3-4-tout-ar-3"));
   assert.ok(getSaintProfile(data, "1-5-1-5-tout-the-martyrdom-of-saint-sophia"));
   assert.ok(getSaintProfile(data, "1-5-2-5-tout-ar-2"));
+  assert.ok(getSaintProfile(data, "1-6-1-6-tout-the-departure-of-isaiah-the-prophet"));
+  assert.ok(getSaintProfile(data, "1-6-2-6-tout-the-martyrdom-of-saint-basilissa"));
+  assert.ok(getSaintProfile(data, "1-7-2-7-tout-the-departure-of-st-severianus-bishop-of-gabala"));
+  assert.ok(getSaintProfile(data, "1-7-3-7-tout-ar-3"));
+  assert.ok(getSaintProfile(data, "1-7-4-7-tout-the-martyrdom-of-sts-agathon-peter-john-amun-and-a"));
+  assert.ok(getSaintProfile(data, "1-8-1-8-tout-the-departure-of-moses-the-prophet"));
+  assert.ok(getSaintProfile(data, "1-12-3-12-tout-ar-3"));
+  assert.ok(getSaintProfile(data, "1-13-2-13-tout-the-departure-of-pope-mattheos-ii-90th-patriarch-o"));
+  assert.ok(getSaintProfile(data, "1-24-1-24-tout-the-martyrdom-of-st-quadratus-one-of-the-seventy-d"));
+  assert.ok(getSaintProfile(data, "1-25-1-25-tout-the-departure-of-jonah-the-great-prophet"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
