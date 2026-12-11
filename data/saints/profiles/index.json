@@ -1,0 +1,1383 @@
+{
+  "schemaVersion": 1,
+  "language": "ar",
+  "tradition": "Coptic Orthodox",
+  "description": "ملخصات سير مختارة، مرتبطة بتذكار سنكساري مطابق، مع مصادر لكل فقرة.",
+  "profiles": [
+    {
+      "recordKey": "8-30-1-30-baramouda-the-martyrdom-of-the-great-saint-mark-the-apostle-",
+      "id": "mark_the_evangelist",
+      "name": "القديس مار مرقس الرسول",
+      "aliases": [
+        "يوحنا الملقب مرقس",
+        "مارمرقس الإنجيلي",
+        "كاروز الديار المصرية"
+      ],
+      "category": "رسول | مبشر | شهيد",
+      "summary": "أحد رسل المسيح والإنجيليين الأربعة، وترتبط به بداية الكرازة المسيحية في الإسكندرية وتأسيس كنيستها بحسب التقليد القبطي.",
+      "highlights": [
+        "كاتب الإنجيل المعروف باسمه",
+        "كاروز الإسكندرية ومؤسس كرسيها بحسب التقليد الكنسي",
+        "استشهد في الإسكندرية بحسب السيرة الكنسية"
+      ],
+      "intro": "تعرض المصادر القبطية سيرة مرقس الرسول من نشأته وصلته بالرسل إلى خدمته في الإسكندرية واستشهاده.",
+      "feast": {
+        "month": "برمودة",
+        "day": 30,
+        "label": "30 برمودة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/30-Bermodah.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن اسمه يوحنا الملقب مرقس، وأنه وُلد في القيروان بليبيا من أبوين يهوديين من سبط لاوي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "نشأته",
+                "snippet": "وُلد القديس مرقس في القيروان"
+              }
+            }
+          ]
+        },
+        {
+          "title": "البيت الذي اجتمع فيه التلاميذ",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تربط السيرة بيت والدته مريم بأحداث العشاء الأخير واجتماع التلاميذ بعد القيامة وحلول الروح القدس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "علاقته بالسيد المسيح",
+                "snippet": "فتحت أمه بيتها ليأكل الفصح مع تلاميذه في العلية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "صلته بالرسل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الصفحة أنه كان من السبعين رسولًا، وأنه ارتبط في الخدمة ببطرس وبرنابا وبولس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "علاقته بالسيد المسيح",
+                "snippet": "كان القديس مرقس أحد السبعين رسولًا"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بدأ خدمته مع بطرس في أورشليم واليهودية، ثم رافق بولس وبرنابا في الرحلة التبشيرية الأولى بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "كرازته",
+                "snippet": "بدأ الرسول خدمته مع معلمنا بطرس الرسول"
+              }
+            }
+          ]
+        },
+        {
+          "title": "إنجيله وتعليمه",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنسب إليه الكنيسة كتابة الإنجيل المعروف باسمه، وتذكر السيرة ارتباطه بالقداس المعروف باسم القداس الكيرلسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "إنجيله",
+                "snippet": "القديس مرقس هو كاتب الإنجيل الذي يحمل اسمه"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة في الإسكندرية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تربط السيرة كرازته بمدينة الإسكندرية وبنشأة جماعة مسيحية فيها، ثم بإنشاء المدرسة اللاهوتية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "إنشاء المدرسة اللاهوتية",
+                "snippet": "للقديس مرقس الرسول الفضل في إنشاء المدرسة اللاهوتية بالإسكندرية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن مرقس أكمل خدمته في الإسكندرية ونال إكليل الشهادة في أواخر شهر برمودة سنة 68م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+                "heading": "كرازته",
+                "snippet": "في اليوم التالي أعاد الوثنيون الكرَّة حتى فاضت روحه"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس مرقس الرسول والشهيد",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1648.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "استشهاد مارمرقس الرسول اول باباوات الاسكندرية (30 برمودة)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/30-Bermodah.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-22-1-22-toba-the-departure-of-st-anthony-the-great-antonius",
+      "id": "anthony_the_great",
+      "name": "القديس الأنبا أنطونيوس الكبير",
+      "aliases": [
+        "أب الرهبان",
+        "أنطونيوس المصري"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "من أبرز آباء الرهبنة المصرية، وتصفه المصادر القبطية بأنه أب الأسرة الرهبانية وأحد أهم مؤسسي الحركة الرهبانية في العالم.",
+      "highlights": [
+        "أب الرهبنة في التقليد القبطي",
+        "عاش حياة الوحدة في برية مصر",
+        "تتلمذ على سيرته أجيال من الرهبان"
+      ],
+      "intro": "تقدم السيرة أنطونيوس بوصفه أبًا للحياة الرهبانية، وتعرض دعوته للنسك وخدمته للرهبان والكنيسة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 22,
+        "label": "22 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/22-Topah.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وُلد أنطونيوس في قمن العروس ببني سويف نحو سنة 251م من والدين ميسورين، وتغير اتجاه حياته بعد وفاة والده.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "وُلد القديس في بلدة قمن العروس التابعة لبني سويف"
+              }
+            }
+          ]
+        },
+        {
+          "title": "دعوة الإنجيل",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه سمع في الكنيسة دعوة الإنجيل إلى ترك الممتلكات وتوزيعها على الفقراء واتباع المسيح، فاعتبرها دعوة شخصية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "سمع الإنجيل يقول"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة في البرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اتجه إلى البرية وسكن مغارة بجبل القلزم، ممارسًا حياة الوحدة والنسك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "سكن في مغارة على جبل القلزم"
+              }
+            }
+          ]
+        },
+        {
+          "title": "إرشاد التلاميذ",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "مع ميله إلى الوحدة، كان يستقبل من يطلبون الإرشاد، ثم يعود إلى خلوته بعد خدمتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "جاءوا إليه يشتاقون إلى التدرب على يديه"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة نزوله إلى الإسكندرية لمساندة البابا أثناسيوس والمعترفين، بما يوضح ارتباط نسكه بخدمة الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "نزل إلى البابا أثناسيوس الرسولي"
+              }
+            }
+          ]
+        },
+        {
+          "title": "علاقته بآباء الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الصفحة إرشاده لمقاريوس الكبير وتقديره لباخوميوس مؤسس نظام الشركة، وتورد أن عمره بلغ 105 أعوام.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+                "heading": "القديس انطونيوس الكبير أب الرهبان",
+                "snippet": "تلمذ القديس مقاريوس الكبير"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس أنطونيوس الكبير أب الرهبان",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_332.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نياحة القديس العظيم انبا انطونيوس اب جميع الرهبان (22 طوبة)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/22-Topah.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-14-1-14-bashans-the-departure-of-st-pachomius-pakhom-the-father-of",
+      "id": "pachomius_the_great",
+      "name": "القديس الأنبا باخوميوس الكبير",
+      "aliases": [
+        "الأنبا باخوم",
+        "أب الشركة"
+      ],
+      "category": "راهب | مؤسس نظام الشركة الرهبانية",
+      "summary": "أحد كبار آباء الرهبنة المصرية، ارتبط اسمه بتأسيس نظام الحياة الرهبانية المشتركة وتنظيم حياة الجماعة داخل الأديرة.",
+      "highlights": [
+        "أب نظام الشركة الرهبانية",
+        "وُلد في صعيد مصر نحو 292م بحسب السيرة",
+        "أسس أديرة ونظم حياة الرهبان"
+      ],
+      "intro": "توضح السيرة انتقال باخوميوس من النشأة الصعيدية إلى تأسيس نظام الشركة الرهبانية وانتشار الأديرة.",
+      "feast": {
+        "month": "بشنس",
+        "day": 14,
+        "label": "14 بشنس",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/14-Bashans.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وُلد باخوميوس في الصعيد الأعلى نحو سنة 292م من والدين وثنيين، وتذكر السيرة نفوره المبكر من العبادة الوثنية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "نشأته",
+                "snippet": "وُلد بالصعيد الأقصى من والدين وثنيين"
+              }
+            }
+          ]
+        },
+        {
+          "title": "قبول المسيحية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "خلال خدمته العسكرية تأثر بما رآه من محبة أهل إسنا، ووعد أن يصير مسيحيًا إن عاد سالمًا، ثم نال المعمودية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "نشأته",
+                "snippet": "قرر أن يصير مسيحيًا إن عاد سالمًا"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلمذة على الأنبا بلامون",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد فترة خدمة في القرية اتجه إلى الراهب بلامون وطلب أن يقبله تلميذًا، فاختبره ثم قبله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "مع الأنبا بلامون",
+                "snippet": "وسأله أن يقبله تلميذًا له"
+              }
+            }
+          ]
+        },
+        {
+          "title": "تأسيس نظام الشركة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة ظهور ملاك له في طبانسين وتسليمه لوحًا يتضمن المبادئ الأساسية لنظام الشركة الرهبانية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "تأسيس نظام الشركة",
+                "snippet": "ظهر له ملاك، وطلب منه أن يقيم ديرًا هناك"
+              }
+            }
+          ]
+        },
+        {
+          "title": "انتشار الأديرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أسس أول دير في طبانسين نحو سنة 318م، ثم توسع النظام حتى ضم أديرة ورهبانًا كثيرين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "تأسيس نظام الشركة",
+                "snippet": "أسس القديس باخوميوس أول دير له حوالي عام 318 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ملامح التعليم الرهباني",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جمع النظام بين الصلاة الجماعية والعمل اليدوي والطاعة والتنظيم، وامتد أثره إلى رهبان من خلفيات مختلفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "أهم ملامح هذا النظام",
+                "snippet": "وكان العمل جزءًا أساسيًا من الحياة الروحية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "النياحة والأثر",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن وباءً انتشر في الصعيد، وأن باخوميوس تنيح بسببه سنة 348م، ثم انتشر نظامه في الشرق والغرب.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+                "heading": "نياحته",
+                "snippet": "تنيَّح بسبب هذا الوباء القديس باخوميوس"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس باخوميوس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_441.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نياحة أنبا باخوم أب الشركة (14 بشنس)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/14-Bashans.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-7-1-7-bashans-the-departure-of-st-athanasius-the-apostolic-the-2",
+      "id": "athanasius_the_apostolic",
+      "name": "البابا أثناسيوس الرسولي",
+      "aliases": [
+        "أثناسيوس الكبير",
+        "البابا العشرون",
+        "حامي الإيمان"
+      ],
+      "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+      "summary": "البطريرك العشرون للكنيسة القبطية، واشتهر بدفاعه عن الإيمان بألوهية المسيح في مواجهة الفكر الأريوسي.",
+      "highlights": [
+        "البابا العشرون",
+        "شارك في مجمع نيقية بحسب سيرته",
+        "من أبرز المدافعين عن الإيمان النيقاوي"
+      ],
+      "intro": "تجمع السيرة بين تكوين أثناسيوس اللاهوتي وخدمته البطريركية ودفاعه عن الإيمان النيقاوي وسط فترات النفي والعودة.",
+      "feast": {
+        "month": "بشنس",
+        "day": 7,
+        "label": "7 بشنس",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/07-Bashans.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن أثناسيوس وُلد غالبًا في صعيد مصر من عائلة وثنية، ثم انتقلت أسرته إلى الإسكندرية حيث تعرف إليه البابا ألكسندروس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "نشأته",
+                "snippet": "وُلد أثناسيوس غالبًا في صعيد مصر"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التكوين العلمي واللاهوتي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اهتم بالدراسة العلمية والفلسفية والأدبية والقانونية، إلى جانب الدراسات الإنجيلية واللاهوتية على أساس آبائي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "نشأته",
+                "snippet": "ركز بالأكثر على الدراسة العلمية والفلسفية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "مجمع نيقية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "شارك في مجمع نيقية سنة 325م، وتعرض السيرة دفاعه عن ألوهية المسيح ووحدته في الجوهر مع الآب.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "في مجمع نقية (سنة 325 م.)",
+                "snippet": "مؤكدًا أنه واحد مع الآب في الجوهر"
+              }
+            }
+          ]
+        },
+        {
+          "title": "البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رُسم أسقفًا على الإسكندرية وبابا للكرازة المرقسية بعد نياحة البابا ألكسندروس، وهو شاب في نحو الثلاثين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "بابا الإسكندرية",
+                "snippet": "سيم أسقفًا على الإسكندرية وبابا للكرازة"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان وفترات النفي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصف السيرة سنوات طويلة من مقاومة الأريوسيين وما تبعها من نفي، مع استمرار أثناسيوس في الكتابة والرعاية من خارج الإسكندرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "مقاومة الأريوسيين",
+                "snippet": "بقى حوالي أربعين عامًا لا يعرف طعم الراحة"
+              }
+            }
+          ]
+        },
+        {
+          "title": "العودة والرعاية الأخيرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد فترات نفي متكررة عاد إلى كرسيه، وعقد مجمعًا بالإسكندرية وواصل الدفاع عن قانون الإيمان حتى نياحته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+                "heading": "مقاومة الأريوسيين",
+                "snippet": "رجع البابا إلى الإسكندرية حيث عقد مجمعًا"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس أثناسيوس الرسولي البابا العشرون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_97.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نياحة البابا أثناسيوس الرسولى الـ20 (7 بشنس)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/07-Bashans.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-15-1-15-hator-the-martyrdom-of-saint-mari-mina-the-wonder-worker",
+      "id": "mina_the_wonderworker",
+      "name": "القديس الشهيد مار مينا العجائبي",
+      "aliases": [
+        "مارمينا",
+        "مينا المصري",
+        "مار مينا العجائبي"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد مصري مشهور في الكنيسة القبطية، ارتبط اسمه بمريوط وبالدير المعروف باسمه، ويُحتفل بتذكاره في 15 هاتور.",
+      "highlights": [
+        "تذكار استشهاده 15 هاتور",
+        "من أشهر الشهداء المصريين",
+        "ارتبط اسمه بمنطقة مريوط وديره"
+      ],
+      "intro": "تعرض السيرة نشأة مينا وخدمته العسكرية واختياره الحياة النسكية ثم اعترافه بالمسيح واستشهاده.",
+      "feast": {
+        "month": "هاتور",
+        "day": 15,
+        "label": "15 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/15-Hatoor.html"
+      },
+      "sections": [
+        {
+          "title": "الميلاد والأسرة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تربط السيرة ميلاده بنقيوس وبقصة صلاة والدته التي استجيبت لها، ومنها جاء اسمه مينا المرتبط بكلمة آمين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "ابن الموعد",
+                "snippet": "فدعته مينا أي آمين"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التربية والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن والده اهتم بتربيته على تعاليم الكنيسة ومحبة الكتاب المقدس، وأنه فقد والديه في سن مبكرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "نشأته",
+                "snippet": "هذبه بتعاليم الكنيسة بروح إنجيلية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عُيّن ضابطًا في الجيش وهو في الخامسة عشرة، ثم ترك الخدمة بعد سنوات ليتفرغ للحياة النسكية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "نشأته",
+                "snippet": "عُيّن وهو في الخامسة عشر من عمره ضابطًا في الجيش"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وزع أمواله وترك الجيش سنة 303م متجهًا إلى البرية للصلاة والعبادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "رهبنته",
+                "snippet": "ترك خدمة الجيش بعد ثلاث سنوات"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف العلني",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "عاد من البرية إلى المدينة في مناسبة عامة وأعلن إيمانه بالمسيح، ورفض الرجوع عنه رغم محاولات إقناعه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "في ساحة الاحتفال",
+                "snippet": "أعلن الراهب إيمانه بشجاعة"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد وتذكار الكنيسة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أن استشهاده كان في 15 هاتور نحو سنة 309م، وأن جسده دُفن بإكرام ثم ارتبط اسمه بموضع مريوط.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+                "heading": "في ساحة الاحتفال",
+                "snippet": "تمت شهادته في اليوم الخامس عشر من شهر هاتور"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد مارمينا العجائبي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1773.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "استشهاد القديس مارمينا العجايبى (15 هاتور)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/15-Hatoor.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-30-1-30-amshir-abba-kyrillos-the-sixth-the-116th-pope-of-alexandr",
+      "id": "cyril_vi",
+      "name": "البابا كيرلس السادس",
+      "aliases": [
+        "البابا كيرلس السادس",
+        "القمص مينا المتوحد",
+        "البابا رقم 116"
+      ],
+      "category": "بابا الإسكندرية | قديس",
+      "summary": "البابا السادس عشر بعد المائة للكنيسة القبطية، عُرف بحياة الصلاة والوحدة، وخدم الكنيسة في مرحلة مهمة من تاريخها الحديث.",
+      "highlights": [
+        "البابا رقم 116",
+        "تولى الكرسي البابوي سنة 1959",
+        "شهد عهده استرجاع رفات مار مرقس سنة 1986 بحسب السيرة المنشورة"
+      ],
+      "intro": "تتناول السيرة حياة عازر من نشأته ورهبنته إلى رئاسته لدير الأنبا صموئيل ثم جلوسه على كرسي الإسكندرية وخدمته.",
+      "feast": {
+        "month": "أمشير",
+        "day": 30,
+        "label": "30 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/30-Amsheer.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وُلد عازر سنة 1902م في أسرة تقية، وأتم دراسته وعمل في شركة ملاحة قبل أن يقرر دخول الرهبنة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "نشأته",
+                "snippet": "وُلد الطفل عازر في 2 أغسطس سنة 1902 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دخل دير البراموس سنة 1927م، ورُسم راهبًا سنة 1928م باسم مينا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "رهبنته",
+                "snippet": "دخل دير البراموس بتوصية من المطران"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكهنوتية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رُسم قسًا سنة 1931م، وواصل الصلوات اليومية واهتم بقراءة سير الآباء وكتاباتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "سيامته قسًا",
+                "snippet": "رُسِم قسًا الأحد 18 يوليو 1931 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حياة الوحدة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد سنوات من الرهبنة انتقل إلى حياة الوحدة في مغارة، ثم أقام في طاحونة بمصر القديمة للصلاة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "حياة الوحدة",
+                "snippet": "غادر الدير إلى مغارة للتوحد"
+              }
+            }
+          ]
+        },
+        {
+          "title": "رئاسة الدير والبابوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تولى رئاسة دير الأنبا صموئيل، ثم اختير بابا للإسكندرية سنة 1959م، وفتح أبوابه لخدمة الشعب.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "رئيس دير الأنبا صموئيل المعترف",
+                "snippet": "أصبح القس مينا المتوحد رئيسًا لدير الأنبا صموئيل القلموني"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية والنياحة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة اهتمامه بتعمير الأديرة والكنائس واسترجاع رفات مارمرقس، ثم نياحته في 9 مارس 1971م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "heading": "نياحته",
+                "snippet": "في 9 مارس سنة 1971 م."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة البابا الأنبا كيرلس السادس (30 أمشير)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/30-Amsheer.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نشأته",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-3-1-3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t",
+      "id": "cyril_of_alexandria",
+      "name": "القديس كيرلس الكبير",
+      "aliases": [
+        "كيرلس عمود الدين",
+        "البابا كيرلس الأول",
+        "كيرلس الإسكندري"
+      ],
+      "category": "بابا الإسكندرية | أب من آباء الكنيسة",
+      "summary": "البابا الرابع والعشرون للإسكندرية، ومن أبرز آباء الكنيسة ولاهوتييها، ارتبط اسمه بالدفاع عن الإيمان المستقيم في مواجهة نسطور.",
+      "highlights": [
+        "البابا الرابع والعشرون",
+        "قاد مجمع أفسس سنة 431م بحسب سيرته",
+        "اشتهر بلقب عمود الدين"
+      ],
+      "intro": "يُعد القديس كيرلس الكبير من أبرز آباء الإسكندرية، وتُعرف كتاباته بدورها في شرح الإيمان المسيحي والدفاع عنه.",
+      "feast": {
+        "month": "أبيب",
+        "day": 3,
+        "label": "3 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/03-Abeeb.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد ما بين سنتي 375 و380م، وتلقى علومًا كلاسيكية ولاهوتية في الإسكندرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                "heading": "",
+                "snippet": "وُلد كيرلس ما بين سنتي 375 و380 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "البابوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على كرسي الإسكندرية في 21 بابة سنة 412م، خلفًا للبابا ثيؤفيلس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                "heading": "",
+                "snippet": "فجلس على الكرسي في 21 بابة"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ارتبط اسمه بمجمع أفسس سنة 431م وبالدفاع عن لقب والدة الإله، في سياق الرد على تعليم نسطور.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                "heading": "",
+                "snippet": "قاد إلى عقد المجمع المسكوني الثاني في أفسس عام 431"
+              }
+            }
+          ]
+        },
+        {
+          "title": "النياحة والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه تنيح في 3 أبيب سنة 444م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+                "heading": "",
+                "snippet": "تنيح بسلام في 3 أبيب"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس كيرلس عمود الدين – البابا كيرلس الكبير",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1492.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نياحة القديس كيرلس عمود الدين البابا الـ24 (3 أبيب)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/03-Abeeb.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-13-2-13-toba-the-martyrdom-of-st-demiana",
+      "id": "demiana_the_martyr",
+      "name": "القديسة دميانة",
+      "aliases": [
+        "الشهيدة دميانة",
+        "دميانة والأربعون عذراء"
+      ],
+      "category": "شهيدة | عذراء",
+      "summary": "شهيدة مصرية تكرمها الكنيسة القبطية مع الأربعين عذراء اللواتي ارتبطن بسيرتها، وتُذكر سيرتها في السنكسار والتراث الكنسي.",
+      "highlights": [
+        "تذكارها 13 طوبة بحسب سيرتها المنشورة",
+        "ترتبط سيرتها بالأربعين عذراء",
+        "من الشهيدات المعروفات في التقليد القبطي"
+      ],
+      "intro": "تقدم السيرة دميانة بوصفها عذراء كرست حياتها للعبادة، وشجعت والدها على الرجوع إلى الإيمان، ثم استشهدت مع العذارى.",
+      "feast": {
+        "month": "طوبة",
+        "day": 13,
+        "label": "13 طوبة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/13-Topah.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وُلدت دميانة من أبوين مسيحيين تقيين في أواخر القرن الثالث، وكان والدها واليًا على البرلس والزعفران.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "نشأتها",
+                "snippet": "وُلدت من أبوين مسيحيين تقيين في أواخر القرن الثالث"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التكريس والبتولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنها أعلنت رغبتها في حياة البتولية وهي في الثامنة عشرة، وطلبت مكانًا تنفرد فيه للعبادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "بناء قصر لها",
+                "snippet": "في سن الثامنة عشر كشفت عن عزمها على حياة البتولية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "جماعة العذارى",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "عاشت دميانة مع أربعين عذراء نذرن البتولية، واشتركن في الصلاة والتسبيح والحياة النسكية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "بناء قصر لها",
+                "snippet": "اجتمع حولها أربعون من العذارى اللواتي نذرن البتولية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "مساندة والدها",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "عندما علمت أن والدها ضعف أمام الاضطهاد، واجهته ونصحته بالرجوع إلى الإيمان، وتذكر السيرة أنه عاد واعترف بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "سقوط والدها",
+                "snippet": "ضعف أبوها مرقس وبخر للأوثان"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف والثبات",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "رفضت دميانة دعوة الوالي إلى ترك إيمانها، وأعلنت تمسكها بالمسيح هي والعذارى اللواتي معها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "شركة آلام مع المسيح",
+                "snippet": "وأنا ومن معي مستعدات أن نموت من أجل اسمه"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أن دميانة والعذارى نلن إكليل الشهادة في 13 طوبة، وأن جسدها بقي في كنيستها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "heading": "شركة آلام مع المسيح",
+                "snippet": "وكان ذلك في 13 طوبة"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديسة دميانة (13 طوبة)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/13-Topah.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نشأتها",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "10-24-1-24-paona-martyrdom-of-the-great-saint-anba-moses-the-black",
+      "id": "moses_the_black",
+      "name": "القديس الأنبا موسى الأسود",
+      "aliases": [
+        "موسى الحبشي",
+        "موسى القوي"
+      ],
+      "category": "راهب | ناسك | شهيد",
+      "summary": "من آباء البرية الذين تقدم الصفحة سيرتهم من الإيمان والرهبنة إلى الاستشهاد.",
+      "highlights": [
+        "من آباء البرية",
+        "تتناول سيرته التوبة والرهبنة",
+        "تصفه الصفحة بالشهيد"
+      ],
+      "intro": "تسرد السيرة انتقال موسى من حياة بعيدة عن الإيمان إلى التوبة والرهبنة والكهنوت، ثم استشهاده في الإسقيط.",
+      "feast": {
+        "month": "بؤونة",
+        "day": 24,
+        "label": "24 بؤونة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/24-Bawoonah.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أن تفاصيل حياته قبل التوبة قليلة، وأنه عاش حياة مضطربة قبل توجهه إلى البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "نشأته",
+                "snippet": "نكاد لا نعرف شيئًا عن ماضيه قبل توبته"
+              }
+            }
+          ]
+        },
+        {
+          "title": "طلب معرفة الله",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أنه طلب أن يعرف الإله الحقيقي، فُوجّه إلى رهبان برية شيهيت وذهب إلى الأنبا إيسيذوروس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "إيمانه بالسيد المسيح",
+                "snippet": "يرشده أن يذهب إلى هذه البرية ليلتقي برهبان"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التوبة والمعمودية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "اعترف بخطاياه أمام مرشده، ثم اصطحبه إلى الأنبا مقاريوس الذي علمه ومنحه نعمة العماد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "إيمانه بالسيد المسيح",
+                "snippet": "ثم منحه نعمة العماد"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية والجهاد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد قبوله الرهبنة عاش في قلاية منفردة، وجاهد في الصلاة والنسك، وكان مرشده يوجهه إلى الاتضاع والاعتدال.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "جهاده",
+                "snippet": "عاش فيها مثابرًا على الجهاد الروحي"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكهنوت",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن موسى رُسم قسًا بالإسكندرية، وأنه صار أبًا ومرشدًا لجماعة من الرهبان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "رسامته قسًا",
+                "snippet": "تمت رسامته قسًا بمدينة الإسكندرية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه أكمل جهاده في 24 بؤونة سنة 408م ونال إكليل الشهادة، وتصفه بأنه أول شهيد في الإسقيط.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "heading": "استشهاده",
+                "snippet": "أكمل الأنبا موسى سعيه وجهاده"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديس أنبا موسى الأسود (24 بؤونة)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/24-Bawoonah.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "نشأته",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "8-6-2-6-baramouda-the-departure-of-st-mary-of-egypt",
+      "id": "mary_of_egypt",
+      "name": "القديسة مريم المصرية",
+      "aliases": [
+        "مريم التائبة"
+      ],
+      "category": "قديسة | ناسكة",
+      "summary": "قديسة ارتبطت سيرتها بالتوبة العميقة والحياة النسكية في البرية.",
+      "highlights": [
+        "مصرية من الإسكندرية بحسب سيرتها",
+        "تُذكر في التقليد النسكي",
+        "ارتبطت سيرتها بالتوبة"
+      ],
+      "intro": "تقدم السيرة مريم المصرية من رواية لقائها بالأنبا زوسيما إلى توبتها وحياتها في البرية وتناولها من الأسرار ونياحتها.",
+      "feast": {
+        "month": "برمودة",
+        "day": 6,
+        "label": "6 برمودة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/06-Bermodah.html"
+      },
+      "sections": [
+        {
+          "title": "الإطار التاريخي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تضع السيرة حياتها في القرن الرابع الميلادي، وتذكر أن الأنبا زوسيما هو الراهب الذي حفظ روايتها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "زوسيما في دير قرب نهر الأردن",
+                "snippet": "عاشت في القرن الرابع الميلادي"
+              }
+            }
+          ]
+        },
+        {
+          "title": "لقاؤها بالأنبا زوسيما",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن زوسيما التقى بها في البرية قرب نهر الأردن، وطلبت منه أن يسترها ويباركها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "رؤيته مريم المصرية",
+                "snippet": "اترك لها رداءك لتستتر به وأعطها بركتك"
+              }
+            }
+          ]
+        },
+        {
+          "title": "رواية حياتها",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "قالت لزوسيما إنها مصرية من الإسكندرية، وروت له انتقالها إلى أورشليم ثم ما قادها إلى التوبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "القديسة تروي قصتها",
+                "snippet": "قالت أنها مصرية من الإسكندرية"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التوبة والاعتزال",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنها طلبت شفاعة العذراء ووعدت بترك حياتها السابقة، ثم عبرت الأردن واتجهت إلى البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "القديسة تروي قصتها",
+                "snippet": "طلبت شفاعة العذراء من كل قلبها"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة في البرية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر روايتها أنها قضت سنوات طويلة في البرية، وعاشت على ما توفر لها، وكانت تصلي وتتلو المزامير.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "محاربتها",
+                "snippet": "وكانت قد أمضت به 45 سنة"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التناول والنياحة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "طلبت من زوسيما أن يحضر إليها الأسرار المقدسة، ثم تذكر السيرة أنه وجدها قد تنيحت في العام التالي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "heading": "نياحتها",
+                "snippet": "تنيحت بالليل بعد تناولها من الأسرار المقدسة"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة مريم المصرية السائحة (6 برمودة)",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/06-Bermodah.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "زوسيما في دير قرب نهر الأردن",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+          "site": "st-takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-23-1-23-kiahk-the-departure-of-david-the-prophet-and-king",
+      "id": "david_the_prophet",
+      "name": "القديس داود النبي والملك",
+      "aliases": [
+        "داود بن يسى",
+        "النبي داود"
+      ],
+      "category": "نبي | ملك",
+      "summary": "نبي وملك من بيت لحم، وتربط السيرة الكنسية اسمه بالمزامير وبفضائل الاتضاع والعدل.",
+      "highlights": [
+        "من سبط يهوذا وبيت لحم",
+        "اختاره صموئيل ومسحه ملكًا",
+        "ينسب إليه سفر المزامير في التقليد الكنسي"
+      ],
+      "intro": "يجمع هذا السجل بين نص السنكسار القبطي وفصول كتاب داود النبي والملك للأنبا بيشوي، مع الاقتصار على ما ورد في الصفحات المفتوحة.",
+      "feast": {
+        "month": "كيهك",
+        "day": 23,
+        "label": "23 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يذكر السنكسار أن داود بن يسى كان من سبط يهوذا ومن بيت لحم، وأنه صار ثاني ملوك بني إسرائيل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                "heading": "نياحة داود النبى والملك",
+                "snippet": "وكان من سبط يهوذا من بيت لحم"
+              }
+            }
+          ]
+        },
+        {
+          "title": "المسح ملكًا",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تشرح رواية الأنبا بيشوي أن داود كان أصغر إخوته، وأن صموئيل جاء إلى بيت لحم لمسحه ملكًا باختيار الله.",
+              "evidence": {
+                "url": "https://st-takla.org/books/anba-bishoy/david/king.html",
+                "heading": "مسح داود ملكًا",
+                "snippet": "كان لداود سبعة إخوة وهو الثامن"
+              }
+            }
+          ]
+        },
+        {
+          "title": "مواجهة جليات",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يصف فصل الأنبا بيشوي بداية مواجهة جليات، ويذكر أن المحيطين لم يلتفتوا إلى داود في البداية لصغر سنه.",
+              "evidence": {
+                "url": "https://st-takla.org/books/anba-bishoy/david/goliath.html",
+                "heading": "في حربه مع جليات",
+                "snippet": "لم يلتفت إليه أحد أو يعتبره"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الملك والعدل",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يصف السنكسار داود بأنه ثاني ملوك بني إسرائيل، ويبرز طهارة قلبه ووداعته وعدم انتقامه من شاول.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                "heading": "نياحة داود النبى والملك",
+                "snippet": "ولطهارة قلبه ووداعته تغلب علي شاول الملك"
+              }
+            }
+          ]
+        },
+        {
+          "title": "الصلاة والمزامير",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "ينسب السنكسار إلى داود سفر المزامير، ويقدمه كنصوص صلاة وتعليم روحي في حياة الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                "heading": "نياحة داود النبى والملك",
+                "snippet": "وتنبأ بسفر المزأمير المنسوب له"
+              }
+            }
+          ]
+        },
+        {
+          "title": "التواضع",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يعرض فصل بئر بيت لحم موقفًا يبرز احترام داود لتعب رجاله، ورفضه أن ينتفع بما اعتبره ثمينًا بسبب مخاطرتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/books/anba-bishoy/david/beth.html",
+                "heading": "بئر بيت لحم",
+                "snippet": "فلم يشأ أن يشربه بل سكبَه للرب"
+              }
+            }
+          ]
+        },
+        {
+          "title": "النياحة والتذكار",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يذكر السنكسار أن داود عاش سبعين سنة، ويُقرأ تذكاره في 23 كيهك بحسب الصفحة السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                "heading": "نياحة داود النبى والملك",
+                "snippet": "وكانت حياة داود سبعين سنة"
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "كتاب داود النبي والملك - الأنبا بيشوي",
+          "url": "https://st-takla.org/books/anba-bishoy/david/index.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "مسح داود ملكًا - كتاب داود النبي والملك",
+          "url": "https://st-takla.org/books/anba-bishoy/david/king.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "في حربه مع جليات - كتاب داود النبي والملك",
+          "url": "https://st-takla.org/books/anba-bishoy/david/goliath.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "بئر بيت لحم - كتاب داود النبي والملك",
+          "url": "https://st-takla.org/books/anba-bishoy/david/beth.html",
+          "site": "st-takla.org"
+        },
+        {
+          "title": "23 كيهك - السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+          "site": "st-takla.org"
+        }
+      ]
+    }
+  ]
+}
