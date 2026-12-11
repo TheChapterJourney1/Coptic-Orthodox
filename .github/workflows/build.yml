@@ -2,7 +2,7 @@ name: build-pages
 
 on:
   push:
-    branches: [main, "audit/**"]
+    branches: [main, "audit/**", "feature/**"]
     paths:
       - index.html
       - optimize_hero.py
@@ -11,6 +11,10 @@ on:
       - validate_bible.py
       - validate_javascript.py
       - data/bible/**
+      - data/saints/**
+      - js/features/saints/**
+      - tests/saints-calendar.test.mjs
+      - tools/saints_calendar_check.py
       - assets/**
       - section/**
       - capsule/**
@@ -39,6 +43,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - name: Install image optimization dependency
         run: python -m pip install Pillow
       - name: Generate responsive hero image
@@ -47,6 +54,10 @@ jobs:
         run: python validate_bible.py
       - name: Check inline JavaScript syntax
         run: python validate_javascript.py
+      - name: Validate saints calendar data
+        run: python tools/saints_calendar_check.py
+      - name: Test saints calendar logic
+        run: node --test tests/saints-calendar.test.mjs
       - name: Generate SEO pages, sitemap, and robots.txt
         run: python build_pages.py
       - name: Run automated SEO verification gate
