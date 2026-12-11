@@ -54,12 +54,12 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "11-19-1-19-epep-the-martyrdom-of-st-pantaleemon-the-physician"));
   assert.ok(getSaintProfile(data, "11-28-1-28-epep-the-departure-of-st-mary-magdalene"));
   assert.ok(getSaintProfile(data, "11-24-1-24-epep-the-martyrdom-of-st-apanoub"));
-  assert.ok(getSaintProfile(data, "11-6-1-6-epep-the-departure-of-st-olympas-the-apostle"));
-  assert.ok(getSaintProfile(data, "11-9-1-9-epep-the-departure-of-st-simon-cleophas-the-apostle"));
-  assert.ok(getSaintProfile(data, "11-9-2-9-epep-the-departure-of-pope-celadion-9th-pope-of-alexandri"));
-  assert.ok(getSaintProfile(data, "11-14-3-14-epep-the-departure-of-st-peter-v-83rd-pope-of-alexandria"));
+  assert.ok(getSaintProfile(data, "11-6-1-6-epep-the-martyrdom-of-st-aoulimpas-the-apostle"));
+  assert.ok(getSaintProfile(data, "11-9-1-9-epep-the-martyrdom-of-st-simon-cleophas-the-apostle"));
+  assert.ok(getSaintProfile(data, "11-9-2-9-epep-the-departure-of-st-cladianus-celadion-the-ninth-p"));
+  assert.ok(getSaintProfile(data, "11-14-3-14-epep-the-departure-of-st-peter-the-fifth-83rd-patriarch"));
   assert.ok(getSaintProfile(data, "11-23-1-23-epep-the-martyrdom-of-st-longinus-the-soldier"));
-  assert.ok(getSaintProfile(data, "11-26-2-26-epep-the-departure-of-st-timothy-i-22nd-pope-of-alexandri"));
+  assert.ok(getSaintProfile(data, "11-26-2-26-epep-repose-of-timothy-i-pope-of-alexanderia"));
   assert.ok(getSaintProfile(data, "4-2-1-2-kiahk-the-departure-of-the-saint-abba-hor-the-monk"));
   const hermina = getSaintProfile(data, "4-2-2-2-kiahk-ar-2");
   assert.ok(hermina.scriptureReferences.some(item => item.reference === "مرقس 10:29-30"));
