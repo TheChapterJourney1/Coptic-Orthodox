@@ -5298,6 +5298,448 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "4-1-4-1-kiahk-ar-4",
+      "id": "pope_yoannis_iii",
+      "name": "البابا يوأنس الثالث البابا الأربعون",
+      "aliases": [
+        "يوحنا الثالث",
+        "البابا يوأنس الثالث"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الأربعون للكنيسة القبطية، اختير بعد نياحة البابا أغاثون سنة 673م بحسب المصادر.",
+      "highlights": [
+        "كان سكرتيرًا للبابا أغاثون.",
+        "اختير بطريركًا بعد نياحة سلفه.",
+        "تذكر الكنيسة نياحته في 1 كيهك."
+      ],
+      "intro": "تقدم المصادر سيرة البابا يوأنس الثالث من خدمته قبل البطريركية إلى رعايته للكنيسة.",
+      "feast": {
+        "month": "كيهك",
+        "day": 1,
+        "label": "1 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar#4"
+      },
+      "sections": [
+        {
+          "title": "خدمته قبل البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان سكرتيرًا للبابا أغاثون، وأحبه الشعب والإكليروس لخدمته لهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1950.html",
+                "heading": "سيامته بطريركًا",
+                "snippet": "اختيار يوأنس سكرتير البابا الراحل ليخلفه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا أغاثون سنة 673م اتفقت كلمة الشعب والإكليروس على اختيار يوأنس خلفًا له.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1950.html",
+                "heading": "سيامته بطريركًا",
+                "snippet": "اتفق الشعب والإكليروس على اختيار يوأنس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تعرض السيرة مواقف من خدمته ورعايته للكنيسة في ظروف سياسية وكنسية صعبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1950.html",
+                "heading": "أعماله الرعوية",
+                "snippet": "تتضمن السيرة أعماله الرعوية ومواقفه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا يوأنس الثالث في 1 كيهك.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar",
+                "heading": "السنكسار – 1 كيهك",
+                "snippet": "نياحة البابا يوأنس الثالث."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود الرواية التاريخية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اعتمد هذا الملف على المعلومات التي تسندها سيرة البابا وسجل السنكسار، ولم يضف تفاصيل غير موثقة عن الأحداث المختلف عليها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1950.html",
+                "heading": "البابا يوأنس الثالث",
+                "snippet": "السيرة التاريخية للبابا يوأنس الثالث."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس يوأنس الثالث البابا الأربعون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1950.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-16-2-16-toba-the-departure-of-st-john-iv-48th-pope-of-alexandri",
+      "id": "pope_yoannis_iv",
+      "name": "البابا يوأنس الرابع البابا الثامن والأربعون",
+      "aliases": [
+        "يوحنا الرابع",
+        "البابا يوأنس الرابع"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثامن والأربعون للكنيسة القبطية، خدم الكرسي المرقسي في القرن الثامن.",
+      "highlights": [
+        "كان من أبناء دير أبي مقار بحسب السيرة.",
+        "جلس على الكرسي المرقسي سنة 777م.",
+        "اهتم بالأعمال الرعوية في فترة خدمته."
+      ],
+      "intro": "تعرض المصادر المتاحة سيرة البابا يوأنس الرابع وأعماله الرعوية خلال حبريته.",
+      "feast": {
+        "month": "طوبة",
+        "day": 16,
+        "label": "16 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_16.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن اسمه قبل البطريركية كان يوحنا، وأنه من أبناء دير أبي مقار.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-048-Pope-John-IV_.html",
+                "heading": "البابا يوحنا الرابع",
+                "snippet": "الاسم قبل البطريركية: يوحنا، ومن أبناء دير أبي مقار."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه اختير بعد خلو الكرسي البطريركي إثر نياحة البابا مينا الأول.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1951.html",
+                "heading": "سيامته بطريركًا",
+                "snippet": "اجتمع الأساقفة معًا في الإسكندرية لاختيار من يخلف البابا الراحل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأعمال الرعوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تخصص السيرة جزءًا من عرضها لأعماله الرعوية ومواقفه في خدمة الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1951.html",
+                "heading": "أعماله الرعوية",
+                "snippet": "أعماله الرعوية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة نياحة البابا يوأنس الرابع في 16 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_16.html?lang=ar",
+                "heading": "السنكسار – 16 طوبة",
+                "snippet": "نياحة البابا يوأنس الرابع."
+              }
+            }
+          ]
+        },
+        {
+          "title": "المصادر التاريخية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اعتمد الملف على سيرة البابا وسجل السنكسار لتثبيت الاسم ورقم البطريرك وتاريخ التذكار.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-048-Pope-John-IV_.html",
+                "heading": "البابا يوحنا الرابع",
+                "snippet": "سجل تاريخ البطاركة للبابا يوحنا الرابع."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس يوأنس الرابع البابا الثامن والأربعون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1951.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا يوحنا الرابع – البطريرك رقم 48",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-048-Pope-John-IV_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 16 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_16.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-4-2-4-tout-the-departure-of-st-macarius-69th-pope-of-alexandr",
+      "id": "pope_macarius_ii",
+      "name": "البابا مقاريوس الثاني البابا التاسع والستون",
+      "aliases": [
+        "مكاريوس الثاني",
+        "البابا مقاره"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك التاسع والستون للكنيسة القبطية، كان راهبًا بدير القديس مقاريوس وخدم على الكرسي المرقسي في القرن الثاني عشر.",
+      "highlights": [
+        "كان راهبًا بدير أبي مقار.",
+        "جلس على الكرسي المرقسي سنة 1102م.",
+        "امتدت حبريته نحو ستة وعشرين عامًا بحسب المصادر."
+      ],
+      "intro": "يعرض الملف البيانات التاريخية الأساسية عن البابا مقاريوس الثاني، مع الالتزام بما ورد في المصادر المتاحة.",
+      "feast": {
+        "month": "توت",
+        "day": 4,
+        "label": "4 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن اسمه قبل البطريركية كان مقاره، وأنه كان راهبًا بدير القديس مقاريوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-069-Pope-Macarius-II_.html",
+                "heading": "البابا مقاريوس الثاني",
+                "snippet": "الاسم قبل البطريركية: مقاره، ومن أبناء دير أبي مقار."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 1102م، وامتدت خدمته حتى سنة 1128م بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-069-Pope-Macarius-II_.html",
+                "heading": "البابا مقاريوس الثاني",
+                "snippet": "1102 - 1128 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "أحداث حبريته",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة التاريخية أن مدة حبريته الطويلة لم تشهد أحداثًا كثيرة مسجلة في المصدر، لذلك لا نضيف تفاصيل غير موثقة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1694.html",
+                "heading": "البابا مكاريوس الثاني",
+                "snippet": "رغم جلوسه على الكرسي نحو ستة وعشرين سنة إلا أن هذه المدة لم يحدث فيها ما يستحق الذكر سوى أمرين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا مقاريوس الثاني في 4 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+                "heading": "السنكسار – 4 توت",
+                "snippet": "نياحة البابا مقاريوس الثاني."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات المتاحة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المعلومات المتاحة عن هذا البطريرك موجزة؛ لذلك يعرض الملف بياناته الثابتة فقط دون اختلاق أحداث أو مواقف.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1694.html",
+                "heading": "البابا مكاريوس الثاني",
+                "snippet": "السيرة التاريخية للبابا مقاريوس الثاني."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا مقاريوس الثاني – البطريرك رقم 69",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-069-Pope-Macarius-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "مكاريوس الثاني البابا التاسع والستون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1694.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa",
+      "id": "pope_timothy_iii",
+      "name": "البابا تيموثاوس الثالث البابا الثاني والثلاثون",
+      "aliases": [
+        "تيموثاوس الثالث",
+        "البابا تيموثاوس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني والثلاثون للكنيسة القبطية، خدم الكرسي المرقسي بين 518 و536م.",
+      "highlights": [
+        "كان من الإسكندرية بحسب السيرة.",
+        "جلس على الكرسي المرقسي سنة 518م.",
+        "تذكر الكنيسة نياحته في 13 أمشير."
+      ],
+      "intro": "يعرض الملف المعلومات الأساسية الموثقة عن البابا تيموثاوس الثالث وفترة خدمته.",
+      "feast": {
+        "month": "أمشير",
+        "day": 13,
+        "label": "13 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_13.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الاسم والهوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن البابا تيموثاوس الثالث هو البطريرك الثاني والثلاثون، وكان اسمه قبل البطريركية تيموثاوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+                "heading": "البابا تيموثاوس الثالث",
+                "snippet": "البطريرك رقم 32، والاسم قبل البطريركية تيموثاوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 518م بحسب سجل تاريخ البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+                "heading": "البابا تيموثاوس الثالث",
+                "snippet": "518 - 536 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم الكنيسة القبطية في النصف الأول من القرن السادس، وتحدد المصادر فترة حبريته بين 518 و536م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+                "heading": "البابا تيموثاوس الثالث",
+                "snippet": "فترة البطريركية من 518 إلى 536م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا تيموثاوس الثالث في 13 أمشير سنة 536م بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+                "heading": "البابا تيموثاوس الثالث",
+                "snippet": "تاريخ النياحة: 13 أمشير 252 للشهداء – 8 فبراير 536 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات المتاحة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصادر التي تم التحقق منها هنا تقدم بيانات موجزة عن البابا وفترة خدمته، لذلك لم نضف تفاصيل غير مسندة عن أحداث حبريته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+                "heading": "البابا تيموثاوس الثالث",
+                "snippet": "البيانات التاريخية الأساسية للبابا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا تيموثاوس الثالث – البطريرك رقم 32",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-032-Pope-Timothy-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
