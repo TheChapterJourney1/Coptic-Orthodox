@@ -2597,6 +2597,569 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "1-2-1-2-tout-the-martyrdom-of-st-john-the-baptist",
+      "id": "john_the_baptist",
+      "name": "القديس يوحنا المعمدان",
+      "aliases": [
+        "يوحنا السابق",
+        "صوت صارخ في البرية",
+        "يوحنا بن زكريا"
+      ],
+      "category": "نبي | سابق | شهيد",
+      "summary": "النبي السابق الذي هيأ الطريق أمام المسيح ودعا إلى التوبة، وتذكر الكنيسة استشهاده في 2 توت.",
+      "highlights": [
+        "ابن زكريا وأليصابات بحسب إنجيل لوقا.",
+        "هيأ الطريق أمام السيد المسيح ودعا إلى التوبة.",
+        "شهد للحق حتى النهاية."
+      ],
+      "intro": "تعتمد هذه السيرة أساسًا على النص الكتابي، مع ربط التذكار السنكساري بيوم 2 توت.",
+      "feast": {
+        "month": "توت",
+        "day": 2,
+        "label": "2 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الميلاد والبشارة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يروي إنجيل لوقا بشارة الملاك لزكريا بميلاد يوحنا، وأنه سيكون عظيمًا أمام الرب ويهيئ شعبًا مستعدًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+                "heading": "لوقا 1",
+                "snippet": "يتضمن الإصحاح بشارة ميلاد يوحنا ورسالة تهيئة الشعب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والدعوة إلى التوبة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ظهر يوحنا في البرية كارزًا بمعمودية التوبة، وداعيًا الناس إلى تغيير حياتهم والاستعداد لمجيء الرب.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "إنجيل لوقا 3:1-18",
+                "snippet": "بداية خدمة يوحنا المعمدان وكرازته بالتوبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة للمسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "شهد يوحنا للمسيح بوصفه الآتي بعده، وأعلن أنه غير مستحق أن يحل سيور حذائه.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يوحنا 1:19-34",
+                "snippet": "شهادة يوحنا المعمدان للمسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاستشهاد",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الأناجيل أن يوحنا سُجن بسبب شهادته للحق، ثم قُتل بأمر هيرودس. وتحتفل الكنيسة القبطية بتذكار استشهاده في 2 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar",
+                "heading": "السنكسار – 2 توت",
+                "snippet": "استشهاد القديس يوحنا المعمدان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من الإنجيل",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم حياة يوحنا المعمدان مثالًا للاتضاع والشهادة للحق وتهيئة القلب لقبول المسيح. هذه قراءة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يوحنا 3:27-30",
+                "snippet": "ينبغي أن ذلك يزيد وأني أنا أنقص."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "لوقا 1:5-25",
+          "note": "بشارة الملاك لزكريا بميلاد يوحنا."
+        },
+        {
+          "reference": "لوقا 3:1-18",
+          "note": "خدمة يوحنا ودعوته إلى التوبة."
+        },
+        {
+          "reference": "متى 14:1-12",
+          "note": "رواية الإنجيل عن سجن يوحنا واستشهاده."
+        }
+      ],
+      "sources": [
+        {
+          "title": "السنكسار القبطي – 2 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        },
+        {
+          "title": "إنجيل لوقا – الإصحاح الأول",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+          "site": "St-Takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-2-1-2-amshir-the-departure-of-the-great-saint-anba-paul-the-fir",
+      "id": "paul_the_first_hermit",
+      "name": "القديس الأنبا بولا أول السواح",
+      "aliases": [
+        "بولا الطيبي",
+        "أول السواح",
+        "الأنبا بولا"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "أحد رواد الحياة النسكية في البرية المصرية، وتربط سيرته لقاءه بالأنبا أنطونيوس.",
+      "highlights": [
+        "ولد بالإسكندرية بحسب السيرة.",
+        "عاش سنوات طويلة في البرية الشرقية.",
+        "ارتبط اسمه بلقاء الأنبا أنطونيوس."
+      ],
+      "intro": "تقدم المصادر القبطية الأنبا بولا بوصفه من أوائل النساك الذين عاشوا حياة الوحدة في برية مصر.",
+      "feast": {
+        "month": "أمشير",
+        "day": 2,
+        "label": "2 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_2.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد بالإسكندرية نحو سنة 228م، ثم اتجه إلى حياة الوحدة بعد ظروف عائلية دفعته إلى إعادة التفكير في غنى العالم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+                "heading": "نشأته",
+                "snippet": "ولد في مدينة الإسكندرية حوالي سنة 228 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة في البرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه عاش في البرية الشرقية بجبل نمرة، مكرسًا حياته للصلاة والوحدة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+                "heading": "نشأته",
+                "snippet": "دخل في قبر مهجور ... ثم خرج إلى البرية الشرقية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العناية الإلهية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن الله كان يعوله في البرية، وتذكر قصة الغراب الذي كان يأتيه بنصف خبزة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+                "heading": "نشأته",
+                "snippet": "كان الرب يعوله ويرسل له غرابًا بنصف خبزة كل يوم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "لقاؤه بالأنبا أنطونيوس",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة لقاء الأنبا بولا بالأنبا أنطونيوس، الذي عرف من خلاله ناسكًا سبقه إلى حياة الوحدة في البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+                "heading": "لقاء مع الأنبا أنطونيوس",
+                "snippet": "التقى القديس أنبا أنطونيوس برئيس المتوحدين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا بولا أول السواح في 2 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_2.html?lang=ar",
+                "heading": "السنكسار – 2 أمشير",
+                "snippet": "نياحة القديس الأنبا بولا أول السواح."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا بولا أول السواح",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_601.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-20-1-20-baba-the-departure-of-the-great-st-john-colobos-the-sho",
+      "id": "john_the_short",
+      "name": "القديس الأنبا يوأنس القصير",
+      "aliases": [
+        "يوحنا القصير",
+        "أنبا يحنس القصير",
+        "يوحنا الكولوبوسي"
+      ],
+      "category": "راهب | أب رهباني",
+      "summary": "أحد آباء برية شيهيت، عُرف بتواضعه وإرشاده الرهباني، وارتبط اسمه بتلمذة عدد من الآباء.",
+      "highlights": [
+        "عاش في برية شيهيت.",
+        "اشتهر بالتواضع والتمييز الروحي.",
+        "كان مرشدًا للقديس أرسانيوس بحسب التقليد."
+      ],
+      "intro": "تعرض المصادر القبطية يوأنس القصير بوصفه أبًا رهبانيًا عُرف بالتواضع والحكمة الروحية.",
+      "feast": {
+        "month": "بابه",
+        "day": 20,
+        "label": "20 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_20.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تربط المصادر سيرة يوأنس القصير ببرية شيهيت وحياة الرهبنة والنسك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+                "heading": "القديس يوأنس القصير",
+                "snippet": "القديس يوأنس القصير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التواضع",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان يحسب نفسه أحقر الناس بروح الرجاء في الله، لا بروح اليأس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+                "heading": "تواضعه",
+                "snippet": "كان يحسب نفسه أحقر الناس، لكن لا بروح اليأس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإرشاد الروحي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن الآباء اختاروه مرشدًا للقديس أرسانيوس معلم أولاد الملوك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+                "heading": "تواضعه",
+                "snippet": "اختاره الآباء الشيوخ ليكون مرشدًا للقديس أرسانيوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تعليمه عن الصلاة والمحبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تربط السيرة فائدة الصلاة بحياة التواضع ومحبة الفقراء والمساكين، فلا تنفصل العبادة عن السلوك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+                "heading": "تواضعه",
+                "snippet": "لا تفيده القراءات والصلوات ما لم يكن متواضعًا محبًا للفقراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة القديس يوأنس القصير في 20 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_20.html?lang=ar",
+                "heading": "السنكسار – 20 بابه",
+                "snippet": "نياحة القديس يوحنا القصير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس يوأنس القصير",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1969.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 20 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_20.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-13-1-13-bashans-ar-1",
+      "id": "arsenius_the_great",
+      "name": "القديس الأنبا أرسانيوس معلم أولاد الملوك",
+      "aliases": [
+        "أرسانيوس الكبير",
+        "أرسينيوس"
+      ],
+      "category": "راهب | ناسك | معلم",
+      "summary": "أب من آباء البرية، عُرف بثقافته وتعليمه ثم اختياره حياة الوحدة والنسك في مصر.",
+      "highlights": [
+        "وُلد في روما نحو سنة 354م بحسب السيرة.",
+        "علّم ابني الإمبراطور ثيؤدوسيوس.",
+        "عاش حياة الوحدة في برية شيهيت."
+      ],
+      "intro": "تقدم السيرة الأنبا أرسانيوس مثالًا للانتقال من المكانة والعلم إلى حياة الاتضاع والنسك.",
+      "feast": {
+        "month": "بشنس",
+        "day": 13,
+        "label": "13 بشنس",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/9_13.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد في روما نحو سنة 354م، ونال ثقافة عالية، وكان من الأشراف ورُسم شماسًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_120.html",
+                "heading": "القديس الأنبا أرسانيوس",
+                "snippet": "ولد في روما حوالي عام 354."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تعليم أولاد الملوك",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختاره الإمبراطور ثيؤدوسيوس لتعليم ابنيه هونوريوس وأركاديوس بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_120.html",
+                "heading": "القديس الأنبا أرسانيوس",
+                "snippet": "سلمه ثيؤدوسيوس الأول بالقسطنطينية أبنيه ليتتلمذا على يديه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة إلى البرية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه سمع دعوة إلهية إلى الهروب من المجد وطلب الخلاص، فترك مكانته واتجه إلى مصر.",
+              "evidence": {
+                "url": "https://st-takla.org/Services/03-c-lib-St-Arsany_.html",
+                "heading": "الطريق إلى مصر",
+                "snippet": "اهرب من الناس؛ وأنت تخلص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عاش في برية شيهيت، واشتهر بالصمت والتواضع والدموع والصلاة، وكان يتعلم من الآباء البسطاء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_120.html",
+                "heading": "القديس الأنبا أرسانيوس",
+                "snippet": "عاش كمتوحد يعشق الهدوء والسكون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا أرسانيوس في 13 بشنس.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/9_13.html?lang=ar",
+                "heading": "السنكسار – 13 بشنس",
+                "snippet": "نياحة الأنبا أرسانيوس معلم أولاد الملوك."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا أرسانيوس معلم أولاد الملوك",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_120.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سيرة الأنبا أرسانيوس معلم أولاد الملوك",
+          "url": "https://st-takla.org/Services/03-c-lib-St-Arsany_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 بشنس",
+          "url": "https://www.copticchurch.net/synaxarium/9_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-23-2-23-epep-the-martyrdom-of-st-marina-of-antioch",
+      "id": "marina_of_antioch",
+      "name": "الشهيدة مارينا الأنطاكية",
+      "aliases": [
+        "القديسة مارينة",
+        "مارينا الشهيدة",
+        "مرجريت العذراء"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة مسيحية من إنطاكية بيسيدية، وتذكر المصادر سيرتها في سياق الاضطهاد وثباتها في الإيمان.",
+      "highlights": [
+        "نشأت في إنطاكية بيسيدية بحسب السيرة.",
+        "تلقت الإيمان المسيحي من مربيتها.",
+        "تذكر الكنيسة تذكار استشهادها في 23 أبيب."
+      ],
+      "intro": "تقدم المصادر القبطية سيرة مارينا بوصفها شهيدة عرفت الإيمان في صغرها وتمسكت به.",
+      "feast": {
+        "month": "أبيب",
+        "day": 23,
+        "label": "23 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن مارينا نشأت في إنطاكية بيسيدية، وهي مدينة تختلف عن إنطاكية العظمى المعروفة في التاريخ الكنسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+                "heading": "نشأتها",
+                "snippet": "نشأت القديسة مارينا بمدينة إنطاكية بيسيدية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التربية في الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنها عاشت مع مربيتها المسيحية، وتعلمت منها الإيمان والرجاء والفضائل المسيحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+                "heading": "القديسة في بيت مربيتها",
+                "snippet": "استطاعت مربيتها أن تلقنها الإيمان الحقيقي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تعرض السيرة تمسك مارينا بإيمانها رغم الضغوط التي واجهتها في زمن الاضطهاد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+                "heading": "الشهيدة مارينا",
+                "snippet": "عاشت ... على الخلق الكريم من شجاعة وطهارة وصدق."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة تذكار استشهاد مارينا في 23 أبيب، وتورد المصادر القبطية سيرتها ضمن سير الشهيدات.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar",
+                "heading": "السنكسار – 23 أبيب",
+                "snippet": "استشهاد مارينا الشهيدة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة أثر التربية الروحية الصالحة والثبات في الإيمان منذ الصغر. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+                "heading": "القديسة في بيت مربيتها",
+                "snippet": "تعلمت الإيمان من القدوة الصالحة والمعاملة الرقيقة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيدة مارينا الأنطاكية",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1600.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
