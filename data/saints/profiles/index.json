@@ -17690,6 +17690,1142 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "1-6-1-6-tout-the-departure-of-isaiah-the-prophet",
+      "id": "isaiah_the_prophet",
+      "name": "القديس أشعياء النبي",
+      "aliases": [
+        "إشعياء بن آموص",
+        "النبي الإنجيلي"
+      ],
+      "category": "نبي",
+      "summary": "أحد الأنبياء الكبار، تنبأ عن ميلاد المسيح وآلامه وخلاص العالم.",
+      "highlights": [
+        "خدم في أيام خمسة ملوك من يهوذا.",
+        "تنبأ عن ميلاد المسيح من العذراء.",
+        "تتضمن نبوته نصوصًا مسيانية بارزة."
+      ],
+      "intro": "تعتمد السيرة على سفر أشعياء والسنكسار القبطي في عرض خدمة النبي.",
+      "feast": {
+        "month": "توت",
+        "day": 6,
+        "label": "6 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة النبوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنبأ أشعياء في أيام ملوك يهوذا عُزيا ويوثام وآحاز وحزقيا ومنسى بحسب التقليد السنكساري.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+                "heading": "استشهاد أشعياء النبي",
+                "snippet": "هذا النبي تنبأ في زمان خمسة ملوك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النبوة عن الميلاد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنبأ أشعياء عن ميلاد المسيح من العذراء، وهي نبوة تقرأها الكنيسة في ضوء التجسد.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أشعياء 7:14",
+                "snippet": "ها العذراء تحبل وتلد ابنًا وتدعو اسمه عمانوئيل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النبوة عن الخلاص",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تتضمن نبوته وصفًا لآلام عبد الرب وخلاص البشر، وهو نص محوري في القراءة المسيحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أشعياء 53:4-6",
+                "snippet": "مجروح لأجل معاصينا مسحوق لأجل آثامنا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار أشعياء النبي في 6 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar",
+                "heading": "السنكسار – 6 توت",
+                "snippet": "نياحة أشعياء النبي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كتابية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم نبوات أشعياء رجاء الخلاص وتعلن أمانة الله لشعبه، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أشعياء 9:6",
+                "snippet": "يولد لنا ولد ونعطى ابنًا."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "أشعياء 7:14",
+          "note": "النبوة عن ميلاد عمانوئيل."
+        },
+        {
+          "reference": "أشعياء 9:6",
+          "note": "النبوة عن الابن المولود."
+        },
+        {
+          "reference": "أشعياء 53:4-6",
+          "note": "نبوة عبد الرب وآلامه."
+        }
+      ],
+      "sources": [
+        {
+          "title": "6 توت – نياحة أشعياء النبي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سفر أشعياء",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-6-2-6-tout-the-martyrdom-of-saint-basilissa",
+      "id": "basilissa_martyr_tout",
+      "name": "الشهيدة باسيليه",
+      "aliases": [
+        "باسيليا الشهيدة",
+        "القديسة باشيليا"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة يذكرها السنكسار في 6 توت، ويحفظ اسمها وتذكارها دون سيرة مفصلة في المصادر المختصرة.",
+      "highlights": [
+        "يوافق تذكارها 6 توت.",
+        "يحفظ السنكسار اسمها بوصفها شهيدة.",
+        "تحتاج تفاصيل سيرتها إلى مصادر مستقلة إضافية."
+      ],
+      "intro": "يحفظ الملف تذكار باسيليه كما ورد في السنكسار، دون دمجها مع قديسات أخريات يحملن اسمًا قريبًا.",
+      "feast": {
+        "month": "توت",
+        "day": 6,
+        "label": "6 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسة باسيليه في 6 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+                "heading": "6 توت",
+                "snippet": "استشهاد القديسة باشيليا (باسيليا)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا يقدم المصدر المختصر تفاصيل كافية عن نشأتها أو خدمتها؛ لذلك لا نضيف أحداثًا غير موثقة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar",
+                "heading": "السنكسار – 6 توت",
+                "snippet": "استشهاد القديسة باسيليه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نحتفظ بالاسم كما ورد في سجل 6 توت، ولا ندمجها مع قديسة أخرى تحمل اسمًا مشابهًا دون دليل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+                "heading": "6 توت",
+                "snippet": "القديسة باسيليا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكارها في اليوم السادس من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar",
+                "heading": "السنكسار – 6 توت",
+                "snippet": "باسيليه الشهيدة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد باسيليه في 6 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+                "heading": "6 توت",
+                "snippet": "استشهاد القديسة باسيليا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "6 توت – استشهاد القديسة باسيليه",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/06-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-7-2-7-tout-the-departure-of-st-severianus-bishop-of-gabala",
+      "id": "severianus_bishop_gabala",
+      "name": "القديس سوريانوس أسقف جبلة",
+      "aliases": [
+        "سوريانوس الأسقف",
+        "سيفيريانوس أسقف جبلة"
+      ],
+      "category": "أسقف | ناسك | أب كنسي",
+      "summary": "أسقف جبلة في القرن الخامس، اشتهر بالعلم والنسك وخدمة الرهبان والغرباء والفقراء.",
+      "highlights": [
+        "تعلم علوم الكنيسة والعلوم العالمية.",
+        "خدم الرهبان في دير جبلة.",
+        "كتب مقالات ومواعظ وميامر."
+      ],
+      "intro": "تعرض السيرة سوريانوس أسقف جبلة بوصفه عالمًا وراعيًا جمع بين خدمة الفقراء والتعليم والرعاية.",
+      "feast": {
+        "month": "توت",
+        "day": 7,
+        "label": "7 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان اسم والده بلاريانوس، وتعلم العلوم في أثينا وقيصرية ثم تثقف بعلوم الكنيسة في رومية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1106.html",
+                "heading": "القديس سوريانوس الأسقف",
+                "snippet": "تعلم الحكمة العالمية التي للأثينيين ثم مضى إلى قيصرية وعاد إلى رومية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الفقراء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد ميراث والديه بنى مكانًا لضيافة الغرباء والمساكين والمنقطعين، وأقام وكلاء لتوزيع العطايا عليهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1106.html",
+                "heading": "نشأته",
+                "snippet": "بنى فندقًا لضيافة الغرباء والمساكين والمنقطعين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "انتقل إلى مدينة جبلة واهتم بتعليم الرهبان وإرشادهم، وصار معزيًا لنفوس كثيرة بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1106.html",
+                "heading": "في مدينة جبلة",
+                "snippet": "صار معزيًا لنفوس كثيرة مداومًا على تعليم الرهبان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير أسقفًا على جبلة ورعى شعبه، وكتب مقالات ومواعظ وميامر بقيت في كتب الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1106.html",
+                "heading": "أسقف جبلة",
+                "snippet": "اجتهد في رعاية شعبه أفضل رعاية وكتب مقالات ومواعظ وميامر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة سوريانوس أسقف جبلة في 7 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-2-Sorianos-Gabla.html",
+                "heading": "7 توت",
+                "snippet": "نياحة القديس سوريانوس أسقف جبلة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس سوريانوس الأسقف",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1106.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة سوريانوس أسقف جبلة – 7 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-2-Sorianos-Gabla.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-7-3-7-tout-ar-3",
+      "id": "pope_john_xii_nakadi",
+      "name": "البابا يوأنس الثاني عشر النقادي البابا الثالث والتسعون",
+      "aliases": [
+        "يوأنس النقادي",
+        "البابا يوأنس الثاني عشر"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثالث والتسعون للكنيسة القبطية، خدم من 1480 إلى 1483م.",
+      "highlights": [
+        "كان من نقادة.",
+        "ترهب بدير المحرق.",
+        "جلس على الكرسي المرقسي من 1480 إلى 1483م."
+      ],
+      "intro": "تعرض المصادر البابا يوأنس الثاني عشر النقادي وخدمته القصيرة في القرن الخامس عشر.",
+      "feast": {
+        "month": "توت",
+        "day": 7,
+        "label": "7 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان من نقادة، وترهب بدير المحرق قبل اختياره بطريركًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-093-Pope-John-XII_.html",
+                "heading": "البابا يوأنس الثاني عشر",
+                "snippet": "المدينة الأصلية له نقادة، والدير المتخرج منه دير المحرق."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تولى الكرسي المرقسي سنة 1480م وصار البطريرك الثالث والتسعين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-093-Pope-John-XII_.html",
+                "heading": "البابا يوأنس الثاني عشر",
+                "snippet": "1480 - 1483 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه اهتم بشؤون الكنيسة والرعاية في فترة حبريته القصيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-093-Pope-John-XII_.html",
+                "heading": "البابا يوأنس الثاني عشر",
+                "snippet": "البطريرك رقم 93."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "استمرت خدمته البطريركية من 1480 إلى 1483م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-093-Pope-John-XII_.html",
+                "heading": "البابا يوأنس الثاني عشر",
+                "snippet": "1480 - 1483 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة البابا يوأنس الثاني عشر في 7 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+                "heading": "السنكسار – 7 توت",
+                "snippet": "نياحة البابا يؤانس الثاني عشر."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا يوأنس الثاني عشر النقادي – البطريرك 93",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-093-Pope-John-XII_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-7-4-7-tout-the-martyrdom-of-sts-agathon-peter-john-amun-and-a",
+      "id": "refka_and_five_children",
+      "name": "الشهيدة رفقة وأولادها الخمسة",
+      "aliases": [
+        "رفقة وأغاثون وبطرس ويوحنا وأمون وأمونة"
+      ],
+      "category": "شهداء",
+      "summary": "أم قبطية من قمولا وأولادها الخمسة، تشجعوا معًا على الاعتراف بالمسيح ونالوا إكليل الشهادة.",
+      "highlights": [
+        "كانت من قمولا من أعمال قوص.",
+        "شجعت أولادها على الثبات في الإيمان.",
+        "يحفظ السنكسار تذكار الأسرة في 7 توت."
+      ],
+      "intro": "تعرض السيرة رفقة وأولادها الخمسة كما وردت في السنكسار، مع تجنب التفاصيل القاسية.",
+      "feast": {
+        "month": "توت",
+        "day": 7,
+        "label": "7 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar#4"
+      },
+      "sections": [
+        {
+          "title": "الأسرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كانت رفقة وأولادها أغاثون وبطرس ويوحنا وأمون وأمونة من قمولا من أعمال قوص.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-4-Refka-Children.html",
+                "heading": "استشهاد رفقة وأولادها",
+                "snippet": "هؤلاء من قمولا من أعمال قوص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن الأسرة وزعت أموالها على المساكين قبل الذهاب إلى موضع الشهادة، وكانت رفقة تشجع أولادها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-4-Refka-Children.html",
+                "heading": "استشهاد رفقة وأولادها",
+                "snippet": "قاموا باكرًا ووزعوا أموالهم على المساكين وكانت رفقة أمهم تقويهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "اعترفت رفقة وأولادها بالمسيح ونالوا إكليل الشهادة في زمن الاضطهاد بحسب الرواية السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-4-Refka-Children.html",
+                "heading": "استشهاد رفقة وأولادها",
+                "snippet": "استشهد القديسون أغاثون وبطرس ويوحنا وأمون وأمونة ورفقة أمهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد رفقة وأولادها الخمسة في 7 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+                "heading": "السنكسار – 7 توت",
+                "snippet": "استشهاد القديسة رفقة وأولادها الخمسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم الأسرة مثالًا للتربية على الإيمان والتشجيع المتبادل والثبات، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-4-Refka-Children.html",
+                "heading": "استشهاد رفقة وأولادها",
+                "snippet": "كانت رفقة أمهم تقويهم."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد رفقة وأولادها الخمسة – 7 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/07-Toot-4-Refka-Children.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-8-1-8-tout-the-departure-of-moses-the-prophet",
+      "id": "moses_the_prophet",
+      "name": "القديس موسى رئيس الأنبياء",
+      "aliases": [
+        "موسى النبي",
+        "النبي موسى"
+      ],
+      "category": "نبي | قائد",
+      "summary": "نبي الله وقائد شعب إسرائيل في الخروج من مصر، تسلم الشريعة وقاد الشعب في البرية.",
+      "highlights": [
+        "نشأ في بيت فرعون ثم اختار الانتماء لشعب الله.",
+        "تلقى الشريعة على جبل سيناء.",
+        "قاد الشعب في الخروج والعبور والبرية."
+      ],
+      "intro": "تعتمد السيرة على أسفار موسى الخمسة والسنكسار القبطي في عرض حياة موسى النبي.",
+      "feast": {
+        "month": "توت",
+        "day": 8,
+        "label": "8 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والدعوة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وُضع موسى في سفط على النهر خوفًا من أمر فرعون، ثم ربته ابنة فرعون، وبعد ذلك دعاه الله من العليقة ليقود شعبه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/08-Toot-1-Moses-Prophet.html",
+                "heading": "نياحة موسى النبي",
+                "snippet": "لما تركه أبواه على شاطئ النهر خوفًا من فرعون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخروج من مصر",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قاد موسى الشعب في الخروج من مصر وعبور البحر الأحمر، وصنع الله على يديه آيات عظيمة.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "خروج 12-14",
+                "snippet": "الخروج من مصر وعبور البحر الأحمر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشريعة والعهد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تسلم موسى الشريعة على جبل سيناء، وصار وسيط العهد بين الله وشعبه.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "خروج 19-20",
+                "snippet": "إعلان العهد وتسليم الوصايا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "القيادة في البرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قاد موسى الشعب في البرية سنوات طويلة، واهتم بتعليمهم وتنظيم حياتهم بحسب وصايا الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "عدد 14، تثنية 34",
+                "snippet": "مسيرة الشعب في البرية ونهاية حياة موسى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة موسى النبي في 8 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar",
+                "heading": "السنكسار – 8 توت",
+                "snippet": "نياحة موسى النبي."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "خروج 3:1-15",
+          "note": "دعوة موسى من العليقة."
+        },
+        {
+          "reference": "خروج 14",
+          "note": "عبور البحر الأحمر."
+        },
+        {
+          "reference": "خروج 19-20",
+          "note": "تسلم الوصايا."
+        },
+        {
+          "reference": "تثنية 34",
+          "note": "نياحة موسى."
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة موسى النبي – 8 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/08-Toot-1-Moses-Prophet.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "أسفار موسى الخمسة",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-12-3-12-tout-ar-3",
+      "id": "paphnutius_the_hermit_tout",
+      "name": "القديس بفنوتيوس المتوحد بالصعيد",
+      "aliases": [
+        "بفنوتيوس الناسك",
+        "أبونا بفنوتيوس"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "متوحد من صعيد مصر يذكره السنكسار في 12 توت، وحفظت الكنيسة تذكار نياحته.",
+      "highlights": [
+        "عاش حياة التوحد في صعيد مصر.",
+        "يحفظ السنكسار تذكار نياحته في 12 توت.",
+        "تحتاج سيرته إلى مزيد من المصادر التفصيلية."
+      ],
+      "intro": "يحفظ الملف تذكار بفنوتيوس المتوحد كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "توت",
+        "day": 12,
+        "label": "12 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_12.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار القديس بفنوتيوس بوصفه متوحدًا بالصعيد.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/12-Toot.html",
+                "heading": "12 توت",
+                "snippet": "نياحة القديس بفنوتيوس المتوحد بالصعيد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة بفنوتيوس المتوحد في 12 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_12.html?lang=ar",
+                "heading": "السنكسار – 12 توت",
+                "snippet": "نياحة القديس بفنوتيوس المتوحد بالصعيد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر السنكساري المختصر لا يقدم تفاصيل كافية عن نشأته أو خدمته أو تعليمه؛ لذلك يظل الملف موجزًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/12-Toot.html",
+                "heading": "12 توت",
+                "snippet": "تذكار نياحته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا الملف يخص المتوحد بالصعيد في 12 توت، ولا يدمج مع بفنوتيوس الأسقف أو شخصيات أخرى تحمل الاسم نفسه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_12.html?lang=ar",
+                "heading": "السنكسار – 12 توت",
+                "snippet": "بفنوتيوس المتوحد بالصعيد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس بفنوتيوس المتوحد في 12 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/12-Toot.html",
+                "heading": "12 توت",
+                "snippet": "نياحة القديس بفنوتيوس المتوحد بالصعيد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "12 توت – نياحة بفنوتيوس المتوحد",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/12-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 12 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_12.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-13-2-13-tout-the-departure-of-pope-mattheos-ii-90th-patriarch-o",
+      "id": "pope_mettaous_ii",
+      "name": "البابا متاؤس الثاني البابا التسعون",
+      "aliases": [
+        "متاؤس الصعيدي",
+        "البابا متاؤس الثاني"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك التسعون للكنيسة القبطية، خدم من 1452 إلى 1465م وكان راهبًا من دير المحرق.",
+      "highlights": [
+        "كان اسمه قبل الرهبنة سليمان.",
+        "ترهب بدير المحرق.",
+        "جلس على الكرسي المرقسي من 1452 إلى 1465م."
+      ],
+      "intro": "تعرض المصادر البابا متاؤس الثاني وخدمته في القرن الخامس عشر.",
+      "feast": {
+        "month": "توت",
+        "day": 13,
+        "label": "13 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_13.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان اسمه سليمان قبل الرهبنة، وترهب بدير المحرق وعُرف باسم متاؤس الصعيدي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-090-Pope-Matthew-II_.html",
+                "heading": "البابا متاؤس الثاني",
+                "snippet": "الاسم قبل الرسامة أبونا الراهب سليمان المحرقي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا سنة 1452م وصار البطريرك التسعين للكنيسة القبطية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-090-Pope-Matthew-II_.html",
+                "heading": "البابا متاؤس الثاني",
+                "snippet": "1452 - 1465 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر اهتمامه بخدمة الكنيسة وشعبها خلال فترة حبريته التي امتدت أكثر من ثلاثة عشر عامًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-090-Pope-Matthew-II_.html",
+                "heading": "البابا متاؤس الثاني",
+                "snippet": "البطريرك رقم 90."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "استمرت خدمته من 1452 إلى 1465م بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-090-Pope-Matthew-II_.html",
+                "heading": "البابا متاؤس الثاني",
+                "snippet": "1452 - 1465 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة البابا متاؤس الثاني في 13 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_13.html?lang=ar",
+                "heading": "السنكسار – 13 توت",
+                "snippet": "نياحة البابا متاؤس الثاني."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا متاؤس الثاني – البطريرك رقم 90",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-090-Pope-Matthew-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-24-1-24-tout-the-martyrdom-of-st-quadratus-one-of-the-seventy-d",
+      "id": "quadratus_the_apostle",
+      "name": "القديس قدراطس الرسول",
+      "aliases": [
+        "قوادراتوس الأثيني",
+        "قدراطس أحد السبعين"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد السبعين تلميذًا، كرز في بلاد كثيرة وصار أسقفًا على أثينا بحسب التقليد الكنسي.",
+      "highlights": [
+        "ولد في أثينا.",
+        "بشر في بلاد كثيرة ومنها مغنيسية.",
+        "تحتفل الكنيسة بتذكار استشهاده في 24 توت."
+      ],
+      "intro": "تعرض السيرة قدراطس الرسول بوصفه أحد السبعين تلميذًا وكارزًا في الكنيسة الأولى.",
+      "feast": {
+        "month": "توت",
+        "day": 24,
+        "label": "24 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_24.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد قدراطس بمدينة أثينا وكان من أغنيائها وأكابر علمائها بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1384.html",
+                "heading": "الشهيد قدراطس الرسول",
+                "snippet": "ولد بمدينة أثينا وكان من أغنيائها وأكابر علمائها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة والكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان أحد السبعين تلميذًا الذين انتخبهم المسيح، وبشر بالإنجيل في بلاد كثيرة بعد حلول الروح القدس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1384.html",
+                "heading": "الشهيد قدراطس الرسول",
+                "snippet": "هو أحد السبعين تلميذًا الذين انتخبهم السيد المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة في مغنيسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دخل مدينة مغنيسية وبشر فيها، فآمن أهلها وعلمهم الوصايا المسيحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1384.html",
+                "heading": "الشهيد قدراطس الرسول",
+                "snippet": "دخل مدينة مغنيسية وبشر فيها فآمن أهلها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "عاد إلى أثينا وواصل التعليم، ثم نال إكليل الشهادة بحسب السيرة السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1384.html",
+                "heading": "الشهيد قدراطس الرسول",
+                "snippet": "وأخيرًا نال إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد قدراطس الرسول في 24 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_24.html?lang=ar",
+                "heading": "السنكسار – 24 توت",
+                "snippet": "استشهاد القديس قدراطس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد قدراطس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1384.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-25-1-25-tout-the-departure-of-jonah-the-great-prophet",
+      "id": "jonah_the_prophet",
+      "name": "القديس يونان النبي",
+      "aliases": [
+        "يونان النبي",
+        "يونان بن أمتاي"
+      ],
+      "category": "نبي",
+      "summary": "أحد أنبياء العهد القديم، أرسله الله إلى نينوى، وتظهر قصته رحمة الله وقبوله توبة الأمم.",
+      "highlights": [
+        "أرسله الله إلى نينوى.",
+        "قضى ثلاثة أيام في بطن الحوت بحسب السفر.",
+        "صارت توبته نينوى علامة استخدمها المسيح."
+      ],
+      "intro": "تعتمد السيرة على سفر يونان والسنكسار القبطي في عرض رسالة النبي.",
+      "feast": {
+        "month": "توت",
+        "day": 25,
+        "label": "25 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_25.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الدعوة إلى نينوى",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أرسل الله يونان إلى نينوى لينادي عليها بالتوبة، لكنه حاول الهرب من المهمة قبل أن يعود إلى طاعة الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يونان 1-3",
+                "snippet": "قم اذهب إلى نينوى المدينة العظيمة وناد عليها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرجوع إلى الطاعة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نجاته من البحر عاد يونان إلى تنفيذ أمر الله، فكرز في نينوى واستجاب أهلها للدعوة إلى التوبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يونان 3:1-10",
+                "snippet": "آمن أهل نينوى بالله ونادوا بصوم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رحمة الله",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تكشف القصة اتساع رحمة الله وقبوله توبة أهل نينوى، حتى إن النبي احتاج أن يتعلم رحمة الله بالآخرين.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يونان 4",
+                "snippet": "أفلا أشفق أنا على نينوى المدينة العظيمة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العلامة المسيانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "استخدم المسيح بقاء يونان في بطن الحوت ثلاثة أيام علامة تشير إلى موته وقيامته.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "متى 12:39-41",
+                "snippet": "كما كان يونان في بطن الحوت ثلاثة أيام وثلاث ليال."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة يونان النبي في 25 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_25.html?lang=ar",
+                "heading": "السنكسار – 25 توت",
+                "snippet": "نياحة يونان النبي."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "يونان 1-4",
+          "note": "قصة يونان وكرازة نينوى."
+        },
+        {
+          "reference": "متى 12:39-41",
+          "note": "إشارة المسيح إلى آية يونان."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر يونان",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
