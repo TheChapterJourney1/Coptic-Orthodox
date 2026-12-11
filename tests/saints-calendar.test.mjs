@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 68);
+  assert.equal(data.profiles.length, 75);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -97,6 +97,13 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "5-11-3-11-toba-ar-3"));
   assert.ok(getSaintProfile(data, "1-8-2-8-tout-the-martyrdom-of-zacharias-the-prophet"));
   assert.ok(getSaintProfile(data, "6-15-3-15-amshir-the-departure-of-st-zechariah-the-prophet"));
+  assert.ok(getSaintProfile(data, "6-15-1-15-amshir-the-departure-of-st-paphnoute-paphnotius"));
+  assert.ok(getSaintProfile(data, "6-16-1-16-amshir-departure-of-st-elizabeth"));
+  assert.ok(getSaintProfile(data, "6-17-1-17-amshir-the-martyrdom-of-st-mina-menas-the-monk"));
+  assert.ok(getSaintProfile(data, "6-14-1-14-amshir-the-departure-of-st-severus-patriarch-of-antioch"));
+  assert.ok(getSaintProfile(data, "6-14-2-14-amshir-the-departure-of-st-james-yacobus-50th-pope-of-ale"));
+  assert.ok(getSaintProfile(data, "6-21-3-21-amshir-the-martyrdom-of-st-onesimus-the-disciple-of-st-pa"));
+  assert.ok(getSaintProfile(data, "6-21-4-21-amshir-the-departure-of-st-gabriel-57th-pope-of-alexandri"));
   assert.ok(getSaintProfile(data, "6-13-2-13-amshir-the-departure-of-st-timothy-iii-32nd-pope-of-alexa"));
 });
 
