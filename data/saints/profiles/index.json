@@ -13391,6 +13391,232 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "11-11-1-11-epep-the-martyrdom-of-sts-john-and-simon-his-cousin",
+      "id": "john_and_simon_cousins",
+      "name": "الشهيدان يوحنا وسمعان ابن عمه",
+      "aliases": [
+        "يوحنا وسمعان من شبراملس",
+        "القديس يوحنا وسمعان"
+      ],
+      "category": "شهيدان",
+      "summary": "شهيدان من شبراملس بمحافظة الغربية، تذكر سيرتهما تقوى يوحنا منذ صغره وتلمذة سمعان ابن عمه له.",
+      "highlights": [
+        "كانا من شبراملس بمركز زفتى.",
+        "رُسم يوحنا قسًا في الثامنة عشرة.",
+        "خدما معًا واعترفا بإيمانهما في الإسكندرية."
+      ],
+      "intro": "تعرض المصادر سيرة يوحنا وسمعان ابن عمه كما وردت في السنكسار القبطي.",
+      "feast": {
+        "month": "أبيب",
+        "day": 11,
+        "label": "11 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان يوحنا وسمعان ابن عمه من شبراملس بمركز زفتى في الغربية، وتذكر السيرة أن والدة يوحنا كانت عاقرًا ثم رزقها الله به بعد الصلاة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2016.html",
+                "heading": "الشهيدان يوحنا وسمعان",
+                "snippet": "كان يوحنا وابن عمه سمعان من شبرا ملس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الروحية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن يوحنا كان يوزع طعامه على الرعاة ويصوم، ثم تعلم كتب الكنيسة ونما في الفضيلة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2016.html",
+                "heading": "الشهيدان يوحنا وسمعان",
+                "snippet": "كان يوزع غذاءه على الرعاة ويبقى هو صائمًا طول يومه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكهنوتية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رُسم يوحنا قسًا في الثامنة عشرة من عمره، وصار سمعان ابن عمه تلميذًا له في الخدمة والتعليم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2016.html",
+                "heading": "القس الشهيد",
+                "snippet": "لما بلغ من العمر ثمانية عشر سنة رسموه قسًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنهما ذهبا إلى الإسكندرية واعترفا بالمسيح أمام الوالي، ونالا إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2016.html",
+                "heading": "الشهيدان يوحنا وسمعان",
+                "snippet": "اعترفا أمام الوالي بالسيد المسيح ونالا إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد يوحنا وسمعان ابن عمه في 11 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar",
+                "heading": "السنكسار – 11 أبيب",
+                "snippet": "استشهاد القديس يوحنا وسمعان ابن عمه."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيدان يوحنا وسمعان",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2016.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد يوحنا وسمعان ابن عمه – 11 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/11-Abeeb-1-Yohanna-Seman.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-10-2-10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale",
+      "id": "pope_gabriel_vii_95",
+      "name": "البابا غبريال السابع البابا الخامس والتسعون",
+      "aliases": [
+        "غبريال السابع",
+        "البابا رفائيل قبل البطريركية"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الخامس والتسعون للكنيسة القبطية، امتدت خدمته من 1525 إلى 1568م واهتم بتعمير الأديرة وحفظ علاقات الكنيسة.",
+      "highlights": [
+        "كان اسمه قبل البطريركية رفائيل.",
+        "ترهب بدير السريان.",
+        "جلس على الكرسي المرقسي أكثر من 43 سنة."
+      ],
+      "intro": "تعرض المصادر البابا غبريال السابع وخدمته الطويلة، مع إبراز أعماله الرعوية وتعمير الأديرة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 10,
+        "label": "10 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_10.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في منشأة الدير المحرق، وكان اسمه رفائيل قبل البطريركية، وترهب بدير السريان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+                "heading": "البابا غبريال السابع",
+                "snippet": "الاسم قبل البطريركية: رفائيل، ومن أبناء دير السريان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا على الكرسي المرقسي سنة 1525م، واستمرت خدمته حتى سنة 1568م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+                "heading": "البابا غبريال السابع",
+                "snippet": "1525 - 1568 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تعمير الأديرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر اهتمامه بتجديد دير الأنبا أنطونيوس ودير الأنبا بولا والدير المحرق.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+                "heading": "مآثره",
+                "snippet": "من مآثره تجديد دير الأنبا أنطونيوس ودير الأنبا بولا والدير المحرق."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العلاقات الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه اهتم بعلاقة الكنيسة القبطية بكنيسة الحبشة، ورسم كاهنًا ليخدم هناك بناءً على طلب وفد حبشي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+                "heading": "العلاقات مع الحبشة",
+                "snippet": "أرسل وفدًا حبشيًا يطلب منه رسامة مطران جديد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا غبريال السابع في 10 أبيب سنة 1568م بعد خدمة بطريركية دامت أكثر من ثلاثة وأربعين عامًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+                "heading": "البابا غبريال السابع",
+                "snippet": "تاريخ النياحة 10 أبيب سنة 1568 للميلاد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا غبريال السابع – البطريرك رقم 95",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "بطاركة القرن السادس عشر",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Coptic-Popes-History_000-index_Arranged-by-3-Centuries-16.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 10 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_10.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
