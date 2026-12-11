@@ -19597,6 +19597,1011 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "2-3-1-3-baba-the-departure-of-st-simon-ii-51st-pope-of-the-see-",
+      "id": "pope_simon_ii_51",
+      "name": "البابا سيمون الثاني البابا الحادي والخمسون",
+      "aliases": [
+        "سيمون السرياني",
+        "سمعان الثاني"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الحادي والخمسون للكنيسة القبطية، خدم فترة قصيرة في القرن التاسع وتميز بسيرة مرضية بحسب سجل البطاركة.",
+      "highlights": [
+        "كان اسمه قبل البطريركية سمعان.",
+        "تخرج من دير أبي مقار ودير الزجاج.",
+        "تنيح بعد خدمة قصيرة في 830م."
+      ],
+      "intro": "تعرض المصادر البابا سيمون الثاني وفترة خدمته القصيرة على الكرسي المرقسي.",
+      "feast": {
+        "month": "بابه",
+        "day": 3,
+        "label": "3 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان اسمه سمعان قبل البطريركية، ومن أبناء دير أبي مقار ودير الزجاج بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-051-Pope-Simeon-II_.html",
+                "heading": "البابا سيمون الثاني",
+                "snippet": "الاسم قبل البطريركية: سمعان، ومن أبناء دير أبو مقار ودير الزجاج."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رُسم بطريركًا سنة 830م وصار البابا الحادي والخمسين للكنيسة القبطية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-051-Pope-Simeon-II_.html",
+                "heading": "البابا سيمون الثاني",
+                "snippet": "البطريرك رقم 51."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه سار سيرة مرضية للرب، ولم يدم على الكرسي المرقسي سوى فترة قصيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-051-Pope-Simeon-II_.html",
+                "heading": "البابا سيمون الثاني",
+                "snippet": "فسار السيرة الملائكية المرضية للرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن خدمته البطريركية استمرت نحو خمسة أشهر ونصف، مع اختلاف في بعض الحسابات بين نسخ السجل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-051-Pope-Simeon-II_.html",
+                "heading": "البابا سيمون الثاني",
+                "snippet": "لم يقم على الكرسي سوى خمسة أشهر ونصف."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة البابا سيمون الثاني في 3 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+                "heading": "السنكسار – 3 بابه",
+                "snippet": "نياحة البابا سيمون الثاني."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا سيمون الثاني – البطريرك رقم 51",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-051-Pope-Simeon-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 3 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-3-3-3-baba-ar-3",
+      "id": "theodora_queen",
+      "name": "القديسة ثاؤذورا الملكة",
+      "aliases": [
+        "ثيودورا الملكة",
+        "الملكة ثاؤذورا"
+      ],
+      "category": "قديسة | ملكة",
+      "summary": "ملكة مسيحية يذكرها السنكسار في 3 بابه، ويحفظ تذكار نياحتها.",
+      "highlights": [
+        "يرتبط تذكارها بيوم 3 بابه.",
+        "يحفظ السنكسار اسمها بوصفها ملكة.",
+        "تحتاج تفاصيل سيرتها إلى مراجعة مصادر مستقلة."
+      ],
+      "intro": "يحفظ الملف تذكار ثاؤذورا الملكة كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "بابه",
+        "day": 3,
+        "label": "3 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار نياحة القديسة ثاؤذورا الملكة في 3 بابه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/03-Babah.html",
+                "heading": "3 بابه",
+                "snippet": "نياحة القديسة ثاؤذورا الملكة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاسم والصفة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السجل اسمها مقرونًا بصفة الملكة، ولا يقدم النص المختصر تفاصيل إضافية عن حياتها.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+                "heading": "السنكسار – 3 بابه",
+                "snippet": "ثاؤذورا الملكة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نضيف تفاصيل عن الأسرة أو الحكم أو ظروف النياحة دون مصدر مستقل يثبتها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/03-Babah.html",
+                "heading": "3 بابه",
+                "snippet": "تذكار ثاؤذورا الملكة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكارها في اليوم الثالث من شهر بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+                "heading": "السنكسار – 3 بابه",
+                "snippet": "نياحة ثاؤذورا الملكة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة ثاؤذورا الملكة في 3 بابه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/03-Babah.html",
+                "heading": "3 بابه",
+                "snippet": "نياحة القديسة ثاؤذورا الملكة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "3 بابه – نياحة ثاؤذورا الملكة",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/03-Babah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 3 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-4-1-4-baba-the-martyrdom-of-st-bacchus-the-friend-of-st-sergi",
+      "id": "bacchus_martyr",
+      "name": "الشهيد واخس رفيق القديس سرجيوس",
+      "aliases": [
+        "باخوس",
+        "فاخوس"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد مسيحي رفيق القديس سرجيوس، رفض عبادة الأوثان وثبت على اعترافه بالمسيح.",
+      "highlights": [
+        "كان رفيقًا للقديس سرجيوس.",
+        "خدم في الجيش الروماني.",
+        "تحتفل الكنيسة بتذكار استشهاده في 4 بابه."
+      ],
+      "intro": "تعرض السيرة واخس بوصفه رفيقًا للقديس سرجيوس وشهيدًا للمسيح.",
+      "feast": {
+        "month": "بابه",
+        "day": 4,
+        "label": "4 بابه",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_4.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان واخس مساعدًا للقديس سرجيوس القائد بالجيش الروماني في منطقة سوريا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_439.html",
+                "heading": "الشهيد باخوس",
+                "snippet": "القديس باخوس Baccus أو فاخوس ... مساعده."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالمسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وقف مع سرجيوس أمام الإمبراطور ورفضا التبخير للأوثان، وأعلنا إيمانهما بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_439.html",
+                "heading": "أمام مكسيميانوس",
+                "snippet": "يشهدان للسيد المسيح ويرفضان التبخير للأوثان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه ثبت على اعترافه بالمسيح حتى نال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_4.html?lang=ar",
+                "heading": "السنكسار – 4 بابه",
+                "snippet": "استشهاد القديس واخس رفيق سرجيوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحتفل بتذكار واخس في 4 بابه، بينما تذكار سرجيوس رفيقه في 10 بابه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_439.html",
+                "heading": "الشهيد باخوس",
+                "snippet": "القديس سرجيوس في 10 بابه والقديس باخوس في 4 بابه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد واخس في 4 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_4.html?lang=ar",
+                "heading": "السنكسار – 4 بابه",
+                "snippet": "استشهاد القديس واخس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد باخوس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_439.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-5-1-5-baba-the-martyrdom-of-st-paul-patriarch-of-constantinop",
+      "id": "paul_patriarch_constantinople",
+      "name": "الشهيد بولس بطريرك القسطنطينية",
+      "aliases": [
+        "بولس المعترف",
+        "بولس بطريرك القسطنطينية"
+      ],
+      "category": "بطريرك | شهيد",
+      "summary": "بطريرك القسطنطينية في القرن الرابع، دافع عن الإيمان النيقاوي وواجه الاضطهاد الأريوسي.",
+      "highlights": [
+        "كان بطريركًا للقسطنطينية.",
+        "دافع عن الإيمان النيقاوي.",
+        "تعرض للنفي أكثر من مرة بحسب المصادر."
+      ],
+      "intro": "تعرض المصادر بولس بطريرك القسطنطينية بوصفه راعيًا تمسك بالإيمان النيقاوي.",
+      "feast": {
+        "month": "بابه",
+        "day": 5,
+        "label": "5 بابه",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_5.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم بولس بطريركًا للقسطنطينية في القرن الرابع، في زمن الصراع بين الإيمان النيقاوي والتعليم الأريوسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/05-Babah.html",
+                "heading": "5 بابه",
+                "snippet": "استشهاد القديس بولس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تمسك بولس بتعليم الكنيسة عن لاهوت الابن، ورفض التعليم الأريوسي الذي أنكر مساواة الابن للآب في الجوهر.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_5.html?lang=ar",
+                "heading": "السنكسار – 5 بابه",
+                "snippet": "بولس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النفي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الروايات الكنسية أنه تعرض للنفي بسبب تمسكه بالإيمان، ثم عاد إلى خدمته قبل أن ينال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/05-Babah.html",
+                "heading": "5 بابه",
+                "snippet": "استشهاد القديس بولس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود الرواية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تختلف بعض المصادر في ترتيب فترات نفيه وعودته؛ لذلك لا نثبت تسلسلًا تفصيليًا دون مقارنة تاريخية إضافية.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_5.html?lang=ar",
+                "heading": "السنكسار – 5 بابه",
+                "snippet": "تذكار بولس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار استشهاد بولس بطريرك القسطنطينية في 5 بابه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/05-Babah.html",
+                "heading": "5 بابه",
+                "snippet": "استشهاد القديس بولس بطريرك القسطنطينية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "5 بابه – استشهاد بولس بطريرك القسطنطينية",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/05-Babah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 5 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_5.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-6-1-6-baba-the-departure-of-the-righteous-hannah-the-prophete",
+      "id": "hannah_mother_samuel",
+      "name": "الصديقة حنة أم صموئيل النبي",
+      "aliases": [
+        "حنة أم صموئيل",
+        "حنة البارة"
+      ],
+      "category": "قديسة | بارّة",
+      "summary": "أم صموئيل النبي، اشتهرت بالصلاة والاتكال على الله ونذر ابنها لخدمة الرب.",
+      "highlights": [
+        "كانت زوجة ألقانة.",
+        "صلت بحرارة من أجل طفل.",
+        "قدمت صموئيل لخدمة الرب بحسب نذرها."
+      ],
+      "intro": "تعتمد السيرة على سفر صموئيل الأول والسنكسار القبطي في عرض حنة أم صموئيل.",
+      "feast": {
+        "month": "بابه",
+        "day": 6,
+        "label": "6 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_6.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الصلاة والرجاء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كانت حنة تصلي إلى الله من أجل طفل، واستجاب الله صلاتها ورزقها بصموئيل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "1 صموئيل 1:9-20",
+                "snippet": "صلت حنة إلى الرب وبكت بكاءً."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النذر",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نذرت حنة أن تقدم ابنها لخدمة الرب كل أيام حياته، ثم أوفت بنذرها بعد فطامه.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "1 صموئيل 1:11، 24-28",
+                "snippet": "وأنا أيضًا قد أعرته للرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تسبحة حنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رفعت حنة صلاة شكر وتسبيح لله، تعلن فيها أن الله يرفع المتضعين ويهتم بالمساكين.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "1 صموئيل 2:1-10",
+                "snippet": "فرح قلبي بالرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة حنة أم صموئيل في 6 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_6.html?lang=ar",
+                "heading": "السنكسار – 6 بابه",
+                "snippet": "نياحة الصديقة حنة أم صموئيل النبي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم حنة مثالًا للصلاة المثابرة والشكر والوفاء بالنذر، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "1 صموئيل 1-2",
+                "snippet": "صلاة حنة ونذرها وتسبحتها."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "1 صموئيل 1:9-20",
+          "note": "صلاة حنة واستجابة الله."
+        },
+        {
+          "reference": "1 صموئيل 1:24-28",
+          "note": "تقديم صموئيل لخدمة الرب."
+        },
+        {
+          "reference": "1 صموئيل 2:1-10",
+          "note": "تسبحة حنة."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر صموئيل الأول",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-9-1-9-baba-the-departure-of-st-eumenius-the-seventh-pope-of-t",
+      "id": "pope_eumenius",
+      "name": "البابا أومانيوس البابا السابع",
+      "aliases": [
+        "أومينيوس",
+        "أرمنيوس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك السابع للكنيسة القبطية، اهتم بتعليم المؤمنين ورد الخطاة إلى التوبة.",
+      "highlights": [
+        "خدم شماسًا ثم قسًا في الإسكندرية.",
+        "اختير بطريركًا بعد البابا يسطس.",
+        "خدم من 129 إلى 141م."
+      ],
+      "intro": "تعرض المصادر البابا أومانيوس وخدمته التعليمية والرعوية في القرن الثاني.",
+      "feast": {
+        "month": "بابه",
+        "day": 9,
+        "label": "9 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_9.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة الشماسية والكهنوتية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رسمه البابا إبريموس شماسًا، ثم رسمه البابا يسطس قسًا ووكل إليه تعليم المؤمنين وتدبيرهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-007-Pope-Eumenes_.html",
+                "heading": "البابا أومانيوس",
+                "snippet": "رسمه البابا ابريموس شماسًا ... ثم رسمه قسًا ووكل إليه تعليم المؤمنين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا يسطس اختير أومانيوس بطريركًا على الكرسي المرقسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-007-Pope-Eumenes_.html",
+                "heading": "البابا أومانيوس",
+                "snippet": "ولما تنيح البابا يسطس قدم هذا الأب بطريركًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والتوبة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اهتم بتعليم المؤمنين وتهذيبهم على مبادئ الدين، وكان مداومًا على رد الخطاة إلى التوبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-007-Pope-Eumenes_.html",
+                "heading": "البابا أومانيوس",
+                "snippet": "كان مداومًا على رد الضالين من الخطاة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن مدة خدمته امتدت اثنتي عشرة سنة وثلاثة أشهر.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-007-Pope-Eumenes_.html",
+                "heading": "البابا أومانيوس",
+                "snippet": "مدة الإقامة على الكرسي 12 سنة و3 أشهر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا أومانيوس في 9 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_9.html?lang=ar",
+                "heading": "السنكسار – 9 بابه",
+                "snippet": "نياحة البابا أومانيوس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا أومانيوس – البطريرك رقم 7",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-007-Pope-Eumenes_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 9 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_9.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-11-2-11-baba-the-departure-of-st-pelagia",
+      "id": "pelagia_the_penitent",
+      "name": "القديسة بيلاجية التائبة",
+      "aliases": [
+        "بيلاجية الأنطاكية",
+        "بيلاجية الراهبة"
+      ],
+      "category": "قديسة | تائبة | ناسكة",
+      "summary": "قديسة تائبة من أنطاكية، تركت حياة الترف واختارت التوبة والحياة النسكية.",
+      "highlights": [
+        "كانت من أنطاكية.",
+        "تأثرت بعظة الأسقف نونوس.",
+        "اختارت حياة التوبة والنسك."
+      ],
+      "intro": "تعرض السيرة بيلاجية التائبة بوصفها مثالًا للتوبة، مع التمييز بين الرواية السنكسارية والتفاصيل التاريخية.",
+      "feast": {
+        "month": "بابه",
+        "day": 11,
+        "label": "11 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_11.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن بيلاجية كانت من أنطاكية وعاشت في حياة مترفة قبل أن تتغير حياتها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/11-Babah.html",
+                "heading": "نياحة بيلاجية التائبة",
+                "snippet": "كانت هذه القديسة من أهل أنطاكية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التوبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تأثرت بعظة الأسقف نونوس عن الدينونة والتوبة، وطلبت المعمودية وبدأت حياة جديدة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/11-Babah.html",
+                "heading": "نياحة بيلاجية التائبة",
+                "snippet": "سمعت عظة الأسقف نونوس فطلبت المعمودية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تركت بيلاجية ممتلكاتها وذهبت إلى أورشليم وعاشت حياة نسكية في التوبة والصلاة بحسب الرواية.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_11.html?lang=ar",
+                "heading": "السنكسار – 11 بابه",
+                "snippet": "بيلاجية التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم سيرتها رجاء التوبة وتغيير الحياة، وهذه قراءة مستخلصة من الرواية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/11-Babah.html",
+                "heading": "نياحة بيلاجية التائبة",
+                "snippet": "تذكار بيلاجية التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة بيلاجية التائبة في 11 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_11.html?lang=ar",
+                "heading": "السنكسار – 11 بابه",
+                "snippet": "نياحة القديسة بيلاجية التائبة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "11 بابه – نياحة بيلاجية التائبة",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/11-Babah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-14-1-14-baba-the-departure-of-st-philip-one-of-the-seven-deacon",
+      "id": "philip_the_deacon",
+      "name": "القديس فيلبس الشماس أحد السبعة",
+      "aliases": [
+        "فيلبس المبشر",
+        "فيلبس الشماس"
+      ],
+      "category": "شماس | مبشر",
+      "summary": "أحد الشمامسة السبعة الذين اختارتهم الكنيسة الأولى، بشر في السامرة وعمّد الخصي الحبشي.",
+      "highlights": [
+        "اختير ضمن السبعة للخدمة في الكنيسة الأولى.",
+        "بشر في مدن السامرة.",
+        "عمّد الخصي الحبشي وزير كنداكة."
+      ],
+      "intro": "يعتمد الملف على سفر أعمال الرسل وسيرة القديس فيلبس الشماس، مع تمييزه عن فيلبس الرسول أحد الاثني عشر.",
+      "feast": {
+        "month": "بابه",
+        "day": 14,
+        "label": "14 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_14.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "اختياره للخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير فيلبس ضمن السبعة الذين أقامتهم الكنيسة الأولى لخدمة الموائد ورعاية المحتاجين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1347.html",
+                "heading": "القديس فيلبس الشماس",
+                "snippet": "اختاره التلاميذ الاثنا عشر واحدًا من السبعة الشمامسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة في السامرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بشر في مدن السامرة وعمّد كثيرين، وكان من بينهم سيمون الساحر الذي أراد أن يقتني موهبة الروح القدس بالمال.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1347.html",
+                "heading": "القديس فيلبس الشماس",
+                "snippet": "بشر في مدن السامرة وعمّد أهلها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخصي الحبشي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قاد الروح القدس فيلبس إلى الخصي الحبشي، فشرح له نبوة أشعياء وعمّده.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أعمال الرسل 8:26-40",
+                "snippet": "ففتح فيلبس فاه وابتدأ من هذا الكتاب فبشره بيسوع."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا فيلبس أحد الشمامسة السبعة، وهو غير فيلبس أحد الاثني عشر رسولًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1347.html",
+                "heading": "القديس فيلبس الشماس",
+                "snippet": "وهو غير أحد الاثني عشر تلميذًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة فيلبس الشماس في 14 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_14.html?lang=ar",
+                "heading": "السنكسار – 14 بابه",
+                "snippet": "نياحة القديس فيلبس أحد الشمامسة السبعة."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "أعمال الرسل 6:1-6",
+          "note": "اختيار السبعة للخدمة."
+        },
+        {
+          "reference": "أعمال الرسل 8:4-13",
+          "note": "كرازة فيلبس في السامرة."
+        },
+        {
+          "reference": "أعمال الرسل 8:26-40",
+          "note": "لقاء الخصي الحبشي ومعموديته."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس فيلبس الشماس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1347.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سفر أعمال الرسل",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 14 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_14.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-24-1-24-baba-the-departure-of-the-righteous-father-abba-hilario",
+      "id": "hilarion_the_great",
+      "name": "القديس الأنبا إيلاريون الكبير",
+      "aliases": [
+        "هيلاريون الكبير",
+        "إيلاريون الناسك"
+      ],
+      "category": "راهب | ناسك | أب رهباني",
+      "summary": "أحد آباء الرهبنة الأوائل، تتلمذ للقديس أنطونيوس الكبير ونشر الحياة النسكية في فلسطين.",
+      "highlights": [
+        "ولد في فلسطين في القرن الرابع.",
+        "زار الأنبا أنطونيوس في مصر.",
+        "أسس حياة رهبانية في فلسطين."
+      ],
+      "intro": "تعرض السيرة إيلاريون الكبير بوصفه من الآباء الذين ساهموا في انتشار الرهبنة خارج مصر.",
+      "feast": {
+        "month": "بابه",
+        "day": 24,
+        "label": "24 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_24.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد إيلاريون في فلسطين من أبوين وثنيين، وتعلم في الإسكندرية حيث تعرف على الإيمان المسيحي.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/24-Babah.html",
+                "heading": "نياحة الأنبا إيلاريون الكبير",
+                "snippet": "ولد بفلسطين من أبوين وثنيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلمذة للأنبا أنطونيوس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ذهب إلى مصر وزار الأنبا أنطونيوس الكبير وتأثر بحياته النسكية، ثم عاد إلى فلسطين.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_24.html?lang=ar",
+                "heading": "السنكسار – 24 بابه",
+                "snippet": "زار القديس أنطونيوس الكبير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "نشر الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أسس حياة رهبانية في فلسطين، واجتمع حوله تلاميذ كثيرون اقتدوا بنسكه وصلاته.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/24-Babah.html",
+                "heading": "نياحة الأنبا إيلاريون الكبير",
+                "snippet": "اجتمع حوله كثيرون وتعلموا منه حياة النسك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التجرد والصلاة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم سيرته مثالًا للتجرد والصلاة ونقل خبرة الرهبنة إلى أماكن جديدة، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/24-Babah.html",
+                "heading": "نياحة الأنبا إيلاريون الكبير",
+                "snippet": "حياة النسك والصلاة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا إيلاريون الكبير في 24 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_24.html?lang=ar",
+                "heading": "السنكسار – 24 بابه",
+                "snippet": "نياحة الأنبا إيلاريون الكبير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "24 بابه – نياحة الأنبا إيلاريون الكبير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/02-Babah/24-Babah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
