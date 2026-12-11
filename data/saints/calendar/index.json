@@ -14,8 +14,8 @@
   ],
   "counts": {
     "total": 857,
-    "saintCandidates": 689,
-    "reviewRequired": 13,
+    "saintCandidates": 690,
+    "reviewRequired": 12,
     "excluded": 155,
     "duplicateSourceIds": 2,
     "dates": 366
@@ -7870,10 +7870,11 @@
         "month": "Baramouda",
         "day": 13
       },
-      "classification": "review",
-      "displayInDailySaints": false,
+      "classification": "saint",
+      "displayInDailySaints": true,
       "sourceUrl": "https://www.copticchurch.net/synaxarium/8_13.html?lang=ar#3",
-      "source": "CopticChurch.net"
+      "source": "CopticChurch.net",
+      "reviewReason": "تذكار شخصي مباشر لشخصين مذكورين بالاسم"
     },
     {
       "recordKey": "8-14-1-14-baramouda-the-departure-of-the-holy-father-anba-maximus-the-",
