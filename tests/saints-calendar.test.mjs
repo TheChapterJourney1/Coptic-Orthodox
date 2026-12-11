@@ -31,19 +31,29 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 100);
+  assert.equal(data.profiles.length, 107);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
     assert.ok(profile.sections.every(section => section.blocks.length > 0));
     assert.ok(profile.sources.length >= 2);
-    assert.ok(getSaintProfile(data, profile.recordKey));
-    assert.ok(calendar.records.some(record => record.recordKey === profile.recordKey && record.classification === "saint" && record.displayInDailySaints === true), `profile must map to a displayed saint record: ${profile.recordKey}`);
+    for (const recordKey of [profile.recordKey, ...(profile.additionalRecordKeys || [])]) {
+      assert.ok(getSaintProfile(data, recordKey));
+      assert.ok(calendar.records.some(record => record.recordKey === recordKey && record.classification === "saint" && record.displayInDailySaints === true), `profile must map to a displayed saint record: ${recordKey}`);
+    }
   }
   assert.equal(getSaintProfile(data, "unknown-record"), null);
   assert.ok(getSaintProfile(data, "3-29-1-29-hator-the-martyrdom-of-st-peter-the-seal-of-the-martyrs-"));
   assert.ok(getSaintProfile(data, "3-29-2-29-hator-the-martyrdom-of-st-clement-pope-of-rome"));
   assert.ok(getSaintProfile(data, "3-29-3-29-hator-ar-3"));
+  assert.ok(getSaintProfile(data, "11-2-1-2-epep-the-departure-of-st-thaddaeus-the-apostle"));
+  assert.ok(getSaintProfile(data, "11-3-1-3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t"));
+  assert.ok(getSaintProfile(data, "11-5-1-5-epep-the-martyrdom-of-sts-peter-and-paul-the-apostles"));
+  assert.ok(getSaintProfile(data, "11-7-2-7-epep-the-martyrdom-of-st-ignatius-bishop-of-antioch-in-"));
+  assert.ok(getSaintProfile(data, "11-13-1-13-epep-the-departure-of-st-pisentius-bishop-of-qift"));
+  assert.ok(getSaintProfile(data, "11-19-1-19-epep-the-martyrdom-of-st-pantaleemon-the-physician"));
+  assert.ok(getSaintProfile(data, "11-28-1-28-epep-the-departure-of-st-mary-magdalene"));
+  assert.ok(getSaintProfile(data, "11-24-1-24-epep-the-martyrdom-of-st-apanoub"));
   assert.ok(getSaintProfile(data, "4-2-1-2-kiahk-the-departure-of-the-saint-abba-hor-the-monk"));
   const hermina = getSaintProfile(data, "4-2-2-2-kiahk-ar-2");
   assert.ok(hermina.scriptureReferences.some(item => item.reference === "مرقس 10:29-30"));
