@@ -7739,6 +7739,793 @@
           "site": "St-Takla.org"
         }
       ]
+    },
+    {
+      "recordKey": "6-15-1-15-amshir-the-departure-of-st-paphnoute-paphnotius",
+      "id": "paphnutius_the_hermit",
+      "name": "القديس بفنوتيوس المتوحد الشيهيتي",
+      "aliases": [
+        "الأنبا بفنوتيوس",
+        "بافنوتيوس المتوحد"
+      ],
+      "category": "راهب | ناسك | أب رهباني",
+      "summary": "أحد آباء برية شيهيت، عُرف بحياته النسكية وإرشاده للرهبان واهتمامه بخلاص النفوس.",
+      "highlights": [
+        "كان من كبار مدبري الحياة الرهبانية في القرن الرابع.",
+        "تسلم رئاسة القسيسين في شيهيت بحسب المصدر.",
+        "ارتبطت سيرته بالتواضع والتمييز الروحي."
+      ],
+      "intro": "تقدم المصادر بفنوتيوس بوصفه أحد الآباء البارزين في برية شيهيت، مع وجود أكثر من رواية سنكسارية تحمل الاسم نفسه.",
+      "feast": {
+        "month": "أمشير",
+        "day": 15,
+        "label": "15 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان من نجوم برية شيهيت، وتسلم رئاسة القسيسين هناك، وكان من كبار مدبري الحياة الرهبانية في القرن الرابع.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_468.html",
+                "heading": "القديس بافنوتيوس المتوحد",
+                "snippet": "أحد النجوم اللامعة ببرية شيهيت وتسلم الرئاسة كقس لشيهيت."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز الروحي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تتناول السيرة مواقف روحية أظهر فيها بفنوتيوس الاتضاع وقبول التوبة دون دفاع عن الذات.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_468.html",
+                "heading": "تجربته في حياته الرهبانية الأولى",
+                "snippet": "قبل قانون التوبة دون أن يظهر علامة تعجب أو دفاع عن نفسه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "إرشاد الرهبان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه كان معلمًا ومرشدًا للرهبان، وأن أقواله تركز على الاتضاع والعطاء وخدمة الآخرين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_468.html",
+                "heading": "من كلماته وتعاليمه",
+                "snippet": "ليكن عطاؤكم أكثر من أخذكم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس بفنوتيوس الراهب في 15 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar",
+                "heading": "السنكسار – 15 أمشير",
+                "snippet": "نياحة القديس بفنوتيوس الراهب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ملاحظة تمييز",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "توجد في مصادر أخرى سيرة لشهيد باسم بفنوتيوس مع رفقاء؛ لم ندمج أحداث تلك السيرة مع ملف الراهب المتوحد هنا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_468.html",
+                "heading": "القديس بافنوتيوس المتوحد",
+                "snippet": "القديس بفنوتيوس المتوحد الشيهيتي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بافنوتيوس المتوحد الشيهيتي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_468.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 15 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-16-1-16-amshir-departure-of-st-elizabeth",
+      "id": "elizabeth_mother_of_john",
+      "name": "القديسة أليصابات أم يوحنا المعمدان",
+      "aliases": [
+        "أليصابات الصديقة",
+        "أليصابات والدة يوحنا"
+      ],
+      "category": "قديسة | أم النبي يوحنا",
+      "summary": "أم يوحنا المعمدان، تذكرها الأناجيل والسنكسار مثالًا للإيمان والبر والفرح بميلاد ابنها.",
+      "highlights": [
+        "كانت من نسل هارون بحسب إنجيل لوقا.",
+        "زوجة زكريا الكاهن.",
+        "استقبلت العذراء مريم بفرح عند زيارتها."
+      ],
+      "intro": "تعتمد السيرة على إنجيل لوقا والسنكسار القبطي في عرض شخصية أليصابات أم يوحنا المعمدان.",
+      "feast": {
+        "month": "أمشير",
+        "day": 16,
+        "label": "16 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_16.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والأسرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يروي إنجيل لوقا أن أليصابات كانت من بنات هارون، وزوجة زكريا الكاهن، وكانا بارين أمام الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+                "heading": "لوقا 1",
+                "snippet": "وكان كلاهما بارين أمام الله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ميلاد يوحنا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بشر الملاك زكريا بميلاد يوحنا رغم تقدم أليصابات وزكريا في السن، وصار يوحنا السابق الذي هيأ الطريق أمام المسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+                "heading": "لوقا 1:5-25",
+                "snippet": "بشارة ميلاد يوحنا المعمدان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "زيارة العذراء مريم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الأناجيل زيارة العذراء مريم لأليصابات، وامتلاء أليصابات من الروح القدس عند سلام مريم عليها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+                "heading": "لوقا 1:39-45",
+                "snippet": "مباركة أنت في النساء ومباركة هي ثمرة بطنك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديسة أليصابات أم يوحنا المعمدان في 16 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_16.html?lang=ar",
+                "heading": "السنكسار – 16 أمشير",
+                "snippet": "نياحة القديسة أليصابات أم يوحنا المعمدان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من الإنجيل",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم حياة أليصابات مثالًا للإيمان والاتضاع والفرح بعمل الله، وهذه قراءة كتابية مستخلصة من النص وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+                "heading": "لوقا 1:24-25، 39-45",
+                "snippet": "فرح أليصابات بعمل الله."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "لوقا 1:5-25",
+          "note": "بشارة ميلاد يوحنا المعمدان."
+        },
+        {
+          "reference": "لوقا 1:39-45",
+          "note": "زيارة العذراء مريم لأليصابات."
+        }
+      ],
+      "sources": [
+        {
+          "title": "إنجيل لوقا – الإصحاح الأول",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 16 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_16.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-17-1-17-amshir-the-martyrdom-of-st-mina-menas-the-monk",
+      "id": "mina_the_monk_amshir",
+      "name": "الشهيد الأنبا مينا الراهب",
+      "aliases": [
+        "مينا الراهب من أخميم",
+        "القديس مينا الراهب"
+      ],
+      "category": "راهب | شهيد",
+      "summary": "راهب قبطي من نواحي أخميم، تمسك بإيمانه المسيحي ونال إكليل الشهادة في 17 أمشير.",
+      "highlights": [
+        "ولد في إحدى بلاد أخميم من أبوين مسيحيين.",
+        "ترهب في أحد أديرة أخميم ثم انتقل إلى دير بالأشمونين.",
+        "شهد لإيمانه بالمسيح."
+      ],
+      "intro": "تعرض السيرة مينا الراهب بوصفه ناسكًا تمسك بالإيمان، مع الاقتصار على التفاصيل التي تسندها المصادر.",
+      "feast": {
+        "month": "أمشير",
+        "day": 17,
+        "label": "17 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_17.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ولد بإحدى بلاد أخميم من أبوين مسيحيين يعملان بالزراعة، ومال قلبه منذ حداثته إلى الزهد.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/17-Amsheer.html",
+                "heading": "استشهاد القديس الأنبا مينا الراهب",
+                "snippet": "ولد هذا القديس بإحدى بلاد أخميم من أبوين مسيحيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترهب في أحد أديرة أخميم، وعاش حياة نسكية وصوم وصلاة، ثم انتقل إلى دير في بلاد الأشمونين.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/17-Amsheer.html",
+                "heading": "استشهاد القديس الأنبا مينا الراهب",
+                "snippet": "ترهب بأحد أديرة أخميم ثم انتقل إلى بلاد الأشمونين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه خرج ليعلن إيمانه بالمسيح عندما سمع إنكار ألوهية الابن، وتمسك باعترافه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/17-Amsheer.html",
+                "heading": "استشهاد القديس الأنبا مينا الراهب",
+                "snippet": "عز عليه هذا القول وأعلن اعتقاده بالمسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد الأنبا مينا الراهب في 17 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_17.html?lang=ar",
+                "heading": "السنكسار – 17 أمشير",
+                "snippet": "استشهاد القديس الأنبا مينا الراهب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تسلط السيرة الضوء على أمانة القديس لإيمانه ومواظبته على الحياة النسكية. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/17-Amsheer.html",
+                "heading": "استشهاد القديس الأنبا مينا الراهب",
+                "snippet": "نسكه وثباته في الإيمان."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديس الأنبا مينا الراهب – 17 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/17-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-14-1-14-amshir-the-departure-of-st-severus-patriarch-of-antioch",
+      "id": "severus_of_antioch",
+      "name": "القديس الأنبا ساويرس بطريرك أنطاكية",
+      "aliases": [
+        "ساويروس الأنطاكي",
+        "ساويرس الأنطاكي"
+      ],
+      "category": "بطريرك | أب كنسي | معلم",
+      "summary": "بطريرك أنطاكية في القرن السادس، عُرف بالدفاع عن الإيمان المستقيم والتآلف مع كنيسة الإسكندرية.",
+      "highlights": [
+        "خدم بطريركًا لأنطاكية.",
+        "ارتبط اسمه بالبابا تيموثاوس والدفاع عن الإيمان.",
+        "تذكر الكنيسة نياحته في 14 أمشير."
+      ],
+      "intro": "تقدم المصادر القبطية ساويرس الأنطاكي بوصفه أبًا كنسيًا بارزًا في الدفاع عن الإيمان الأرثوذكسي.",
+      "feast": {
+        "month": "أمشير",
+        "day": 14,
+        "label": "14 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتكوين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه من آسيا الصغرى، وتلقى علوم الحكمة اليونانية والعلوم الكنسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1065.html",
+                "heading": "القديس ساويرس البطريرك الأنطاكي",
+                "snippet": "كان من آسيا الصغرى وتعلم الحكمة اليونانية والعلوم الكنسية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم بطريركًا لأنطاكية، وارتبطت خدمته بعلاقة قوية مع كنيسة الإسكندرية في القرن السادس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1065.html",
+                "heading": "الإيمان المستقيم",
+                "snippet": "كانت الصلة وطيدة بين البطريرك الأنطاكي والبطريرك السكندري."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر اهتمامه باستقامة الإيمان وقوة الحجة والتمسك بتعليم القديس كيرلس السكندري.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1065.html",
+                "heading": "الإيمان المستقيم",
+                "snippet": "عرف بالصلابة والرسوخ في الإيمان وقوة الحجة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة ساويرس بطريرك أنطاكية في 14 أمشير سنة 538م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar",
+                "heading": "السنكسار – 14 أمشير",
+                "snippet": "نياحة القديس ساويرس بطريرك أنطاكية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كنسية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم سيرته مثالًا للتعاون الكنسي والدفاع عن الإيمان المستقيم. هذه خلاصة مستمدة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/books/youssef-habib/severus-of-antioch/churchs-celebrations.html",
+                "heading": "احتفالات الكنيسة بأعياد القديس",
+                "snippet": "تذكره الكنيسة في مجمع القداس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس ساويرس البطريرك الأنطاكي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1065.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "احتفالات الكنيسة بأعياد القديس ساويرس",
+          "url": "https://st-takla.org/books/youssef-habib/severus-of-antioch/churchs-celebrations.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 14 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-14-2-14-amshir-the-departure-of-st-james-yacobus-50th-pope-of-ale",
+      "id": "pope_jacob",
+      "name": "البابا يعقوب البابا الخمسون",
+      "aliases": [
+        "يعقوبوس",
+        "البابا يعقوب الإسكندري"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الخمسون للكنيسة القبطية، كان راهبًا بدير القديس مقاريوس واهتم بتجديد الكنائس وتعمير الأديرة.",
+      "highlights": [
+        "كان راهبًا بدير القديس مقاريوس.",
+        "اختير بطريركًا سنة 810م.",
+        "اهتم بتجديد الكنائس وتعمير الأديرة."
+      ],
+      "intro": "تقدم المصادر البابا يعقوب بوصفه بطريركًا راهبًا اهتم بخدمة الكنيسة والأديرة.",
+      "feast": {
+        "month": "أمشير",
+        "day": 14,
+        "label": "14 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان راهبًا فاضلًا بدير القديس مقاريوس قبل اختياره بطريركًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-050-Pope-Jacob_.html",
+                "heading": "البابا يعقوب",
+                "snippet": "كان راهبًا فاضلًا في دير القديس مقاريوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بعد نياحة البابا مرقس الثاني، وجلس على الكرسي المرقسي في بشنس سنة 810م.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/14-Amsheer-2-Yakub-Pope-50.html",
+                "heading": "نياحة البابا يعقوب",
+                "snippet": "جلس على الكرسي في شهر بشنس سنة 810م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تجديد الكنائس والأديرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه جدد الكنائس وعمر الأديرة، واهتم بخدمة الرهبان والكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-050-Pope-Jacob_.html",
+                "heading": "البابا يعقوب",
+                "snippet": "جدد الكنائس وعمر الأديرة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الرعوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تعرض السيرة مواقف من رعايته وخدمته للكنيسة، وتذكر اهتمامه بالصلاة والتمييز قبل سيامة الأساقفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/14-Amsheer-2-Yakub-Pope-50.html",
+                "heading": "نياحة البابا يعقوب",
+                "snippet": "لا يختار أحدًا إلا بعد إرشاد الله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا يعقوب في 14 أمشير سنة 830م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar",
+                "heading": "السنكسار – 14 أمشير",
+                "snippet": "نياحة القديس الأنبا يعقوب بابا الإسكندرية الخمسون."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا يعقوب – البطريرك رقم 50",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-050-Pope-Jacob_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة البابا يعقوب – 14 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/14-Amsheer-2-Yakub-Pope-50.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 14 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_14.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-21-3-21-amshir-the-martyrdom-of-st-onesimus-the-disciple-of-st-pa",
+      "id": "onesimus_disciple_of_paul",
+      "name": "القديس أنسيموس تلميذ بولس الرسول",
+      "aliases": [
+        "أنسيمُس",
+        "أنسيموس الرسول"
+      ],
+      "category": "تلميذ رسول | كاهن | شهيد",
+      "summary": "تلميذ للقديس بولس الرسول، تذكر رسالته إلى فليمون تحوله من عبد هارب إلى أخ محبوب في المسيح.",
+      "highlights": [
+        "آمن على يدي بولس الرسول.",
+        "تذكره رسالة فليمون.",
+        "واصل الخدمة والكرازة بعد تلمذته."
+      ],
+      "intro": "تعتمد السيرة على رسالة فليمون والتقليد الكنسي الذي يذكر خدمة أنسيموس وشهادته.",
+      "feast": {
+        "month": "أمشير",
+        "day": 21,
+        "label": "21 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة والعلاقة بفليمون",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة السنكسارية أن أنسيموس كان مملوكًا لفليمون، ثم غادره بعد أن أخذ بعض المال.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_330.html",
+                "heading": "الشهيد أنسيمُس",
+                "snippet": "كان مملوكًا لرجل من رومية اسمه فليمون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "لقاؤه ببولس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "حضر أنسيموس تعليم بولس الرسول في رومية وآمن على يديه، وتغيرت حياته بالإيمان والتوبة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_330.html",
+                "heading": "الشهيد أنسيمُس",
+                "snippet": "حضر أنسيمس تعليم القديس بولس الرسول وآمن على يديه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رسالة فليمون",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كتب بولس إلى فليمون طالبًا أن يقبل أنسيموس لا كعبد بل كأخ محبوب في المسيح، وهي رسالة موجودة في العهد الجديد.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "رسالة فليمون 1:10-16",
+                "snippet": "أطلب إليك لأجل ابني أنسيمس الذي ولدته في قيودي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه عاد إلى الخدمة مع بولس، ثم خدم في إحدى الجزر وبشر أهلها بحسب التقليد الكنسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_330.html",
+                "heading": "الشهيد أنسيمُس",
+                "snippet": "استمر خادمًا للقديس بولس إلى حين شهادته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس أنسيموس تلميذ بولس الرسول في 21 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+                "heading": "السنكسار – 21 أمشير",
+                "snippet": "استشهاد القديس أنسيموس تلميذ القديس بولس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "فليمون 1:10-16",
+          "note": "طلب بولس من فليمون أن يقبل أنسيموس كأخ محبوب."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أنسيمُس تلميذ بولس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_330.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "رسالة فليمون",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-21-4-21-amshir-the-departure-of-st-gabriel-57th-pope-of-alexandri",
+      "id": "pope_gabriel_i",
+      "name": "البابا غبريال الأول البابا السابع والخمسون",
+      "aliases": [
+        "غبريال الأول",
+        "البابا غبريال"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك السابع والخمسون للكنيسة القبطية، عُرف بحياة النسك والصلاة والاهتمام بشؤون الكنيسة.",
+      "highlights": [
+        "ترهب منذ حداثته.",
+        "اختير بطريركًا سنة 900م.",
+        "حافظ على حياة العبادة والنسك أثناء خدمته."
+      ],
+      "intro": "تعرض السيرة البابا غبريال الأول بوصفه بطريركًا جمع بين رعاية الكنيسة وحياة الصلاة والنسك.",
+      "feast": {
+        "month": "أمشير",
+        "day": 21,
+        "label": "21 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar#4"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ترهب منذ حداثته، وعُرف بالعبادات الكثيرة ومحبة الانفراد والوحدة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-4-Gabril-Pope-57.html",
+                "heading": "نياحة البابا غبريال",
+                "snippet": "ترهب هذا القديس منذ حداثته وقام بعبادات كثيرة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا ميخائيل، وقع الاختيار عليه ليكون بطريركًا، ورُسم سنة 900م بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-4-Gabril-Pope-57.html",
+                "heading": "نياحة البابا غبريال",
+                "snippet": "وقع الاختيار على هذا الأب ليكون بطريركًا مكانه ورسم سنة 900م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اهتم بشؤون الكنيسة ولم تمنعه مسؤوليات البطريركية من مواصلة العبادة والنسك.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-4-Gabril-Pope-57.html",
+                "heading": "نياحة البابا غبريال",
+                "snippet": "أخذ يهتم بشئون الكنيسة ولم تمنعه مهام البطريركية عن عبادته ونسكه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حياة الصلاة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه كان يقضي أغلب الأيام في البرية، ويعود إلى الصوم والسهر والصلاة والتواضع بعد قضاء احتياجات الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-4-Gabril-Pope-57.html",
+                "heading": "نياحة البابا غبريال",
+                "snippet": "يذهب ثم يعود إلى الصوم والسهر والصلاة والتواضع."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا غبريال الأول في 21 أمشير سنة 911م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+                "heading": "السنكسار – 21 أمشير",
+                "snippet": "نياحة البابا غبريال بابا الإسكندرية السابع والخمسون."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة البابا غبريال الأول – 21 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/21-Amsheer-4-Gabril-Pope-57.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
