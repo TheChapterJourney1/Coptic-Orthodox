@@ -13617,6 +13617,1101 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "12-7-2-7-mesra-the-departure-of-st-timothy-ii-timotheos-26th-pope",
+      "id": "pope_timothy_ii",
+      "name": "البابا تيموثاوس الثاني البابا السادس والعشرون",
+      "aliases": [
+        "تيموثاوس الثاني",
+        "البابا تيموثاوس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك السادس والعشرون للكنيسة القبطية، خدم في القرن الخامس وثبت المؤمنين على الإيمان الأرثوذكسي.",
+      "highlights": [
+        "كان من الإسكندرية.",
+        "جلس على الكرسي المرقسي سنة 455م.",
+        "ثبت المؤمنين على الإيمان الأرثوذكسي بعد نفي البابا ديسقورس."
+      ],
+      "intro": "تعرض المصادر البابا تيموثاوس الثاني وخدمته في فترة الانقسام الكنسي الذي أعقب مجمع خلقيدونية.",
+      "feast": {
+        "month": "مسرى",
+        "day": 7,
+        "label": "7 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_7.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان تيموثاوس من الإسكندرية، واسمه قبل البطريركية تيموثاوس، وتلقى تعليمه في البيئة الكنسية السكندرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+                "heading": "البابا تيموثاوس الثاني",
+                "snippet": "المدينة الأصلية له: الإسكندرية، مصر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا بعد نياحة البابا ديسقورس، وتولى الكرسي المرقسي سنة 455م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+                "heading": "البابا تيموثاوس الثاني",
+                "snippet": "تاريخ التقدمة: 3 بابه 172 للشهداء - أول أكتوبر 455 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تثبيت المؤمنين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قضى بقية أيامه في تثبيت المؤمنين على الإيمان الأرثوذكسي، بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+                "heading": "البابا تيموثاوس الثاني",
+                "snippet": "قضى بقية أيامه في تثبيت المؤمنين على الإيمان الأرثوذكسي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي واحدًا وعشرين عامًا وعشرة أشهر، ثم تنيح بسلام سنة 477م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+                "heading": "البابا تيموثاوس الثاني",
+                "snippet": "جلس على الكرسي المرقسي واحدًا وعشرين سنة وعشر شهور."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا تيموثاوس الثاني في 7 مسرى سنة 477م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+                "heading": "البابا تيموثاوس الثاني",
+                "snippet": "وتعيد الكنيسة بنياحته في السابع من شهر مسرى."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا تيموثاوس الثاني – البطريرك رقم 26",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-026-Pope-Timothy-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-15-1-15-mesra-the-commemoration-of-the-departure-of-st-mary-know",
+      "id": "marina_the_hermit",
+      "name": "القديسة مارينا الناسكة",
+      "aliases": [
+        "مارينا الراهبة",
+        "مريم المعروفة بمارينا"
+      ],
+      "category": "راهبة | ناسكة",
+      "summary": "قديسة ناسكة عاشت في دير للرجال متخفية في زي راهب، وعُرفت بطاعتها واتضاعها واحتمالها الاتهام.",
+      "highlights": [
+        "دخلت ديرًا بعد توزيع ميراثها على الفقراء.",
+        "عاشت متخفية باسم الراهب مارينا.",
+        "تذكر الكنيسة نياحتها في 15 مسرى."
+      ],
+      "intro": "تعرض السيرة القديسة مارينا الناسكة كما حفظها التقليد الكنسي، مع تجنب التفاصيل الحساسة غير الضرورية.",
+      "feast": {
+        "month": "مسرى",
+        "day": 15,
+        "label": "15 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_15.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن والديها كانا من أشراف الإسكندرية، وبعد نياحتهما وزعت ميراثها على الفقراء ودخلت أحد أديرة العذارى.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+                "heading": "القديسة مارينا الناسكة",
+                "snippet": "وزعت كل ما تركاه لها على الفقراء والمساكين ثم دخلت أحد أديرة العذارى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد سنوات من العبادة لبست الإسكيم المقدس، ثم خرجت إلى البرية مع والدها بحسب الرواية، وعاشت في دير للرجال باسم الراهب مارينا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+                "heading": "الحبيسة",
+                "snippet": "دخلت ديرًا للرهبان وعاشت بينهم باسم الراهب مارينا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الطاعة والاتضاع",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أنها قبلت الاتهام الظالم دون دفاع عن نفسها، متمسكة بالطاعة والاتضاع.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+                "heading": "القديسة مارينا الناسكة",
+                "snippet": "احتملت الاتهام بصمت وطاعة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديسة مارينا الناسكة في 15 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+                "heading": "القديسة مارينا الناسكة",
+                "snippet": "العيد: 15 مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة مثالًا للطاعة والاتضاع واحتمال الظلم، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+                "heading": "القديسة مارينا الناسكة",
+                "snippet": "طاعتها واتضاعها في الحياة الرهبانية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديسة مارينا الناسكة",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1601.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 15 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_15.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-17-1-17-mesra-the-martyrdom-of-st-james-the-soldier",
+      "id": "james_the_soldier",
+      "name": "الشهيد يعقوب الجندي",
+      "aliases": [
+        "يعقوب من منجوج",
+        "القديس يعقوب الجندي"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي من منجوج، نشأ في أسرة مسيحية وخدم الله منذ صغره ثم اعترف بإيمانه بالمسيح.",
+      "highlights": [
+        "ولد في منجوج من أبوين مسيحيين.",
+        "اهتم بالكتاب المقدس منذ طفولته.",
+        "تحتفل الكنيسة بتذكار استشهاده في 17 مسرى."
+      ],
+      "intro": "تعرض السيرة يعقوب الجندي بوصفه شابًا مسيحيًا نشأ في التقوى وثبت على إيمانه.",
+      "feast": {
+        "month": "مسرى",
+        "day": 17,
+        "label": "17 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_17.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في منجوج من أبوين مسيحيين، وكان له ثلاث أخوات دخلن دير الراهبات، ونشأ في بيت محب لله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1931.html",
+                "heading": "الشهيد يعقوب الجندي",
+                "snippet": "ولد هذا القديس في منجوج من أعمال أبسو من أبوين مسيحيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تعلم القراءة والكتابة وأشرف على مال أبيه، وكان يقتدي بالشيخ الذي يرعى الغنم في أعمال الفضيلة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1931.html",
+                "heading": "الشهيد يعقوب الجندي",
+                "snippet": "أرسله أبوه إلى أبسو ليتعلم القراءة والكتابة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "خرج مع الراعي ليودعه، ثم تقدم معه أمام الوالي واعترفا بالمسيح بحسب الرواية السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1931.html",
+                "heading": "الشهيد يعقوب الجندي",
+                "snippet": "تقدم الاثنان أمام الوالي واعترفا بالسيد المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أن يعقوب ثبت على إيمانه حتى نال إكليل الشهادة مع رفقاء آخرين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1931.html",
+                "heading": "الشهيد يعقوب الجندي",
+                "snippet": "نالا جميعًا إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد يعقوب الجندي في 17 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_17.html?lang=ar",
+                "heading": "السنكسار – 17 مسرى",
+                "snippet": "استشهاد القديس يعقوب الجندي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد يعقوب الجندي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1931.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-21-1-21-mesra-the-departure-of-st-irene-eirene",
+      "id": "irene_of_licinius",
+      "name": "القديسة إيريني",
+      "aliases": [
+        "إيريني ابنة ليكينيوس",
+        "القديسة إيرينى"
+      ],
+      "category": "شهيدة",
+      "summary": "قديسة من زمن الاضطهاد، تذكر سيرتها أنها آمنت بالمسيح ودعت والدها وأفرادًا كثيرين إلى الإيمان.",
+      "highlights": [
+        "كانت ابنة ملك وثني يدعى ليكينيوس.",
+        "آمنت بالمسيح بعد تعليم القديس تيموثاوس.",
+        "تذكر الكنيسة نياحتها في 21 مسرى."
+      ],
+      "intro": "تعرض السيرة القديسة إيريني المذكورة في 21 مسرى، مع تمييزها عن قديسات أخريات يحملن الاسم نفسه.",
+      "feast": {
+        "month": "مسرى",
+        "day": 21,
+        "label": "21 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_21.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كانت ابنة ملك وثني يدعى ليكينيوس، وعاشت في قصر خاص بها منذ طفولتها بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+                "heading": "القديسة إيريني",
+                "snippet": "كانت ابنة ملك وثني يدعى ليكينيوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإيمان والمعمودية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أن القديس تيموثاوس علمها أسرار الإيمان ثم عمدها، فاعترفت بالمسيح أمام والدها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+                "heading": "القديسة إيريني",
+                "snippet": "جاء إليها القديس تيموثاوس وعلمها أسرار الإيمان ثم عمدها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنها ساعدت في إيمان والدها وزوجته وعدد كبير من أهل المملكة، ثم كرزت بالمسيح في بلاد أخرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+                "heading": "القديسة إيريني",
+                "snippet": "آمن هو وزوجته ونحو ثلاثة آلاف نسمة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيحت القديسة إيريني بسلام في 21 مسرى بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+                "heading": "القديسة إيريني",
+                "snippet": "ثم تنيحت بسلام في 21 من شهر مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصيات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذه القديسة إيريني ابنة ليكينيوس، وليست إيريني أخت القديس أثناسيوس التي تذكر في 3 هاتور.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+                "heading": "القديسة إيريني",
+                "snippet": "ابنة ملك وثني يدعى ليكينيوس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديسة إيريني",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_405.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-22-2-22-mesra-ar-2",
+      "id": "augustine_of_hippo",
+      "name": "القديس أغسطينوس شفيع التائبين وابن الدموع",
+      "aliases": [
+        "أغسطينوس أسقف هيبو",
+        "القديس أغسطينوس"
+      ],
+      "category": "أسقف | أب كنسي | معلم",
+      "summary": "أحد آباء الكنيسة اللاتينية، اشتهر بتوبته وكتاباته اللاهوتية ورعايته أسقفًا على هيبو.",
+      "highlights": [
+        "ولد في تاجست بشمال أفريقيا سنة 354م.",
+        "تأثر بصلوات أمه مونيكا.",
+        "ترك كتاب الاعترافات وكتابات لاهوتية كثيرة."
+      ],
+      "intro": "تعرض السيرة أغسطينوس بوصفه مثالًا للتوبة والرجوع إلى الله، مع إبراز أثر أمه مونيكا وكتاباته.",
+      "feast": {
+        "month": "مسرى",
+        "day": 22,
+        "label": "22 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد أغسطينوس في تاجست بشمال أفريقيا سنة 354م، من أب وثني وأم مسيحية تقية هي مونيكا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "نياحة القديس أغسطينوس",
+                "snippet": "ولد بمدينة تاجست بشمال أفريقيا سنة 354م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رحلة البحث والتوبة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "مر بفترة من البحث الفكري والابتعاد عن الإيمان، ثم تأثر بصلوات أمه مونيكا وقرأ رسالة بولس إلى أهل رومية فبدأت توبته.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "نياحة القديس أغسطينوس",
+                "snippet": "قرأ رسالة بولس الرسول إلى أهل رومية فبدأت رحلة توبته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "صار أسقفًا على هيبو في شمال أفريقيا، واهتم بتعليم الشعب والدفاع عن الإيمان ومقاومة التعاليم المنحرفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "نياحة القديس أغسطينوس",
+                "snippet": "رسم أسقفًا على هيبو في شمال أفريقيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكتابات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترك كتاب الاعترافات ومدينة الله وكتابات أخرى صارت من أهم مراجع التراث المسيحي.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+                "heading": "نياحة القديس أغسطينوس",
+                "snippet": "ترك كتاب الاعترافات وكتاب مدينة الله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة أغسطينوس في 22 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+                "heading": "السنكسار – 22 مسرى",
+                "snippet": "نياحة القديس أغسطينوس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "22 مسرى – نياحة القديس أغسطينوس",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/22-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-24-1-24-mesra-the-departure-of-st-takla-haymanot-the-ethiopian",
+      "id": "takla_haymanot",
+      "name": "القديس تكلاهيمانوت الحبشي",
+      "aliases": [
+        "أبونا تكلا هيمانوت",
+        "تكلاهيمانوت الإثيوبي"
+      ],
+      "category": "راهب | ناسك | كارز",
+      "summary": "قديس إثيوبي وأحد أعمدة الرهبنة في إثيوبيا، اشتهر بالكرازة والتواضع وخدمة الفقراء.",
+      "highlights": [
+        "ولد في إثيوبيا من أسرة كهنوتية.",
+        "اختار حياة البتولية والنسك.",
+        "صار من أعمدة الرهبنة الإثيوبية."
+      ],
+      "intro": "تعرض السيرة تكلاهيمانوت بوصفه قديسًا إثيوبيًا أسهم في نشر الحياة الرهبانية والإيمان المسيحي.",
+      "feast": {
+        "month": "مسرى",
+        "day": 24,
+        "label": "24 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في إثيوبيا من أب كاهن وأم تقية، ونشأ في بيت محب للصلاة وخدمة الفقراء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_706.html",
+                "heading": "القديس تكلاهيمانوت الإثيوبي",
+                "snippet": "كان والده الكاهن ساجازآب وأمه سارة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختار حياة البتولية والنسك، وتفرغ للصلاة والتعليم بعد أن وزع أمواله على الفقراء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_706.html",
+                "heading": "سيامته",
+                "snippet": "قام بتوزيع كل أموال والديه على الفقراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كرز في مناطق إثيوبيا، وصار من أعمدة الرهبنة الإثيوبية وسبب رجوع كثيرين إلى الإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_706.html",
+                "heading": "القديس تكلاهيمانوت الإثيوبي",
+                "snippet": "من أعمدة الرهبنة الأثيوبية وسبب خلاص لكثيرين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة تكلاهيمانوت الحبشي في 24 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar",
+                "heading": "السنكسار – 24 مسرى",
+                "snippet": "نياحة القديس تكلاهيمانوت الحبشي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم سيرته مثالًا للتكريس والخدمة والتواضع، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_706.html",
+                "heading": "القديس تكلاهيمانوت الإثيوبي",
+                "snippet": "حياة التقوى والعبادة بروح نسكية واتضاع."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس تكلاهيمانوت الإثيوبي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_706.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-25-1-25-mesra-the-departure-of-st-bessarion-the-great",
+      "id": "bessarion_the_great",
+      "name": "القديس بيصاريون الكبير",
+      "aliases": [
+        "الأنبا بيساريون",
+        "بيصاريون الناسك"
+      ],
+      "category": "راهب | ناسك | أب رهباني",
+      "summary": "أب من آباء البرية في القرن الرابع، تتلمذ للقديسين أنطونيوس ومقاريوس واشتهر بالتجرد والاهتمام بخلاص النفوس.",
+      "highlights": [
+        "عاش في القرن الرابع الميلادي.",
+        "تتلمذ للأنبا أنطونيوس والأنبا مقاريوس.",
+        "اشتهر بالتجرد والرحمة والاتضاع."
+      ],
+      "intro": "تعرض السيرة بيصاريون الكبير بوصفه أحد آباء البرية الذين جمعوا بين النسك والمحبة والاهتمام بخلاص الآخرين.",
+      "feast": {
+        "month": "مسرى",
+        "day": 25,
+        "label": "25 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_25.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد من أبوين مسيحيين في القرن الرابع، وأحب الحياة الملائكية منذ صباه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_640.html",
+                "heading": "القديس بيصاريون الكبير",
+                "snippet": "ولد من أبوين مسيحيين، وقد أحب الحياة الملائكية منذ صباه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلمذة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "انطلق إلى الأنبا أنطونيوس الكبير ومكث تحت تدبيره، ثم جاء إلى القديس مقاريوس يتتلمذ على يديه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_640.html",
+                "heading": "تغربه",
+                "snippet": "انطلق أولًا إلى الأنبا أنطونيوس الكبير ثم جاء إلى القديس مقاريوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النسك والتجرد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عاش حياة تجرد كاملة، ولم ينشغل بامتلاك مسكن أو متاع، بل كان يتجول في البرية متكلًا على الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_640.html",
+                "heading": "نسكه",
+                "snippet": "كان يعيش بدون سقف متجولًا في البراري."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاهتمام بخلاص النفوس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تظهر السيرة محبته للخطاة واهتمامه بتوبتهم، وكان يرافقهم ويشجعهم على الرجوع إلى الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_640.html",
+                "heading": "اهتمامه بخلاص النفوس",
+                "snippet": "تظهر محبته للخطاة وترفقه بهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بنياحة بيصاريون الكبير في 25 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_25.html?lang=ar",
+                "heading": "السنكسار – 25 مسرى",
+                "snippet": "نياحة القديس بيصاريون الكبير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بيصاريون الكبير",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_640.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-25-2-25-mesra-the-departure-of-st-macarius-iii-114th-pope-of-ale",
+      "id": "pope_macarius_iii",
+      "name": "البابا مكاريوس الثالث البابا الرابع عشر بعد المائة",
+      "aliases": [
+        "مكاريوس الثالث",
+        "الأنبا مكاريوس مطران أسيوط"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الرابع عشر بعد المائة للكنيسة القبطية، خدم من 1944 إلى 1945م وكان راهبًا ومطرانًا قبل اختياره.",
+      "highlights": [
+        "ولد في المحلة الكبرى سنة 1872م.",
+        "ترهب بدير الأنبا بيشوي.",
+        "خدم بطريركًا سنة واحدة وستة أشهر تقريبًا."
+      ],
+      "intro": "تعرض المصادر البابا مكاريوس الثالث وخدمته القصيرة، مع إبراز حياته الرهبانية والعلمية.",
+      "feast": {
+        "month": "مسرى",
+        "day": 25,
+        "label": "25 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_25.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في المحلة الكبرى سنة 1872م من أسرة متدينة، وتلقى تعليمه في المحلة وطنطا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+                "heading": "البابا مكاريوس الثالث",
+                "snippet": "ولد في مدينة المحلة الكبرى من أسرة متدينة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترهب بدير الأنبا بيشوي سنة 1888م، ودرس الكتاب المقدس والكتب الكنسية والطقوس القبطية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+                "heading": "البابا مكاريوس الثالث",
+                "snippet": "ترهب بدير الأنبا بيشوي بوادي النطرون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رسم مطرانًا لأسيوط سنة 1898م، وخدم الإيبارشية قبل اختياره بطريركًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+                "heading": "البابا مكاريوس الثالث",
+                "snippet": "رسمه مطرانًا لأسيوط."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا سنة 1944م، واستمرت خدمته سنة واحدة وستة أشهر وتسعة عشر يومًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+                "heading": "البابا مكاريوس الثالث",
+                "snippet": "أقام على الكرسي المرقسي سنة واحدة وستة أشهر وتسعة عشر يومًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا مكاريوس الثالث في 25 مسرى سنة 1945م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+                "heading": "البابا مكاريوس الثالث",
+                "snippet": "تاريخ النياحة 25 مسرى سنة 1945م."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا مكاريوس الثالث – البطريرك رقم 114",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-114-Pope-Macarius-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-26-1-26-mesra-the-martyrdom-of-st-moses-moisees-and-his-sister-s",
+      "id": "moses_and_sarah_mesra",
+      "name": "القديسان مويسيس وسارة أخته",
+      "aliases": [
+        "موسى وسارة الشهيدان",
+        "مويسيس وأخته سارة"
+      ],
+      "category": "شهيدان",
+      "summary": "أخوان يذكرهما السنكسار في 26 مسرى، وقد تمسكا بإيمانهما المسيحي حتى نالا إكليل الشهادة.",
+      "highlights": [
+        "يحفظ السنكسار تذكار مويسيس وأخته سارة معًا.",
+        "يرتبط تذكارهما بيوم 26 مسرى.",
+        "المصدر السنكساري موجز ولا يقدم سيرة مستقلة مفصلة."
+      ],
+      "intro": "يحفظ الملف تذكار الشهيدين كما ورد في السنكسار دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "مسرى",
+        "day": 26,
+        "label": "26 مسرى",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس مويسيس وأخته سارة في 26 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "استشهاد القديس مويسيس وسارة أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأخوة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار علاقة الأخوة بين مويسيس وسارة، ويذكرهما معًا في يوم واحد.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+                "heading": "السنكسار – 26 مسرى",
+                "snippet": "مويسيس وسارة أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا يقدم النص المختصر تفاصيل كافية عن النشأة أو الخدمة أو ظروف الشهادة؛ لذلك لا نضيف رواية تفصيلية من غير مصدر.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "تذكار الشهيدين في 26 مسرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سجل السنكسار يدرج تذكار الشهيدين في اليوم السادس والعشرين من شهر مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+                "heading": "السنكسار – 26 مسرى",
+                "snippet": "استشهاد مويسيس وسارة أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار مويسيس وسارة أخته في 26 مسرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+                "heading": "26 مسرى",
+                "snippet": "استشهاد القديس مويسيس وسارة أخته."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "26 مسرى – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/26-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-30-1-30-mesra-the-departure-of-st-malachi-the-prophet",
+      "id": "malachi_the_prophet",
+      "name": "القديس ملاخي النبي",
+      "aliases": [
+        "ملاخي آخر أنبياء العهد القديم",
+        "النبي ملاخي"
+      ],
+      "category": "نبي",
+      "summary": "آخر أنبياء العهد القديم في التقليد المسيحي، دعا الشعب إلى الأمانة لله وتنبأ عن مجيء الملاك المهيئ للطريق.",
+      "highlights": [
+        "ينتمي إلى الأنبياء الصغار.",
+        "يدعو سفره إلى الأمانة والعبادة النقية.",
+        "تقرأ الكنيسة نبواته في ضوء مجيء المسيح ويوحنا المعمدان."
+      ],
+      "intro": "تعتمد السيرة على سفر ملاخي والسنكسار القبطي في عرض النبي ورسالة سفره.",
+      "feast": {
+        "month": "مسرى",
+        "day": 30,
+        "label": "30 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_30.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة النبوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يعد ملاخي آخر أنبياء العهد القديم في ترتيب الأسفار، ودعا الشعب إلى الرجوع إلى الله وإصلاح العبادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/30-Mesraa.html",
+                "heading": "نياحة ملاخي النبي",
+                "snippet": "نياحة ملاخي النبي آخر أنبياء العهد القديم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رسالة السفر",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وبخ سفر ملاخي الكهنة والشعب على عدم الأمانة، ودعا إلى تقديم عبادة نقية وإلى مخافة الرب.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "سفر ملاخي",
+                "snippet": "دعوة النبي إلى الأمانة والعبادة النقية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النبوة عن السابق",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يتضمن السفر نبوة عن الملاك الذي يهيئ الطريق أمام الرب، وتقرأ الكنيسة هذا النص في ضوء خدمة يوحنا المعمدان.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "ملاخي 3:1",
+                "snippet": "هأنذا أرسل ملاكي فيهيئ الطريق أمامي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النبوة عن إيليا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يختتم السفر بذكر إيليا النبي قبل مجيء يوم الرب العظيم، وهو نص تربطه القراءة الإنجيلية بخدمة يوحنا المعمدان.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "ملاخي 4:5-6",
+                "snippet": "هأنذا أرسل إليكم إيليا النبي قبل مجيء يوم الرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة ملاخي النبي في 30 مسرى.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_30.html?lang=ar",
+                "heading": "السنكسار – 30 مسرى",
+                "snippet": "نياحة ملاخي النبي آخر أنبياء العهد القديم."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "ملاخي 3:1",
+          "note": "النبوة عن الملاك المهيئ للطريق."
+        },
+        {
+          "reference": "ملاخي 4:5-6",
+          "note": "النبوة عن إيليا قبل يوم الرب."
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة ملاخي النبي – 30 مسرى",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/12-Mesraa/30-Mesraa.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سفر ملاخي",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 30 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_30.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
