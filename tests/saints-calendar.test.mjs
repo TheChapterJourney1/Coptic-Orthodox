@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 138);
+  assert.equal(data.profiles.length, 148);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -163,6 +163,16 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "12-27-2-27-mesra-the-martyrdom-of-st-mary-the-armenian"));
   assert.ok(getSaintProfile(data, "12-28-1-28-mesra-the-father-of-the-tribes-jacob"));
   assert.ok(getSaintProfile(data, "12-29-2-29-mesra-the-martyrdom-of-sts-athanasius-the-bishop-gerasim"));
+  assert.ok(getSaintProfile(data, "12-1-1-1-mesra-the-martyrdom-of-st-apoli-son-of-justus"));
+  assert.ok(getSaintProfile(data, "12-2-1-2-mesra-the-departure-of-st-paesa-athanasia"));
+  assert.ok(getSaintProfile(data, "12-3-2-3-mesra-the-departure-of-pope-abriamus-primus-fifth-patria"));
+  assert.ok(getSaintProfile(data, "12-5-1-5-mesra-the-departure-of-st-john-the-soldier"));
+  assert.ok(getSaintProfile(data, "12-6-1-6-mesra-the-martyrdom-of-st-julietta"));
+  assert.ok(getSaintProfile(data, "12-8-1-8-mesra-the-martyrdom-of-the-sts-lazarus-salomi-his-wife-a"));
+  assert.ok(getSaintProfile(data, "12-11-1-11-mesra-the-departure-of-st-moisis-bishop-of-ouseem"));
+  assert.ok(getSaintProfile(data, "12-16-2-16-mesra-the-departure-of-st-mattias-iv-mattheos-102nd-patr"));
+  assert.ok(getSaintProfile(data, "12-18-1-18-mesra-the-departure-of-st-alexander-patriarch-of-constan"));
+  assert.ok(getSaintProfile(data, "12-18-2-18-mesra-the-martyrdom-of-st-eudaemon-of-armant-el-armanti"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
