@@ -2034,6 +2034,7 @@ html.krhl #fab{display:none}
 
 <script type="module">
 import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/calendar.mjs";
+import { isAllowedSaintImage } from "./js/features/saints/profile.mjs";
 
 (() => {
   const root = document.documentElement;
@@ -2096,11 +2097,11 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
         const image = (images.images || []).find(item =>
           item.recordKey === record.recordKey &&
           ["approved", "public-domain-verified"].includes(item.permissionStatus) &&
-          item.path
+          isAllowedSaintImage(item.path)
         );
         if (image) {
           const img = make("img");
-          img.src = image.path;
+          img.src = isAllowedSaintImage(image.path);
           img.alt = image.alt || record.name;
           img.loading = "lazy";
           iconWrap.append(img);
