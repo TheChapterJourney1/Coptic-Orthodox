@@ -9882,6 +9882,570 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "6-10-1-10-amshir-the-martyrdom-of-st-james-the-apostle-son-of-alpha",
+      "id": "james_son_of_alphaeus",
+      "name": "القديس يعقوب الرسول ابن حلفى",
+      "aliases": [
+        "يعقوب الصغير",
+        "يعقوب بن حلفى"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد الاثني عشر رسولًا، كرز في بلاد كثيرة ثم عاد إلى أورشليم حيث شهد للمسيح.",
+      "highlights": [
+        "اختاره السيد المسيح ضمن الاثني عشر.",
+        "كرز في بلاد متعددة بحسب التقليد الكنسي.",
+        "تذكر الكنيسة استشهاده في 10 أمشير."
+      ],
+      "intro": "يعرض الملف سيرة يعقوب الرسول ابن حلفى، مع التمييز بينه وبين يعقوب أخي الرب أسقف أورشليم.",
+      "feast": {
+        "month": "أمشير",
+        "day": 10,
+        "label": "10 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_10.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "الدعوة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يعقوب ابن حلفى هو أحد الاثني عشر رسولًا الذين اختارهم السيد المسيح للخدمة والكرازة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/10-Amsheer-1-Yaacoub-Apostle.html",
+                "heading": "استشهاد القديس يعقوب الرسول",
+                "snippet": "القديس يعقوب الرسول ابن حلفى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة السنكسارية أنه كرز بالبشارة في بلاد كثيرة قبل عودته إلى أورشليم.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/10-Amsheer-1-Yaacoub-Apostle.html",
+                "heading": "استشهاد القديس يعقوب الرسول",
+                "snippet": "بعدما نادى بالبشرى في بلاد كثيرة عاد إلى أورشليم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة في أورشليم",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه عاد إلى أورشليم وواصل الكرازة بالمسيح وقيامته، ثم نال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/10-Amsheer-1-Yaacoub-Apostle.html",
+                "heading": "استشهاد القديس يعقوب الرسول",
+                "snippet": "كرز بالإنجيل جهارًا وبالإيمان بالسيد المسيح وقيامة الأموات."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز بين يعقوبين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا الملف يخص يعقوب ابن حلفى، وليس يعقوب أخي الرب الذي صار أسقفًا على أورشليم وله تذكار آخر.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_10.html?lang=ar",
+                "heading": "السنكسار – 10 أمشير",
+                "snippet": "يعقوب الرسول ابن حلفى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد يعقوب الرسول ابن حلفى في 10 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_10.html?lang=ar",
+                "heading": "السنكسار – 10 أمشير",
+                "snippet": "استشهاد القديس يعقوب الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديس يعقوب الرسول – 10 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/10-Amsheer-1-Yaacoub-Apostle.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 10 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_10.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-18-1-18-hator-the-martyrdom-of-saint-philip-the-apostle",
+      "id": "philip_the_apostle",
+      "name": "القديس فيلبس الرسول",
+      "aliases": [
+        "فيلبس أحد الاثني عشر",
+        "الرسول فيلبس"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد الاثني عشر رسولًا، كرز بالمسيح في بلاد متعددة بحسب التقليد الكنسي، وتذكر الكنيسة استشهاده في 18 هاتور.",
+      "highlights": [
+        "كان من بيت صيدا.",
+        "دعاه المسيح لاتباعه.",
+        "قدم نثنائيل إلى المسيح بحسب إنجيل يوحنا."
+      ],
+      "intro": "تعرض السيرة فيلبس الرسول من دعوته في الإنجيل إلى خدمته وكرازته بحسب التقليد الكنسي.",
+      "feast": {
+        "month": "هاتور",
+        "day": 18,
+        "label": "18 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_18.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "النشأة والدعوة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان فيلبس من بيت صيدا، ودعاه السيد المسيح إلى اتباعه، فاستجاب للدعوة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1346.html",
+                "heading": "القديس فيلبس الرسول",
+                "snippet": "ولد فيلبس في بيت صيدا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تقديم نثنائيل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر إنجيل يوحنا أن فيلبس وجد نثنائيل وأخبره أنه وجد الذي كتب عنه موسى والأنبياء، يسوع ابن يوسف.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1346.html",
+                "heading": "القديس فيلبس الرسول",
+                "snippet": "وجد فيلبس نثنائيل وقال له قد وجدنا الذي كتب عنه موسى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة السنكسارية أن قرعة فيلبس خرجت إلى أفريقيا وأعمالها، ثم كرز في هيرابوليس وثبت المؤمنين في الإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/18-Hatoor-1-Filobbos.html",
+                "heading": "استشهاد القديس فيلبس الرسول",
+                "snippet": "ذهب إلى أفريقيا وبشر فيها باسم المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر أنه أكمل خدمته الرسولية حتى نال إكليل الشهادة في هيرابوليس.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/18-Hatoor-1-Filobbos.html",
+                "heading": "استشهاد القديس فيلبس الرسول",
+                "snippet": "نُقل جسده بعد نياحته إلى رومية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس فيلبس الرسول في 18 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_18.html?lang=ar",
+                "heading": "السنكسار – 18 هاتور",
+                "snippet": "استشهاد القديس فيلبس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "يوحنا 1:43-46",
+          "note": "دعوة فيلبس وتقديمه نثنائيل إلى المسيح."
+        },
+        {
+          "reference": "يوحنا 6:5-7",
+          "note": "حديث المسيح مع فيلبس قبل إشباع الجموع."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس فيلبس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1346.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد القديس فيلبس الرسول – 18 هاتور",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/18-Hatoor-1-Filobbos.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 18 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_18.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "7-17-3-17-baramhat-the-departure-of-st-basilius-bishop-of-jerusalem",
+      "id": "basil_metropolitan_of_jerusalem",
+      "name": "القديس الأنبا باسيليوس مطران القدس",
+      "aliases": [
+        "باسيليوس مطران أورشليم",
+        "الأنبا باسيليوس الكبير مطران القدس"
+      ],
+      "category": "مطران | أب كنسي",
+      "summary": "مطران القدس في القرن التاسع عشر، اهتم بخدمة الفقراء والرهبان وحفظ حقوق الكنيسة القبطية في الأراضي المقدسة.",
+      "highlights": [
+        "ولد في قرية الدابة بمحافظة قنا سنة 1818م.",
+        "ترهب بدير الأنبا أنطونيوس.",
+        "خدم مطرانًا للقدس واهتم بدير السلطان والفقراء."
+      ],
+      "intro": "هذا القديس من الآباء الذين ارتبطت خدمتهم بالقدس، وتقدم المصادر سيرته في القرن التاسع عشر.",
+      "feast": {
+        "month": "برمهات",
+        "day": 17,
+        "label": "17 برمهات",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/7_17.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد بقرية الدابة التابعة لفرشوط بمحافظة قنا سنة 1818م من أبوين تقيين، وتعلم القراءة والكتابة منذ صغره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_459.html",
+                "heading": "الأنبا باسيليوس مطران القدس",
+                "snippet": "ولد بقرية الدابة التابعة لفرشوط محافظة قنا سنة 1818م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دخل دير القديس الأنبا أنطونيوس نحو سنة 1843م، وكرس حياته للتأمل والعبادة ودراسة الكتاب المقدس وسير الآباء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_459.html",
+                "heading": "رهبنته",
+                "snippet": "انطلق إلى دير القديس أنبا أنطونيوس ليقضي حياته في التأمل والعبادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة القدس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سيم مطرانًا على القدس سنة 1855م تقريبًا، واهتم بخدمة زوار القدس من الأقباط وتجديد العقارات والكنائس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_459.html",
+                "heading": "مطران القدس",
+                "snippet": "سيم قمص دير أنبا أنطونيوس مطرانًا على القدس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "محبة الفقراء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه كان محبًا للجائع والعريان والمريض والسجين والغريب، دون تمييز بين الناس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_459.html",
+                "heading": "مطران القدس",
+                "snippet": "كان محبًا لكل جائع وعريان ومريض وسجين وغريب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا باسيليوس مطران القدس في 17 برمهات سنة 1899م.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/07-Baramhat/17-Baramhat.html",
+                "heading": "نياحة الأنبا باسيليوس مطران القدس",
+                "snippet": "تنيح في 17 برمهات سنة 1615 للشهداء."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الأنبا باسيليوس مطران القدس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_459.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة الأنبا باسيليوس مطران القدس – 17 برمهات",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/07-Baramhat/17-Baramhat.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 برمهات",
+          "url": "https://www.copticchurch.net/synaxarium/7_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-20-2-20-amshir-the-commemoration-of-sts-basil-theodore-and-timoth",
+      "id": "basil_theodore_timothy_martyrs",
+      "name": "القديسون باسيليوس وثاؤذورس وتيموثاوس",
+      "aliases": [
+        "باسيليوس وثيؤدوروس وتيموثاوس شهداء الإسكندرية"
+      ],
+      "category": "شهداء",
+      "summary": "ثلاثة شهداء يذكرهم السنكسار معًا في 20 أمشير بمدينة الإسكندرية.",
+      "highlights": [
+        "يحفظ السنكسار أسماء باسيليوس وثاؤذورس وتيموثاوس.",
+        "يرتبط تذكارهم بمدينة الإسكندرية.",
+        "المصادر المتاحة موجزة ولا تسرد سيرًا منفصلة."
+      ],
+      "intro": "يحفظ الملف التذكار الجماعي كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة عن كل واحد منهم.",
+      "feast": {
+        "month": "أمشير",
+        "day": 20,
+        "label": "20 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_20.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار تذكار القديسين باسيليوس وثاؤذورس وتيموثاوس الشهداء بمدينة الإسكندرية في 20 أمشير.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/20-Amsheer.html",
+                "heading": "20 أمشير",
+                "snippet": "تذكار القديسين باسيليوس وثاؤذورس وتيموثاوس الشهداء بمدينة الإسكندرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأسماء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار أسماء الشهداء الثلاثة كما وردت في السنكسار، دون تفاصيل مستقلة عن أنسابهم أو أعمالهم.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_20.html?lang=ar",
+                "heading": "السنكسار – 20 أمشير",
+                "snippet": "باسيليوس وثاؤذورس وتيموثاوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مكان التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يربط المصدر السنكساري تذكارهم بمدينة الإسكندرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/20-Amsheer.html",
+                "heading": "20 أمشير",
+                "snippet": "الشهداء بمدينة الإسكندرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا تتوفر في النص المختصر الذي تم التحقق منه تفاصيل كافية عن حياة كل شهيد أو ظروف شهادته؛ لذلك لم ننشئ روايات منفصلة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_20.html?lang=ar",
+                "heading": "السنكسار – 20 أمشير",
+                "snippet": "تذكار جماعي موجز."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار الشهداء الثلاثة في 20 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_20.html?lang=ar",
+                "heading": "السنكسار – 20 أمشير",
+                "snippet": "تذكار القديسين باسيليوس وثاؤذورس وتيموثاوس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "20 أمشير – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/20-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 20 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_20.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-17-1-17-hator-the-departure-of-saint-john-chrysostom",
+      "id": "john_chrysostom",
+      "name": "القديس يوحنا ذهبي الفم بطريرك القسطنطينية",
+      "aliases": [
+        "يوحنا فم الذهب",
+        "يوحنا خريسوستوموس"
+      ],
+      "category": "بطريرك | أب كنسي | معلم",
+      "summary": "أحد آباء الكنيسة الكبار، اشتهر بعظاته وكتاباته وتفسيره للكتاب المقدس ورعايته للفقراء.",
+      "highlights": [
+        "ولد في أنطاكية نحو سنة 349م.",
+        "خدم كاهنًا ثم بطريركًا للقسطنطينية.",
+        "اشتهر بلقب ذهبي الفم بسبب عظاته وبلاغته."
+      ],
+      "intro": "تعرض السيرة يوحنا ذهبي الفم بوصفه واعظًا ومفسرًا وخادمًا للفقراء، مع إبراز كتاباته وتعليمه.",
+      "feast": {
+        "month": "هاتور",
+        "day": 17,
+        "label": "17 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_17.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد في أنطاكية نحو سنة 349م من أب غني وأم تقية، ودرس البلاغة والمنطق والفلسفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+                "heading": "ثقافته",
+                "snippet": "ولد بمدينة إنطاكية نحو سنة 347 من أب غني وأم تقية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اتجه إلى حياة النسك والدراسة الكتابية، ثم عاش في الدير والوحدة قبل دخوله الخدمة الكهنوتية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+                "heading": "رهبنته",
+                "snippet": "انطلق نحو الحياة الديرية بجوار إنطاكية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا للقسطنطينية، وواصل الوعظ والتعليم والرعاية، مع اهتمام خاص بالفقراء والمحتاجين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+                "heading": "رعايته للفقراء",
+                "snippet": "كان يوزع ما يتوفر لديه على الفقراء أو ينفقه على المستشفى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العظات والكتابات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اشتهر بعظاته وكتاباته التفسيرية والروحية، ومن أبرز أعماله تفسير رسائل بولس الرسول ومقاله عن الكهنوت.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+                "heading": "أعماله الكتابية",
+                "snippet": "له كتابات وعظات كثيرة في تفسير الكتاب المقدس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة يوحنا ذهبي الفم في 17 هاتور سنة 407م.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/17-Hatoor-1-Zahaby-El-Famm.html",
+                "heading": "نياحة البابا يوحنا ذهبي الفم",
+                "snippet": "تنيح القديس الجليل يوحنا ذهبي الفم."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس يوحنا ذهبي الفم",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1993.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة يوحنا ذهبي الفم – 17 هاتور",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/17-Hatoor-1-Zahaby-El-Famm.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
