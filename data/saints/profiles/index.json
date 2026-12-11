@@ -1378,6 +1378,224 @@
           "site": "st-takla.org"
         }
       ]
+    },
+    {
+      "recordKey": "4-2-1-2-kiahk-the-departure-of-the-saint-abba-hor-the-monk",
+      "id": "abba_hor_the_monk",
+      "name": "القديس أباهور الراهب",
+      "aliases": [
+        "أباهور",
+        "أبا هور"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "راهب قبطي من أبرهت بأعمال الأشمونين، ارتبطت سيرته بحياة الوحدة وخدمة المحتاجين والاتضاع.",
+      "highlights": [
+        "أحب حياة الوحدة والنسك في البرية.",
+        "خدم المسجونين والمنقطعين في الإسكندرية.",
+        "تذكر السيرة ثباته أمام الاتهام وابتعاده عن المجد الباطل."
+      ],
+      "intro": "تقدم المصادر سيرة أباهور مثالًا للنسك العملي الذي يجمع بين الصلاة وخدمة الآخرين والاتضاع.",
+      "feast": {
+        "month": "كيهك",
+        "day": 2,
+        "label": "2 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_2.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "النشأة والحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه من أبرهت التابعة لأعمال الأشمونين، وأنه اختار حياة العزلة والعبادة في البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_14.html",
+                "heading": "القديس أباهور الراهب",
+                "snippet": "كان هذا الأب من أبرهت من أعمال الأشمونين، وكان راهبًا مختارًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة في الإسكندرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تروي السيرة أنه انتقل إلى الإسكندرية، وقضى وقتًا في خدمة المسجونين والمنقطعين، بتوفير الماء لهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_14.html",
+                "heading": "القديس أباهور الراهب",
+                "snippet": "أتى إلى الإسكندرية وبقي زمانًا يسقي الماء للمسجونين والمنقطعين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والاتضاع",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه واجه اتهامًا ظالمًا بهدوء وصلاة، ثم عاد إلى حياة البرية بعدما خاف من المجد الباطل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_14.html",
+                "heading": "القديس أباهور الراهب",
+                "snippet": "لم يضطرب، ثم خاف من المجد الباطل وهرب إلى البرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تلفت السيرة النظر إلى اجتماع ثلاث فضائل: خدمة الإنسان المحتاج، والثبات وقت الاتهام، والابتعاد عن طلب مديح الناس. هذه قراءة روحية مستخلصة من أحداث السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_14.html",
+                "heading": "القديس أباهور الراهب",
+                "snippet": "خدمة المسجونين، والثبات، والابتعاد عن المجد الباطل."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس أباهور الراهب – سيرة القديس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_14.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_2.html?lang=ar#1",
+          "site": "CopticChurch.net"
+        },
+        {
+          "title": "نياحة القديس أباهور الراهب – 2 كيهك",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/04-Keyahk/02-Keyahk-1-AbaHour.html",
+          "site": "St-Takla.org"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-2-2-2-kiahk-ar-2",
+      "id": "hermina_the_anchorite",
+      "name": "القديس الأنبا هرمينا السائح",
+      "aliases": [
+        "أنبا هرمينا",
+        "هرمينا صاحب القلنسوة"
+      ],
+      "category": "راهب | سائح",
+      "summary": "قديس ناسك من تخوم البهنسا، ارتبطت سيرته بالدعوة إلى الرهبنة والجهاد النسكي الطويل في برية قاو.",
+      "highlights": [
+        "نشأ في تخوم البهنسا من أبوين بارين بحسب السيرة.",
+        "دخل الحياة الرهبانية في دير الأنبا يعقوب.",
+        "تذكر المصادر جهاده ستين عامًا ونياحته في 2 كيهك."
+      ],
+      "intro": "تعرض السيرة انتقال هرمينا من حياة الرعاية في صغره إلى الرهبنة والنسك، مع إبراز محبته للغرباء ومواظبته على الصلاة.",
+      "feast": {
+        "month": "كيهك",
+        "day": 2,
+        "label": "2 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_2.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة ومحبة الغرباء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه نشأ في تخوم البهنسا من أبوين بارين، وعمل راعيًا للغنم في صغره، مع اتصافه بالوداعة والتواضع وإكرام الغرباء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+                "heading": "نشأة القديس",
+                "snippet": "ولد القديس ونشأ في تخوم البهنسا من أبوين بارين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة إلى الرهبنة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "بحسب الرواية الكنسية، دعاه الرسولان بطرس ويوحنا إلى الحياة الرهبانية، ورافقهما إلى دير الأنبا يعقوب حيث قُبل في سلك الرهبنة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+                "heading": "دعوة القديس للرهبنة",
+                "snippet": "أرسل له الرب القديسين يوحنا وبطرس الرسولين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصف السيرة مواظبته على التسبيح والصلاة والقراءة، وتذكر أنه عاش جهادًا نسكيًا طويلًا في البرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+                "heading": "رسامة القديس راهبًا",
+                "snippet": "بدأ الأنبا هرمينا جهاده مداومًا على التسبيح والصلاة والقراءة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النياحة والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن نياحته كانت في 2 كيهك بعد جهاد دام ستين عامًا، وأن الأنبا يوساب والقديس أباهور قاما بدفنه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+                "heading": "نياحته",
+                "snippet": "بعد جهاد ستين عامًا وكان ذلك في يوم 2 كيهك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة مثالًا للثبات في الدعوة، والضيافة، والمواظبة على الصلاة. هذه قراءة روحية مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+                "heading": "نشأة القديس والحياة الرهبانية",
+                "snippet": "الوداعة والضيافة والمواظبة على الصلاة."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "مرقس 10:29-30",
+          "note": "تستشهد السيرة بقول المسيح عن ترك الأشياء لأجله ولأجل الإنجيل في سياق دعوة القديس إلى الرهبنة."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا هرمينا السائح – سيرة القديس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2098.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "الأنبا هرمينا السائح – سيرة من كتاب الآباء السواح",
+          "url": "https://copticplace.org/Saints_web/1_Synaxarium/04_Keyak/04-02-02.html",
+          "site": "CopticPlace.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_2.html?lang=ar#2",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
