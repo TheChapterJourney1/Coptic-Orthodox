@@ -7179,6 +7179,566 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "5-13-3-13-toba-the-departure-of-st-theophilus-the-monk",
+      "id": "theophilus_the_monk",
+      "name": "القديس الأب ثاؤفيلس الراهب",
+      "aliases": [
+        "ثاؤفيلس ابن الملك",
+        "ثاؤفيلس الراهب"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "قديس راهب تذكر سيرته اختياره حياة النسك مع أسرته، وترك والده الملك حياة القصر ليتبعه إلى الدير.",
+      "highlights": [
+        "نشأ في أسرة ملكية مسيحية بحسب الرواية.",
+        "تأثر بالكتاب المقدس منذ صغره.",
+        "اجتمع والده ووالدته معه في الحياة الرهبانية."
+      ],
+      "intro": "تعرض السيرة تقليدًا كنسيًا عن ثاؤفيلس الراهب وأسرته، مع تمييز الرواية السنكسارية عن التفاصيل التاريخية المستقلة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 13,
+        "label": "13 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_13.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان ابن ملك إحدى جزر رومية، ونشأ على الآداب المسيحية والقراءة في الكتاب المقدس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_739.html",
+                "heading": "القديس الأب ثاؤفيلس الراهب",
+                "snippet": "كان ابن ملك إحدى جزائر رومية ورباه بالآداب المسيحية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التأثر بالكتاب المقدس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تروي السيرة أنه قرأ رسائل بولس في سن الثانية عشرة، وتأثر بما قرأه عن أبدية الله وحياة البتولية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_739.html",
+                "heading": "القديس الأب ثاؤفيلس الراهب",
+                "snippet": "قرأ رسائل بولس فوجد فيها تعاليم عن أبدية الله والبتولية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه دخل أحد الأديرة وكرس حياته للنسك والعبادة، ثم عاد إلى والده بعد سنوات.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_739.html",
+                "heading": "القديس الأب ثاؤفيلس الراهب",
+                "snippet": "أقام في الدير عشر سنين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "توبة الأسرة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن والده تأثر بكلامه وترك حياة القصر، ثم ترهب هو وزوجته في دير الزجاج، بينما ترهبت والدته في دير الراهبات.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_739.html",
+                "heading": "القديس الأب ثاؤفيلس الراهب",
+                "snippet": "نزع التاج عن رأسه تاركًا الملك لأخيه وذهب هو وامرأته إلى الدير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس ثاؤفيلس الراهب في 13 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_13.html?lang=ar",
+                "heading": "السنكسار – 13 طوبة",
+                "snippet": "نياحة القديس ثاؤفيلس الراهب."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأب ثاؤفيلس الراهب",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_739.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-4-2-4-bashans-ar-2",
+      "id": "pope_yoannis_v",
+      "name": "البابا يوأنس الخامس البابا الثاني والسبعون",
+      "aliases": [
+        "يوحنا الخامس",
+        "البابا يؤانس الخامس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني والسبعون للكنيسة القبطية، اهتم بنسخ الكتب والمخطوطات وخدمة الكنيسة في فترة مضطربة.",
+      "highlights": [
+        "كان راهبًا بدير أبي يحنس.",
+        "جلس على الكرسي المرقسي سنة 1147م.",
+        "شجع نسخ الكتب والمخطوطات."
+      ],
+      "intro": "تقدم المصادر سيرة البابا يوأنس الخامس وخدمته الرعوية واهتمامه بحفظ التراث الكنسي.",
+      "feast": {
+        "month": "بشنس",
+        "day": 4,
+        "label": "4 بشنس",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/9_4.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن اسمه قبل البطريركية كان يوأنس بن أبي الفتح، المعروف بحنا الراهب، وكان من أبناء دير أبي يحنس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-072-Pope-John-V_.html",
+                "heading": "البابا يوأنس الخامس",
+                "snippet": "الاسم قبل البطريركية: يؤنس بن أبي الفتح – حنا الراهب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 1147م، واستمرت خدمته حتى سنة 1166م بحسب سجلات البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-072-Pope-John-V_.html",
+                "heading": "البابا يوأنس الخامس",
+                "snippet": "1147 - 1166 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حفظ المخطوطات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه نقل مقر إقامته إلى دير أبي سيفين وشجع نسخ الكتب والمخطوطات والقراءة والاطلاع.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1952.html",
+                "heading": "البابا يوأنس الخامس",
+                "snippet": "اهتم بتشجيع نسخ الكتب والمخطوطات."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "واجه خلال حبريته تحديات كنسية وسياسية، وتذكر المصادر سجنه لفترة بسبب رفضه التدخل في شؤون الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1952.html",
+                "heading": "سجنه",
+                "snippet": "ألقاه العادل في السجن ولم يخرج إلا بعد مقتل العادل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا يوأنس الخامس في 4 بشنس سنة 1166م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/9_4.html?lang=ar",
+                "heading": "السنكسار – 4 بشنس",
+                "snippet": "نياحة البابا يوأنس الخامس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا يؤانس الخامس – البطريرك رقم 72",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-072-Pope-John-V_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "القديس يوأنس الخامس البابا الثاني والسبعون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1952.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 بشنس",
+          "url": "https://www.copticchurch.net/synaxarium/9_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-11-3-11-toba-ar-3",
+      "id": "pope_yoannis_vi",
+      "name": "البابا يوأنس السادس البابا الرابع والسبعون",
+      "aliases": [
+        "يوحنا السادس",
+        "يوأنس السادس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الرابع والسبعون للكنيسة القبطية، خدم الكرسي المرقسي من 1189 إلى 1216م.",
+      "highlights": [
+        "كان اسمه قبل البطريركية يوحنا أبو المجد.",
+        "جلس على الكرسي المرقسي سنة 1189م.",
+        "امتدت خدمته نحو سبعة وعشرين عامًا."
+      ],
+      "intro": "يعرض الملف المعلومات التاريخية الأساسية عن البابا يوأنس السادس بحسب سجلات البطاركة والسنكسار.",
+      "feast": {
+        "month": "طوبة",
+        "day": 11,
+        "label": "11 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_11.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الاسم والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن اسمه قبل البطريركية كان يوحنا أبو المجد، وأنه من مصر.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-074-Pope-John-VI_.html",
+                "heading": "البابا يوأنس السادس",
+                "snippet": "الاسم قبل البطريركية: يوحنا أبو المجد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 1189م، واستمرت خدمته حتى 1216م بحسب السجلات.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-074-Pope-John-VI_.html",
+                "heading": "البابا يوأنس السادس",
+                "snippet": "1189 - 1216 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم الكنيسة القبطية في نهاية القرن الثاني عشر وبداية القرن الثالث عشر، في فترة شهدت تحديات سياسية واجتماعية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-074-Pope-John-VI_.html",
+                "heading": "البابا يوأنس السادس",
+                "snippet": "سجل تاريخ البطاركة للبابا يوأنس السادس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا يوأنس السادس في 11 طوبة سنة 1216م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_11.html?lang=ar",
+                "heading": "السنكسار – 11 طوبة",
+                "snippet": "نياحة البابا يوأنس السادس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اعتمد الملف على البيانات التاريخية الموثقة في المصادر المتاحة، ولم يضف تفاصيل رعوية غير مثبتة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-074-Pope-John-VI_.html",
+                "heading": "البابا يوأنس السادس",
+                "snippet": "بيانات تاريخية عن البابا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا يوأنس السادس – البطريرك رقم 74",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-074-Pope-John-VI_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-8-2-8-tout-the-martyrdom-of-zacharias-the-prophet",
+      "id": "zacharias_the_priest",
+      "name": "القديس زكريا الكاهن",
+      "aliases": [
+        "زكريا بن برخيا",
+        "زكريا الكاهن"
+      ],
+      "category": "كاهن | شهيد",
+      "summary": "كاهن يذكره السنكسار في 8 توت، وتوضح المصادر ضرورة تمييزه عن النبي زكريا أحد الأنبياء الصغار.",
+      "highlights": [
+        "تذكره الكنيسة في 8 توت.",
+        "توضح المصادر وجود أكثر من شخصية تحمل اسم زكريا.",
+        "لم نخلط بينه وبين زكريا النبي ابن براشيا."
+      ],
+      "intro": "هذا الملف مخصص لتذكار زكريا الكاهن في 8 توت، ولا يدمج سيرته مع النبي زكريا الذي له تذكار آخر.",
+      "feast": {
+        "month": "توت",
+        "day": 8,
+        "label": "8 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار تذكار زكريا الكاهن في 8 توت، ويشير إلى ضرورة عدم الخلط بينه وبين النبي زكريا أحد الأنبياء الصغار.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+                "heading": "8 توت",
+                "snippet": "زكريا الكاهن ابن برخيا ليس هو زكريا النبي أحد الاثني عشر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصيات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "توضح صفحة السنكسار أن اسم زكريا يرد لأكثر من شخصية في التقليد الكتابي والكنسي، ولذلك يلزم عدم نقل أحداث شخصية إلى أخرى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+                "heading": "8 توت",
+                "snippet": "هناك بضعة آراء حول شخص زكريا ابن برخيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر الذي تم التحقق منه يقدم تنبيهًا تمييزيًا أكثر من تقديمه سيرة تفصيلية؛ لذلك يظل الملف مختصرًا ولا يضيف قصة غير موثقة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+                "heading": "8 توت",
+                "snippet": "تنبيه إلى اختلاف الشخصيات التي تحمل اسم زكريا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يربط سجل السنكسار تذكار زكريا الكاهن بيوم 8 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar",
+                "heading": "السنكسار – 8 توت",
+                "snippet": "تذكار زكريا الكاهن."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ملاحظة توثيقية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لن تُضاف تفاصيل عن الميلاد أو الخدمة أو الاستشهاد إلا بعد العثور على مصدر مستقل واضح يخص هذه الشخصية تحديدًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+                "heading": "8 توت",
+                "snippet": "التمييز بين زكريا الكاهن وزكريا النبي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "8 توت – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-15-3-15-amshir-the-departure-of-st-zechariah-the-prophet",
+      "id": "zechariah_the_prophet",
+      "name": "القديس زكريا النبي ابن براشيا",
+      "aliases": [
+        "زكريا أحد الأنبياء الصغار",
+        "زكريا النبي"
+      ],
+      "category": "نبي",
+      "summary": "أحد الأنبياء الاثني عشر الصغار، وتذكر الكنيسة نياحته في 15 أمشير.",
+      "highlights": [
+        "من سبط لاوي بحسب السنكسار.",
+        "بدأ نبوته في زمن داريوس.",
+        "تنبأ عن بناء الهيكل ومجيء المسيح."
+      ],
+      "intro": "هذا الملف يخص زكريا النبي ابن براشيا صاحب السفر النبوي، وهو مختلف عن زكريا الكاهن المذكور في 8 توت.",
+      "feast": {
+        "month": "أمشير",
+        "day": 15,
+        "label": "15 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار أن زكريا النبي ابن براشيا كان من سبط لاوي، وولد في أرض جلعاد وسُبي إلى أرض الكلدانيين.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/15-Amsheer-3-Sakaria-ElNaby.html",
+                "heading": "نياحة القديس زكريا النبي",
+                "snippet": "وهو من سبط لاوي. ولد في أرض جلعاد وسبي إلى أرض الكلدانيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة النبوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية السنكسارية أن نبوته بدأت في السنة الثانية لداريوس، نحو 520 قبل الميلاد.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/15-Amsheer-3-Sakaria-ElNaby.html",
+                "heading": "نياحة القديس زكريا النبي",
+                "snippet": "ابتدأ نبوته في السنة الثانية لملك داريوس وهي سنة 520 ق.م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "نبواته",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة السنكسارية نبواته عن بناء الهيكل وعودة العبادة، كما تربط بعض نبواته بدخول المسيح أورشليم.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/15-Amsheer-3-Sakaria-ElNaby.html",
+                "heading": "نياحة القديس زكريا النبي",
+                "snippet": "تنبأ عن يهوشع وزربابل وبناء الهيكل ودخول الرب أورشليم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز عن زكريا الكاهن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنبه المصادر إلى أن زكريا النبي أحد الأنبياء الصغار ليس هو زكريا الكاهن المذكور في 8 توت؛ لذلك فُصل الملفان.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+                "heading": "8 توت",
+                "snippet": "ليس هو زكريا النبي أحد الاثني عشر نبيا الصغار."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة زكريا النبي ابن براشيا في 15 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar",
+                "heading": "السنكسار – 15 أمشير",
+                "snippet": "نياحة القديس زكريا النبي ابن براشيا."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "زكريا 9:9",
+          "note": "نبوة دخول الملك إلى أورشليم."
+        },
+        {
+          "reference": "زكريا 11:12-13",
+          "note": "نبوة الثلاثين من الفضة في القراءة المسيحية التقليدية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة القديس زكريا النبي ابن براشيا – 15 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/15-Amsheer-3-Sakaria-ElNaby.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 15 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_15.html?lang=ar",
+          "site": "CopticChurch.net"
+        },
+        {
+          "title": "8 توت – تمييز زكريا الكاهن عن النبي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/08-Toot.html",
+          "site": "St-Takla.org"
+        }
+      ]
     }
   ]
 }
