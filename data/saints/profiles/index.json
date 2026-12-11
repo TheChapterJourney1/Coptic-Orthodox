@@ -5740,6 +5740,458 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "3-2-1-2-hator-the-departure-of-st-peter-the-third-27th-pope-of-a",
+      "id": "pope_peter_iii",
+      "name": "البابا بطرس الثالث البابا السابع والعشرون",
+      "aliases": [
+        "بطرس منغوس",
+        "البابا بطرس الثالث"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك السابع والعشرون للكنيسة القبطية، خدم في القرن الخامس ودافع عن الإيمان المستقيم وسط خلافات كنسية.",
+      "highlights": [
+        "كان كاهنًا بالإسكندرية وتلميذًا للبابا ديسقورس.",
+        "اختير بطريركًا سنة 477م.",
+        "واصل تعليم شعبه حتى خلال فترة نفيه."
+      ],
+      "intro": "تقدم المصادر سيرة البابا بطرس الثالث وخدمته في ظروف كنسية وسياسية صعبة.",
+      "feast": {
+        "month": "هاتور",
+        "day": 2,
+        "label": "2 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والخدمة الكهنوتية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان كاهنًا بمدينة الإسكندرية وتلميذًا للبابا ديسقورس وصديقًا للبابا تيموثاوس الثاني.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_551.html",
+                "heading": "سيامته بطريركًا",
+                "snippet": "كان الأب بطرس كاهنًا بمدينة الإسكندرية، تلميذًا للقديس ديسقورس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا تيموثاوس الثاني، اختير بطرس بطريركًا للإسكندرية رقم 27 سنة 477م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-027-Pope-Peter-III_.html",
+                "heading": "البابا بطرس الثالث",
+                "snippet": "أقيم بطريركًا سنة 477م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر غيرته على استقامة الإيمان، وموقفه من الخلافات العقيدية والكنسية في عصره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_551.html",
+                "heading": "موقف زينون منه",
+                "snippet": "حمل غيرة معلمه البابا ديسقورس على استقامة الإيمان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تعليم الشعب",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "حتى في فترة غيابه عن كرسيه، تذكر السيرة أنه ظل يسند شعبه بالتعليم والرسائل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-027-Pope-Peter-III_.html",
+                "heading": "نياحة البابا بطرس الثالث",
+                "snippet": "كان في نفيه مداومًا على تعليم شعبه ووعظه بالرسائل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا بطرس الثالث في 2 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+                "heading": "السنكسار – 2 هاتور",
+                "snippet": "نياحة البابا بطرس الثالث."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بطرس الثالث البابا السابع والعشرون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_551.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا بطرس الثالث – البطريرك رقم 27",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-027-Pope-Peter-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-8-3-8-toba-departure-of-pope-benjamin-i",
+      "id": "pope_benjamin_i",
+      "name": "البابا بنيامين الأول البابا الثامن والثلاثون",
+      "aliases": [
+        "البابا بنيامين الأول",
+        "بنيامين البطريرك 38"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثامن والثلاثون للكنيسة القبطية، خدم في القرن السابع وارتبط اسمه بالصمود والرعاية في فترة اضطرابات.",
+      "highlights": [
+        "ترهب في دير قنوبوس قرب الإسكندرية.",
+        "جلس على الكرسي المرقسي من 623 إلى 662م.",
+        "واصل رعاية الكنيسة رغم الاضطرابات السياسية."
+      ],
+      "intro": "تعرض المصادر سيرة البابا بنيامين الأول ورعايته للكنيسة في مرحلة تاريخية صعبة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 8,
+        "label": "8 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_8.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه من بلدة برشوط بالبحيرة، وترهب عند شيخ قديس اسمه ثاؤنا بدير قنوبوس قرب الإسكندرية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_586.html",
+                "heading": "نشأته",
+                "snippet": "كان هذا الأب من البحيرة من بلدة برشوط."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا أندرونيقوس اختير بنيامين خلفًا له، وصار البطريرك الثامن والثلاثين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_586.html",
+                "heading": "سيامته",
+                "snippet": "اختير تلميذه بنيامين خلفًا بالإجماع."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية وسط الاضطرابات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه واجه ظروفًا سياسية صعبة، واضطر إلى الابتعاد عن الإسكندرية فترة، مع استمرار اهتمامه بالكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_586.html",
+                "heading": "مقاومة قورش للكنيسة",
+                "snippet": "هرب هو وأساقفته إلى البرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العودة والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر عودته إلى كرسيه بعد تغير الظروف، واستئنافه الخدمة الرعوية للكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_586.html",
+                "heading": "عودة البابا بنيامين",
+                "snippet": "عودة البابا بنيامين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا بنيامين الأول في 8 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_8.html?lang=ar",
+                "heading": "السنكسار – 8 طوبة",
+                "snippet": "نياحة البابا بنيامين الأول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بنيامين الأول البابا الثامن والثلاثون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_586.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا بنيامين الأول – البطريرك رقم 38",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-038-Pope-Benjamin-I_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-3-2-3-baba-the-martyrdom-of-st-john-the-soldier",
+      "id": "john_the_soldier",
+      "name": "القديس يوحنا الجندي",
+      "aliases": [
+        "يوحنا الجندي",
+        "القديس يوحنا الجندي من أشروبة"
+      ],
+      "category": "قديس | خادم",
+      "summary": "قديس عاش في زمن الإمبراطور يوليانوس، وتذكر سيرته أنه ساعد المسيحيين المحتاجين مع محافظته على الصلاة والصدقة.",
+      "highlights": [
+        "وُلد من أبوين مسيحيين تقيين.",
+        "خدم جنديًا في زمن يوليانوس.",
+        "اشتهر بمساعدة المحتاجين والصوم والصلاة."
+      ],
+      "intro": "تقدم المصادر القبطية سيرة يوحنا الجندي في صورة مختصرة، مع التركيز على أعمال الرحمة والعبادة.",
+      "feast": {
+        "month": "بابه",
+        "day": 3,
+        "label": "3 بابه",
+        "eventType": "تذكار",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد من أبوين مسيحيين تقيين ونشأ في الإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1990.html",
+                "heading": "القديس يوحنا الجندي",
+                "snippet": "ولد من أبوين مسيحيين تقيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "انتظم في سلك الجنود في زمن الإمبراطور يوليانوس، ثم كُلّف بمرافقة جنود في مهمة ضد المسيحيين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1990.html",
+                "heading": "القديس يوحنا الجندي",
+                "snippet": "انتظم في سلك جنود الملك يوليانوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة المحتاجين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان يساعد المسيحيين المحتاجين ويدافع عنهم، رغم وجوده ضمن الجنود المكلفين بملاحقتهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1990.html",
+                "heading": "القديس يوحنا الجندي",
+                "snippet": "كان في الحقيقة يدافع عنهم ويساعد المحتاجين منهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الصلاة والصدقة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه كان مواظبًا على الصوم والصلاة والصدقات، وعاش حياة الأبرار.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1990.html",
+                "heading": "القديس يوحنا الجندي",
+                "snippet": "مداومًا على الصوم والصلاة والصدقات."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر بعض المصادر تذكار استشهاده في 3 بابه، مع وجود صفحة أخرى تشير إلى عيده في 5 مسرى؛ لذلك نلتزم هنا بيوم السنكسار الموجود في سجل التقويم للمشروع ونبقي التاريخ بحاجة لمراجعة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1988.html",
+                "heading": "الشهيد يوحنا الجندي",
+                "snippet": "في الثالث من شهر بابه تعيد الكنيسة بتذكار استشهاد القديس يوحنا الجندي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس يوحنا الجندي – سيرة مختصرة",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1990.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "الشهيد يوحنا الجندي – تذكار 3 بابه",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1988.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 3 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_3.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "7-14-3-14-baramhat-the-departure-of-anba-kyrellos-cyril-the-seventy-f",
+      "id": "pope_cyril_iii_ibn_laqlaq",
+      "name": "البابا كيرلس الثالث ابن لقلق البابا الخامس والسبعون",
+      "aliases": [
+        "كيرلس الثالث",
+        "داود ابن لقلق"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الخامس والسبعون للكنيسة القبطية، خدم في القرن الثالث عشر بعد فترة طويلة من خلو الكرسي المرقسي.",
+      "highlights": [
+        "كان اسمه قبل البطريركية داود الفيومي.",
+        "جلس على الكرسي سنة 1235م.",
+        "شهدت حبريته مجمعًا كنسيًا ووضع قانون شامل للكنيسة بحسب المصادر."
+      ],
+      "intro": "تعرض المصادر سيرة البابا كيرلس الثالث ابن لقلق بما فيها ظروف اختياره وأحداث حبريته، مع ضرورة قراءة الروايات التاريخية كاملة.",
+      "feast": {
+        "month": "برمهات",
+        "day": 14,
+        "label": "14 برمهات",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/7_14.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن اسمه قبل البطريركية كان داود الفيومي، وكان متبحرًا في العلوم الدينية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1494.html",
+                "heading": "البابا كيرلس الثالث ابن لقلق",
+                "snippet": "قس اسمه داود ويعرف باسم ابن لقلق من أهل الفيوم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 1235م بعد فترة طويلة من خلو الكرسي وخلافات حول المرشحين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-075-Pope-Cyril-III_.html",
+                "heading": "البابا كيرلس الثالث",
+                "snippet": "تاريخ التقدمة: 17 يونيو 1235 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "المجمع الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه في أيامه اجتمع مجمع من أساقفة الكرازة المرقسية ووضع قانونًا شاملًا للكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-075-Pope-Cyril-III_.html",
+                "heading": "البابا كيرلس الثالث",
+                "snippet": "اجتمع مجمع من سائر أساقفة الكرازة المرقسية ووضعوا قانونًا شاملًا للكنيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة نياحته في 14 برمهات سنة 1243م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-075-Pope-Cyril-III_.html",
+                "heading": "البابا كيرلس الثالث",
+                "snippet": "تاريخ النياحة: 14 برمهات 959 للشهداء – 10 مارس 1243 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ملاحظة تاريخية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تعرض المصادر اختلافات وخلافات تاريخية حول اختياره وبعض قراراته، لذلك لا نقدم رواية مختصرة باعتبارها حكمًا نهائيًا دون مراجعة النصوص كاملة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1494.html",
+                "heading": "خلاف حول سيامته",
+                "snippet": "تتناول السيرة الخلافات حول سيامته وأحداث حبريته."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا كيرلس الثالث ابن لقلق",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1494.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا كيرلس الثالث – البطريرك رقم 75",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-075-Pope-Cyril-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 14 برمهات",
+          "url": "https://www.copticchurch.net/synaxarium/7_14.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
