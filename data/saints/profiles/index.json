@@ -16694,6 +16694,1002 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "1-1-2-1-tout-the-martyrdom-of-st-bartholomew-the-apostle",
+      "id": "bartholomew_the_apostle",
+      "name": "القديس برثلوماوس الرسول",
+      "aliases": [
+        "برثلماوس الرسول",
+        "نثنائيل بحسب بعض التقاليد"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد الاثني عشر رسولًا، كرز بالمسيح في بلاد متعددة بحسب التقليد الكنسي، وتذكر الكنيسة استشهاده في 1 توت.",
+      "highlights": [
+        "اختاره المسيح ضمن الاثني عشر.",
+        "ارتبطت خدمته بالكرازة خارج اليهودية.",
+        "يحفظ السنكسار تذكار استشهاده في 1 توت."
+      ],
+      "intro": "تعرض السيرة برثلوماوس الرسول مع التمييز بين النص الكتابي والتقاليد الكنسية المتعلقة بمناطق خدمته.",
+      "feast": {
+        "month": "توت",
+        "day": 1,
+        "label": "1 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الدعوة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر الإنجيل برثلوماوس ضمن الاثني عشر رسولًا الذين اختارهم السيد المسيح للخدمة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/01-Toot.html",
+                "heading": "1 توت",
+                "snippet": "استشهاد القديس برثلوماوس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر التقاليد الكنسية أنه كرز في بلاد متعددة، ومنها الهند وأرمينيا، مع اختلاف الروايات في تفاصيل رحلاته.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+                "heading": "السنكسار – 1 توت",
+                "snippet": "استشهاد القديس برثلوماوس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يحفظ السنكسار تذكار استشهاده، دون الحاجة إلى إعادة التفاصيل الوصفية القاسية الواردة في بعض الروايات.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/01-Toot.html",
+                "heading": "1 توت",
+                "snippet": "استشهاد القديس برثلوماوس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود الرواية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تختلف المصادر في تحديد بعض مناطق خدمته وتفاصيل شهادته؛ لذلك نعرضها كتقاليد كنسية لا كحقائق تاريخية متفق عليها.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+                "heading": "السنكسار – 1 توت",
+                "snippet": "تذكار الرسول برثلوماوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد برثلوماوس الرسول في 1 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+                "heading": "السنكسار – 1 توت",
+                "snippet": "استشهاد القديس برثلوماوس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "1 توت – استشهاد برثلوماوس الرسول",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/01-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-1-3-1-tout-ar-3",
+      "id": "job_the_righteous",
+      "name": "القديس أيوب الصديق",
+      "aliases": [
+        "أيوب البار",
+        "النبي أيوب"
+      ],
+      "category": "بار | نبي",
+      "summary": "رجل بار من العهد القديم، اشتهر بصبره وثباته في التجارب وإيمانه بالله.",
+      "highlights": [
+        "شهد الله ببره واستقامته.",
+        "احتمل التجارب دون أن يترك إيمانه.",
+        "يعرض سفر أيوب أسئلة الألم والرجاء والاتكال على الله."
+      ],
+      "intro": "تعتمد السيرة على سفر أيوب والسنكسار القبطي في عرض شخصية أيوب الصديق.",
+      "feast": {
+        "month": "توت",
+        "day": 1,
+        "label": "1 توت",
+        "eventType": "تذكار",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "البر والاستقامة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يقدم سفر أيوب أيوبًا رجلًا كاملًا ومستقيمًا يتقي الله ويحيد عن الشر.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أيوب 1:1",
+                "snippet": "كان رجل في أرض عوص اسمه أيوب، وكان هذا الرجل كاملًا ومستقيمًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في التجربة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يعرض السفر ما تعرض له أيوب من تجارب قاسية، ويبرز تمسكه بالله رغم عدم فهمه لأسباب ما يحدث.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أيوب 1:20-22",
+                "snippet": "في كل هذا لم يخطئ أيوب ولم ينسب لله جهالة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحوار مع الأصدقاء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يسجل السفر حوارات أيوب مع أصدقائه حول الألم والعدل الإلهي، ثم يوضح محدودية فهم الإنسان أمام حكمة الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أيوب 38-42",
+                "snippet": "إجابة الرب لأيوب من العاصفة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرجاء",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تدعو قصة أيوب إلى الثقة بالله حتى عندما لا نفهم أسباب الألم، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أيوب 19:25",
+                "snippet": "أما أنا فقد علمت أن وليي حي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار أيوب الصديق في 1 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+                "heading": "السنكسار – 1 توت",
+                "snippet": "تذكار أيوب الصديق."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "أيوب 1:1",
+          "note": "وصف أيوب بالبر والاستقامة."
+        },
+        {
+          "reference": "أيوب 1:20-22",
+          "note": "ثبات أيوب في بداية التجربة."
+        },
+        {
+          "reference": "أيوب 19:25",
+          "note": "إعلان الرجاء في الله."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر أيوب",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-1-4-1-tout-the-departure-of-st-melyos-milius-the-third-pope-o",
+      "id": "pope_milius_iii",
+      "name": "البابا ميليوس البابا الثالث",
+      "aliases": [
+        "مليوس",
+        "ميليوس الثالث"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثالث للكنيسة القبطية، خدم في القرن الثاني وعُرف بالتقوى والتعليم والرعاية.",
+      "highlights": [
+        "تولى الكرسي المرقسي سنة 83م.",
+        "كان من الإسكندرية.",
+        "استمرت خدمته نحو اثنتي عشرة سنة."
+      ],
+      "intro": "تعرض المصادر البابا ميليوس بوصفه أحد البطاركة الأوائل في الكنيسة القبطية.",
+      "feast": {
+        "month": "توت",
+        "day": 1,
+        "label": "1 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar#4"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن ميليوس كان من الإسكندرية، واسمه قبل البطريركية ميليوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-003-Pope-Milius_.html",
+                "heading": "البابا ميليوس",
+                "snippet": "المدينة الأصلية له: الإسكندرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 83م بعد نياحة البابا يسطس، وصار البطريرك الثالث.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-003-Pope-Milius_.html",
+                "heading": "البابا ميليوس",
+                "snippet": "تاريخ التقدمة 14 برمودة سنة 83 للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه المصادر بأنه كان ناسكًا فاضلًا، واستمرت الكنيسة في سلام خلال فترة رئاسته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-003-Pope-Milius_.html",
+                "heading": "البابا ميليوس",
+                "snippet": "كان ناسكًا فاضلًا وكانت الكنيسة في أيامه في سلام."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أقام على الكرسي المرقسي اثنتي عشرة سنة وثلاثة أشهر بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-003-Pope-Milius_.html",
+                "heading": "البابا ميليوس",
+                "snippet": "مدة الإقامة على الكرسي 12 سنة و3 أشهر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا ميليوس في 1 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+                "heading": "السنكسار – 1 توت",
+                "snippet": "نياحة البابا ميليوس البطريرك الثالث."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا ميليوس – البطريرك الثالث",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-003-Pope-Milius_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-2-2-2-tout-the-martyrdom-of-st-dasya-the-soldier",
+      "id": "dasya_the_soldier",
+      "name": "الشهيد داسيه الجندي",
+      "aliases": [
+        "داسيا الجندي",
+        "القديس داسيه"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد يذكره السنكسار في 2 توت، وتمسك باعترافه بالمسيح رغم خدمته العسكرية.",
+      "highlights": [
+        "كان جنديًا بحسب التذكار.",
+        "يحفظ السنكسار شهادته في 2 توت.",
+        "المصادر المختصرة لا تقدم سيرة مطولة."
+      ],
+      "intro": "يحفظ الملف تذكار داسيه الجندي كما ورد في السنكسار، دون تفاصيل وصفية عن الاستشهاد.",
+      "feast": {
+        "month": "توت",
+        "day": 2,
+        "label": "2 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار القديس داسيه بوصفه جنديًا، ويحفظ تذكار استشهاده في 2 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/02-Toot.html",
+                "heading": "2 توت",
+                "snippet": "استشهاد القديس داسيه الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية السنكسارية تمسكه بإيمانه المسيحي وعدم رجوعه عنه أمام السلطة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/02-Toot.html",
+                "heading": "استشهاد داسيه الجندي",
+                "snippet": "ثبت على الإيمان المسيحي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المتاح موجز ولا يقدم تفاصيل كافية عن نشأته أو خدمته؛ لذلك لم نضف أحداثًا غير موثقة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar",
+                "heading": "السنكسار – 2 توت",
+                "snippet": "استشهاد القديس داسيه الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار استشهاد داسيه الجندي في اليوم الثاني من شهر توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/02-Toot.html",
+                "heading": "2 توت",
+                "snippet": "استشهاد القديس داسيه الجندي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد داسيه الجندي في 2 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar",
+                "heading": "السنكسار – 2 توت",
+                "snippet": "استشهاد داسيه الجندي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "2 توت – استشهاد داسيه الجندي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/02-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-3-2-3-tout-ar-2",
+      "id": "theodora_the_penitent",
+      "name": "القديسة ثيؤدرة التائبة",
+      "aliases": [
+        "ثيودورا التائبة",
+        "القديسة ثيؤدورة"
+      ],
+      "category": "قديسة | تائبة | ناسكة",
+      "summary": "قديسة تذكرها الكنيسة مثالًا للتوبة والرجوع إلى الله بعد حياة سابقة مختلفة.",
+      "highlights": [
+        "يحفظ السنكسار تذكارها في 3 توت.",
+        "تربط الرواية سيرتها بالتوبة والحياة النسكية.",
+        "تحتاج بعض التفاصيل إلى مراجعة مصادر مستقلة."
+      ],
+      "intro": "تعرض السيرة ثيؤدرة التائبة مع التمييز بين الرواية السنكسارية والتفاصيل التاريخية التي تحتاج إلى توثيق إضافي.",
+      "feast": {
+        "month": "توت",
+        "day": 3,
+        "label": "3 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_3.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة القديسة ثيؤدرة التائبة في 3 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/03-Toot.html",
+                "heading": "3 توت",
+                "snippet": "نياحة القديسة ثيؤدرة التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التوبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تقدم الرواية السنكسارية ثيؤدرة مثالًا للتوبة وتغيير الحياة، مع انتقالها إلى حياة النسك.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/03-Toot.html",
+                "heading": "القديسة ثيؤدرة التائبة",
+                "snippet": "تذكار القديسة ثيؤدرة التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أنها اختارت حياة الصلاة والتوبة بعد تغيير مسار حياتها.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_3.html?lang=ar",
+                "heading": "السنكسار – 3 توت",
+                "snippet": "نياحة ثيؤدرة التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعض تفاصيل القصة تحتاج إلى مراجعة نصوص أقدم ومصادر مستقلة قبل عرضها كحقائق تاريخية محسومة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/03-Toot.html",
+                "heading": "3 توت",
+                "snippet": "تذكار ثيؤدرة التائبة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تؤكد سيرتها رجاء الكنيسة في التوبة وعدم اليأس من تغيير الحياة، وهذه قراءة روحية عامة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_3.html?lang=ar",
+                "heading": "السنكسار – 3 توت",
+                "snippet": "ثيؤدرة التائبة."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "3 توت – نياحة ثيؤدرة التائبة",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/03-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 3 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_3.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-4-1-4-tout-ar-1",
+      "id": "joshua_son_of_nun",
+      "name": "القديس يشوع بن نون",
+      "aliases": [
+        "يشوع بن نون",
+        "يشوع قائد شعب الله"
+      ],
+      "category": "بار | قائد",
+      "summary": "خادم موسى النبي وخليفته في قيادة شعب إسرائيل، قاد الشعب إلى أرض الموعد بحسب سفر يشوع.",
+      "highlights": [
+        "خدم موسى النبي.",
+        "اختاره الله لقيادة الشعب بعد موسى.",
+        "قاد الشعب لعبور الأردن ودخول أرض الموعد."
+      ],
+      "intro": "تعتمد السيرة على سفر يشوع والسنكسار القبطي في عرض شخصية يشوع بن نون.",
+      "feast": {
+        "month": "توت",
+        "day": 4,
+        "label": "4 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة مع موسى",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان يشوع خادمًا لموسى النبي، ورافقه في خدمته وتعلم منه قيادة الشعب.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "خروج 24:13، 33:11",
+                "snippet": "يشوع خادم موسى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره قائدًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختاره الله ليقود الشعب بعد نياحة موسى، وأوصاه بالشجاعة والثبات في حفظ الشريعة.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يشوع 1:1-9",
+                "snippet": "تشدد وتشجع... لا تمل عنها يمينًا ولا شمالًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "عبور الأردن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قاد يشوع الشعب لعبور نهر الأردن ودخول أرض الموعد، بحسب رواية سفر يشوع.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يشوع 3-4",
+                "snippet": "عبور الأردن ودخول الأرض."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار نياحة يشوع بن نون في 4 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+                "heading": "السنكسار – 4 توت",
+                "snippet": "نياحة يشوع بن نون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم حياة يشوع مثالًا للشجاعة والطاعة والثقة في وعد الله، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "يشوع 1:9",
+                "snippet": "لا تخف ولا ترتعب لأن الرب إلهك معك حيثما تذهب."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "يشوع 1:1-9",
+          "note": "دعوة يشوع لقيادة الشعب."
+        },
+        {
+          "reference": "يشوع 3-4",
+          "note": "عبور الأردن."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر يشوع",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-4-3-4-tout-ar-3",
+      "id": "veronica_of_edessa",
+      "name": "القديسة فيرونيا",
+      "aliases": [
+        "فيرونيكا",
+        "فيرونيا من الرها"
+      ],
+      "category": "قديسة",
+      "summary": "قديسة يذكرها السنكسار في 4 توت، ويرتبط اسمها بتقليد كنسي قديم عن الإيمان بالمسيح.",
+      "highlights": [
+        "يحفظ السنكسار تذكارها في 4 توت.",
+        "تذكر المصادر ارتباطها بمدينة الرها.",
+        "المعلومات المتاحة تحتاج إلى مزيد من التدقيق التاريخي."
+      ],
+      "intro": "يحفظ الملف تذكار القديسة فيرونيا كما ورد في السنكسار، دون دمجها مع شخصيات أخرى تحمل الاسم نفسه.",
+      "feast": {
+        "month": "توت",
+        "day": 4,
+        "label": "4 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار تذكار القديسة فيرونيا في 4 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/04-Toot.html",
+                "heading": "4 توت",
+                "snippet": "نياحة القديسة فيرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقليد الكنسي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تربط بعض التقاليد اسم فيرونيا بمدينة الرها، لكن تفاصيل الرواية تحتاج إلى مقارنة بمصادر تاريخية أقدم.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+                "heading": "السنكسار – 4 توت",
+                "snippet": "القديسة فيرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نضيف تفاصيل عن حياتها أو خدمتها دون مصدر مستقل يثبتها.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/04-Toot.html",
+                "heading": "4 توت",
+                "snippet": "تذكار فيرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يبقى هذا الملف مرتبطًا بتذكار 4 توت ولا يدمج تلقائيًا مع شخصيات أخرى تحمل اسم فيرونيكا أو فيرونيا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+                "heading": "السنكسار – 4 توت",
+                "snippet": "تذكار القديسة فيرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحفظ الكنيسة تذكار القديسة فيرونيا في 4 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/04-Toot.html",
+                "heading": "4 توت",
+                "snippet": "نياحة القديسة فيرونيا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "4 توت – نياحة القديسة فيرونيا",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/04-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 4 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_4.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-5-1-5-tout-the-martyrdom-of-saint-sophia",
+      "id": "sophia_martyr_tout",
+      "name": "القديسة صوفيا الشهيدة",
+      "aliases": [
+        "صوفيا الشهيدة",
+        "القديسة صوفية"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة يذكرها السنكسار في 5 توت، ويحفظ اسمها وتذكارها دون تفاصيل كافية عن سيرتها.",
+      "highlights": [
+        "يوافق تذكارها 5 توت.",
+        "يحفظ السنكسار استشهادها.",
+        "تحتاج سيرتها إلى مصادر تفصيلية إضافية."
+      ],
+      "intro": "يحفظ الملف تذكار القديسة صوفيا كما ورد في السنكسار، دون إضافة أحداث غير مسندة.",
+      "feast": {
+        "month": "توت",
+        "day": 5,
+        "label": "5 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسة صوفيا في 5 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "استشهاد القديسة صوفيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر السنكساري المختصر لا يقدم تفاصيل كافية عن نشأتها أو خدمتها؛ لذلك يظل الملف موجزًا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+                "heading": "السنكسار – 5 توت",
+                "snippet": "استشهاد القديسة صوفيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نخلط بين هذه الشهيدة وقديسات أخريات يحملن اسم صوفيا في تذكارات مختلفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "تذكار صوفيا الشهيدة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكارها في اليوم الخامس من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+                "heading": "السنكسار – 5 توت",
+                "snippet": "القديسة صوفيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديسة صوفيا في 5 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "استشهاد القديسة صوفيا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "5 توت – استشهاد القديسة صوفيا",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 5 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-5-2-5-tout-ar-2",
+      "id": "mamas_martyr",
+      "name": "الشهيد ماما",
+      "aliases": [
+        "القديس ماما",
+        "ماما الشهيد"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد يذكره السنكسار في 5 توت، ويحفظ تذكار استشهاده في الكنيسة القبطية.",
+      "highlights": [
+        "يحفظ السنكسار تذكار استشهاده في 5 توت.",
+        "يذكره السجل باسم ماما.",
+        "المعلومات المتاحة موجزة."
+      ],
+      "intro": "يحفظ الملف تذكار الشهيد ماما كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "توت",
+        "day": 5,
+        "label": "5 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس ماما في 5 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "استشهاد القديس ماما."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر لا يقدم سيرة مفصلة عن نشأته أو خدمته؛ لذلك لم نضف تفاصيل غير متاحة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+                "heading": "السنكسار – 5 توت",
+                "snippet": "استشهاد القديس ماما."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نحتفظ بالاسم كما ورد في سجل السنكسار، ولا نربطه بشخص آخر يحمل اسمًا مشابهًا دون سند.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "القديس ماما."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يوافق تذكار ماما اليوم الخامس من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+                "heading": "السنكسار – 5 توت",
+                "snippet": "ماما الشهيد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس ماما في 5 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+                "heading": "5 توت",
+                "snippet": "استشهاد القديس ماما."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "5 توت – استشهاد القديس ماما",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/05-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 5 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_5.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
