@@ -11377,6 +11377,802 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "11-2-1-2-epep-the-departure-of-st-thaddaeus-the-apostle",
+      "id": "thaddaeus_the_apostle",
+      "name": "القديس تداؤس الرسول",
+      "aliases": [
+        "تداوس الرسول",
+        "يهوذا ليس الإسخريوطي"
+      ],
+      "category": "رسول | كارز",
+      "summary": "أحد الاثني عشر رسولًا، بشر بالإنجيل في بلاد متعددة بحسب التقليد الكنسي، وتذكر الكنيسة نياحته في 2 أبيب.",
+      "highlights": [
+        "انتخبه المسيح ضمن الاثني عشر رسولًا.",
+        "كرز في بلاد سوريا وغيرها بحسب التقليد.",
+        "تذكره الكنيسة في 2 أبيب."
+      ],
+      "intro": "تعرض السيرة تداؤس الرسول بوصفه كارزًا بالبشارة، مع اعتماد التفاصيل على السنكسار والتقليد الكنسي.",
+      "feast": {
+        "month": "أبيب",
+        "day": 2,
+        "label": "2 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_2.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الدعوة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "انتخبه السيد المسيح من جملة الاثني عشر رسولًا، وكان حاضرًا مع التلاميذ ونال نعمة الروح القدس معهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_692.html",
+                "heading": "القديس تداؤس الرسول",
+                "snippet": "كان قد انتخبه السيد المسيح من جملة الاثني عشر رسولًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه جال في العالم وبشر بالإنجيل ورد كثيرين من اليهود والأمم إلى معرفة الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_692.html",
+                "heading": "القديس تداؤس الرسول",
+                "snippet": "جال في العالم وبشر بالإنجيل ورد كثيرين من اليهود والأمم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة في سوريا",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أنه ذهب إلى بلاد سوريا وبشر أهلها فآمن كثيرون على يديه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_692.html",
+                "heading": "القديس تداؤس الرسول",
+                "snippet": "ذهب إلى بلاد سوريا وبشر أهلها فآمن كثيرون على يديه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس تداؤس الرسول في 2 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_2.html?lang=ar",
+                "heading": "السنكسار – 2 أبيب",
+                "snippet": "نياحة القديس تداؤس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم خدمة تداؤس مثالًا للشهادة للإنجيل وخدمة الناس، وهذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_692.html",
+                "heading": "القديس تداؤس الرسول",
+                "snippet": "بشر بالإنجيل ورد كثيرين إلى معرفة الله."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس تداؤس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_692.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-5-1-5-epep-the-martyrdom-of-sts-peter-and-paul-the-apostles",
+      "id": "peter_and_paul_apostles",
+      "name": "الرسولان بطرس وبولس",
+      "aliases": [
+        "القديس بطرس الرسول",
+        "القديس بولس الرسول"
+      ],
+      "category": "رسولان | شهيدان",
+      "summary": "رسولا المسيح اللذان خدما في الكرازة بالإنجيل، وتحتفل الكنيسة بتذكارهما المشترك في 5 أبيب.",
+      "highlights": [
+        "بطرس من بيت صيدا وكان صيادًا قبل دعوته.",
+        "بولس كان مضطهدًا للكنيسة ثم صار رسولًا للأمم.",
+        "ارتبطت خدمتهما بروما وبالكنيسة الأولى."
+      ],
+      "intro": "يجمع الملف تذكار الرسولين كما ورد في السنكسار، ويعرض الخطوط العامة لخدمتهما دون تفاصيل وصفية عن الاستشهاد.",
+      "feast": {
+        "month": "أبيب",
+        "day": 5,
+        "label": "5 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_5.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "بطرس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان بطرس من بيت صيدا وصيادًا، ثم دعاه المسيح إلى اتباعه وصار من أبرز الرسل في الكنيسة الأولى.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/05-Abeeb-1-Botros-Boles.html",
+                "heading": "استشهاد الرسولين بطرس وبولس",
+                "snippet": "أما بطرس فكان من بيت صيدا وكان صيادًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "بولس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان بولس فريسيًا يضطهد المسيحيين، ثم آمن بالمسيح بعد ظهوره له في الطريق إلى دمشق وصار رسولًا للأمم.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/05-Abeeb-1-Botros-Boles.html",
+                "heading": "استشهاد الرسولين بطرس وبولس",
+                "snippet": "بينما هو في طريقه إلى دمشق أشرق عليه نور من السماء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة المشتركة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة السنكسارية أن الرسولين بشرا في روما وردا كثيرين إلى الإيمان بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/05-Abeeb-1-Botros-Boles.html",
+                "heading": "استشهاد الرسولين بطرس وبولس",
+                "snippet": "وبكرازتهما آمن أكثر أهل رومية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكتابات الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترك بطرس رسالتين في العهد الجديد، وترك بولس مجموعة من الرسائل التي صارت جزءًا أساسيًا من أسفار العهد الجديد.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/05-Abeeb-1-Botros-Boles.html",
+                "heading": "استشهاد الرسولين بطرس وبولس",
+                "snippet": "وكتب رسالتين إلى جميع المؤمنين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد الرسولين بطرس وبولس في 5 أبيب، وهو أيضًا فطر صوم الرسل.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_5.html?lang=ar",
+                "heading": "السنكسار – 5 أبيب",
+                "snippet": "استشهاد القديسين الرسولين بطرس وبولس وفطر صوم الرسل."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "متى 16:13-19",
+          "note": "اعتراف بطرس بالمسيح."
+        },
+        {
+          "reference": "أعمال الرسل 9:1-19",
+          "note": "دعوة بولس الرسول."
+        },
+        {
+          "reference": "2 بطرس 1:1",
+          "note": "مقدمة رسالة بطرس الثانية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد الرسولين بطرس وبولس – 5 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/05-Abeeb-1-Botros-Boles.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 5 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_5.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-7-2-7-epep-the-martyrdom-of-st-ignatius-bishop-of-antioch-in-",
+      "id": "ignatius_of_antioch",
+      "name": "القديس أغناطيوس الثيؤفورس الأنطاكي",
+      "aliases": [
+        "أغناطيوس المتوشح بالله",
+        "أغناطيوس أسقف أنطاكية"
+      ],
+      "category": "أسقف | أب كنسي | شهيد",
+      "summary": "أسقف أنطاكية وأحد الآباء الرسوليين، ترك رسائل كنسية مهمة وشجع المؤمنين على الوحدة والثبات في المسيح.",
+      "highlights": [
+        "خدم أسقفًا على أنطاكية في القرن الأول والثاني.",
+        "ارتبط بالرسل بحسب التقليد الكنسي.",
+        "ترك رسائل إلى كنائس متعددة أثناء رحلته إلى رومية."
+      ],
+      "intro": "تقدم المصادر أغناطيوس الأنطاكي بوصفه أبًا رسوليًا، مع إبراز رسائله وتعليمه عن وحدة الكنيسة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 7,
+        "label": "7 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه ولد نحو سنة 30م، ونشأ في سوريا، ثم اختاره الرسل أسقفًا على أنطاكية بحسب التقليد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+                "heading": "القديس أغناطيوس الأنطاكي",
+                "snippet": "إذ رأى الرسل فيه غيرته المتقدة رسموه أسقفًا على إنطاكية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرسائل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كتب أغناطيوس رسائل إلى كنائس آسيا الصغرى وروما، وشجع فيها المؤمنين على الثبات والوحدة والتمسك بالإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+                "heading": "القديس أغناطيوس الأنطاكي",
+                "snippet": "قابلهم بكل محبة سائلًا إياهم أن يظهروا المحبة الحقيقية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم عن الكنيسة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تظهر رسائله اهتمامه بوحدة الكنيسة والأسقف والإفخارستيا ومحبة الإخوة، وهي من أهم نصوص الآباء الرسوليين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+                "heading": "القديس أغناطيوس الأنطاكي",
+                "snippet": "سائلًا إياهم أن يظهروا المحبة الحقيقية ويتشجعوا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر أنه ظل ثابتًا في اعترافه بالمسيح أثناء رحلته إلى رومية حتى نال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+                "heading": "القديس أغناطيوس الأنطاكي",
+                "snippet": "أخيرًا أسرع به الجند إلى الساحة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أغناطيوس الأنطاكي في 7 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar",
+                "heading": "السنكسار – 7 أبيب",
+                "snippet": "استشهاد القديس أغناطيوس أسقف أنطاكية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أغناطيوس الثيؤفورس الأنطاكي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-13-1-13-epep-the-departure-of-st-pisentius-bishop-of-qift",
+      "id": "pisentius_bishop_of_qift",
+      "name": "القديس الأنبا بسنتاؤس أسقف قفط",
+      "aliases": [
+        "بسنتي أسقف قفط",
+        "بسندة أسقف قفط"
+      ],
+      "category": "أسقف | ناسك | أب كنسي",
+      "summary": "أسقف قبطي من صعيد مصر، اشتهر بحياة النسك والتعليم والرعاية الروحية لشعب قفط.",
+      "highlights": [
+        "ولد في قرية شمير من أعمال أرمنت.",
+        "ترهب في جبل شامة.",
+        "خدم أسقفًا على قفط وتخومها."
+      ],
+      "intro": "تعرض السيرة بسنتاؤس أسقف قفط بوصفه راعيًا نسّاكًا ومعلمًا اهتم بخلاص شعبه.",
+      "feast": {
+        "month": "أبيب",
+        "day": 13,
+        "label": "13 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_13.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد بسنتاؤس بقرية شمير من أعمال أرمنت نحو سنة 568م، وحفظ الكثير من الكتب الإلهية منذ صباه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_541.html",
+                "heading": "رهبنته",
+                "snippet": "ولد القديس بسنتاؤس بقرية شمير من أعمال أرمنت حوالي سنة 568م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اتجه إلى الحياة الرهبانية في جبل شامة، وأمضى الشطر الأكبر من حياته في الجبل والعبادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_541.html",
+                "heading": "رهبنته",
+                "snippet": "أمضى الشطر الأكبر من حياته في الجبل."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سيم أسقفًا على قفط وتخومها نحو سنة 598م، وكان راعيًا ساهرًا على شعبه ومهتمًا بخلاص كل نفس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_541.html",
+                "heading": "سيامته أسقفًا",
+                "snippet": "سيم أسقفًا على مدينة قفط وتخومها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عُرف بحسن المنطق في الوعظ وتعليم الشعب وتثبيتهم في الإيمان، وكان بابه مفتوحًا للجميع.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/13-Abeeb-1-Besanta2os-Kaft.html",
+                "heading": "نياحة القديس بسنتاؤس أسقف قفط",
+                "snippet": "كان هذا الأسقف حسن المنطق في وعظه لا يمل أحد من سماع تعليمه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة بسنتاؤس أسقف قفط في 13 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_13.html?lang=ar",
+                "heading": "السنكسار – 13 أبيب",
+                "snippet": "نياحة القديس بسنتاؤس أسقف قفط."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا بسنتاؤس أسقف قفط",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_541.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة القديس بسنتاؤس أسقف قفط – 13 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/13-Abeeb-1-Besanta2os-Kaft.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-19-1-19-epep-the-martyrdom-of-st-pantaleemon-the-physician",
+      "id": "pantaleon_the_physician",
+      "name": "الشهيد بطلان الطبيب",
+      "aliases": [
+        "بنداليمون",
+        "بنداليون الطبيب",
+        "بانتاليون"
+      ],
+      "category": "شهيد | طبيب",
+      "summary": "طبيب مسيحي من نقوميدية، عُرف بمهارته الطبية ومحبته للمرضى والفقراء.",
+      "highlights": [
+        "درس الطب واشتهر فيه.",
+        "خدم المرضى دون تمييز.",
+        "تذكر الكنيسة تذكاره في 19 أبيب."
+      ],
+      "intro": "تعرض المصادر بطلان الطبيب بوصفه طبيبًا مسيحيًا اهتم بخدمة المرضى، مع الإشارة إلى اختلاف الأسماء في بعض المصادر.",
+      "feast": {
+        "month": "أبيب",
+        "day": 19,
+        "label": "19 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_19.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ولد في نقوميدية من أب وثني وأم مسيحية تقية، ودرس الطب حتى نبغ فيه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_570.html",
+                "heading": "الشهيد بطلان الطبيب",
+                "snippet": "ولد في بلدة تعميدون من أب وثني وأم مسيحية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الطبية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اشتهر في مهنة الطب، وكان لطيف الأخلاق، واهتم بمساعدة المرضى والمحتاجين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_585.html",
+                "heading": "الشهيد بنداليمون",
+                "snippet": "نبغ في الطب فنال شهرة فائقة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإيمان المسيحي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه تعرف على الإيمان المسيحي من خلال كاهن قريب من بيته، ثم قبل الإيمان واعتمد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_585.html",
+                "heading": "الشهيد بنداليمون",
+                "snippet": "كان القس يحادثه كلما اجتاز به حتى آمن."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز بين الأسماء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تشير صفحة الأنبا تكلا إلى احتمال أن يكون بطلان الطبيب هو نفسه بنداليمون الذي له تذكار في 15 بابه؛ لذلك نترك هذا الاحتمال معلنًا ولا ندمج السجلين تلقائيًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_570.html",
+                "heading": "الشهيد بطلان الطبيب",
+                "snippet": "غالبًا هو بعينه القديس بنداليمون أو بنداليون (15 بابه)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار الشهيد بطلان الطبيب في 19 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_19.html?lang=ar",
+                "heading": "السنكسار – 19 أبيب",
+                "snippet": "استشهاد القديس بطلان الطبيب."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد بطلان الطبيب",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_570.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "الشهيد بنداليمون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_585.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 19 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_19.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-28-1-28-epep-the-departure-of-st-mary-magdalene",
+      "id": "mary_magdalene",
+      "name": "القديسة مريم المجدلية",
+      "aliases": [
+        "مريم المجدلية",
+        "مريم من مجدل"
+      ],
+      "category": "قديسة | تلميذة المسيح",
+      "summary": "تلميذة أمينة للمسيح، شهدت صلبه ودفنه وقيامته، وأرسلتها الكنيسة لتبشر التلاميذ بقيامته.",
+      "highlights": [
+        "أخرج المسيح منها سبعة شياطين.",
+        "كانت حاضرة عند الصليب والقبر.",
+        "كانت أول من بشر التلاميذ بقيامة المسيح بحسب إنجيل يوحنا."
+      ],
+      "intro": "تعتمد السيرة على الأناجيل والتقليد الكنسي الشرقي الذي يميز مريم المجدلية عن مريم بيت عنيا والمرأة الخاطئة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 28,
+        "label": "28 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_28.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "شفاؤها واتباعها للمسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر إنجيل لوقا أن المسيح أخرج من مريم المجدلية سبعة شياطين، ثم صارت من النساء اللاتي تبعنه وخدمنه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1677.html",
+                "heading": "القديسة مريم المجدلية",
+                "snippet": "شفاها السيد المسيح بأن أخرج منها سبعة شياطين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة للصليب والقيامة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كانت مريم المجدلية حاضرة عند صلب المسيح ودفنه، ثم ذهبت إلى القبر باكرًا ووجدته فارغًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1677.html",
+                "heading": "القديسة مريم المجدلية",
+                "snippet": "كانت حاضرة عند صلبه وذهبت إلى القبر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "البشارة بالقيامة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يروي إنجيل يوحنا أن المسيح ظهر لمريم المجدلية بعد قيامته وأرسلها لتخبر التلاميذ.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1677.html",
+                "heading": "القديسة مريم المجدلية",
+                "snippet": "أعطاها رسالة لتنقلها إلى الإخوة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التمييز بين الشخصيات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يوضح التقليد الشرقي أن مريم المجدلية ومريم بيت عنيا والمرأة الخاطئة شخصيات مختلفة، ولا ينبغي دمج سيرتهن.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1677.html",
+                "heading": "القديسة مريم المجدلية",
+                "snippet": "بحسب التقليد الشرقي فإنهن ثلاثة أشخاص مختلفين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديسة مريم المجدلية في 28 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_28.html?lang=ar",
+                "heading": "السنكسار – 28 أبيب",
+                "snippet": "نياحة القديسة مريم المجدلية."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "لوقا 8:1-3",
+          "note": "مريم المجدلية ضمن النساء اللاتي خدمن المسيح."
+        },
+        {
+          "reference": "يوحنا 20:11-18",
+          "note": "ظهور المسيح القائم لمريم المجدلية وإرسالها إلى التلاميذ."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديسة مريم المجدلية",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1677.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة القديسة مريم المجدلية – 28 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/28-Abeeb-1-Mariam-El-Magdalia.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 28 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_28.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-24-1-24-epep-the-martyrdom-of-st-apanoub",
+      "id": "abanoub_al_nehesy",
+      "name": "الشهيد أبانوب النهيسي",
+      "aliases": [
+        "أبانوب النهيسي",
+        "أبانوب صاحب المروحة الذهبية"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد قبطي صغير السن من قرية نهيسة، تمسك بإيمانه بالمسيح وصار من أشهر شهداء الكنيسة القبطية.",
+      "highlights": [
+        "ولد في قرية نهيسة بمركز طلخا.",
+        "فقد والديه وهو صغير.",
+        "تحتفل الكنيسة بتذكار استشهاده في 24 أبيب."
+      ],
+      "intro": "تعرض السيرة أبانوب النهيسي بوصفه شهيدًا صغير السن، مع التركيز على إيمانه وثباته دون تفاصيل وصفية قاسية.",
+      "feast": {
+        "month": "أبيب",
+        "day": 24,
+        "label": "24 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد أبانوب بقرية نهيسة التابعة لمركز طلخا في القرن الرابع من أبوين تقيين محبين لله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+                "heading": "الشهيد أبانوب النهيسي",
+                "snippet": "ولد بقرية نهيسة في القرن الرابع من أبوين تقيين محبين لله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اليتم والإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "فقد والديه وهو في الثانية عشرة من عمره، وتأثر بكرازة الكاهن عن احتمال الضيق والاضطهاد بفرح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+                "heading": "الشهيد أبانوب النهيسي",
+                "snippet": "فقدهما وهو في الثانية عشرة من عمره."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه أعلن إيمانه بالمسيح أمام الوالي، وظل ثابتًا في اعترافه حتى نال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+                "heading": "الشهيد أبانوب النهيسي",
+                "snippet": "أعلن الصبي إيمانه بالمسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "نقل الجسد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن القديس يوليوس الأقفهصي اهتم بجسده وأرسله إلى نهيسة موطن ميلاده، ثم نقل إلى سمنود.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+                "heading": "نقل جسده",
+                "snippet": "أرسله إلى نهيسة موطن ميلاده حيث دفن هناك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أبانوب النهيسي في 24 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar",
+                "heading": "السنكسار – 24 أبيب",
+                "snippet": "استشهاد أبانوب النهيسي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أبانوب النهيسي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
