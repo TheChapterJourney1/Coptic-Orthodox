@@ -1,6 +1,6 @@
 # Saint profile research — phase 2
 
-This branch extends the first 100 curated profiles with the next research batch. The registry currently contains 130 profiles covering 132 Synaxarium commemorations, including alternate feast keys.
+This branch extends the first 100 curated profiles with the next research batch. The registry currently contains 138 profiles covering 140 Synaxarium commemorations, including alternate feast keys.
 
 The same verification rules apply:
 - exact Synaxarium record-key mapping;
