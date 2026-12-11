@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17130e">
+<meta name="description" content="سيرة قديس من سير وتذكارات الكنيسة القبطية الأرثوذكسية، مع مصادر وروابط السنكسار.">
+<title>سيرة القديس | Coptic Orthodox</title>
+<style>
+:root{color-scheme:dark;--bg:#100e0b;--line:rgba(211,176,104,.25);--gold:#d5b36d;--cream:#e9dfca;--muted:#b7aa91;--light:#fff8e9;--max:920px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(90% 45% at 50% 0%,rgba(177,137,65,.15),transparent 70%),var(--bg);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+a{color:var(--gold)}.wrap{width:min(var(--max),calc(100% - 32px));margin-inline:auto}.topbar{padding:18px 0;border-bottom:1px solid var(--line)}.topbar a{text-decoration:none;font-size:14px}
+main{padding:28px 0 64px}.hero{padding:26px 20px;text-align:center;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(213,179,109,.11),rgba(27,23,17,.94))}
+.cross{width:92px;height:92px;margin:0 auto 14px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font-size:43px;color:var(--gold);background:rgba(213,179,109,.07)}
+.eyebrow{margin:0;color:var(--gold);font-size:13px}.hero h1{margin:6px 0 8px;color:var(--light);font-size:clamp(25px,5vw,38px);line-height:1.5}.summary{max-width:720px;margin:0 auto;color:var(--cream)}
+.meta,.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:17px}.chip{padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font-size:14px;color:var(--gold)}.btn.primary{background:rgba(213,179,109,.14)}
+.content{display:grid;gap:16px;margin-top:18px}.panel{padding:20px;border:1px solid var(--line);border-radius:18px;background:rgba(27,23,17,.88)}.panel h2{margin:0 0 12px;color:var(--gold);font-size:21px}.panel p{margin:0 0 10px}.highlights{margin:0;padding-inline-start:22px}.highlights li{margin:6px 0}
+.section{padding:16px 0;border-top:1px solid var(--line)}.section:first-of-type{border-top:0;padding-top:0}.section h3{margin:0 0 8px;color:var(--light);font-size:18px}.block{margin:0 0 10px}.block-source{display:inline-block;margin-inline-start:6px;font-size:12px}
+.sources{display:grid;gap:9px}.source-link{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;overflow-wrap:anywhere}.source-link small{display:block;color:var(--muted);font-size:11px}
+.notice{color:var(--muted);font-size:12px}.status{text-align:center;padding:38px 12px;color:var(--muted)}footer{padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px;text-align:center}
+@media(min-width:700px){.content{grid-template-columns:1fr 1fr}.panel.wide{grid-column:1/-1}.hero{padding:34px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a href="./index.html">← العودة إلى الصفحة الرئيسية</a></div></header>
+<main class="wrap">
+<div id="saint-status" class="status" role="status">جارٍ تحميل سيرة القديس...</div>
+<article id="saint-profile" hidden>
+<section class="hero">
+<div class="cross" aria-hidden="true">✝</div>
+<p class="eyebrow" id="saint-category">سيرة قديس من الكنيسة القبطية الأرثوذكسية</p>
+<h1 id="saint-name"></h1><p class="summary" id="saint-summary"></p>
+<div class="meta"><span class="chip" id="saint-feast"></span><span class="chip" id="saint-type"></span></div>
+<div class="actions"><a class="btn primary" id="synaxarium-link" target="_blank" rel="noopener noreferrer">اقرأ تذكار السنكسار</a><a class="btn" href="./index.html#daily-saints-section">قديس اليوم</a></div>
+</section>
+<div class="content">
+<section class="panel"><h2>نبذة عن القديس</h2><p id="saint-intro"></p><ul class="highlights" id="saint-highlights"></ul></section>
+<section class="panel"><h2>معلومات التذكار</h2><p id="saint-feast-description"></p><p class="notice">التاريخ القبطي مأخوذ من فهرس السنكسار المرتبط بهذا التذكار.</p></section>
+<section class="panel wide"><h2>سيرة القديس</h2><div id="saint-sections"></div></section>
+<section class="panel wide"><h2>المصادر والمراجع</h2><div class="sources" id="saint-sources"></div><p class="notice">الملخصات أعلاه صياغة تعريفية موجزة، ويمكن الرجوع إلى الروابط لقراءة النصوص الأصلية. لا تمثل هذه الصفحة نصًا حرفيًا كاملًا من أي مصدر.</p></section>
+</div>
+</article>
+</main>
+<footer><div class="wrap">الموقع القبطي الأرثوذكسي — محتوى تعريفي موثق بالمصادر.</div></footer>
+<script type="module">
+import { getSaintProfile, isAllowedSaintSource } from "./js/features/saints/profile.mjs";
+const status=document.getElementById("saint-status"),article=document.getElementById("saint-profile"),byId=id=>document.getElementById(id);
+const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
+const addLink=(container,title,url,detail="")=>{const safe=isAllowedSaintSource(url);if(!safe)return;const a=make("a","source-link");a.href=safe;a.target="_blank";a.rel="noopener noreferrer";a.append(make("span","",title));if(detail)a.append(make("small","",detail));container.append(a);};
+(async()=>{try{
+ const key=new URLSearchParams(location.search).get("recordKey");if(!key)throw new Error("missing");
+ const response=await fetch("./data/saints/profiles/index.json");if(!response.ok)throw new Error("profiles");
+ const data=await response.json(),profile=getSaintProfile(data,key);if(!profile)throw new Error("not-found");
+ byId("saint-name").textContent=profile.name;byId("saint-category").textContent=profile.category||"سيرة من السنكسار القبطي";
+ byId("saint-summary").textContent=profile.summary;byId("saint-feast").textContent=profile.feast.label;byId("saint-type").textContent=profile.feast.eventType;
+ byId("saint-intro").textContent=profile.intro;byId("saint-feast-description").textContent="تذكار "+profile.feast.eventType+" في "+profile.feast.label+".";
+ const synaxarium=isAllowedSaintSource(profile.feast.synaxariumUrl);if(synaxarium)byId("synaxarium-link").href=synaxarium;else byId("synaxarium-link").hidden=true;
+ (profile.highlights||[]).forEach(item=>byId("saint-highlights").append(make("li","",item)));
+ (profile.sections||[]).forEach(section=>{const wrap=make("section","section");wrap.append(make("h3","",section.title));(section.blocks||[]).forEach(block=>{const p=make("p","block",block.text);if(block.evidence?.url){const safe=isAllowedSaintSource(block.evidence.url);if(safe){const a=make("a","block-source","المصدر");a.href=safe;a.target="_blank";a.rel="noopener noreferrer";p.append(" ",a);}}wrap.append(p);});byId("saint-sections").append(wrap);});
+ (profile.sources||[]).forEach(source=>addLink(byId("saint-sources"),source.title,source.url,source.site));
+ if(!byId("saint-sources").children.length)addLink(byId("saint-sources"),"صفحة السنكسار",profile.feast.synaxariumUrl);
+ document.title=profile.name+" | سيرة قديس";document.querySelector('meta[name="description"]').content=profile.summary;
+ status.hidden=true;article.hidden=false;
+ }catch(error){status.textContent="لم نعثر على سيرة محلية موثقة لهذا التذكار حتى الآن. يمكنك الرجوع إلى صفحة السنكسار الأصلية.";
+ const key=new URLSearchParams(location.search).get("recordKey");if(key){try{const c=await fetch("./data/saints/calendar/index.json").then(r=>r.json());const record=c.records.find(x=>x.recordKey===key);if(record&&isAllowedSaintSource(record.sourceUrl)){const a=make("a","btn primary","افتح تذكار السنكسار");a.href=record.sourceUrl;a.target="_blank";a.rel="noopener noreferrer";status.append(document.createElement("br"),a);}}catch{}}
+ }})();
+</script>
+</body>
+</html>
