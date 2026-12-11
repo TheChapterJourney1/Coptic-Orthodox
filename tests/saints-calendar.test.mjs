@@ -26,7 +26,7 @@ test("returns every saint for a Coptic date and excludes review/non-saint entrie
 
 
 import { readFile } from "node:fs/promises";
-import { getSaintProfile, isAllowedSaintSource } from "../js/features/saints/profile.mjs";
+import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../js/features/saints/profile.mjs";
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
@@ -44,6 +44,14 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
   assert.match(isAllowedSaintSource("https://st-takla.org/Saints/example.html"), /^https:/);
   assert.match(isAllowedSaintSource("https://copticchurch.net/synaxarium"), /^https:/);
+  assert.match(isAllowedSaintSource("https://commons.wikimedia.org/wiki/File:StMarkcoptic.jpg"), /^https:/);
   assert.equal(isAllowedSaintSource("http://st-takla.org/example"), "");
   assert.equal(isAllowedSaintSource("https://example.com/"), "");
+});
+
+
+test("saint images are restricted to verified Wikimedia upload URLs", () => {
+  assert.match(isAllowedSaintImage("https://upload.wikimedia.org/wikipedia/commons/example.jpg"), /^https:/);
+  assert.equal(isAllowedSaintImage("http://upload.wikimedia.org/example.jpg"), "");
+  assert.equal(isAllowedSaintImage("https://example.com/image.jpg"), "");
 });

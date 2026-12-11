@@ -11,7 +11,7 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(90% 45% at 50% 0%,rgba(177,137,65,.15),transparent 70%),var(--bg);color:var(--cream);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
 a{color:var(--gold)}.wrap{width:min(var(--max),calc(100% - 32px));margin-inline:auto}.topbar{padding:18px 0;border-bottom:1px solid var(--line)}.topbar a{text-decoration:none;font-size:14px}
 main{padding:28px 0 64px}.hero{padding:26px 20px;text-align:center;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(213,179,109,.11),rgba(27,23,17,.94))}
-.cross{width:92px;height:92px;margin:0 auto 14px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font-size:43px;color:var(--gold);background:rgba(213,179,109,.07)}
+.cross{width:92px;height:92px;margin:0 auto 14px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font-size:43px;color:var(--gold);background:rgba(213,179,109,.07)}.saint-portrait{display:block;width:150px;height:190px;object-fit:contain;margin:0 auto 14px;border:1px solid var(--line);border-radius:16px;background:rgba(213,179,109,.06)}.image-credit{max-width:620px;margin:8px auto 0;color:var(--muted);font-size:11px}.image-credit a{color:var(--gold)}
 .eyebrow{margin:0;color:var(--gold);font-size:13px}.hero h1{margin:6px 0 8px;color:var(--light);font-size:clamp(25px,5vw,38px);line-height:1.5}.summary{max-width:720px;margin:0 auto;color:var(--cream)}
 .meta,.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:17px}.chip{padding:4px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font-size:14px;color:var(--gold)}.btn.primary{background:rgba(213,179,109,.14)}
@@ -28,7 +28,7 @@ main{padding:28px 0 64px}.hero{padding:26px 20px;text-align:center;border:1px so
 <div id="saint-status" class="status" role="status">جارٍ تحميل سيرة القديس...</div>
 <article id="saint-profile" hidden>
 <section class="hero">
-<div class="cross" aria-hidden="true">✝</div>
+<div class="cross" id="saint-placeholder" aria-hidden="true">✝</div><img class="saint-portrait" id="saint-portrait" alt="" hidden><p class="image-credit" id="saint-image-credit" hidden></p>
 <p class="eyebrow" id="saint-category">سيرة قديس من الكنيسة القبطية الأرثوذكسية</p>
 <h1 id="saint-name"></h1><p class="summary" id="saint-summary"></p>
 <div class="meta"><span class="chip" id="saint-feast"></span><span class="chip" id="saint-type"></span></div>
@@ -44,14 +44,16 @@ main{padding:28px 0 64px}.hero{padding:26px 20px;text-align:center;border:1px so
 </main>
 <footer><div class="wrap">الموقع القبطي الأرثوذكسي — محتوى تعريفي موثق بالمصادر.</div></footer>
 <script type="module">
-import { getSaintProfile, isAllowedSaintSource } from "./js/features/saints/profile.mjs";
+import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "./js/features/saints/profile.mjs";
 const status=document.getElementById("saint-status"),article=document.getElementById("saint-profile"),byId=id=>document.getElementById(id);
 const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
 const addLink=(container,title,url,detail="")=>{const safe=isAllowedSaintSource(url);if(!safe)return;const a=make("a","source-link");a.href=safe;a.target="_blank";a.rel="noopener noreferrer";a.append(make("span","",title));if(detail)a.append(make("small","",detail));container.append(a);};
 (async()=>{try{
  const key=new URLSearchParams(location.search).get("recordKey");if(!key)throw new Error("missing");
- const response=await fetch("./data/saints/profiles/index.json");if(!response.ok)throw new Error("profiles");
- const data=await response.json(),profile=getSaintProfile(data,key);if(!profile)throw new Error("not-found");
+ const [response,imagesResponse]=await Promise.all([fetch("./data/saints/profiles/index.json"),fetch("./data/saints/images/manifest.json")]);if(!response.ok)throw new Error("profiles");
+ const data=await response.json(),imagesData=imagesResponse?.ok?await imagesResponse.json():{images:[]},profile=getSaintProfile(data,key);if(!profile)throw new Error("not-found");
+ const image=(imagesData.images||[]).find(item=>item.recordKey===key&&item.permissionStatus==="public-domain-verified"&&isAllowedSaintImage(item.path));
+ if(image){const portrait=byId("saint-portrait"),placeholder=byId("saint-placeholder"),credit=byId("saint-image-credit");portrait.src=isAllowedSaintImage(image.path);portrait.alt=image.alt||profile.name;portrait.hidden=false;placeholder.hidden=true;portrait.onerror=()=>{portrait.hidden=true;placeholder.hidden=false;credit.hidden=true;};const link=make("a","","مصدر الصورة والترخيص");link.href=isAllowedSaintSource(image.sourcePage);link.target="_blank";link.rel="noopener noreferrer";credit.append(document.createTextNode((image.attribution||"صورة من مصدر عام")+" — "+(image.license||"ترخيص موثق")+". "),link);credit.hidden=false;}
  byId("saint-name").textContent=profile.name;byId("saint-category").textContent=profile.category||"سيرة من السنكسار القبطي";
  byId("saint-summary").textContent=profile.summary;byId("saint-feast").textContent=profile.feast.label;byId("saint-type").textContent=profile.feast.eventType;
  byId("saint-intro").textContent=profile.intro;byId("saint-feast-description").textContent="تذكار "+profile.feast.eventType+" في "+profile.feast.label+".";
