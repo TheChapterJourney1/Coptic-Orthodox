@@ -2,7 +2,7 @@ const ALLOWED_HOSTS = new Set(["st-takla.org", "www.st-takla.org", "copticchurch
 
 export function getSaintProfile(profileData, recordKey) {
   if (!recordKey || !Array.isArray(profileData?.profiles)) return null;
-  return profileData.profiles.find(profile => profile.recordKey === recordKey) ?? null;
+  return profileData.profiles.find(profile => profile.recordKey === recordKey || profile.additionalRecordKeys?.includes(recordKey)) ?? null;
 }
 
 export function isAllowedSaintSource(value) {
