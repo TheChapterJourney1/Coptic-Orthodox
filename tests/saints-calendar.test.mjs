@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 167);
+  assert.equal(data.profiles.length, 174);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -192,6 +192,13 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "1-13-2-13-tout-the-departure-of-pope-mattheos-ii-90th-patriarch-o"));
   assert.ok(getSaintProfile(data, "1-24-1-24-tout-the-martyrdom-of-st-quadratus-one-of-the-seventy-d"));
   assert.ok(getSaintProfile(data, "1-25-1-25-tout-the-departure-of-jonah-the-great-prophet"));
+  assert.ok(getSaintProfile(data, "1-11-1-11-tout-the-martyrdom-of-saint-basilides-wasilides"));
+  assert.ok(getSaintProfile(data, "1-10-2-10-tout-ar-2"));
+  assert.ok(getSaintProfile(data, "1-22-2-22-tout-the-martyrdom-of-st-julius-of-aqfahs-el-akfehasi-t"));
+  assert.ok(getSaintProfile(data, "1-27-1-27-tout-the-martyrdom-of-st-eustathius-and-his-two-sons"));
+  assert.ok(getSaintProfile(data, "1-28-1-28-tout-the-martyrdom-of-saints-abadir-apater-and-eraee-he"));
+  assert.ok(getSaintProfile(data, "1-29-2-29-tout-the-martyrdom-of-st-arbsima-repsima-the-virgin-and"));
+  assert.ok(getSaintProfile(data, "1-29-3-29-tout-ar-3"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
