@@ -10446,6 +10446,592 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "2-12-1-12-baba-the-martyrdom-of-st-matthew-the-evangelist",
+      "id": "matthew_the_evangelist",
+      "name": "القديس متى الإنجيلي الرسول",
+      "aliases": [
+        "متى العشار",
+        "لاوي ابن حلفى"
+      ],
+      "category": "رسول | إنجيلي | شهيد",
+      "summary": "أحد الاثني عشر رسولًا وكاتب الإنجيل الأول، دعاه المسيح من عمل الجباية ليصير رسولًا للبشارة.",
+      "highlights": [
+        "كان عشارًا قبل دعوة المسيح.",
+        "ترك كل شيء وتبعه.",
+        "كتب الإنجيل المنسوب إليه."
+      ],
+      "intro": "تقدم المصادر متى الإنجيلي بوصفه رسولًا وكاتبًا للإنجيل، مع اعتماد السيرة على النص الكتابي والتقليد الكنسي.",
+      "feast": {
+        "month": "بابه",
+        "day": 12,
+        "label": "12 بابه",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والعمل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان متى من الجليل ويُدعى لاوي، وعمل عشارًا يجمع الجزية قبل أن يدعوه السيد المسيح لاتباعه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1630.html",
+                "heading": "القديس متى الرسول",
+                "snippet": "من الجليل ويدعى لاوي. كان عشارًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "دعوة المسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دعاه المسيح وهو جالس عند مكان الجباية، فترك كل شيء وقام وتبعه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1630.html",
+                "heading": "القديس متى الرسول",
+                "snippet": "دعاه الرب أن يتبعه ... فترك كل شيء وقام وتبعه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإنجيل والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لازم متى المسيح وسمع تعاليمه وشاهد آياته وقيامته، ثم كتب الإنجيل الذي يحمل اسمه بحسب التقليد الكنسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1630.html",
+                "heading": "القديس متى الرسول",
+                "snippet": "وكتب الإنجيل الذي يحمل اسمه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر التقاليد الكنسية أنه كرز في بلاد اليهودية وأثيوبيا وبلاد أخرى، مع اختلاف الروايات في تحديد نطاق خدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1630.html",
+                "heading": "القديس متى الرسول",
+                "snippet": "قيل أنه كرز بالإنجيل في بلاد اليهودية وأثيوبيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس متى الإنجيلي البشير في 12 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar",
+                "heading": "السنكسار – 12 بابه",
+                "snippet": "استشهاد القديس متى الإنجيلي البشير."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "متى 9:9-13",
+          "note": "دعوة متى العشار واتباعه للمسيح."
+        },
+        {
+          "reference": "متى 10:2-4",
+          "note": "ذكر متى ضمن الاثني عشر رسولًا."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس متى الإنجيلي والرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1630.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "القديس متى الإنجيلي – قاموس الكتاب المقدس",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/24_M/M_028.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 12 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "7-8-2-8-baramhat-the-martyrdom-of-st-matthias-the-apostle",
+      "id": "matthias_the_apostle",
+      "name": "القديس متياس الرسول",
+      "aliases": [
+        "متياس أحد السبعين",
+        "متياس المختار عوض يهوذا"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "اختير عوضًا عن يهوذا الإسخريوطي ليُحسب مع الأحد عشر رسولًا، ثم كرز بالمسيح بحسب التقليد الكنسي.",
+      "highlights": [
+        "لازم المسيح منذ بداية خدمته بحسب سفر الأعمال.",
+        "اختير بالقرعة عوض يهوذا.",
+        "امتلأ من الروح القدس يوم الخمسين."
+      ],
+      "intro": "تعتمد السيرة على سفر الأعمال والسنكسار القبطي، مع تمييز متياس الرسول عن متياس الشهيدين الآخرين.",
+      "feast": {
+        "month": "برمهات",
+        "day": 8,
+        "label": "8 برمهات",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/7_8.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التلمذة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان من التلاميذ الذين لازموا الرب يسوع منذ البداية وسمعوا تعاليمه وشاهدوا آياته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1633.html",
+                "heading": "الشهيد متياس الرسول",
+                "snippet": "كان أحد السبعين رسولًا الذي عينهم الرب ولازمه منذ البداية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره رسولًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد سقوط يهوذا الإسخريوطي من رتبته، اختير متياس بالقرعة ليأخذ موضعه ويُحسب مع الأحد عشر رسولًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1633.html",
+                "heading": "اختياره عوض يهوذا",
+                "snippet": "وقعت القرعة على متياس فحسب مع الأحد عشر رسولا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر أنه بشر في اليهودية والسامرة وبعض مقاطعات آسيا الصغرى، مع اختلاف التقاليد في تحديد مناطق خدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1633.html",
+                "heading": "كرازته",
+                "snippet": "قيل أنه بشر في اليهودية والسامرة وبعض مقاطعات آسيا الصغرى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس متياس الرسول في 8 برمهات.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/07-Baramhat/08-Baramhat-2-Metias-Apostle.html",
+                "heading": "استشهاد متياس الرسول",
+                "snippet": "في مثل هذا اليوم تنيح القديس متياس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كتابية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تظهر قصة اختياره أن الخدمة الرسولية تقوم على الشهادة لقيامة المسيح، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "أعمال الرسل 1:15-26",
+                "snippet": "اختيار متياس عوض يهوذا ليشهد مع الرسل."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "أعمال الرسل 1:15-26",
+          "note": "اختيار متياس عوض يهوذا الإسخريوطي."
+        },
+        {
+          "reference": "أعمال الرسل 2:1-4",
+          "note": "حلول الروح القدس على الرسل يوم الخمسين."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد متياس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1633.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد متياس الرسول – 8 برمهات",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/07-Baramhat/08-Baramhat-2-Metias-Apostle.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 8 برمهات",
+          "url": "https://www.copticchurch.net/synaxarium/7_8.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "8-16-1-16-baramouda-the-martyrdom-of-st-antipas-bishop-of-pergamos",
+      "id": "antipas_bishop_of_pergamos",
+      "name": "القديس أنتيباس أسقف برغامس",
+      "aliases": [
+        "أنتيباس تلميذ يوحنا الإنجيلي",
+        "أنتيباس الشهيد الأمين"
+      ],
+      "category": "أسقف | شهيد",
+      "summary": "أسقف برغامس وتلميذ القديس يوحنا الإنجيلي، ذكره سفر الرؤيا بوصفه الشهيد الأمين.",
+      "highlights": [
+        "كان تلميذًا للقديس يوحنا الإنجيلي بحسب التقليد.",
+        "خدم أسقفًا على برغامس.",
+        "يذكره سفر الرؤيا في رسالته إلى كنيسة برغامس."
+      ],
+      "intro": "تعتمد السيرة على سفر الرؤيا والسنكسار، مع الاقتصار على المعنى الكنسي للشهادة دون تفاصيل وصفية.",
+      "feast": {
+        "month": "برمودة",
+        "day": 16,
+        "label": "16 برمودة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/8_16.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان أنتيباس أسقفًا على برغامس، وتذكر التقاليد أنه كان تلميذًا للقديس يوحنا الإنجيلي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_311.html",
+                "heading": "الشهيد الأنبا أنتيباس الأسقف",
+                "snippet": "هو أنتيباس أسقف برغامس، وكان تلميذًا للقديس يوحنا الإنجيلي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة الكتابية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ذكر سفر الرؤيا أنتيباس باسم الشهيد الأمين في رسالته إلى كنيسة برغامس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_311.html",
+                "heading": "الشهيد الأنبا أنتيباس الأسقف",
+                "snippet": "ذكره هذا الرسول في الإصحاح الثاني من سفر الرؤيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة السنكسارية ثباته في اعترافه بالمسيح رغم الاضطهاد، وتقدم الكنيسة تذكاره مثالًا للأمانة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/16-Bermodah.html",
+                "heading": "استشهاد أنتيباس",
+                "snippet": "ازداد ثباتًا في الإيمان."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أنتيباس أسقف برغامس في 16 برمودة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/8_16.html?lang=ar",
+                "heading": "السنكسار – 16 برمودة",
+                "snippet": "استشهاد أنتيباس تلميذ يوحنا الرسول أسقف مدينة برغامس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كتابية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم شهادة أنتيباس في سفر الرؤيا مثالًا للأمانة للمسيح حتى النهاية، وهذه قراءة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "رؤيا 2:12-13",
+                "snippet": "أنت متمسك باسمي ولم تنكر إيماني حتى في الأيام التي فيها كان أنتيباس شهيدي الأمين."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "رؤيا 2:12-13",
+          "note": "ذكر أنتيباس الشهيد الأمين في رسالة كنيسة برغامس."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أنتيباس الأسقف",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_311.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "16 برمودة – استشهاد أنتيباس",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/08-Bermodah/16-Bermodah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 16 برمودة",
+          "url": "https://www.copticchurch.net/synaxarium/8_16.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-2-3-2-hator-ar-3",
+      "id": "ephraim_the_syrian",
+      "name": "القديس أفراميوس الرهاوي",
+      "aliases": [
+        "أفرام السرياني",
+        "أفرام الرهاوي"
+      ],
+      "category": "أب كنسي | معلم | ناسك",
+      "summary": "أحد آباء الكنيسة السريانية، اشتهر بترانيمه وتعاليمه الروحية وتفسيره للكتاب المقدس.",
+      "highlights": [
+        "عاش في القرن الرابع الميلادي.",
+        "خدم في الرها وارتبط بالكنيسة السريانية.",
+        "ترك ترانيم وتعاليم روحية وكتابات تفسيرية."
+      ],
+      "intro": "تقدم المصادر أفراميوس الرهاوي بوصفه معلمًا كنسيًا وشاعرًا روحيًا، وتذكر الكنيسة نياحته في 2 هاتور.",
+      "feast": {
+        "month": "هاتور",
+        "day": 2,
+        "label": "2 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة والخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن أفراميوس عاش في القرن الرابع، وارتبطت خدمته بمدينة الرها والكنيسة السريانية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-03-Hatour.html",
+                "heading": "2 هاتور",
+                "snippet": "نياحة القديس أفراميوس الرهاوي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والكتابة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اشتهر أفراميوس بتأليف الترانيم والتعاليم الروحية التي استخدمتها الكنيسة في العبادة والتعليم.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+                "heading": "السنكسار – 2 هاتور",
+                "snippet": "نياحة القديس أفراميوس الرهاوي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الروحانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تتميز كتاباته بالتركيز على التوبة والاتضاع والرحمة والرجاء في الله، بحسب ما حفظته التقاليد الكنسية من تعليمه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-03-Hatour.html",
+                "heading": "2 هاتور",
+                "snippet": "تذكار نياحته في السنكسار القبطي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التراث الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بقيت ترانيمه وكتاباته جزءًا من التراث الروحي للكنائس السريانية والشرقية، وتُعرف بعض ترانيمه في الكنيسة القبطية أيضًا.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+                "heading": "السنكسار – 2 هاتور",
+                "snippet": "تذكار القديس أفراميوس الرهاوي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس أفراميوس الرهاوي في 2 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+                "heading": "السنكسار – 2 هاتور",
+                "snippet": "نياحة القديس أفراميوس الرهاوي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "فهرس سنكسار هاتور – 2 هاتور",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/El-Seneksar-or-Sanaksar-03-Hatour.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 2 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_2.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-21-2-21-tout-the-martyrdom-of-st-cyprian-cyprianus-and-st-justi",
+      "id": "cyprian_and_justina",
+      "name": "الشهيدان كبريانوس الأسقف والقديسة يوستينه",
+      "aliases": [
+        "كبريانوس ويوستينه",
+        "القديس كبريانوس أسقف قرطاجنة والقديسة يوستينة"
+      ],
+      "category": "أسقف | شهيدة",
+      "summary": "شهيدان تذكرهما الكنيسة معًا في 21 توت؛ تعرض السيرة تحول كبريانوس إلى الإيمان وخدمته الأسقفية وثبات يوستينه.",
+      "highlights": [
+        "تذكر السيرة تحول كبريانوس من الوثنية إلى المسيحية.",
+        "خدم كبريانوس أسقفًا بحسب التقليد الكنسي.",
+        "تذكر الكنيسة يوستينه مثالًا للثبات والصلاة."
+      ],
+      "intro": "تنبه المصادر إلى وجود خلط تاريخي بين شخصيتين باسم كبريانوس؛ لذلك يلتزم هذا الملف بنص السنكسار ويعرض التحفظ التاريخي بوضوح.",
+      "feast": {
+        "month": "توت",
+        "day": 21,
+        "label": "21 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_21.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار المشترك",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس كبريانوس الأسقف والقديسة يوستينه في 21 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/21-Toot-2-Kebrianos-Yostina.html",
+                "heading": "استشهاد القديس كبريانوس ويوستينه",
+                "snippet": "استشهد القديس الجليل كبريانوس والقديسة يوستينة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تحول كبريانوس",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة السنكسارية أن كبريانوس ترك ممارساته السابقة واعتنق المسيحية بعد أن رأى عجز قوى الشر أمام صلاة يوستينه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/21-Toot-2-Kebrianos-Yostina.html",
+                "heading": "استشهاد القديس كبريانوس ويوستينه",
+                "snippet": "قام لوقته وأحرق كتبه وتعمد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة كبريانوس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أنه تقدم في الفضيلة وعلوم الكنيسة، ثم رُسم شماسًا فقسًا وأسقفًا بحسب التقليد الوارد في السنكسار.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/21-Toot-2-Kebrianos-Yostina.html",
+                "heading": "استشهاد القديس كبريانوس ويوستينه",
+                "snippet": "رسموه شماسًا فقسًا ثم جعلوه أسقفًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "القديسة يوستينه",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تقدم السيرة يوستينه بوصفها فتاة مسيحية عذراء عاشت حياة صلاة وثبات، وصارت رئيسة على دير للراهبات بحسب الرواية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/21-Toot-2-Kebrianos-Yostina.html",
+                "heading": "استشهاد القديس كبريانوس ويوستينه",
+                "snippet": "أقامها رئيسة على دير للراهبات."
+              }
+            }
+          ]
+        },
+        {
+          "title": "ملاحظة تاريخية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تشير بعض المصادر إلى خلط في بعض طبعات السنكسار بين كبريانوس أسقف قرطاجنة وشخص آخر من أنطاكية؛ لذلك لا نعرض كل تفاصيل الرواية باعتبارها تاريخًا محسومًا.",
+              "evidence": {
+                "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/tout-21.html",
+                "heading": "ملاحظة حول كبريانوس",
+                "snippet": "يخلط السنكسار القبطي في بعض طبعاته بين القديس كبريانوس أسقف قرطاجنة وقديس آخر كان في أنطاكية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديس كبريانوس الأسقف والقديسة يوستينه – 21 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/21-Toot-2-Kebrianos-Yostina.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "ملاحظة تاريخية حول كبريانوس ويوستينه",
+          "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/tout-21.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
