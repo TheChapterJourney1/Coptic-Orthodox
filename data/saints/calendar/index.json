@@ -14,8 +14,8 @@
   ],
   "counts": {
     "total": 857,
-    "saintCandidates": 688,
-    "reviewRequired": 14,
+    "saintCandidates": 689,
+    "reviewRequired": 13,
     "excluded": 155,
     "duplicateSourceIds": 2,
     "dates": 366
@@ -8444,10 +8444,11 @@
         "month": "Bashans",
         "day": 3
       },
-      "classification": "review",
-      "displayInDailySaints": false,
+      "classification": "saint",
+      "displayInDailySaints": true,
       "sourceUrl": "https://www.copticchurch.net/synaxarium/9_3.html?lang=ar#2",
-      "source": "CopticChurch.net"
+      "source": "CopticChurch.net",
+      "reviewReason": "تذكار شخصي مباشر لشخص مذكور بالاسم"
     },
     {
       "recordKey": "9-3-3-3-bashans-the-departure-of-pope-gabriel-iv-the-86th-patriarc",
