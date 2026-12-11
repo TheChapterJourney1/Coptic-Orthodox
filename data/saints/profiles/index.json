@@ -9086,6 +9086,802 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "6-25-1-25-amshir-the-martyrdom-of-sts-archippus-philemon-and-lycia-",
+      "id": "archippus_philemon_apphia",
+      "name": "القديسون أرخبس وفليمون وأبفية",
+      "aliases": [
+        "أرخبس وفليمون وأبفية العذراء",
+        "فليمون وأبفية"
+      ],
+      "category": "شهداء",
+      "summary": "ثلاثة مؤمنين ارتبط تذكارهم برسالة بولس إلى فليمون وبخدمتهم في الكنيسة الأولى.",
+      "highlights": [
+        "ارتبطوا بخدمة بولس الرسول في فريجية بحسب التقليد.",
+        "يذكرهم السنكسار معًا في 25 أمشير.",
+        "تربط رسالة فليمون أسماء فليمون وأنسيموس بخدمة بولس."
+      ],
+      "intro": "يجمع هذا الملف التذكار السنكساري لأرخبس وفليمون وأبفية، مع التمييز بين النص الكتابي والتفاصيل الواردة في التقليد الكنسي.",
+      "feast": {
+        "month": "أمشير",
+        "day": 25,
+        "label": "25 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الارتباط بالكنيسة الأولى",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر السنكسارية أن أرخبس وفليمون وأبفية آمنوا على يد بولس الرسول أثناء خدمته في فريجية.",
+              "evidence": {
+                "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+                "heading": "25 أمشير",
+                "snippet": "استشهد القديسون أرخبس وفليمون وأبفية العذراء الذين آمنوا على يد القديس بولس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "فليمون ورسالة بولس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تقدم رسالة فليمون شاهدًا كتابيًا على علاقة بولس بفليمون وعلى دعوته إلى استقبال أنسيموس كأخ محبوب في المسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/bible/commentary/ar/nt/fr-youhanna-fayez/philemon/introduction.html",
+                "heading": "مقدمة شرح رسالة فليمون",
+                "snippet": "تشرح المقدمة سياق رسالة بولس إلى فليمون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "أرخبس وأبفية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "يربط التقليد الكنسي أرخبس بخدمة الكنيسة في كولوسي، ويذكر أبفية ضمن التذكار المشترك مع فليمون.",
+              "evidence": {
+                "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+                "heading": "25 أمشير",
+                "snippet": "تذكار أرخبس وفليمون وأبفية العذراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار استشهاد القديسين الثلاثة في 25 أمشير، دون الحاجة إلى تكرار تفاصيل وصفية غير لازمة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+                "heading": "السنكسار – 25 أمشير",
+                "snippet": "استشهاد أرخبس وفليمون وأبفية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من الرسالة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم رسالة فليمون معنى الأخوة في المسيح وقبول الإنسان كأخ، وهذه قراءة كتابية مستخلصة من الرسالة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "فليمون 1:15-17",
+                "snippet": "اقبله إلى الأبد، لا كعبد في ما بعد بل أفضل من عبد، أخًا محبوبًا."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "فليمون 1:1-3",
+          "note": "ذكر فليمون وأبفية وأرخبس في تحية الرسالة."
+        },
+        {
+          "reference": "فليمون 1:15-17",
+          "note": "دعوة بولس إلى استقبال أنسيموس كأخ محبوب."
+        }
+      ],
+      "sources": [
+        {
+          "title": "25 أمشير – تذكار أرخبس وفليمون وأبفية",
+          "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "مقدمة شرح رسالة فليمون",
+          "url": "https://st-takla.org/bible/commentary/ar/nt/fr-youhanna-fayez/philemon/introduction.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-25-2-25-amshir-the-martyrdom-of-st-quona-kona-and-st-mina",
+      "id": "quona_and_mina_cyprus",
+      "name": "الشهيدان قونا ومينا بمدينة قبرص",
+      "aliases": [
+        "الشمّاس قونا",
+        "القديس مينا القبرصي"
+      ],
+      "category": "شهيدان",
+      "summary": "شهيدان يذكرهما السنكسار في 25 أمشير، أحدهما شماس في رومية والآخر قديس في قبرص.",
+      "highlights": [
+        "يحفظ السنكسار تذكار قونا الشماس في رومية.",
+        "يذكر معه استشهاد القديس مينا بمدينة قبرص.",
+        "المصدر السنكساري المتاح موجز ولا يقدم سيرتين مفصلتين."
+      ],
+      "intro": "هذا الملف يحفظ التذكار المشترك كما ورد في السنكسار، دون اختلاق تفاصيل غير موجودة في المصدر.",
+      "feast": {
+        "month": "أمشير",
+        "day": 25,
+        "label": "25 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار في 25 أمشير استشهاد الشماس قونا بمدينة رومية واستشهاد القديس مينا بمدينة قبرص.",
+              "evidence": {
+                "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+                "heading": "25 أمشير",
+                "snippet": "استشهاد الشماس قونا بمدينة رومية واستشهاد القديس مينا بمدينة قبرص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قونا الشماس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار اسم قونا وصفته كشماس ومكان شهادته في رومية، ولا يقدم المصدر المختصر معلومات أخرى مؤكدة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+                "heading": "السنكسار – 25 أمشير",
+                "snippet": "استشهاد الشماس قونا بمدينة رومية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مينا بمدينة قبرص",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار القديس مينا مرتبطًا بمدينة قبرص في اليوم نفسه، دون تفاصيل كافية عن نشأته أو خدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+                "heading": "25 أمشير",
+                "snippet": "استشهاد القديس مينا بمدينة قبرص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا ندمج هذا القديس مينا مع مارمينا العجائبي أو مينا الراهب؛ اختلاف التذكار والمكان يستلزم إبقاء الشخصيات منفصلة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+                "heading": "السنكسار – 25 أمشير",
+                "snippet": "تذكار مينا بمدينة قبرص."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار قونا ومينا بمدينة قبرص في 25 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+                "heading": "السنكسار – 25 أمشير",
+                "snippet": "تذكار الشهيدين في اليوم نفسه."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "25 أمشير – السنكسار القبطي",
+          "url": "https://st-takla.org/zJ/index.php/component/katamaros/?c=&dbl=ar&iday=02&imonth=5&iyear=2026&rdr=amshir%2Fday25.php&sm=3-4&view=the_days",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 25 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_25.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-26-1-26-amshir-the-departure-of-st-hosea-the-prophet",
+      "id": "hosea_the_prophet",
+      "name": "القديس هوشع النبي",
+      "aliases": [
+        "هوشع أحد الأنبياء الاثني عشر",
+        "النبي هوشع"
+      ],
+      "category": "نبي",
+      "summary": "أحد الأنبياء الاثني عشر الصغار، دعا شعب الله إلى التوبة والرجوع إلى الرب وتنبأ عن الخلاص.",
+      "highlights": [
+        "خدم في أيام عدد من ملوك يهوذا وإسرائيل.",
+        "وبخ الشعب على خطاياه ودعاه إلى التوبة.",
+        "يتضمن سفره إشارات نبوية تقرأها الكنيسة في ضوء المسيح."
+      ],
+      "intro": "تعتمد السيرة على سفر هوشع وعلى التذكار السنكساري في 26 أمشير.",
+      "feast": {
+        "month": "أمشير",
+        "day": 26,
+        "label": "26 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة النبوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار أن هوشع كان أحد الأنبياء الاثني عشر، وخدم في أيام عزيا ويوثام وآحاز وحزقيا ملوك يهوذا ويربعام ملك إسرائيل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/26-Amsheer.html",
+                "heading": "نياحة هوشع النبي",
+                "snippet": "تنبأ في أيام عزيا ويوثام وآحاز وحزقيا وجرُبعام."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة إلى التوبة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يركز سفر هوشع على دعوة الشعب إلى الرجوع إلى الرب وترك الخطية، ويعرض محبة الله وأمانته رغم عدم أمانة الإنسان.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "سفر هوشع",
+                "snippet": "دعوة النبي إلى التوبة والرجوع إلى الرب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرجاء والخلاص",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تتضمن نبوات هوشع وعودًا بالشفاء والقيامة والرجوع إلى الله، وتقرأ الكنيسة هذه النصوص في ضوء الخلاص بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/26-Amsheer.html",
+                "heading": "نياحة هوشع النبي",
+                "snippet": "تنبأ عن آلام المخلص وقيامته وخلاص بني البشر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة هوشع النبي في 26 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar",
+                "heading": "السنكسار – 26 أمشير",
+                "snippet": "نياحة هوشع النبي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة كتابية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "يدعو سفر هوشع إلى معرفة الرب والرجوع إليه، وهذه خلاصة كتابية وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "هوشع 6:1-3",
+                "snippet": "هلم نرجع إلى الرب لأنه هو افترس فيشفينا."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "هوشع 6:1-3",
+          "note": "دعوة الشعب إلى الرجوع إلى الرب."
+        },
+        {
+          "reference": "هوشع 13:14",
+          "note": "إشارة إلى غلبة الموت في القراءة المسيحية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سفر هوشع – الكتاب المقدس",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة هوشع النبي – 26 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/26-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-26-2-26-amshir-the-martyrdom-of-st-zadok-and-the-128-who-were-wit",
+      "id": "zadok_and_128_martyrs",
+      "name": "القديس صادوق والمئة والثمانية والعشرون شهيدًا",
+      "aliases": [
+        "صادوق ورفقاؤه الشهداء",
+        "صادوق أسقف فارس"
+      ],
+      "category": "شهداء",
+      "summary": "مجموعة شهداء من بلاد فارس يذكرهم السنكسار في 26 أمشير، وكان صادوق قائد شهادتهم.",
+      "highlights": [
+        "كان صادوق أسقفًا بحسب التقليد.",
+        "رفضوا عبادة الشمس وتمسكوا بالإيمان بالله الخالق.",
+        "يحفظ السنكسار تذكار 128 شهيدًا معه."
+      ],
+      "intro": "يحفظ الملف تذكار صادوق ورفقائه كما ورد في السنكسار، دون إضافة تفاصيل غير مسندة عن كل واحد منهم.",
+      "feast": {
+        "month": "أمشير",
+        "day": 26,
+        "label": "26 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس صادوق والمئة والثمانية والعشرين رجلًا معه في بلاد فارس في 26 أمشير.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/26-Amsheer-2-Sadouk-and-128.html",
+                "heading": "استشهاد القديسين صادوق و128 شهيدًا",
+                "snippet": "استشهد القديسون صادوق والمئة والثمانية والعشرون رجلًا في بلاد الفرس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "صادوق واعتراف الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تروي السيرة أن صادوق رفض السجود للشمس، وأعلن أن العبادة لله خالق الشمس والكون.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/26-Amsheer-2-Sadouk-and-128.html",
+                "heading": "استشهاد القديسين صادوق و128 شهيدًا",
+                "snippet": "لا أسجد إلا لله خالق الشمس وكل الكون."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رفقاء الشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أن عددًا كبيرًا من الحاضرين أعلنوا إيمانهم بعد شهادة صادوق، فحفظ السنكسار تذكارهم معه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/26-Amsheer-2-Sadouk-and-128.html",
+                "heading": "استشهاد القديسين صادوق و128 شهيدًا",
+                "snippet": "أعلنوا إيمانهم ونالوا إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر السنكساري يقدم رواية جماعية مختصرة ولا يسرد أسماء كل واحد من الرفقاء؛ لذلك لا نضيف أسماء غير واردة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar",
+                "heading": "السنكسار – 26 أمشير",
+                "snippet": "صادوق والمئة والثمانية والعشرون رجلًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار صادوق والـ128 شهيدًا في 26 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar",
+                "heading": "السنكسار – 26 أمشير",
+                "snippet": "تذكار الشهداء في 26 أمشير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد صادوق والـ128 شهيدًا – 26 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/06-Amsheer/26-Amsheer-2-Sadouk-and-128.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-27-1-27-amshir-the-departure-of-st-eustathius-patriarch-of-antioc",
+      "id": "eustathius_of_antioch",
+      "name": "القديس أوسطاثيوس بطريرك أنطاكية",
+      "aliases": [
+        "يوستاثيوس الأنطاكي",
+        "أوستاثيوس الأسقف"
+      ],
+      "category": "بطريرك | أب كنسي",
+      "summary": "بطريرك أنطاكية في القرن الرابع، شهد مجمع نيقية ودافع عن الإيمان النيقاوي.",
+      "highlights": [
+        "كان عالمًا تقيًا.",
+        "شارك في مجمع نيقية سنة 325م.",
+        "نُفي بسبب مواقفه العقيدية بحسب المصادر."
+      ],
+      "intro": "تقدم المصادر أوسطاثيوس بطريرك أنطاكية بوصفه أحد المدافعين عن الإيمان النيقاوي.",
+      "feast": {
+        "month": "أمشير",
+        "day": 27,
+        "label": "27 أمشير",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_27.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه صار بطريركًا لأنطاكية في زمن الإمبراطور قسطنطين الكبير، وكان عالمًا تقيًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_375.html",
+                "heading": "القديس أوسطاثيوس بطريرك أنطاكية",
+                "snippet": "كان بطريرك أنطاكية وعالمًا تقيًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مجمع نيقية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان له دور بارز في مجمع نيقية المسكوني سنة 325م، وافتتح المجمع بالبركة بحسب المصادر.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_375.html",
+                "heading": "القديس أوسطاثيوس بطريرك أنطاكية",
+                "snippet": "كان له مكانة كبرى في مجمع نيقية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "دافع عن الإيمان النيقاوي ورفض تعليم أريوس، وتعرض بسبب ذلك لمعارضة من بعض الأساقفة الأريوسيين.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/27-Amsheer.html",
+                "heading": "نياحة القديس أوسطاثيوس",
+                "snippet": "وافق الآباء على قطع أريوس ونفيه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "النفي والنهاية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر أنه نُفي إلى تراقي، وظل في منفاه حتى نياحته، ثم ظهرت براءته بحسب الرواية الكنسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_375.html",
+                "heading": "القديس أوسطاثيوس بطريرك أنطاكية",
+                "snippet": "بقي القديس في منفاه وتنيح في تراقي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة أوسطاثيوس بطريرك أنطاكية في 27 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_27.html?lang=ar",
+                "heading": "السنكسار – 27 أمشير",
+                "snippet": "نياحة القديس أوسطاثيوس بطريرك أنطاكية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس أوسطاثيوس بطريرك أنطاكية",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_375.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "نياحة القديس أوسطاثيوس – 27 أمشير",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/27-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 27 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_27.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-28-1-28-amshir-the-martyrdom-of-st-theodore-the-roman",
+      "id": "theodore_the_roman",
+      "name": "الشهيد تادرس الرومي من أسطير",
+      "aliases": [
+        "القديس تادرس الرومي",
+        "ثيؤدوروس الرومي"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد تذكره الكنيسة في 28 أمشير، وتربط سيرته بإيمانه وثباته أمام الاضطهاد.",
+      "highlights": [
+        "يذكر السنكسار موطنه في أسطير.",
+        "يرتبط تذكاره بيوم 28 أمشير.",
+        "تقدم المصادر المتاحة تفاصيل موجزة عن سيرته."
+      ],
+      "intro": "حافظنا في هذا الملف على المعلومات السنكسارية المتاحة عن تادرس الرومي، دون توسيع الرواية بتفاصيل غير مؤكدة.",
+      "feast": {
+        "month": "أمشير",
+        "day": 28,
+        "label": "28 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_28.html?lang=ar#1"
+      },
+      "sections": [
+        {
+          "title": "الاسم والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس تادرس الرومي من أسطير في 28 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_28.html?lang=ar",
+                "heading": "السنكسار – 28 أمشير",
+                "snippet": "استشهاد القديس تادرس الرومي من أسطير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الموطن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار وصفه بالرومي وارتباطه ببلدة أسطير، ولا يورد المصدر المختصر تفاصيل كافية عن نشأته.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/28-Amsheer.html",
+                "heading": "28 أمشير",
+                "snippet": "استشهاد القديس تادرس الرومي من أسطير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر تذكار استشهاده دون سرد موسع للأحداث؛ لذلك لا نضيف تفاصيل عن ظروف الاستشهاد غير موجودة في النص المتاح.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/28-Amsheer.html",
+                "heading": "28 أمشير",
+                "snippet": "استشهاد القديس تادرس الرومي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحتاج هذا الاسم إلى بحث إضافي في مصادر مستقلة قبل كتابة سيرة تفصيلية؛ الملف الحالي يحفظ التذكار فقط.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_28.html?lang=ar",
+                "heading": "السنكسار – 28 أمشير",
+                "snippet": "التذكار السنكساري لتادرس الرومي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس تادرس الرومي في 28 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_28.html?lang=ar",
+                "heading": "السنكسار – 28 أمشير",
+                "snippet": "استشهاد القديس تادرس الرومي من أسطير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "28 أمشير – السنكسار القبطي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/06-Amsheer/28-Amsheer.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 28 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_28.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "6-29-1-29-amshir-the-martyrdom-of-st-polycarp-bishop-of-smyrna",
+      "id": "polycarp_of_smyrna",
+      "name": "القديس بوليكاربوس أسقف سميرنا",
+      "aliases": [
+        "بوليكاربوس الشهيد",
+        "بوليكربوس تلميذ يوحنا"
+      ],
+      "category": "أسقف | أب كنسي | شهيد",
+      "summary": "أسقف سميرنا وتلميذ القديس يوحنا الإنجيلي، ويعد من آباء الكنيسة الرسولية في القرن الثاني.",
+      "highlights": [
+        "تتلمذ للقديس يوحنا الإنجيلي بحسب التقليد.",
+        "خدم أسقفًا على سميرنا.",
+        "ترك رسالة إلى أهل فيلبي."
+      ],
+      "intro": "تقدم المصادر بوليكاربوس بوصفه شاهدًا مهمًا على حياة الكنيسة في الجيل التالي للرسل.",
+      "feast": {
+        "month": "أمشير",
+        "day": 29,
+        "label": "29 أمشير",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/6_29.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتربية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ولد نحو سنة 70م، ونشأ في كنف امرأة تقية، وظهرت منذ صغره محبته للفقراء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_616.html",
+                "heading": "الشهيد بوليكاربوس الأسقف",
+                "snippet": "ولد حوالي سنة 70م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلمذة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه تتلمذ للقديس يوحنا الإنجيلي، وشهد له القديس إيرينيئوس بأنه تعلم على أيدي الرسل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_616.html",
+                "heading": "سيامته",
+                "snippet": "سامه القديس يوحنا الحبيب أسقفًا على سميرنا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم أسقفًا على سميرنا، واهتم بالفقراء والأرامل ومقاومة التعاليم المنحرفة عن الإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_616.html",
+                "heading": "سيامته",
+                "snippet": "كان محبوبًا وناجحًا وسامه كاهنًا ثم أسقفًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرسالة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترك رسالة إلى أهل فيلبي، امتازت بالتعليم العملي والاقتباس من الكتاب المقدس، وتعد شاهدًا على إيمان الكنيسة الأولى.",
+              "evidence": {
+                "url": "https://st-takla.org/books/fr-athnasius-fahmy/st-bolikarbos/who.html",
+                "heading": "سيرة القديس بوليكاربوس",
+                "snippet": "نتعرف على بوليكاربوس من خلال رسالته ووقائع استشهاده."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة القبطية بتذكار استشهاد القديس بوليكاربوس في 29 أمشير.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/6_29.html?lang=ar",
+                "heading": "السنكسار – 29 أمشير",
+                "snippet": "استشهاد القديس بوليكاربوس أسقف سميرنا وتلميذ يوحنا البشير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد بوليكاربوس أسقف سميرنا",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_616.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "سيرة القديس بوليكاربوس – كتاب القمص أثناسيوس فهمي جورج",
+          "url": "https://st-takla.org/books/fr-athnasius-fahmy/st-bolikarbos/who.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 أمشير",
+          "url": "https://www.copticchurch.net/synaxarium/6_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
