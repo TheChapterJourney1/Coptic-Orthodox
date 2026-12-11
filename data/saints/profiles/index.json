@@ -3818,6 +3818,808 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "5-23-2-23-toba-the-departure-of-pope-cyril-iv-kyrillos-110th-pope",
+      "id": "pope_cyril_iv",
+      "name": "البابا كيرلس الرابع أبو الإصلاح",
+      "aliases": [
+        "كيرلس الرابع",
+        "البابا أبو الإصلاح"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك المائة والعاشر للكنيسة القبطية، عُرف باهتمامه بالتعليم والإصلاح والتحديث في خدمة الكنيسة.",
+      "highlights": [
+        "وُلد في الصعيد سنة 1816م بحسب المصادر.",
+        "جلس على كرسي مار مرقس سنة 1854م.",
+        "ارتبط اسمه بالإصلاح والتعليم والطباعة."
+      ],
+      "intro": "تقدم المصادر القبطية البابا كيرلس الرابع بوصفه بطريركًا اهتم بالتعليم والإصلاح وخدمة الكنيسة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 23,
+        "label": "23 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_23.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد سنة 1816م بقرية نجع أبو زرقالي من الصوامعة الشرقية بإقليم أخميم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1495.html",
+                "heading": "نشأته",
+                "snippet": "ولد عام 1816 م بقرية نجع أبو زرقالي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تربط المصادر حياته الرهبانية بدير الأنبا أنطونيوس، وكان اسمه قبل البطريركية الراهب القس داود الصومعي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-110-Pope-Cyril-IV_.html",
+                "heading": "البابا كيرلس الرابع",
+                "snippet": "الاسم قبل البطريركية: أبونا الراهب القس داود الصومعي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي بطريركًا رقم 110، وخدم الكنيسة في فترة شهدت اهتمامًا بالتعليم والإصلاح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-110-Pope-Cyril-IV_.html",
+                "heading": "البابا كيرلس الرابع",
+                "snippet": "البابا كيرلس الرابع أبو الإصلاح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإصلاح والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اشتهر البابا كيرلس الرابع باهتمامه بالتعليم وتطوير أدوات المعرفة والخدمة الكنسية، ولذلك ارتبط به لقب أبو الإصلاح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1495.html",
+                "heading": "البابا كيرلس الرابع",
+                "snippet": "لقبه البعض أبو الإصلاح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا كيرلس الرابع في 23 طوبة سنة 1861م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-110-Pope-Cyril-IV_.html",
+                "heading": "البابا كيرلس الرابع",
+                "snippet": "تاريخ النياحة: 23 طوبه 1577 للشهداء - 30 يناير 1861 للميلاد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس كيرلس الرابع أبو الإصلاح",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1495.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا كيرلس الرابع – البطريرك رقم 110",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-110-Pope-Cyril-IV_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-26-2-26-hator-the-commemoration-of-st-gregory-bishop-of-nyssa",
+      "id": "gregory_of_nyssa",
+      "name": "القديس غريغوريوس أسقف نيصص",
+      "aliases": [
+        "غريغوريوس النيصي",
+        "غريغوريوس النيسي"
+      ],
+      "category": "أب كنسي | أسقف | معلم",
+      "summary": "أحد آباء الكبادوك العظام، عُرف بكتاباته اللاهوتية وخدمته الأسقفية ودفاعه عن الإيمان المستقيم.",
+      "highlights": [
+        "عاش في القرن الرابع الميلادي.",
+        "كان أخًا للقديس باسيليوس الكبير والقديسة ماكرينا.",
+        "ترك كتابات لاهوتية وروحية مهمة."
+      ],
+      "intro": "تقدم المصادر غريغوريوس أسقف نيصص بوصفه أحد الآباء الكبادوك الذين خدموا التعليم والإيمان الأرثوذكسي.",
+      "feast": {
+        "month": "هاتور",
+        "day": 26,
+        "label": "26 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_26.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد نحو سنة 330م في أسرة مسيحية تقية، وكان من إخوته باسيليوس الكبير وماكرينا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "نشأته",
+                "snippet": "ولد حوالي عام 330 م من أبوين مسيحيين تقيين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التكوين الروحي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أن تأثير أسرته والقديسة ماكرينا ساعده على التوجه إلى الحياة الكنسية والروحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "نشأته",
+                "snippet": "اهتم به القديس باسيليوس والقديسة ماكرينا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تولى كرسي نيصص، وواصل خدمة الكنيسة بعد نياحة أخيه باسيليوس الكبير.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "تجديد نشاطه الرعوي",
+                "snippet": "عاد إلى مقر كرسيه ... بعد نياحة أخيه القديس باسيليوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكتابات والدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اشتهر بكتاباته العقيدية والروحية، وشارك في الدفاع عن الإيمان النيقاوي ومواجهة التعليم الأريوسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "كتاباته",
+                "snippet": "كتابات عقيدية ... تفنيدًا للأريوسية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة القديس غريغوريوس أسقف نيصص في 26 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_26.html?lang=ar",
+                "heading": "السنكسار – 26 هاتور",
+                "snippet": "نياحة القديس غريغوريوس النيصي أسقف نيصص."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس غريغوريوس أسقف نيصص",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-21-1-21-hator-the-departure-of-saint-gregory-the-wonder-worker",
+      "id": "gregory_the_wonderworker",
+      "name": "القديس غريغوريوس العجائبي",
+      "aliases": [
+        "غريغوريوس صانع العجائب",
+        "غريغوريوس أسقف قيصرية الجديدة"
+      ],
+      "category": "أسقف | كارز",
+      "summary": "أسقف وكارز من القرن الثالث، عُرف بخدمته التبشيرية وتعليمه المسيحي بين الوثنيين.",
+      "highlights": [
+        "تتلمذ على معلم مسيحي مدة خمس سنوات بحسب السيرة.",
+        "خدم أسقفًا في قيصرية الجديدة.",
+        "ارتبط اسمه بالتبشير والتعليم وصنع العجائب في التقليد الكنسي."
+      ],
+      "intro": "تعرض المصادر غريغوريوس العجائبي بوصفه خادمًا وكارزًا استخدم تعليمه في خدمة الإيمان.",
+      "feast": {
+        "month": "هاتور",
+        "day": 21,
+        "label": "21 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_21.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التكوين والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه تتلمذ على يد معلمه خمس سنوات، ثم عاد إلى مدينته بعد أن استفاد من دراسته للفلسفة والمعرفة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_244.html",
+                "heading": "القديس إغريغوريوس العجائبي",
+                "snippet": "تتلمذ القديس غريغوريوس على يدي معلمه لمدة خمس سنوات."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العماد والحياة الروحية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد عودته إلى مدينته نال سر العماد، ثم اتجه إلى البرية للتأمل ودراسة الكتاب المقدس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_244.html",
+                "heading": "عماده",
+                "snippet": "عاد إلى مدينته نال سر العماد ... وانطلق إلى البرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير أسقفًا على قيصرية الجديدة، وبدأ خدمة رعوية في مدينة كان عدد المسيحيين فيها قليلًا بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_244.html",
+                "heading": "عماده",
+                "snippet": "سيامته أسقفًا على مدينة قيصرية الجديدة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة والدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أنه كرز بين الوثنيين، واشتهر بالتعليم والصلاة وخدمة الناس، حتى صار معروفًا بلقب العجائبي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_244.html",
+                "heading": "أعماله الرعوية",
+                "snippet": "كان كارزًا بين الوثنيين بقوة فائقة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس غريغوريوس العجائبي في 21 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_21.html?lang=ar",
+                "heading": "السنكسار – 21 هاتور",
+                "snippet": "نياحة القديس غريغوريوس العجائبي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس إغريغوريوس العجائبي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_244.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 21 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_21.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-22-1-22-baba-the-martyrdom-of-saint-luke-the-evangelist",
+      "id": "luke_the_evangelist",
+      "name": "القديس لوقا الإنجيلي",
+      "aliases": [
+        "لوقا الطبيب",
+        "كاتب إنجيل لوقا",
+        "كاتب سفر أعمال الرسل"
+      ],
+      "category": "إنجيلي | رسول | شهيد",
+      "summary": "كاتب الإنجيل الثالث وسفر أعمال الرسل، ورفيق بولس الرسول في الخدمة والكرازة.",
+      "highlights": [
+        "كان رفيقًا للقديس بولس في أسفاره.",
+        "كتب إنجيل لوقا وسفر أعمال الرسل.",
+        "تذكر الكنيسة تذكار استشهاده في 22 بابه."
+      ],
+      "intro": "تقدم المصادر لوقا الإنجيلي بوصفه كاتبًا للعهد الجديد ورفيقًا أمينًا للرسول بولس.",
+      "feast": {
+        "month": "بابه",
+        "day": 22,
+        "label": "22 بابه",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_22.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الهوية والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن لوقا كان أمميًا، ويرجح أنها كانت من أنطاكية سوريا، ولا تقدم تفاصيل مؤكدة كثيرة عن حياته قبل تعرفه على بولس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
+                "heading": "أممي",
+                "snippet": "هو الوحيد من بين كتاب العهد الجديد الذي لم يكن يهوديًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة مع بولس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رافق لوقا بولس الرسول في أسفاره وكرازته، وظل قريبًا منه في أوقات خدمته وأسره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
+                "heading": "الإنجيلي والرسول",
+                "snippet": "رفيق القديس بولس في أسفاره وكرازته وأتعابه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "إنجيله وسفر الأعمال",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنسب إليه الكنيسة كتابة الإنجيل الثالث وسفر أعمال الرسل، ويعرض الإنجيل حياة المسيح وخدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
+                "heading": "إنجيل لوقا وأعمال الرسل",
+                "snippet": "ترك لنا لوقا الإنجيل الذي يحمل اسمه ... وسفر الأعمال."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التواضع",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تلاحظ السيرة أن لوقا لم يكثر من الحديث عن نفسه رغم كتابته إنجيلًا وسفرًا تاريخيًا مهمًا، وهو ما تعرضه الصفحة كعلامة على تواضعه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
+                "heading": "تواضعه",
+                "snippet": "أغضى عن ذكر نفسه وسكت عن أعماله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس لوقا الإنجيلي في 22 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_22.html?lang=ar",
+                "heading": "السنكسار – 22 بابه",
+                "snippet": "استشهاد القديس لوقا الإنجيلي."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "لوقا 1:1-4",
+          "note": "مقدمة الإنجيل التي يوضح فيها لوقا منهج تدوين البشارة."
+        },
+        {
+          "reference": "أعمال الرسل 1:1-2",
+          "note": "مقدمة سفر أعمال الرسل."
+        },
+        {
+          "reference": "2 تيموثاوس 4:11",
+          "note": "يذكر بولس أن لوقا وحده معه."
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس لوقا الإنجيلي والشهيد",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "9-26-1-26-bashans-the-martyrdom-of-st-thomas-the-apostle",
+      "id": "thomas_the_apostle",
+      "name": "القديس توما الرسول",
+      "aliases": [
+        "توما التوأم",
+        "القديس توما"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد الاثني عشر رسولًا، اشتهر باعترافه بالمسيح القائم: ربي وإلهي، وتذكر الكنيسة استشهاده في 26 بشنس.",
+      "highlights": [
+        "اختاره المسيح ضمن الاثني عشر.",
+        "اعترف بالمسيح القائم بعد ظهوره للتلاميذ.",
+        "تربط التقاليد الكنسية خدمته بالكرازة في الهند."
+      ],
+      "intro": "تعرض السيرة توما الرسول من دعوته وتفاعله مع قيامة المسيح إلى خدمته الرسولية بحسب التقليد الكنسي.",
+      "feast": {
+        "month": "بشنس",
+        "day": 26,
+        "label": "26 بشنس",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/9_26.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الدعوة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "توما، الذي يقال له التوأم، اختاره السيد المسيح من جملة الاثني عشر رسولًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "اختاره السيد المسيح من جملة الاثني عشر رسولًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "إيمانه بقيامة المسيح",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يروي إنجيل يوحنا أن توما لم يكن حاضرًا عند ظهور المسيح الأول للتلاميذ، ثم اعترف به بعد ظهوره له: ربي وإلهي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "أجاب توما وقال له: ربي وإلهي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة الكنسية أن توما انطلق بعد حلول الروح القدس إلى بلاد الهند وبشر هناك بالمسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "انطلق هذا الرسول إلى بلاد الهند."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلاميذ والكنيسة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه أسس جماعة مسيحية في الأماكن التي خدم فيها، ورسم كهنة وثبت المؤمنين في الإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "رسم لهم كهنة وبنى كنيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد توما الرسول في 26 بشنس.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/9_26.html?lang=ar",
+                "heading": "السنكسار – 26 بشنس",
+                "snippet": "استشهاد توما الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "يوحنا 20:24-29",
+          "note": "ظهور المسيح لتوما واعترافه بالإيمان."
+        },
+        {
+          "reference": "متى 10:2-4",
+          "note": "ذكر توما ضمن الاثني عشر رسولًا."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد توما الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 بشنس",
+          "url": "https://www.copticchurch.net/synaxarium/9_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-1-1-1-toba-the-martyrdom-of-st-stephen-the-archdeacon",
+      "id": "stephen_the_first_martyr",
+      "name": "القديس إسطفانوس رئيس الشمامسة وأول الشهداء",
+      "aliases": [
+        "استفانوس",
+        "إسطفانوس الشهيد",
+        "أول الشهداء"
+      ],
+      "category": "شماس | شهيد",
+      "summary": "أول شهداء المسيحية وأحد الشمامسة السبعة الذين اختارتهم الكنيسة الأولى لخدمة المحتاجين.",
+      "highlights": [
+        "اختير ضمن السبعة في سفر الأعمال.",
+        "اشتهر بالإيمان والحكمة والشهادة للمسيح.",
+        "تذكر الكنيسة استشهاده في 1 طوبة."
+      ],
+      "intro": "تعتمد سيرة إسطفانوس أساسًا على سفر أعمال الرسل، مع ربط تذكاره السنكساري بيوم 1 طوبة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 1,
+        "label": "1 طوبة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/01-Topah.html"
+      },
+      "sections": [
+        {
+          "title": "اختياره للخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر سفر الأعمال أن إسطفانوس اختير ضمن السبعة لخدمة الكنيسة، وكان رجلًا مملوءًا من الإيمان والروح القدس.",
+              "evidence": {
+                "url": "https://st-takla.org/books/youssef-habib/seven-deacon-ranks/first-seven-deacons.html",
+                "heading": "سبعة الشمامسة الأولون",
+                "snippet": "اختاروا إستفانوس رجلًا مملوءًا من الإيمان والروح القدس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه كان يصنع آيات عظيمة ويشهد للمسيح أمام الشعب، فواجه اتهامات بسبب تعليمه.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/01-Topah.html",
+                "heading": "استشهاد القديس إسطفانوس رئيس الشمامسة",
+                "snippet": "كان مملوءًا إيمانًا وقوة وكان يصنع عجائب وآيات عظيمة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العظة أمام المجمع",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يروي سفر الأعمال أن إسطفانوس قدم شهادة طويلة عن عمل الله في تاريخ شعبه، ودعا سامعيه إلى عدم مقاومة الروح القدس.",
+              "evidence": {
+                "url": "https://st-takla.org/books/youssef-habib/seven-deacon-ranks/first-seven-deacons.html",
+                "heading": "إسطفانوس",
+                "snippet": "ساق القول حتى بناء الهيكل وختم كلامه بشهادته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرؤية والشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يسجل سفر الأعمال أن إسطفانوس رأى مجد الله والمسيح قائمًا عن يمين الله، وأكمل شهادته حتى النهاية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/01-Topah.html",
+                "heading": "استشهاد القديس إسطفانوس",
+                "snippet": "رأوا وجهه كأنه وجه ملاك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد إسطفانوس رئيس الشمامسة في 1 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_1.html?lang=ar",
+                "heading": "السنكسار – 1 طوبة",
+                "snippet": "استشهاد القديس اسطفانوس رئيس الشمامسة."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "أعمال الرسل 6:1-7",
+          "note": "اختيار السبعة لخدمة الكنيسة."
+        },
+        {
+          "reference": "أعمال الرسل 7:54-60",
+          "note": "شهادة إسطفانوس واستشهاده."
+        }
+      ],
+      "sources": [
+        {
+          "title": "سبعة الشمامسة الأولون – إسطفانوس",
+          "url": "https://st-takla.org/books/youssef-habib/seven-deacon-ranks/first-seven-deacons.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد القديس إسطفانوس رئيس الشمامسة – 1 طوبة",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/01-Topah.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-29-1-29-baba-the-martyrdom-of-st-demetrius-of-thessalonica",
+      "id": "demetrius_of_thessalonica",
+      "name": "الشهيد ديمتريوس التسالونيكي",
+      "aliases": [
+        "القديس ديمتريوس",
+        "ديمتريوس الشهيد"
+      ],
+      "category": "شهيد",
+      "summary": "شهيد مسيحي من مدينة تسالونيكي، عُرف بتعليمه الإيمان المسيحي وتشجيع المؤمنين.",
+      "highlights": [
+        "نشأ في تسالونيكي بحسب السيرة.",
+        "كان مهتمًا بالتعليم الأرثوذكسي.",
+        "تذكر الكنيسة استشهاده في 29 بابه."
+      ],
+      "intro": "تعرض السيرة ديمتريوس التسالونيكي بوصفه شاهدًا للمسيح ومعلّمًا للإيمان في زمن الاضطهاد.",
+      "feast": {
+        "month": "بابه",
+        "day": 29,
+        "label": "29 بابه",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_29.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه كان شابًا مسيحيًا تقيًا من أهل مدينة تسالونيكي في زمن الملك مكسيميانوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_950.html",
+                "heading": "اهتمامه بالإيمان المستقيم",
+                "snippet": "كان ديمتريوس شابًا مسيحيًا تقيًا من أهل مدينة تسالونيكي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه حصل على علوم كثيرة، واهتم بصورة خاصة بعلوم الكنيسة الأرثوذكسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_950.html",
+                "heading": "اهتمامه بالإيمان المستقيم",
+                "snippet": "حصل على علوم كثيرة وبالأكثر علوم الكنيسة الأرثوذكسية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه كان يعلم باسم المسيح ويرد كثيرين إلى الإيمان به، فصار معروفًا بشهادته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_950.html",
+                "heading": "اهتمامه بالإيمان المستقيم",
+                "snippet": "كان يعلم دائمًا وينذر باسم السيد المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد ديمتريوس التسالونيكي في 29 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_29.html?lang=ar",
+                "heading": "السنكسار – 29 بابه",
+                "snippet": "استشهاد القديس ديمتريوس التسالونيكي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية من السيرة",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم السيرة مثالًا لاجتماع المعرفة الكنسية مع الشهادة العملية للمسيح. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_950.html",
+                "heading": "اهتمامه بالإيمان المستقيم",
+                "snippet": "كان يعلم دائمًا وينذر باسم السيد المسيح."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد ديمتريوس التسالونيكي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_950.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
