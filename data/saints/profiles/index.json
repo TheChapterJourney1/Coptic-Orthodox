@@ -12837,6 +12837,560 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "11-11-2-11-epep-the-departure-of-st-isaiah-the-hermit",
+      "id": "isaiah_the_hermit",
+      "name": "القديس أشعيا المتوحد",
+      "aliases": [
+        "أشعياء المتوحد",
+        "الأنبا أشعيا الشيهيتي"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "أب متوحد من جبل شيهيت، يذكره السنكسار في 11 أبيب.",
+      "highlights": [
+        "عاش حياة التوحد في جبل شيهيت.",
+        "حفظت الكنيسة تذكاره في السنكسار.",
+        "المصدر المتاح موجز ولا يقدم سيرة تفصيلية."
+      ],
+      "intro": "يحفظ الملف تذكار الأنبا أشعيا المتوحد كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 11,
+        "label": "11 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار أن القديس أشعيا كان متوحدًا بجبل شيهيت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/11-Abeeb-2-Ashiea-El-Motawahed.html",
+                "heading": "نياحة القديس أشعيا المتوحد",
+                "snippet": "كان متوحدًا بجبل شيهيت."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس أشعيا المتوحد في 11 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar",
+                "heading": "السنكسار – 11 أبيب",
+                "snippet": "نياحة القديس أشعيا المتوحد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر السنكساري المختصر لا يقدم تفاصيل كافية عن نشأته أو تعليمه أو خدمته؛ لذلك يظل الملف مختصرًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/11-Abeeb-2-Ashiea-El-Motawahed.html",
+                "heading": "نياحة القديس أشعيا المتوحد",
+                "snippet": "تذكار نياحته في 11 أبيب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذا الملف يخص أشعيا المتوحد في 11 أبيب، وليس أشعيا النبي المذكور في تذكار آخر.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar",
+                "heading": "السنكسار – 11 أبيب",
+                "snippet": "نياحة القديس أشعيا المتوحد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار الأنبا أشعيا المتوحد في اليوم الحادي عشر من شهر أبيب.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/11-Abeeb-2-Ashiea-El-Motawahed.html",
+                "heading": "11 أبيب",
+                "snippet": "نياحة القديس أشعيا المتوحد."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة القديس أشعيا المتوحد – 11 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/11-Abeeb-2-Ashiea-El-Motawahed.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-17-1-17-epep-the-martyrdom-of-st-euphemia",
+      "id": "euphemia_martyr",
+      "name": "القديسة أوفيمية الشهيدة",
+      "aliases": [
+        "أوفيمية العذراء",
+        "أفيمية الشهيدة"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة مسيحية يذكرها السنكسار في 17 أبيب، وقد أعلنت إيمانها بالمسيح ودافعت عن المؤمنين.",
+      "highlights": [
+        "شهدت اضطهاد بعض المسيحيين بحسب الرواية السنكسارية.",
+        "اعترفت بإيمانها المسيحي.",
+        "تحتفل الكنيسة بتذكارها في 17 أبيب."
+      ],
+      "intro": "هذا الملف يخص الشهيدة أوفيمية المذكورة في 17 أبيب، ولا يخلط بينها وبين قديسات أخريات يحملن الاسم نفسه.",
+      "feast": {
+        "month": "أبيب",
+        "day": 17,
+        "label": "17 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديسة أوفيمية في 17 أبيب.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/17-Abeeb-1-Ofomia.html",
+                "heading": "استشهاد القديسة أوفيمية",
+                "snippet": "في مثل هذا اليوم استشهدت القديسة أوفيمية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة للمسيح",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي الرواية السنكسارية أنها أعلنت إيمانها بالمسيح ووبخت الوالي على معاملته للمؤمنين.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/17-Abeeb-1-Ofomia.html",
+                "heading": "استشهاد القديسة أوفيمية",
+                "snippet": "اعترفت أنها مسيحية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نضيف تفاصيل أخرى عن حياتها قبل الاستشهاد لعدم توفر مصدر مستقل مفصل يخص هذه الشخصية في هذه المرحلة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+                "heading": "السنكسار – 17 أبيب",
+                "snippet": "استشهاد القديسة أوفيمية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصيات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا ندمج هذه الشهيدة مع القديسة أوفيمية التي تذكرها مصادر أخرى في تذكار مختلف؛ اختلاف اليوم والرواية يستلزم الفصل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/17-Abeeb-1-Ofomia.html",
+                "heading": "17 أبيب",
+                "snippet": "استشهاد القديسة أوفيمية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديسة أوفيمية في 17 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+                "heading": "السنكسار – 17 أبيب",
+                "snippet": "استشهاد القديسة أوفيمية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد القديسة أوفيمية – 17 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/17-Abeeb-1-Ofomia.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-17-2-17-epep-ar-2",
+      "id": "thecla_and_martha_esna",
+      "name": "القديستان تكلا ومرثا من أسنا",
+      "aliases": [
+        "تكلا ومرثا الشهيدتان",
+        "القديستان تكلا ومرثا"
+      ],
+      "category": "شهيدتان",
+      "summary": "قديستان من أسنا يذكر السنكسار تذكار استشهادهما في 17 أبيب.",
+      "highlights": [
+        "يربط السنكسار سيرتهما بمدينة أسنا.",
+        "يحفظ تذكار استشهادهما معًا.",
+        "المصدر المتاح موجز ولا يقدم تفاصيل منفصلة عن كل واحدة."
+      ],
+      "intro": "يحفظ الملف التذكار المشترك للقديستين تكلا ومرثا كما ورد في السنكسار، دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 17,
+        "label": "17 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديستين تكلا ومرثا من أسنا في 17 أبيب.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/17-Abeeb.html",
+                "heading": "17 أبيب",
+                "snippet": "استشهاد القديستين تكلا ومرثا من أسنا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الموطن",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يربط التذكار القديستين بمدينة أسنا في صعيد مصر.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/17-Abeeb.html",
+                "heading": "17 أبيب",
+                "snippet": "تكلا ومرثا من أسنا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "النص السنكساري المختصر لا يقدم تفاصيل مستقلة عن نشأة كل واحدة أو خدمتها؛ لذلك لم نضع سيرة متخيلة لهما.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+                "heading": "السنكسار – 17 أبيب",
+                "snippet": "تذكار تكلا ومرثا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سجل التقويم يدرج تذكار القديستين في 17 أبيب ضمن تذكارات الشهداء.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/17-Abeeb.html",
+                "heading": "17 أبيب",
+                "snippet": "استشهاد القديستين تكلا ومرثا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديستين تكلا ومرثا من أسنا في 17 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+                "heading": "السنكسار – 17 أبيب",
+                "snippet": "استشهاد القديستين تكلا ومرثا من أسنا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "17 أبيب – تذكار تكلا ومرثا من أسنا",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/17-Abeeb.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-24-2-24-epep-the-departure-of-st-simeon-the-first-42nd-pope-of-",
+      "id": "pope_simeon_i_42",
+      "name": "البابا سيمون الأول البابا الثاني والأربعون",
+      "aliases": [
+        "سمعان الأول",
+        "البابا سيمون"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني والأربعون للكنيسة القبطية، خدم في القرن السابع واهتم بتجديد الرعاية الكنسية وإصلاح الأديرة.",
+      "highlights": [
+        "جلس على الكرسي المرقسي سنة 692م تقريبًا.",
+        "رسم عددًا من الأساقفة.",
+        "تنيح في 24 أبيب سنة 700م."
+      ],
+      "intro": "تعرض المصادر سيرة البابا سيمون الأول وأعماله الرعوية في القرن السابع.",
+      "feast": {
+        "month": "أبيب",
+        "day": 24,
+        "label": "24 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه اختير بطريركًا بعد نياحة سلفه، وخدم الكنيسة في زمن الخليفة عبد الملك بن مروان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+                "heading": "البابا سيمون الأول",
+                "snippet": "أقام على الكرسي البطريركي سبع سنين وسبعة أشهر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الرعوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رسم البابا سيمون عددًا من الأساقفة، ومنهم الأنبا زخارياس أسقف سخا، واهتم بزيارة الأديرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+                "heading": "البابا سيمون الأول",
+                "snippet": "رسم البابا سيمون الأول جملة أساقفة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "إصلاح الأمور الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أنه تابع شؤون الكنيسة واهتم بإعادة الحقوق والأموال التي تخصها، وسعى إلى حفظ الأمانة في إدارتها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+                "heading": "البابا سيمون الأول",
+                "snippet": "سلم القس مينا جميع مال البيعة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "استمرت خدمته البطريركية سبع سنوات وسبعة أشهر بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+                "heading": "البابا سيمون الأول",
+                "snippet": "أقام على الكرسي البطريركي سبعة سنين وسبعة أشهر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا سيمون الأول في 24 أبيب سنة 700م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar",
+                "heading": "السنكسار – 24 أبيب",
+                "snippet": "نياحة البابا سيمون الأول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا سيمون الأول – البطريرك رقم 42",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 24 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_24.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-26-1-26-epep-repose-of-st-joseph-the-carpentar",
+      "id": "joseph_the_carpenter",
+      "name": "القديس يوسف النجار خطيب العذراء",
+      "aliases": [
+        "يوسف البار",
+        "القديس يوسف النجار"
+      ],
+      "category": "قديس | بار",
+      "summary": "القديس يوسف البار الذي ائتمنه الله على رعاية العذراء مريم والطفل يسوع، ورافقهما في أحداث الميلاد والهروب إلى مصر.",
+      "highlights": [
+        "كان رجلًا بارًا بحسب إنجيل متى.",
+        "اختير خطيبًا للعذراء مريم.",
+        "رعى العائلة المقدسة في بيت لحم ومصر والناصرة."
+      ],
+      "intro": "تعتمد السيرة على الأناجيل والتقليد الكنسي في عرض شخصية يوسف النجار وخدمته للعائلة المقدسة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 26,
+        "label": "26 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_26.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "البر والخطوبة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يصفه إنجيل متى بأنه رجل بار، وقد اختير خطيبًا للعذراء مريم ليكون راعيًا للعائلة المقدسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/26-Abeeb-1-Youssef-ElNaggar.html",
+                "heading": "نياحة القديس يوسف البار",
+                "snippet": "شهد عنه الإنجيل أنه كان صديقًا وقد اختاره الله ليكون خطيبًا للعذراء مريم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رعاية الطفل يسوع",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رافق يوسف العذراء والطفل يسوع في رحلة بيت لحم، ثم في الهروب إلى أرض مصر، وبعد ذلك العودة إلى الناصرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/26-Abeeb-1-Youssef-ElNaggar.html",
+                "heading": "نياحة القديس يوسف البار",
+                "snippet": "بمجيئه بهما من بيت لحم إلى أرض مصر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الطاعة والإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تقدم الأناجيل يوسف مثالًا للطاعة والثقة في إرشاد الله، إذ أطاع الملاك في أخذ مريم إلى بيته ثم الهروب إلى مصر.",
+              "evidence": {
+                "url": "https://st-takla.org/Bibles/BibleSearch/",
+                "heading": "متى 1:18-25، 2:13-23",
+                "snippet": "قام وأخذ الصبي وأمه ليلًا وانصرف إلى مصر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة القديس يوسف البار في 26 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_26.html?lang=ar",
+                "heading": "السنكسار – 26 أبيب",
+                "snippet": "نياحة القديس يوسف البار."
+              }
+            }
+          ]
+        },
+        {
+          "title": "قراءة روحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم حياة يوسف النجار نموذجًا للطاعة الهادئة والرعاية الأمينة للعائلة المقدسة. هذه قراءة كتابية مستخلصة من الأناجيل وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/26-Abeeb-1-Youssef-ElNaggar.html",
+                "heading": "نياحة القديس يوسف البار",
+                "snippet": "اختاره الله ليكون خطيبًا للعذراء مريم."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "متى 1:18-25",
+          "note": "بر يوسف وطاعته لإعلان الملاك."
+        },
+        {
+          "reference": "متى 2:13-23",
+          "note": "الهروب إلى مصر والعودة إلى أرض إسرائيل."
+        },
+        {
+          "reference": "لوقا 2:41-52",
+          "note": "وجود يوسف ومريم مع يسوع في الهيكل."
+        }
+      ],
+      "sources": [
+        {
+          "title": "نياحة القديس يوسف البار – 26 أبيب",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/11-Abeeb/26-Abeeb-1-Youssef-ElNaggar.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
