@@ -11032,6 +11032,345 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "3-29-1-29-hator-the-martyrdom-of-st-peter-the-seal-of-the-martyrs-",
+      "id": "pope_peter_the_seal_of_martyrs",
+      "name": "البابا بطرس الأول خاتم الشهداء",
+      "aliases": [
+        "البابا بطرس السابع عشر",
+        "بطرس خاتم الشهداء"
+      ],
+      "category": "بابا الإسكندرية | بطريرك | شهيد",
+      "summary": "البطريرك السابع عشر للكنيسة القبطية، عُرف بتعاليمه ودفاعه عن الإيمان ورفضه تعليم أريوس.",
+      "highlights": [
+        "تولى الكرسي المرقسي سنة 302م.",
+        "اهتم بتعليم الشعب وتثبيت الإيمان.",
+        "ارتبط لقبه خاتم الشهداء باستشهاده في 311م."
+      ],
+      "intro": "تعرض المصادر البابا بطرس الأول بوصفه راعيًا ومدافعًا عن الإيمان في زمن الاضطهاد.",
+      "feast": {
+        "month": "هاتور",
+        "day": 29,
+        "label": "29 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن والده كان كبير قسوس الإسكندرية واسمه ثاؤدوسيوس، ووالدته صوفية، ونشأ في بيت تقي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-017-Pope-Peter-the-Martyr_.html",
+                "heading": "البابا بطرس الأول",
+                "snippet": "كان أبوه كبير قسوس الإسكندرية واسم أمه صوفية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 302م، واستمرت خدمته نحو تسع سنوات وعشرة أشهر بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-017-Pope-Peter-the-Martyr_.html",
+                "heading": "البابا بطرس الأول",
+                "snippet": "302 - 311 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه علّم الشعب وثبته في الإيمان، وواجه تعليم أريوس ونصحه بالرجوع عن أفكاره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-017-Pope-Peter-the-Martyr_.html",
+                "heading": "البابا بطرس الأول",
+                "snippet": "فلما جلس استضاءت الكنيسة بتعاليمه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أنه قبل الشهادة عن إيمانه، وصار لقبه خاتم الشهداء علامة على ختام عصر من الاضطهادات.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/29-Hatoor.html",
+                "heading": "استشهاد البابا بطرس خاتم الشهداء",
+                "snippet": "البابا بطرس السابع عشر وخاتم الشهداء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد البابا بطرس الأول في 29 هاتور سنة 311م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+                "heading": "السنكسار – 29 هاتور",
+                "snippet": "استشهاد البابا بطرس خاتم الشهداء."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا بطرس الأول خاتم الشهداء – البطريرك 17",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-017-Pope-Peter-the-Martyr_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "29 هاتور – استشهاد البابا بطرس خاتم الشهداء",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/29-Hatoor.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-29-2-29-hator-the-martyrdom-of-st-clement-pope-of-rome",
+      "id": "clement_of_rome",
+      "name": "القديس أكليمنضس الروماني أسقف رومية",
+      "aliases": [
+        "كليمنضس الروماني",
+        "إكليمندس أسقف روما"
+      ],
+      "category": "أسقف | أب كنسي | شهيد",
+      "summary": "أسقف رومية في أواخر القرن الأول، ارتبط اسمه بالرسل وترك رسالة مهمة إلى كنيسة كورنثوس.",
+      "highlights": [
+        "تذكر المصادر أنه رأى الرسل وتحدث معهم.",
+        "خدم أسقفًا على رومية.",
+        "رسالته إلى كورنثوس من أقدم الكتابات الآبائية."
+      ],
+      "intro": "تقدم المصادر أكليمنضس الروماني بوصفه أبًا رسوليًا حفظ تقليد الكنيسة الأولى واهتم بوحدتها.",
+      "feast": {
+        "month": "هاتور",
+        "day": 29,
+        "label": "29 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتكوين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد في رومية من أسرة شريفة، وتلقى تعليمًا يونانيًا واسعًا قبل تعرفه على المسيحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_174.html",
+                "heading": "القديس إكليمنضس الروماني",
+                "snippet": "ولد هذا الآب برومية من والد شريف الحسب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التلمذة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر التقليد أنه رأى الرسل الطوباويين وتحدث معهم، وكانت تعاليمهم حاضرة في ذاكرته وخدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_174.html",
+                "heading": "القديس إكليمنضس الروماني",
+                "snippet": "رأى الرسل الطوباويين وتحدث معهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "صار أسقفًا على رومية في أواخر القرن الأول، وبشر كثيرين بالإيمان المسيحي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_174.html",
+                "heading": "القديس إكليمنضس الروماني",
+                "snippet": "وصار بطريركًا على رومية في أواخر القرن الأول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "رسالته إلى كورنثوس",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ترك رسالة إلى أهل كورنثوس كان لها وزن كبير في الكنيسة الأولى، وتُعد من أقدم الكتابات الآبائية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_174.html",
+                "heading": "رسالته",
+                "snippet": "تعتبر أول الكتابات الآبائية التي احتلت مركزًا خاصًا في الكنيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد القديس أكليمنضس الروماني في 29 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+                "heading": "السنكسار – 29 هاتور",
+                "snippet": "استشهاد البابا أكليمنضس بروميا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس أكليمنضس الروماني أسقف رومية",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_174.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "29 هاتور – استشهاد أكليمنضس بروميا",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/29-Hatoor.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-29-3-29-hator-ar-3",
+      "id": "catherine_of_alexandria",
+      "name": "القديسة كاترين الإسكندرانية",
+      "aliases": [
+        "كاترين الشهيدة",
+        "كاثرين الإسكندرانية"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة مسيحية من الإسكندرية، اشتهرت في التقليد الكنسي بالعلم والثبات في الإيمان.",
+      "highlights": [
+        "ارتبط اسمها بمدينة الإسكندرية.",
+        "تذكر المصادر أنها عاشت في أوائل القرن الرابع.",
+        "تحتفل الكنيسة بتذكارها في 29 هاتور."
+      ],
+      "intro": "المصادر المتاحة التي تم التحقق منها هنا تثبت تذكار كاترين الإسكندرانية في 29 هاتور؛ أما تفاصيل سيرتها فتحتاج إلى تدقيق مستقل قبل توسيعها.",
+      "feast": {
+        "month": "هاتور",
+        "day": 29,
+        "label": "29 هاتور",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "الاسم والتذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة القديسة كاترين الإسكندرانية ضمن تذكارات 29 هاتور.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/03-Hatoor/29-Hatoor.html",
+                "heading": "29 هاتور",
+                "snippet": "استشهاد القديسة كاترين الإسكندرانية عام 307 ميلادية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الارتباط بالإسكندرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يرتبط اسم القديسة بالإسكندرية، وتحمل كنائس قبطية اسمها وتحتفل بعيد شفيعتها في 29 هاتور.",
+              "evidence": {
+                "url": "https://st-takla.org/Coptic-History/places/africa/egypt/behera-tahrir-matrouh/saint-catherine-church-el-nasreya.html",
+                "heading": "كنيسة القديسة كاترين",
+                "snippet": "أعياد شفيع الكنيسة: استشهاد القديسة كاترين الإسكندرانية (29 هاتور)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود الرواية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لم نضف تفاصيل عن المناظرات أو ظروف الاستشهاد أو تواريخ الميلاد لعدم توفر سيرة مستقلة مفصلة ضمن المصادر التي تم التحقق منها في هذه المرحلة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+                "heading": "السنكسار – 29 هاتور",
+                "snippet": "تذكار القديسة كاترين الإسكندرانية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سجل السنكسار يضع تذكار استشهادها في 29 هاتور.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/29-Hatoor.html",
+                "heading": "29 هاتور",
+                "snippet": "استشهاد القديسة كاترين الإسكندرانية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار القديسة كاترين الإسكندرانية في 29 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+                "heading": "السنكسار – 29 هاتور",
+                "snippet": "استشهاد القديسة كاترين الإسكندرانية."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "29 هاتور – استشهاد القديسة كاترين الإسكندرانية",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/03-Hatoor/29-Hatoor.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "كنيسة القديسة كاترين القبطية الأرثوذكسية",
+          "url": "https://st-takla.org/Coptic-History/places/africa/egypt/behera-tahrir-matrouh/saint-catherine-church-el-nasreya.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
