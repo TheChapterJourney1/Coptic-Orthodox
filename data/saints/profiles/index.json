@@ -4620,6 +4620,684 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "5-23-1-23-toba-the-martyrdom-of-st-timothy-the-apostle",
+      "id": "timothy_the_apostle",
+      "name": "القديس تيموثاوس الرسول تلميذ بولس",
+      "aliases": [
+        "تيموثاوس أسقف أفسس",
+        "تيموثاوس تلميذ بولس"
+      ],
+      "category": "أسقف | تلميذ رسول | شهيد",
+      "summary": "تلميذ بولس الرسول ومعاونه في الخدمة، وتذكر التقاليد الكنسية أنه خدم أسقفًا على أفسس ونال إكليل الشهادة.",
+      "highlights": [
+        "تربى على الإيمان على يدي أمه وجدته بحسب رسائل بولس.",
+        "رافق بولس في خدمته الرسولية.",
+        "ارتبطت خدمته بكنيسة أفسس."
+      ],
+      "intro": "تعتمد هذه السيرة على الإشارات الكتابية إلى تيموثاوس وعلى التقليد الكنسي الذي يذكر خدمته ونهاية حياته.",
+      "feast": {
+        "month": "طوبة",
+        "day": 23,
+        "label": "23 طوبة",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تشير رسائل بولس إلى إيمان تيموثاوس الصادق الذي سكن أولًا في جدته لوئيس ثم أمه أفنيكي، وإلى معرفته بالكتب المقدسة منذ الطفولة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/His-Holiness-Pope-Shenouda-III-Books-Online/34-Bed3et-El-Khalas-Fi-Lahza/The-Heresy-of-Salvation-in-a-Moment__52-Time.html",
+                "heading": "تيموثاوس تلميذ بولس الرسول",
+                "snippet": "تربى تربية صالحة على يدي أمه وجدته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تلمذته لبولس الرسول",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان تيموثاوس من معاوني بولس في الكرازة، ويذكره الرسول في أكثر من رسالة بوصفه ابنه في الإيمان وشريكًا في الخدمة.",
+              "evidence": {
+                "url": "https://st-takla.org/Coptic-Service-Corner/Christian-n-Bible-Quizzes/01-Bible-Quizzes/Enjeel-Q-n-A__02-Al-Rosol-B-St-Paul-01.html",
+                "heading": "معاونو بولس الرسول",
+                "snippet": "من معاوني بولس الرسول تيموثاوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر التقاليد الكنسية أنه خدم أسقفًا على أفسس، وكان مسؤولًا عن التعليم والرعاية وتثبيت المؤمنين.",
+              "evidence": {
+                "url": "https://st-takla.org/books/pauline-todary/seven/ephesus.html",
+                "heading": "كنيسة أفسس",
+                "snippet": "طلب بولس من تلميذه تيموثاوس أن يمكث فيها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر مصادر القطمارس السنوي أن تيموثاوس واصل التبشير وتبكيت المخالفين، وأنه نال الشهادة في أفسس.",
+              "evidence": {
+                "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
+                "heading": "شهادة تيموثاوس الرسول",
+                "snippet": "شهادة تيموثاوس الرسول تلميذ بولس الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار شهادة القديس تيموثاوس الرسول في 23 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_23.html?lang=ar",
+                "heading": "السنكسار – 23 طوبة",
+                "snippet": "استشهاد القديس تيموثاوس أسقف أفسس تلميذ القديس بولس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "2 تيموثاوس 1:5",
+          "note": "إشارة بولس إلى الإيمان الصادق الذي سكن في تيموثاوس."
+        },
+        {
+          "reference": "2 تيموثاوس 3:14-15",
+          "note": "معرفة تيموثاوس بالكتب المقدسة منذ الطفولة."
+        },
+        {
+          "reference": "1 تيموثاوس 4:12-16",
+          "note": "إرشادات بولس لتيموثاوس في خدمته وتعليمه."
+        }
+      ],
+      "sources": [
+        {
+          "title": "رسائل بولس عن تيموثاوس",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "شهادة تيموثاوس الرسول – القطمارس",
+          "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "7-27-2-27-baramhat-the-departure-of-st-macarius-the-great",
+      "id": "macarius_the_great",
+      "name": "القديس الأنبا مقاريوس الكبير أب الرهبان",
+      "aliases": [
+        "الأنبا مقار الكبير",
+        "مقاريوس المصري",
+        "أبو مقار الكبير"
+      ],
+      "category": "راهب | أب رهباني",
+      "summary": "أحد أبرز آباء الرهبنة المصرية، ارتبط اسمه ببرية الإسقيط وبإرشاد أجيال من الرهبان.",
+      "highlights": [
+        "وُلد نحو سنة 300م في مصر بحسب السيرة.",
+        "عاش في برية الإسقيط ووادي النطرون.",
+        "صار أبًا ومرشدًا لعدد كبير من الرهبان."
+      ],
+      "intro": "تقدم المصادر الأنبا مقاريوس الكبير بوصفه أبًا رهبانيًا بارزًا في برية مصر، مع ضرورة تمييزه عن مقاريوس السكندري.",
+      "feast": {
+        "month": "برمهات",
+        "day": 27,
+        "label": "27 برمهات",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/7_27.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أن مقاريوس وُلد نحو سنة 300م، وعُرف منذ شبابه بالتقوى ومحبة الحياة الروحية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+                "heading": "القديس مقاريوس الكبير",
+                "snippet": "حوالي سنة 300-390 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة في الإسقيط",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ارتبطت حياته ببرية الإسقيط، حيث عاش في الوحدة والنسك، وصارت البرية موضعًا لتجمع الرهبان حوله.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+                "heading": "في الإسقيط",
+                "snippet": "سكن في البرية الداخلية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأبوة والإرشاد",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن عددًا من الرهبان اجتمعوا حوله، فبنى لهم كنيسة وصار أبًا ومرشدًا لهم في الحياة الرهبانية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+                "heading": "في الإسقيط",
+                "snippet": "لما تكاثرت عنده الأخوة بنى لهم كنيسة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التواضع والمحبة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تورد أقوال الآباء المنسوبة إليه اهتمامه بالتواضع ومحبة الإخوة وتقديم الآخر على النفس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+                "heading": "عنقود العنب",
+                "snippet": "فرح بمحبة الرهبان لبعضهم البعض."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا مقاريوس الكبير في 27 برمهات.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/7_27.html?lang=ar",
+                "heading": "السنكسار – 27 برمهات",
+                "snippet": "نياحة القديس مقاريوس الكبير أب الرهبان."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس مقاريوس الكبير – أب الرهبان",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1686.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 27 برمهات",
+          "url": "https://www.copticchurch.net/synaxarium/7_27.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-20-2-20-tout-the-departure-of-pope-athanasius-the-second-the-tw",
+      "id": "pope_athanasius_ii",
+      "name": "البابا أثناسيوس الثاني البابا الثامن والعشرون",
+      "aliases": [
+        "أثناسيوس الصغير",
+        "البابا أثناسيوس الثاني"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثامن والعشرون للكنيسة القبطية، خدم كرسي مار مرقس في أواخر القرن الخامس.",
+      "highlights": [
+        "جلس على الكرسي المرقسي سنة 489م.",
+        "امتدت خدمته البطريركية حتى سنة 496م.",
+        "تذكره الكنيسة في 20 توت."
+      ],
+      "intro": "يعرض الملف المعلومات التاريخية الأساسية المتاحة عن البابا أثناسيوس الثاني، دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "توت",
+        "day": 20,
+        "label": "20 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_20.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الاسم والهوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يُعرف باسم البابا أثناسيوس الثاني، ويُلقب أيضًا بأثناسيوس الصغير، وهو البطريرك الثامن والعشرون.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-028-Pope-Athanasius-II_.html",
+                "heading": "البابا أثناسيوس الثاني",
+                "snippet": "البطريرك رقم 28، أثناسيوس الصغير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحدد سجلات تاريخ البطاركة فترة حبريته بين 489 و496م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-028-Pope-Athanasius-II_.html",
+                "heading": "البابا أثناسيوس الثاني",
+                "snippet": "489 - 496 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرسي المرقسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خدم البابا أثناسيوس الثاني بطريركًا للإسكندرية في مرحلة من تاريخ الكنيسة القبطية في القرن الخامس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-028-Pope-Athanasius-II_.html",
+                "heading": "البابا أثناسيوس الثاني",
+                "snippet": "بابا الإسكندرية وبطريرك الكرازة المرقسية رقم 28."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا أثناسيوس الثاني في 20 توت بحسب سجل السنكسار القبطي.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_20.html?lang=ar",
+                "heading": "السنكسار – 20 توت",
+                "snippet": "نياحة البابا أثناسيوس الثاني."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات المتاحة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصادر التي جرى التحقق منها هنا تقدم بيانات موجزة عن الاسم وفترة البطريركية والتذكار؛ لذلك لم نضف أحداثًا تفصيلية غير موثقة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-028-Pope-Athanasius-II_.html",
+                "heading": "البابا أثناسيوس الثاني",
+                "snippet": "بيانات تاريخية موجزة عن البطريرك."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا أثناسيوس الثاني – البطريرك رقم 28",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-028-Pope-Athanasius-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 20 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_20.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "12-1-2-1-mesra-the-departure-of-st-kyrillos-v-cyril-112th-pope-of",
+      "id": "pope_cyril_v",
+      "name": "البابا كيرلس الخامس البابا المائة والثاني عشر",
+      "aliases": [
+        "كيرلس الخامس",
+        "البابا كيرلس الخامس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك المائة والثاني عشر للكنيسة القبطية، امتدت خدمته من 1874 إلى 1927م واهتم بالتعليم والمدارس.",
+      "highlights": [
+        "كان راهبًا بدير البراموس قبل البطريركية.",
+        "خدم على الكرسي المرقسي أكثر من خمسين عامًا.",
+        "اهتم بالتعليم ونشر المعارف."
+      ],
+      "intro": "تعرض المصادر سيرة البابا كيرلس الخامس وخدمته الطويلة واهتمامه بتعليم الشعب والرهبان.",
+      "feast": {
+        "month": "مسرا",
+        "day": 1,
+        "label": "1 مسرى",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أن اسمه قبل البطريركية كان الراهب القمص يوحنا البرموسي، وأنه من أبناء دير البراموس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-112-Pope-Cyril-V_.html",
+                "heading": "البابا كيرلس الخامس",
+                "snippet": "الاسم قبل البطريركية: أبونا الراهب القمص يوحنا البرموسي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي بطريركًا رقم 112 سنة 1874م، بحسب سجلات تاريخ البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-112-Pope-Cyril-V_.html",
+                "heading": "البابا كيرلس الخامس",
+                "snippet": "112- البابا كيرلس الخامس (1874-1927 م.)."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم ونشر المعرفة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر اهتمامه بتعليم الرهبان ونشر المعارف وتشييد المدارس في البلاد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1496.html",
+                "heading": "البابا كيرلس الخامس",
+                "snippet": "اهتم البابا بتعليم الرهبان ونشر المعارف وتشييد المدارس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "امتدت خدمته البطريركية لعقود طويلة، وارتبط عهده بتطورات في التعليم والتنظيم الكنسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1496.html",
+                "heading": "البابا كيرلس الخامس",
+                "snippet": "في عهده تأسست 51 مدرسة في كل القطر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا كيرلس الخامس في 1 مسرى سنة 1927م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar",
+                "heading": "السنكسار – 1 مسرى",
+                "snippet": "نياحة البابا كيرلس الخامس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا كيرلس الخامس – البطريرك رقم 112",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-112-Pope-Cyril-V_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "القديس كيرلس الخامس البابا المائة والثاني عشر",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1496.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 1 مسرى",
+          "url": "https://www.copticchurch.net/synaxarium/12_1.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "2-12-3-12-baba-the-departure-of-abba-demetrius-i-12th-pope-of-ale",
+      "id": "pope_demetrius_i",
+      "name": "البابا ديمتريوس الكرام البابا الثاني عشر",
+      "aliases": [
+        "ديمتريوس الكرام",
+        "البابا ديمتريوس الأول"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني عشر للكنيسة القبطية، عُرف بتقواه وتعليمه ووضع حساب الأبقطي بحسب التقليد الكنسي.",
+      "highlights": [
+        "كان يعمل في زراعة الكروم قبل اختياره بطريركًا.",
+        "جلس على الكرسي المرقسي سنة 188م.",
+        "اشتهر بالتعليم وتثبيت المؤمنين في الإيمان."
+      ],
+      "intro": "تقدم المصادر البابا ديمتريوس الأول بوصفه راعيًا اهتم بالتعليم واستقامة الإيمان وخدمة الكنيسة.",
+      "feast": {
+        "month": "بابه",
+        "day": 12,
+        "label": "12 بابه",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه نشأ بين الحقول يعمل في الكروم التي كانت لأبيه ثم آلت إليه، وكان متزوجًا قبل اختياره بطريركًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_948.html",
+                "heading": "نشأته",
+                "snippet": "نشأ ديمتريوس بين الحقول يعتني بالكروم التي كانت لأبيه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن البابا يوليانوس أشار إلى ديمتريوس بوصفه خليفته، ثم اتفقت كلمة الإكليروس والشعب على اختياره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_948.html",
+                "heading": "انتخابه للكرسي المرقسي",
+                "snippet": "اتفق الإكليروس والشعب على انتخاب ديمتريوس راعيًا لهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه اهتم بتعليم المؤمنين وتثبيتهم في الإيمان الصحيح، واستمر في ذلك طوال خدمته البطريركية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-012-Pope-Demetrius_.html",
+                "heading": "نياحة البابا ديمتريوس",
+                "snippet": "لم يفتر أيام رياسته عن تعليم وتثبيت المؤمنين في الإيمان الصحيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حساب الأبقطي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "ارتبط اسمه في التقليد الكنسي بوضع حساب الأبقطي المستخدم في تحديد موعد عيد القيامة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_948.html",
+                "heading": "البابا ديمتريوس الأول الكرام",
+                "snippet": "واضع حساب الأبقطي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا ديمتريوس الأول في 12 بابه.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar",
+                "heading": "السنكسار – 12 بابه",
+                "snippet": "نياحة البابا ديمتريوس الكرام."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا ديمتريوس الأول الكرام",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_948.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا ديمتريوس الأول – البطريرك رقم 12",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-012-Pope-Demetrius_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 12 بابه",
+          "url": "https://www.copticchurch.net/synaxarium/2_12.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-17-2-17-toba-the-departure-of-anba-yusab-bishop-of-girga-known-",
+      "id": "yousab_el_abah_bishop",
+      "name": "القديس الأنبا يوساب الأبح أسقف جرجا وأخميم",
+      "aliases": [
+        "الأنبا يوساب الأبح",
+        "يوسف النخيلي"
+      ],
+      "category": "أسقف | معلم كنسي",
+      "summary": "أسقف وعالم لاهوتي قبطي من النخيلة بمحافظة أسيوط، عُرف بالتعليم والدفاع عن الإيمان الأرثوذكسي.",
+      "highlights": [
+        "وُلد في النخيلة بمحافظة أسيوط سنة 1735م.",
+        "خدم أسقفًا على كرسي جرجا وأخميم.",
+        "اهتم بتعليم الشعب وتثبيت الإيمان الأرثوذكسي."
+      ],
+      "intro": "هذا القديس مرتبط بتاريخ صعيد مصر، وتقدم المصادر سيرته بوصفه أسقفًا وعالمًا لاهوتيًا وخادمًا للشعب.",
+      "feast": {
+        "month": "طوبة",
+        "day": 17,
+        "label": "17 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_17.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة في أسيوط",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه وُلد في قرية النخيلة بمحافظة أسيوط سنة 1735م من أبوين بارين، ونشأ محبًا للتعلم والعبادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+                "heading": "نشأته",
+                "snippet": "في قرية النخيلة بمحافظة أسيوط من أبوين بارين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرهبنة والتكوين",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اهتم منذ صغره بالقراءة واللغة القبطية وحفظ المزامير، ثم اختار الحياة الرهبانية ورفض الزواج.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+                "heading": "نشأته",
+                "snippet": "تعلم مبادئ القراءة والكتابة واللغة القبطية وحفظ المزامير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "رُسم أسقفًا على كرسي جرجا وأخميم سنة 1791م، واهتم بافتقاد الشعب وتعليمه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+                "heading": "سيامته أسقفًا",
+                "snippet": "قام بافتقاد شعبه وأخذ يطوف البلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عُرف بعمقه اللاهوتي وغيرته على الإيمان الأرثوذكسي، وكان يشرح حقائق الإيمان ويثبت الشعب في التعليم السليم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+                "heading": "مع البابا يوأنس الثامن عشر",
+                "snippet": "خاصة التعليم وتثبيت المؤمنين في إيمانهم الأرثوذكسي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة الأنبا يوساب الأبح في 17 طوبة سنة 1826م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+                "heading": "نياحته",
+                "snippet": "فاضت روحه الطاهرة ... في 17 طوبة سنة 1542 ش."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا يوساب الأبح أسقف جرجا وأخميم",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2026.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
