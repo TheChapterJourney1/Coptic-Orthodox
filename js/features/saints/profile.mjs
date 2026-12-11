@@ -13,3 +13,13 @@ export function isAllowedSaintSource(value) {
     return "";
   }
 }
+
+
+export function isAllowedSaintImage(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" && url.hostname === "upload.wikimedia.org" ? url.href : "";
+  } catch {
+    return "";
+  }
+}
