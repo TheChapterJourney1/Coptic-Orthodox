@@ -12173,6 +12173,670 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "11-6-1-6-epep-the-departure-of-st-olympas-the-apostle",
+      "id": "olympas_the_apostle",
+      "name": "القديس أولمباس الرسول",
+      "aliases": [
+        "أولمباس أحد السبعين",
+        "أوليمباس الرسول"
+      ],
+      "category": "رسول | شهيد",
+      "summary": "أحد السبعين رسولًا، خدم التلاميذ وحمل رسائل الرسل وكَرَز بالمسيح في رومية بحسب التقليد.",
+      "highlights": [
+        "ذكره بولس الرسول في رسالته إلى رومية.",
+        "كان من السبعين رسولًا بحسب التقليد.",
+        "تحتفل الكنيسة بتذكاره في 6 أبيب."
+      ],
+      "intro": "تعرض السيرة أولمباس الرسول بوصفه خادمًا للتلاميذ وكارزًا في الكنيسة الأولى.",
+      "feast": {
+        "month": "أبيب",
+        "day": 6,
+        "label": "6 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_6.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الذكر الكتابي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يرتبط أولمباس باسم ورد في تحية بولس الرسول في رسالته إلى أهل رومية، وتذكر المصادر أنه من السبعين رسولًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+                "heading": "الشهيد أولمباس الرسول",
+                "snippet": "أولمباس الذي ذكره بولس الرسول في رومية 16:15."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الرسل",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه خدم التلاميذ وحمل بعض رسائل بطرس الرسول إلى الأمم، ورافقه في خدمته بروما.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+                "heading": "الشهيد أولمباس الرسول",
+                "snippet": "خدم التلاميذ وحمل بعض رسائل بطرس الرسول إلى الأمم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "كرز أولمباس في رومية ورد كثيرين إلى الإيمان بالمسيح بحسب التقليد الكنسي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+                "heading": "الشهيد أولمباس الرسول",
+                "snippet": "دخل معه رومية وكرز بها وعلم ورد كثيرين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه اعترف بالمسيح أمام السلطات ونال إكليل الشهادة، دون الحاجة إلى سرد تفاصيل قاسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+                "heading": "الشهيد أولمباس الرسول",
+                "snippet": "اعترف وأقر بالسيد المسيح أنه الإله الحق."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أولمباس الرسول في 6 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_6.html?lang=ar",
+                "heading": "السنكسار – 6 أبيب",
+                "snippet": "استشهاد أولمباس الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "scriptureReferences": [
+        {
+          "reference": "رومية 16:15",
+          "note": "ذكر أولمباس ضمن تحيات بولس الرسول."
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أولمباس الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-9-1-9-epep-the-departure-of-st-simon-cleophas-the-apostle",
+      "id": "simon_clopas",
+      "name": "القديس سمعان كلوبا الرسول",
+      "aliases": [
+        "سمعان ابن كلوبا",
+        "سمعان أسقف أورشليم"
+      ],
+      "category": "رسول | أسقف | شهيد",
+      "summary": "أحد الرسل وأسقف أورشليم بعد يعقوب الرسول بحسب التقليد، خدم الكنيسة وجذب كثيرين إلى الإيمان بالمسيح.",
+      "highlights": [
+        "هو ابن كلوبا شقيق يوسف البار بحسب السيرة.",
+        "رُسم أسقفًا على أورشليم بعد يعقوب الرسول.",
+        "تذكر الكنيسة تذكاره في 9 أبيب."
+      ],
+      "intro": "تعرض المصادر سمعان كلوبا بوصفه رسولًا وأسقفًا لأورشليم، مع الاقتصار على المعلومات التي تسندها السيرة.",
+      "feast": {
+        "month": "أبيب",
+        "day": 9,
+        "label": "9 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_9.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه ابن كلوبا شقيق يوسف البار خطيب مريم العذراء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1100.html",
+                "heading": "الشهيد سمعان كلوبا الرسول",
+                "snippet": "هو ابن كلوبا شقيق يوسف البار خطيب مريم العذراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الرسولية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "نال نعمة الروح القدس مع التلاميذ، ثم خدم أسقفًا على أورشليم بعد القديس يعقوب الرسول بحسب التقليد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1100.html",
+                "heading": "الشهيد سمعان كلوبا الرسول",
+                "snippet": "رسم أسقفًا على أورشليم بعد القديس يعقوب الرسول."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية والكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جذب كثيرين من اليهود إلى الإيمان بالمسيح، وشجع الشعب على العفة والطهارة بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1100.html",
+                "heading": "الشهيد سمعان كلوبا الرسول",
+                "snippet": "جذب كثيرين من اليهود إلى الإيمان بالسيد المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه ظل أمينًا في خدمته حتى نال إكليل الشهادة في زمن الإمبراطور تراجان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1100.html",
+                "heading": "الشهيد سمعان كلوبا الرسول",
+                "snippet": "ناله إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار سمعان كلوبا الرسول في 9 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_9.html?lang=ar",
+                "heading": "السنكسار – 9 أبيب",
+                "snippet": "نياحة القديس سمعان كلوبا الرسول."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد سمعان كلوبا الرسول",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1100.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 9 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_9.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-9-2-9-epep-the-departure-of-pope-celadion-9th-pope-of-alexandri",
+      "id": "pope_celadion",
+      "name": "البابا كلاديانوس البابا التاسع",
+      "aliases": [
+        "كلاديانوس",
+        "كالاوتيانوس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك التاسع للكنيسة القبطية، عُرف بالعلم والفضيلة والتعليم والرعاية.",
+      "highlights": [
+        "كان من الإسكندرية.",
+        "جلس على الكرسي المرقسي سنة 152م.",
+        "استمرت خدمته نحو أربع عشرة سنة ونصف."
+      ],
+      "intro": "يعرض الملف المعلومات التاريخية الموثقة عن البابا كلاديانوس وفترة خدمته.",
+      "feast": {
+        "month": "أبيب",
+        "day": 9,
+        "label": "9 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_9.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أن كلاديانوس كان من الإسكندرية، وكان اسمه قبل البطريركية كالاوتيانوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+                "heading": "البابا كلاديانوس",
+                "snippet": "المدينة الأصلية له: الإسكندرية، والاسم قبل البطريركية كالاوتيانوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "انتخب بطريركًا في 8 طوبة سنة 152م بعد نياحة البابا مركيانوس، وصار البطريرك التاسع.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+                "heading": "البابا كلاديانوس",
+                "snippet": "فانتخب بطريركًا في 8 طوبة بعد نياحة سلفه البابا مركيانوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التعليم والرعاية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان رجلًا عالمًا فاضلًا ممدوح السيرة، واستمر يعلم ويعظ ويهذب شعبه طوال خدمته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+                "heading": "البابا كلاديانوس",
+                "snippet": "استمر يعلم ويعظ ويهذب شعبه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مدة الخدمة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "أقام على الكرسي المرقسي أربع عشرة سنة وستة أشهر بحسب سجل البطاركة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+                "heading": "البابا كلاديانوس",
+                "snippet": "مدة الإقامة على الكرسي: 14 سنة و6 أشهر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا كلاديانوس في 9 أبيب سنة 166م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+                "heading": "البابا كلاديانوس",
+                "snippet": "وتعيد الكنيسة بعيد نياحته في التاسع من شهر أبيب."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا كلاديانوس – البطريرك رقم 9",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 9 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_9.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-14-3-14-epep-the-departure-of-st-peter-v-83rd-pope-of-alexandria",
+      "id": "pope_peter_v_83",
+      "name": "البابا بطرس الخامس البابا الثالث والثمانون",
+      "aliases": [
+        "بطرس ابن داود",
+        "البابا بطرس الخامس"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثالث والثمانون للكنيسة القبطية، عُرف بالوداعة والتقوى واهتم بخدمة شعبه وطبخ الميرون.",
+      "highlights": [
+        "ترهب بدير الأنبا مقاريوس.",
+        "جلس على الكرسي المرقسي سنة 1340م.",
+        "تنيح في 14 أبيب سنة 1348م."
+      ],
+      "intro": "تقدم المصادر سيرة البابا بطرس الخامس وخدمته في القرن الرابع عشر.",
+      "feast": {
+        "month": "أبيب",
+        "day": 14,
+        "label": "14 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_14.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا بنيامين الثاني اختير الأب بطرس داود، الذي ترهب بدير الأنبا مقاريوس ثم خدم كاهنًا لدير شهران.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_553.html",
+                "heading": "البابا بطرس الخامس",
+                "snippet": "ترهب بدير الأنبا مقاريوس ثم صار كاهنًا لدير شهران."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير بطريركًا رقم 83 سنة 1340م، وامتازت خدمته بالوداعة والتقوى والعلم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-083-Pope-Peter-V_.html",
+                "heading": "البابا بطرس الخامس",
+                "snippet": "أقيم على الكرسي المرقسي سنة 1340م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "طبخ الميرون",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جمع البابا الأساقفة وطبخوا الميرون المقدس بدير الأنبا مقاريوس بمشاركة اثني عشر أسقفًا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_553.html",
+                "heading": "البابا بطرس الخامس",
+                "snippet": "قام بطبخ الميرون بدير أبي مقار ومعه اثنا عشر أسقفًا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرعاية في الضيق",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اهتم بالصلاة من أجل شعبه أثناء الضيقات التي تعرض لها الأقباط في أيامه، وتذكر السيرة عودة الهدوء بعد ذلك.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_553.html",
+                "heading": "البابا بطرس الخامس",
+                "snippet": "لم يكف البابا عن الصلاة من أجل شعبه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا بطرس الخامس في 14 أبيب سنة 1348م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-083-Pope-Peter-V_.html",
+                "heading": "البابا بطرس الخامس",
+                "snippet": "تاريخ النياحة 14 أبيب سنة 1348م."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس بطرس الخامس البابا الثالث والثمانون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_553.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا بطرس الخامس – البطريرك رقم 83",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-083-Pope-Peter-V_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 14 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_14.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-23-1-23-epep-the-martyrdom-of-st-longinus-the-soldier",
+      "id": "longinus_the_soldier",
+      "name": "الشهيد لونجينوس القائد",
+      "aliases": [
+        "لونجينوس الجندي",
+        "القديس لونجينوس"
+      ],
+      "category": "شهيد",
+      "summary": "قائد روماني آمن بالمسيح بعد أن شهد أحداث الصلب والقيامة بحسب التقليد الكنسي، ثم ترك الجندية وكَرَز في بلاده.",
+      "highlights": [
+        "كان قائد مئة من بلاد الكبادوك.",
+        "آمن بالمسيح بعد أحداث الصلب والقيامة.",
+        "ترك الجندية وبشر في الكبادوك."
+      ],
+      "intro": "تعرض السيرة لونجينوس القائد بوصفه جنديًا آمن بالمسيح وصار كارزًا، دون نقل تفاصيل وصفية عن أحداث الصلب.",
+      "feast": {
+        "month": "أبيب",
+        "day": 23,
+        "label": "23 أبيب",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة العسكرية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان لونجينوس قائد مئة يونانيًا من بلاد الكبادوك، وخدم ضمن الجنود الذين رافقوا بيلاطس البنطي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1544.html",
+                "heading": "الشهيد لونجينوس القائد",
+                "snippet": "قائد مائة، كان يوناني الجنس من إحدى بلاد الكبادوك."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الإيمان بالمسيح",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه آمن بالمسيح بعد أن شهد أحداث الصلب والقيامة، ثم ترك الجندية وذهب إلى بلده.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1544.html",
+                "heading": "إيمانه",
+                "snippet": "آمن على يد الرسول وترك الجندية وذهب إلى الكبادوك بلده."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الكرازة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بشر لونجينوس في الكبادوك بالمسيح، وصار خادمًا للإيمان بعد أن كان جنديًا في الجيش الروماني.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1544.html",
+                "heading": "إيمانه",
+                "snippet": "ذهب إلى الكبادوك بلده وبشر فيها بالمسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر المصادر أنه نال إكليل الشهادة بعد ثباته على إيمانه، دون عرض تفاصيل قاسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1544.html",
+                "heading": "إيمانه",
+                "snippet": "أمر بقطع رأسه فنال إكليل الشهادة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد لونجينوس القائد في 23 أبيب.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar",
+                "heading": "السنكسار – 23 أبيب",
+                "snippet": "استشهاد القديس لونجينوس الجندي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد لونجينوس القائد",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1544.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "11-26-2-26-epep-the-departure-of-st-timothy-i-22nd-pope-of-alexandri",
+      "id": "pope_timothy_i",
+      "name": "البابا تيموثاوس الأول البابا الثاني والعشرون",
+      "aliases": [
+        "تيموثاوس الكبير",
+        "البابا تيموثاوس الأول"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثاني والعشرون للكنيسة القبطية، خدم في القرن الرابع ودافع عن الإيمان النيقاوي ضد الأريوسية.",
+      "highlights": [
+        "كان أخًا للبابا بطرس الثاني.",
+        "تتلمذ على القديس أثناسيوس الرسولي.",
+        "رأس مجمع القسطنطينية سنة 381م بحسب المصادر."
+      ],
+      "intro": "تعرض المصادر البابا تيموثاوس الأول بوصفه بطريركًا عالمًا اهتم بالرعاية والدفاع عن الإيمان.",
+      "feast": {
+        "month": "أبيب",
+        "day": 26,
+        "label": "26 أبيب",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/11_26.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد بالإسكندرية وتعلم في مدرستها اللاهوتية، وتتلمذ على يدي القديس أثناسيوس الرسولي.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_723.html",
+                "heading": "القديس تيموثاوس الأول البابا الثاني والعشرون",
+                "snippet": "ولد بالإسكندرية، وتعلم في مدرستها اللاهوتية، متتلمذًا على يدي القديس أثناسيوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكهنوتية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "سامه البابا أثناسيوس كاهنًا ليخدم شعب الإسكندرية، ورافق معلمه في عدد من رحلاته الكنسية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_723.html",
+                "heading": "خدمته الكهنوتية",
+                "snippet": "سامه كاهنًا ليخدم شعب الإسكندرية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا بطرس الثاني وقع الاختيار على تيموثاوس سنة 379م ليكون البطريرك الثاني والعشرين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-022-Pope-Timothy-I_.html",
+                "heading": "البابا تيموثاوس الأول",
+                "snippet": "تولى الكرسي المرقسي في 17 برمهات سنة 379م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "شارك في مجمع القسطنطينية سنة 381م، ودافع عن لاهوت الروح القدس في مواجهة تعليم مقدونيوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_723.html",
+                "heading": "البابا تيموثاوس الأول",
+                "snippet": "حضر المجمع المسكوني الثاني بالقسطنطينية عام 381م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تنيح البابا تيموثاوس الأول في 26 أبيب سنة 385م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-022-Pope-Timothy-I_.html",
+                "heading": "البابا تيموثاوس الأول",
+                "snippet": "تاريخ النياحة 26 أبيب سنة 385م."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس تيموثاوس الأول البابا الثاني والعشرون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_723.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا تيموثاوس الأول – البطريرك رقم 22",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-022-Pope-Timothy-I_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 26 أبيب",
+          "url": "https://www.copticchurch.net/synaxarium/11_26.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
