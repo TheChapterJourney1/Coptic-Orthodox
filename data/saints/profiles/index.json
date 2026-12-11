@@ -18826,6 +18826,777 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "1-11-1-11-tout-the-martyrdom-of-saint-basilides-wasilides",
+      "id": "basilides_the_minister",
+      "name": "الشهيد واسيليدس الوزير",
+      "aliases": [
+        "باسيليدس الوزير",
+        "واسيليدس الأنطاكي"
+      ],
+      "category": "شهيد | وزير",
+      "summary": "وزير ومدبر لمملكة الروم، تمسك بالإيمان المسيحي مع أبنائه وأقاربه في زمن الاضطهاد.",
+      "highlights": [
+        "كان وزيرًا ومدبرًا لمملكة الروم.",
+        "كان له ولدان أوساويوس ومقاريوس.",
+        "تحتفل الكنيسة بتذكار استشهاده في 11 توت."
+      ],
+      "intro": "تعرض السيرة واسيليدس الوزير بوصفه رجل دولة اختار الإيمان بالمسيح، مع تجنب التفاصيل الوصفية القاسية.",
+      "feast": {
+        "month": "توت",
+        "day": 11,
+        "label": "11 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_11.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "المكانة والنشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان واسيليدس وزيرًا ومدبرًا لمملكة الروم، وكان له ولدان هما أوساويوس ومقاريوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1899.html",
+                "heading": "الشهيد واسيليدس الوزير",
+                "snippet": "كان وزيرًا ومدبرًا لمملكة الروم وكان له ولدان أوساويوس ومقاريوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه أعلن رغبته في بذل حياته من أجل اسم المسيح، فتبعه عدد من جنوده وخدامه في الاعتراف بالإيمان.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1899.html",
+                "heading": "اضطهاد الأسرة الملوكية",
+                "snippet": "عرفهم أنه يريد أن يبذل نفسه من أجل اسم المسيح."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "نُفي إلى مصر مع مجموعة من أقاربه، ونال إكليل الشهادة بعد ثباته على إيمانه بحسب الرواية السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/11-Toot-1-Wasilides.html",
+                "heading": "استشهاد واسيليدس الوزير",
+                "snippet": "أرسل كل واحد منهم إلى إقليم في مصر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "العائلة والرفقاء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يرتبط تذكار واسيليدس بأبنائه أوساويوس ومقاريوس وبأبادير وإيرائي وغيرهم من الشهداء المذكورين في السنكسار.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1899.html",
+                "heading": "الشهيد واسيليدس الوزير",
+                "snippet": "مع أبادير وإيرائي أخته وأوساويوس ومقاريوس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد واسيليدس الوزير في 11 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_11.html?lang=ar",
+                "heading": "السنكسار – 11 توت",
+                "snippet": "استشهاد القديس واسيليدس الوزير."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد واسيليدس الوزير",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1899.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد واسيليدس الوزير – 11 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/11-Toot-1-Wasilides.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 11 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_11.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-10-2-10-tout-ar-2",
+      "id": "john_the_egyptian_martyr",
+      "name": "الشهيد يوأنس المصري وزملاؤه",
+      "aliases": [
+        "يوحنا المصري وزملاؤه",
+        "القديس يوأنس المصري"
+      ],
+      "category": "شهداء",
+      "summary": "شهيد يذكره السنكسار مع رفقائه في 10 توت، ويحفظ تذكارهم دون تفاصيل مستقلة عن كل واحد.",
+      "highlights": [
+        "يحفظ السنكسار تذكار يوأنس المصري وزملائه.",
+        "يوافق التذكار 10 توت.",
+        "المصادر المختصرة لا تقدم سيرًا مستقلة للرفقاء."
+      ],
+      "intro": "يحفظ الملف التذكار الجماعي كما ورد في السنكسار، دون إضافة تفاصيل غير مسندة.",
+      "feast": {
+        "month": "توت",
+        "day": 10,
+        "label": "10 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_10.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "التذكار السنكساري",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس يوأنس المصري وزملائه في 10 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/10-Toot.html",
+                "heading": "10 توت",
+                "snippet": "استشهاد القديس يؤانس المصري وزملائه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الرفقاء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار اسم يوأنس المصري مع رفقائه، دون سرد أسماء جميعهم في المصدر المختصر.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_10.html?lang=ar",
+                "heading": "السنكسار – 10 توت",
+                "snippet": "يوأنس المصري وزملائه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا تتوفر في النص المختصر تفاصيل كافية عن نشأة كل واحد أو خدمته؛ لذلك لا نضيف سيرة منفصلة لكل رفيق.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/10-Toot.html",
+                "heading": "10 توت",
+                "snippet": "تذكار استشهاد يوأنس المصري وزملائه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكارهم في اليوم العاشر من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_10.html?lang=ar",
+                "heading": "السنكسار – 10 توت",
+                "snippet": "استشهاد يوأنس المصري وزملائه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار يوأنس المصري وزملائه في 10 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/10-Toot.html",
+                "heading": "10 توت",
+                "snippet": "استشهاد القديس يوأنس المصري وزملائه."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "10 توت – استشهاد يوأنس المصري وزملائه",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/10-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 10 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_10.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-22-2-22-tout-the-martyrdom-of-st-julius-of-aqfahs-el-akfehasi-t",
+      "id": "julius_of_aqfahs",
+      "name": "الشهيد يوليوس الأقفهصي كاتب سير الشهداء",
+      "aliases": [
+        "يوليوس الأقفهصي",
+        "يوليوس كاتب سير الشهداء"
+      ],
+      "category": "شهيد | كاتب سير الشهداء",
+      "summary": "قديس من أقفهص في القرن الثالث، اهتم بتسجيل سير الشهداء وتكفين أجسادهم وإرسالها إلى بلادهم.",
+      "highlights": [
+        "ولد في أقفهص في القرن الثالث.",
+        "استخدم ثلاثمائة خادم لنسخ سير الشهداء.",
+        "خدم الشهداء وأسرهم ثم نال إكليل الشهادة."
+      ],
+      "intro": "تعرض السيرة يوليوس الأقفهصي بوصفه خادمًا للشهداء وكاتبًا لسيرهم، مع الاقتصار على ما تؤكده المصادر.",
+      "feast": {
+        "month": "توت",
+        "day": 22,
+        "label": "22 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_22.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "ولد يوليوس في مدينة أقفهص في القرن الثالث، وكان غنيًا واسع النفوذ لدى السلطات الرومانية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2081.html",
+                "heading": "الشهيد يوليوس الأقفهصي",
+                "snippet": "ولد القديس يوليوس في مدينة أقفهص في القرن الثالث للميلاد."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تسجيل سير الشهداء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "استخدم ثلاثمائة خادم يجيدون القراءة والكتابة لنسخ سير الشهداء، ثم إرسالها إلى بلادهم لتصل أخبارهم إلى المؤمنين.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2081.html",
+                "heading": "اهتمامه بتسجيل سير الشهداء",
+                "snippet": "كان يوليوس يقتني ثلاثمائة خادم يستطيعون القراءة والكتابة استخدمهم في نسخ سير الشهداء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الشهداء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان يخدم الشهداء بنفسه ويهتم بتكفينهم وإرسال أجسادهم إلى بلادهم، بحسب السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/22-Toot-2-Yolios-Akfahs.html",
+                "heading": "22 توت",
+                "snippet": "أقامه السيد المسيح للاهتمام بأجساد الشهداء القديسين وتكفينهم وإرسالهم إلى بلادهم."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الشهادة",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "بعد خدمته للشهداء نال يوليوس إكليل الشهادة مع ابنه تادرس وخدامه بحسب الرواية السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2081.html",
+                "heading": "الشهيد يوليوس الأقفهصي",
+                "snippet": "استشهد هو وابنه تادرس وخدامه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد يوليوس الأقفهصي في 22 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_22.html?lang=ar",
+                "heading": "السنكسار – 22 توت",
+                "snippet": "استشهاد القديس يوليوس الأقفهصي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد يوليوس الأقفهصي",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_2081.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "استشهاد يوليوس الأقفهصي – 22 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/22-Toot-2-Yolios-Akfahs.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 22 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_22.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-27-1-27-tout-the-martyrdom-of-st-eustathius-and-his-two-sons",
+      "id": "eustathius_family_tout",
+      "name": "الشهيد اسطاثيوس وزوجته وولديه",
+      "aliases": [
+        "أوستاثيوس وأسرته",
+        "القديس اسطاثيوس وأولاده"
+      ],
+      "category": "شهداء",
+      "summary": "أسرة مسيحية يذكرها السنكسار في 27 توت، وقد تمسكت بالإيمان معًا في زمن الاضطهاد.",
+      "highlights": [
+        "يحفظ السنكسار تذكار اسطاثيوس وزوجته وولديه.",
+        "يرتبط تذكارهم بيوم 27 توت.",
+        "المصدر المختصر لا يقدم تفاصيل مستقلة عن كل فرد."
+      ],
+      "intro": "يحفظ الملف التذكار العائلي كما ورد في السنكسار، دون إضافة تفاصيل غير موثقة.",
+      "feast": {
+        "month": "توت",
+        "day": 27,
+        "label": "27 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_27.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "التذكار العائلي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار استشهاد القديس اسطاثيوس وزوجته وولديه في 27 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/27-Toot.html",
+                "heading": "27 توت",
+                "snippet": "استشهاد القديس اسطاثيوس وولديه وزوجته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات المشترك",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ التذكار شهادة الأسرة معًا، ولا يسرد المصدر المختصر سيرة منفصلة لكل فرد.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_27.html?lang=ar",
+                "heading": "السنكسار – 27 توت",
+                "snippet": "اسطاثيوس وولديه وزوجته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "لا نضيف أسماء أو تفاصيل عن النشأة أو ظروف الشهادة غير الموجودة في النص المختصر.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/27-Toot.html",
+                "heading": "27 توت",
+                "snippet": "تذكار الأسرة الشهيدة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يضع السنكسار تذكار الأسرة في اليوم السابع والعشرين من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_27.html?lang=ar",
+                "heading": "السنكسار – 27 توت",
+                "snippet": "استشهاد اسطاثيوس وأسرته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد اسطاثيوس وزوجته وولديه في 27 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/27-Toot.html",
+                "heading": "27 توت",
+                "snippet": "استشهاد القديس اسطاثيوس وولديه وزوجته."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "27 توت – استشهاد اسطاثيوس وأسرته",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/27-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 27 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_27.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-28-1-28-tout-the-martyrdom-of-saints-abadir-apater-and-eraee-he",
+      "id": "abadir_and_eraee",
+      "name": "الشهيدان أبادير وإيرائي أخته",
+      "aliases": [
+        "أبادير وإيريني",
+        "الشهيد أبادير وأخته"
+      ],
+      "category": "شهيدان",
+      "summary": "أخوان من أسرة واسيليدس الوزير، استشهدا في مصر بعد اعترافهما بالمسيح في زمن الاضطهاد.",
+      "highlights": [
+        "كان أبادير قائدًا في الجيش الروماني.",
+        "رأى هو وأخته إيرائي رؤيا تدعوهما إلى الذهاب إلى مصر.",
+        "يحفظ السنكسار تذكار شهادتهما في 28 توت."
+      ],
+      "intro": "تعرض السيرة أبادير وإيرائي أخته كما وردت في السنكسار، دون نقل التفاصيل القاسية.",
+      "feast": {
+        "month": "توت",
+        "day": 28,
+        "label": "28 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_28.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والأسرة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "كان أبادير وإيرائي ابني أخت واسيليدس الوزير الأنطاكي، وكان أبادير قائدًا في جيش دقلديانوس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_4.html",
+                "heading": "الشهيد أبادير وإيرائي أخته",
+                "snippet": "هما ابنا أخت باسيليوس الوزير الأنطاكي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدعوة إلى مصر",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر الرواية أن المسيح ظهر لأبادير وأخته في رؤيا وطلب منهما الذهاب إلى مصر لنوال إكليل الشهادة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_4.html",
+                "heading": "نشأتهما",
+                "snippet": "ظهر له السيد المسيح في رؤيا بالليل وطلب منه أن يذهب مع أخته إيرائي إلى مصر."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الاعتراف بالإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "وصلا إلى مصر واعترفا بالمسيح أمام الوالي أريانوس بحسب الرواية السنكسارية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/28-Toot.html",
+                "heading": "28 توت",
+                "snippet": "اعترفا بالمسيح أمام أريانوس الوالي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أبادير وإيرائي أخته في 28 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_28.html?lang=ar",
+                "heading": "السنكسار – 28 توت",
+                "snippet": "استشهاد القديسين أبادير وإيرائي أخته."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الشخصيات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذه الشخصيتان من عائلة واسيليدس الوزير، وليستا القديسين أبادير وإيرائي في أي تذكار آخر يحمل الاسم نفسه دون دليل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_4.html",
+                "heading": "الشهيد أبادير وإيرائي أخته",
+                "snippet": "ابنا أخت باسيليوس الوزير الأنطاكي."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "الشهيد أبادير وإيرائي أخته",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_4.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "28 توت – استشهاد أبادير وإيرائي",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/28-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 28 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_28.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-29-2-29-tout-the-martyrdom-of-st-arbsima-repsima-the-virgin-and",
+      "id": "arbsima_and_companions",
+      "name": "الشهيدة أربسيما العذراء ومن معها",
+      "aliases": [
+        "أربسيما العذراء",
+        "ريبسيما وأخواتها"
+      ],
+      "category": "شهيدات",
+      "summary": "شهيدة أرمنية عذراء ارتبط تذكارها بمجموعة من العذارى اللواتي تمسكن بالإيمان في زمن دقلديانوس.",
+      "highlights": [
+        "انتقلت مع رفيقاتها من رومية إلى أرمينيا بحسب التقليد.",
+        "تمسكت بالعفة والإيمان المسيحي.",
+        "يحفظ السنكسار تذكارها في 29 توت."
+      ],
+      "intro": "تعرض السيرة أربسيما ورفيقاتها كما وردت في السنكسار، مع تجنب التفاصيل الوصفية القاسية.",
+      "feast": {
+        "month": "توت",
+        "day": 29,
+        "label": "29 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar#2"
+      },
+      "sections": [
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الرواية أن أربسيما كانت عذراء تعيش في دير مع مجموعة من العذارى في نواحي رومية.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/29-Toot-2-Arbesima.html",
+                "heading": "استشهاد أربسيما العذراء",
+                "snippet": "وجدوا هذه القديسة أربسيما في دير للعذارى."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الانتقال إلى أرمينيا",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تركت أربسيما ورفيقاتها موضعهن وانتقلن إلى أرمينيا بحسب الرواية السنكسارية، وعشن في بساطة واعتماد على الله.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/29-Toot-2-Arbesima.html",
+                "heading": "استشهاد أربسيما العذراء",
+                "snippet": "أتين إلى بلاد أرمينية وأقمن في أحد البساتين."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات والشهادة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تمسكت أربسيما ورفيقاتها بإيمانهن وعفتهن، ونلن إكليل الشهادة في زمن دقلديانوس بحسب التقليد.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+                "heading": "السنكسار – 29 توت",
+                "snippet": "استشهاد أربسيما العذراء ومن معها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود الرواية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعض تفاصيل الرواية القديمة تتضمن وصفًا قاسيًا للاستشهاد، لذلك يكتفي الملف بخلاصة الشهادة والثبات دون إعادة تلك التفاصيل.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/29-Toot-2-Arbesima.html",
+                "heading": "29 توت",
+                "snippet": "تذكار أربسيما العذراء ورفيقاتها."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد أربسيما العذراء ومن معها في 29 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+                "heading": "السنكسار – 29 توت",
+                "snippet": "استشهاد القديسة أربسيما العذراء ومن معها."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "استشهاد أربسيما العذراء ومن معها – 29 توت",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Saints-Feasts/01-Toot/29-Toot-2-Arbesima.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "1-29-3-29-tout-ar-3",
+      "id": "febronia_martyr",
+      "name": "الشهيدة فيبرونيا",
+      "aliases": [
+        "فيرونيا الشهيدة",
+        "فيبرونيا العذراء"
+      ],
+      "category": "شهيدة",
+      "summary": "شهيدة تذكرها الكنيسة في 29 توت، ويحفظ السنكسار تذكارها ضمن شهداء اليوم.",
+      "highlights": [
+        "يحفظ السنكسار تذكارها في 29 توت.",
+        "تختلف عن القديسة فيرونيا المذكورة في 4 توت.",
+        "المصادر المختصرة لا تقدم سيرة مفصلة."
+      ],
+      "intro": "يحفظ الملف تذكار فيبرونيا كما ورد في 29 توت، مع تمييزها عن فيرونيا المذكورة في 4 توت.",
+      "feast": {
+        "month": "توت",
+        "day": 29,
+        "label": "29 توت",
+        "eventType": "استشهاد",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar#3"
+      },
+      "sections": [
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يذكر السنكسار تذكار استشهاد القديسة فيبرونيا في 29 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/29-Toot.html",
+                "heading": "29 توت",
+                "snippet": "استشهاد القديسة فيبرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "تمييز الاسم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "هذه الشهيدة فيبرونيا المذكورة في 29 توت، وليست القديسة فيرونيا التي لها تذكار في 4 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+                "heading": "السنكسار – 29 توت",
+                "snippet": "فيبرونيا في 29 توت."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حدود المعلومات",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "المصدر المختصر لا يقدم تفاصيل كافية عن نشأتها أو خدمتها؛ لذلك لا نضيف أحداثًا غير موثقة.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/29-Toot.html",
+                "heading": "29 توت",
+                "snippet": "تذكار فيبرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التقويم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "يحفظ السنكسار تذكار فيبرونيا في اليوم التاسع والعشرين من شهر توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+                "heading": "السنكسار – 29 توت",
+                "snippet": "استشهاد القديسة فيبرونيا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار الكنسي",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار استشهاد فيبرونيا في 29 توت.",
+              "evidence": {
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/29-Toot.html",
+                "heading": "29 توت",
+                "snippet": "استشهاد القديسة فيبرونيا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "29 توت – استشهاد فيبرونيا",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/29-Toot.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 29 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_29.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
