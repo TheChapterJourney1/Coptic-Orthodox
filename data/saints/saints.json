@@ -940,69 +940,107 @@
         ]
       },
       "detail": {
-        "title": "بابا الصلاة",
-        "intro": "تقدم السيرة المنشورة البابا كيرلس السادس بوصفه راهبًا متوحدًا صار بابا الإسكندرية، وتوثق محطات من خدمته البابوية.",
+        "title": "البابا كيرلس السادس",
+        "intro": "تتناول السيرة حياة عازر من نشأته ورهبنته إلى رئاسته لدير الأنبا صموئيل ثم جلوسه على كرسي الإسكندرية وخدمته.",
         "sections": [
           {
-            "title": "النشأة والرهبنة",
+            "title": "النشأة",
             "blocks": [
               {
                 "kind": "fact",
-                "text": "تذكر السيرة أن اسمه قبل الرهبنة كان عازر، وأنه وُلد في 2 أغسطس 1902م، ثم دخل دير البراموس سنة 1927م واتخذ اسم الراهب مينا.",
+                "text": "وُلد عازر سنة 1902م في أسرة تقية، وأتم دراسته وعمل في شركة ملاحة قبل أن يقرر دخول الرهبنة.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
-                  "snippet": "وُلد الطفل عازر في 2 أغسطس سنة 1902 م."
+                  "snippet": "وُلد الطفل عازر في 2 أغسطس سنة 1902 م.",
+                  "heading": "نشأته"
                 }
               }
             ]
           },
           {
-            "title": "البابوية",
+            "title": "الرهبنة",
             "blocks": [
               {
                 "kind": "fact",
-                "text": "اختير القمص مينا المتوحد بالقرعة الهيكلية في أبريل 1959م، وتمت سيامته بابا للإسكندرية في 10 مايو 1959م.",
+                "text": "دخل دير البراموس سنة 1927م، ورُسم راهبًا سنة 1928م باسم مينا.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
-                  "snippet": "وفي يوم الأحد 10 مايو تمت مراسيم السيامة"
+                  "snippet": "دخل دير البراموس بتوصية من المطران",
+                  "heading": "رهبنته"
                 }
               }
             ]
           },
           {
-            "title": "خدمة الكنيسة",
+            "title": "الخدمة الكهنوتية",
             "blocks": [
               {
                 "kind": "fact",
-                "text": "تذكر السيرة أن رفات القديس مار مرقس الرسول عادت إلى مصر في 23 يونيو 1986م خلال حبريته.",
+                "text": "رُسم قسًا سنة 1931م، وواصل الصلوات اليومية واهتم بقراءة سير الآباء وكتاباتهم.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
-                  "snippet": "استرجاع رفات كاروز الديار المصرية القديس مار مرقس الرسول يوم 23 يونيو سنة 1986 م."
+                  "snippet": "رُسِم قسًا الأحد 18 يوليو 1931 م.",
+                  "heading": "سيامته قسًا"
                 }
               }
             ]
           },
           {
-            "title": "النياحة",
+            "title": "حياة الوحدة",
             "blocks": [
               {
                 "kind": "fact",
-                "text": "تذكر السيرة نياحته في 9 مارس 1971م.",
+                "text": "بعد سنوات من الرهبنة انتقل إلى حياة الوحدة في مغارة، ثم أقام في طاحونة بمصر القديمة للصلاة.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
-                  "snippet": "في 9 مارس سنة 1971 م."
+                  "snippet": "غادر الدير إلى مغارة للتوحد",
+                  "heading": "حياة الوحدة"
+                }
+              }
+            ]
+          },
+          {
+            "title": "رئاسة الدير والبابوية",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تولى رئاسة دير الأنبا صموئيل، ثم اختير بابا للإسكندرية سنة 1959م، وفتح أبوابه لخدمة الشعب.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "أصبح القس مينا المتوحد رئيسًا لدير الأنبا صموئيل القلموني",
+                  "heading": "رئيس دير الأنبا صموئيل المعترف"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الخدمة الكنسية والنياحة",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة اهتمامه بتعمير الأديرة والكنائس واسترجاع رفات مارمرقس، ثم نياحته في 9 مارس 1971م.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                  "snippet": "في 9 مارس سنة 1971 م.",
+                  "heading": "نياحته"
                 }
               }
             ]
@@ -1011,17 +1049,37 @@
         "sources": [
           {
             "id": "r1",
-            "title": "البابا كيرلس السادس البابا المائة والسادس عشر",
-            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+            "title": [
+              "الصورة المنشورة مع عبارة used with permission لا توضح نطاق إعادة الاستخدام خارج موقع الأنبا تكلا."
+            ],
+            "url": [
+              {
+                "id": "r1",
+                "title": "القديس كيرلس السادس البابا المائة والسادس عشر",
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+                "site": "st-takla.org"
+              }
+            ],
             "site": "st-takla.org"
           }
         ]
       },
       "conflicts": [],
       "unverified": [
-        "لم يُدرج تذكار قبطي محدد؛ تاريخ 9 مارس المذكور هو تاريخ النياحة الميلادي كما ورد بالمصدر."
+        "لم يُدرج تذكار قبطي محدد؛ تاريخ 9 مارس المذكور هو تاريخ النياحة الميلادي كما ورد بالمصدر.",
+        null
       ],
-      "imageCandidates": []
+      "imageCandidates": [
+        {
+          "sourcePageUrl": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1497.html",
+          "imageDescription": "His Holiness Pope Cyril VI, Coptic Pope 116",
+          "attributionText": "used with permission - by Mina Anton",
+          "permissionText": "used with permission - by Mina Anton",
+          "attributionTextArabic": "قداسة البابا المعظم الأنبا كيرلس السادس، البابا القبطي رقم 116، موضوعة بإذن - رسم الفنان مينا أنطون",
+          "reusePermissionConfirmed": false,
+          "note": "الصفحة تذكر الإذن لموقع الأنبا تكلا، ولا تحدد ترخيص إعادة الاستخدام خارج الموقع."
+        }
+      ]
     },
     {
       "index": {
@@ -1154,52 +1212,106 @@
             "r1"
           ]
         },
-        "intro": "تقدم السيرة الكنسية القديسة دميانة مثالًا للثبات في الإيمان والحياة النسكية، وتربطها بمجموعة الأربعين عذراء الشهيدات.",
+        "intro": "تقدم السيرة دميانة بوصفها عذراء كرست حياتها للعبادة، وشجعت والدها على الرجوع إلى الإيمان، ثم استشهدت مع العذارى.",
         "sections": [
           {
-            "title": "النشأة والحياة النسكية",
+            "title": "النشأة",
             "blocks": [
               {
-                "kind": "tradition",
-                "text": "تذكر السيرة أنها وُلدت في أواخر القرن الثالث لأبوين مسيحيين، وأن أربعين عذراء اجتمعن حولها في حياة نسكية.",
+                "kind": "fact",
+                "text": "وُلدت دميانة من أبوين مسيحيين تقيين في أواخر القرن الثالث، وكان والدها واليًا على البرلس والزعفران.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
-                  "snippet": "وُلدت من أبوين مسيحيين تقيين في أواخر القرن الثالث"
+                  "snippet": "وُلدت من أبوين مسيحيين تقيين في أواخر القرن الثالث",
+                  "heading": "نشأتها"
                 }
               }
             ]
           },
           {
-            "title": "الثبات في الإيمان",
+            "title": "التكريس والبتولية",
             "blocks": [
               {
-                "kind": "tradition",
-                "text": "بحسب الرواية الكنسية، واجهت دميانة الاضطهاد وتمسكت بإيمانها بالمسيح مع العذارى اللواتي عشن معها.",
+                "kind": "fact",
+                "text": "تذكر السيرة أنها أعلنت رغبتها في حياة البتولية وهي في الثامنة عشرة، وطلبت مكانًا تنفرد فيه للعبادة.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
-                  "snippet": "أنا ومن معي مستعدات أن نموت من أجل اسمه"
+                  "snippet": "في سن الثامنة عشر كشفت عن عزمها على حياة البتولية",
+                  "heading": "بناء قصر لها"
                 }
               }
             ]
           },
           {
-            "title": "الاستشهاد والتذكار",
+            "title": "جماعة العذارى",
             "blocks": [
               {
                 "kind": "tradition",
-                "text": "تختم السيرة روايتها باستشهاد دميانة والعذارى معها، وتحدد التذكار في 13 طوبة.",
+                "text": "عاشت دميانة مع أربعين عذراء نذرن البتولية، واشتركن في الصلاة والتسبيح والحياة النسكية.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
-                  "snippet": "وكان ذلك في 13 طوبة"
+                  "snippet": "اجتمع حولها أربعون من العذارى اللواتي نذرن البتولية",
+                  "heading": "بناء قصر لها"
+                }
+              }
+            ]
+          },
+          {
+            "title": "مساندة والدها",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "عندما علمت أن والدها ضعف أمام الاضطهاد، واجهته ونصحته بالرجوع إلى الإيمان، وتذكر السيرة أنه عاد واعترف بالمسيح.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "ضعف أبوها مرقس وبخر للأوثان",
+                  "heading": "سقوط والدها"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاعتراف والثبات",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "رفضت دميانة دعوة الوالي إلى ترك إيمانها، وأعلنت تمسكها بالمسيح هي والعذارى اللواتي معها.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وأنا ومن معي مستعدات أن نموت من أجل اسمه",
+                  "heading": "شركة آلام مع المسيح"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أن دميانة والعذارى نلن إكليل الشهادة في 13 طوبة، وأن جسدها بقي في كنيستها.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                  "snippet": "وكان ذلك في 13 طوبة",
+                  "heading": "شركة آلام مع المسيح"
                 }
               }
             ]
@@ -1208,17 +1320,37 @@
         "sources": [
           {
             "id": "r1",
-            "title": "الشهيدة دميانة والأربعون عذراء الشهيدات",
-            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+            "title": [
+              "نص الإذن المنشور مع صورة التلوين يذكر أنها موضوعة بإذن لموقع الأنبا تكلا، لكنه لا يحدد نطاق إعادة الاستخدام خارج الموقع."
+            ],
+            "url": [
+              {
+                "id": "r1",
+                "title": "الشهيدة دميانة والأربعون عذراء الشهيدات",
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+                "site": "st-takla.org"
+              }
+            ],
             "site": "st-takla.org"
           }
         ]
       },
       "conflicts": [],
       "unverified": [
-        "التفاصيل السردية الدقيقة عن أحداث الاستشهاد لم تُنقل؛ اكتُفي بالملخص العام حتى تتوفر مقارنة مع مصدر كنسي آخر."
+        "التفاصيل السردية الدقيقة عن أحداث الاستشهاد لم تُنقل؛ اكتُفي بالملخص العام حتى تتوفر مقارنة مع مصدر كنسي آخر.",
+        null
       ],
-      "imageCandidates": []
+      "imageCandidates": [
+        {
+          "sourcePageUrl": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_905.html",
+          "imageDescription": "Coloring picture of Saint Demiana and the 40 Virgins - Courtesy of Encyclopedia of the Saints' Colouring Images",
+          "attributionText": "Courtesy of \"Encyclopedia of the Saints' Colouring Images\"",
+          "permissionText": "موضوعة بإذن: موسوعة صور القديسين للتلوين.",
+          "attributionTextArabic": "صورة تلوين للقديسة الشهيدة دميانة والأربعين عذراء اللواتي استشهدن معها - موضوعة بإذن: موسوعة صور القديسين للتلوين.",
+          "reusePermissionConfirmed": false,
+          "note": "النص يذكر إذن وضع الصورة في موقع الأنبا تكلا ولا يوضح نطاق إعادة استخدامها خارجه."
+        }
+      ]
     },
     {
       "index": {
@@ -1237,21 +1369,107 @@
         ]
       },
       "detail": {
-        "title": "الراهب الشهيد",
-        "intro": "تخصص صفحة السيرة أقسامًا لنشأته وإيمانه ورهبنته وجهاده واستشهاده، دون الحاجة إلى إعادة سرد تفاصيل غير موثقة هنا.",
+        "title": "القديس الأنبا موسى الأسود",
+        "intro": "تسرد السيرة انتقال موسى من حياة بعيدة عن الإيمان إلى التوبة والرهبنة والكهنوت، ثم استشهاده في الإسقيط.",
         "sections": [
           {
-            "title": "مسيرة الإيمان والرهبنة",
+            "title": "النشأة",
             "blocks": [
               {
                 "kind": "tradition",
-                "text": "تعرض السيرة مراحل إيمانه بالمسيح ورهبنته ثم استشهاده ضمن سير قديسي الكنيسة القبطية.",
+                "text": "تذكر السيرة أن تفاصيل حياته قبل التوبة قليلة، وأنه عاش حياة مضطربة قبل توجهه إلى البرية.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
-                  "snippet": "القديس الشهيد الأنبا موسى الأسود"
+                  "snippet": "نكاد لا نعرف شيئًا عن ماضيه قبل توبته",
+                  "heading": "نشأته"
+                }
+              }
+            ]
+          },
+          {
+            "title": "طلب معرفة الله",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة أنه طلب أن يعرف الإله الحقيقي، فُوجّه إلى رهبان برية شيهيت وذهب إلى الأنبا إيسيذوروس.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "يرشده أن يذهب إلى هذه البرية ليلتقي برهبان",
+                  "heading": "إيمانه بالسيد المسيح"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التوبة والمعمودية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "اعترف بخطاياه أمام مرشده، ثم اصطحبه إلى الأنبا مقاريوس الذي علمه ومنحه نعمة العماد.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "ثم منحه نعمة العماد",
+                  "heading": "إيمانه بالسيد المسيح"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الحياة الرهبانية والجهاد",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "بعد قبوله الرهبنة عاش في قلاية منفردة، وجاهد في الصلاة والنسك، وكان مرشده يوجهه إلى الاتضاع والاعتدال.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "عاش فيها مثابرًا على الجهاد الروحي",
+                  "heading": "جهاده"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الخدمة والكهنوت",
+            "blocks": [
+              {
+                "kind": "fact",
+                "text": "تذكر السيرة أن موسى رُسم قسًا بالإسكندرية، وأنه صار أبًا ومرشدًا لجماعة من الرهبان.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "تمت رسامته قسًا بمدينة الإسكندرية",
+                  "heading": "رسالته قسًا"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الاستشهاد",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنه أكمل جهاده في 24 بؤونة سنة 408م ونال إكليل الشهادة، وتصفه بأنه أول شهيد في الإسقيط.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                  "snippet": "أكمل الأنبا موسى سعيه وجهاده",
+                  "heading": "استشهاده"
                 }
               }
             ]
@@ -1260,15 +1478,24 @@
         "sources": [
           {
             "id": "r1",
-            "title": "الشهيد الأنبا موسى الأسود",
-            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+            "title": [
+              "لم أجد في الصفحة المفتوحة نص إذن صريحًا لإعادة استخدام صور موسى الأسود؛ لم أدرج مرشح صورة."
+            ],
+            "url": [
+              {
+                "id": "r1",
+                "title": "الشهيد الأنبا موسى الأسود",
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+                "site": "st-takla.org"
+              }
+            ],
             "site": "st-takla.org"
           }
         ]
       },
       "conflicts": [],
       "unverified": [
-        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+        null
       ],
       "imageCandidates": []
     },
@@ -2171,21 +2398,107 @@
         ]
       },
       "detail": {
-        "title": "مريم المصرية",
-        "intro": "تعرض السيرة روايتها عن انتقالها من حياة سابقة إلى التوبة ثم حياة النسك والوحدة.",
+        "title": "القديسة مريم المصرية السائحة",
+        "intro": "تقدم السيرة مريم المصرية من رواية لقائها بالأنبا زوسيما إلى توبتها وحياتها في البرية وتناولها من الأسرار ونياحتها.",
         "sections": [
           {
-            "title": "الأصل والتوبة",
+            "title": "الإطار التاريخي",
             "blocks": [
               {
                 "kind": "tradition",
-                "text": "تذكر السيرة على لسانها أنها مصرية من الإسكندرية.",
+                "text": "تضع السيرة حياتها في القرن الرابع الميلادي، وتذكر أن الأنبا زوسيما هو الراهب الذي حفظ روايتها.",
                 "refs": [
                   "r1"
                 ],
                 "evidence": {
                   "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
-                  "snippet": "قالت أنها مصرية من الإسكندرية"
+                  "snippet": "عاشت في القرن الرابع الميلادي",
+                  "heading": "زوسيما في دير قرب نهر الأردن"
+                }
+              }
+            ]
+          },
+          {
+            "title": "لقاؤها بالأنبا زوسيما",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تروي السيرة أن زوسيما التقى بها في البرية قرب نهر الأردن، وطلبت منه أن يسترها ويباركها.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "ترك لها رداءك لتستتر به وأعطها بركتك",
+                  "heading": "رؤيته مريم المصرية"
+                }
+              }
+            ]
+          },
+          {
+            "title": "رواية حياتها",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "قالت لزوسيما إنها مصرية من الإسكندرية، وروت له انتقالها إلى أورشليم ثم ما قادها إلى التوبة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "قالت أنها مصرية من الإسكندرية",
+                  "heading": "القديسة تروي قصتها"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التوبة والاعتزال",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر السيرة أنها طلبت شفاعة العذراء ووعدت بترك حياتها السابقة، ثم عبرت الأردن واتجهت إلى البرية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "طلبت شفاعة العذراء من كل قلبها",
+                  "heading": "القديسة تروي قصتها"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الحياة في البرية",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تذكر روايتها أنها قضت سنوات طويلة في البرية، وعاشت على ما توفر لها، وكانت تصلي وتتلو المزامير.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "وكانت قد أمضت به 45 سنة",
+                  "heading": "محاربتها"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التناول والنياحة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "طلبت من زوسيما أن يحضر إليها الأسرار المقدسة، ثم تذكر السيرة أنه وجدها قد تنيحت في العام التالي.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                  "snippet": "تنيحت بالليل بعد تناولها من الأسرار المقدسة",
+                  "heading": "نياحتها"
                 }
               }
             ]
@@ -2194,15 +2507,24 @@
         "sources": [
           {
             "id": "r1",
-            "title": "القديسة مريم المصرية",
-            "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+            "title": [
+              "لم أجد في الصفحة المفتوحة نص إذن صريحًا لإعادة استخدام صورة مريم المصرية؛ لم أدرج مرشح صورة."
+            ],
+            "url": [
+              {
+                "id": "r1",
+                "title": "القديسة مريم المصرية",
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1678.html",
+                "site": "st-takla.org"
+              }
+            ],
             "site": "st-takla.org"
           }
         ]
       },
       "conflicts": [],
       "unverified": [
-        "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+        null
       ],
       "imageCandidates": []
     },
@@ -3334,6 +3656,185 @@
       "conflicts": [],
       "unverified": [
         "لم تُضف تواريخ أو تفاصيل أخرى غير لازمة؛ السجل يقتصر على المعلومات المسندة في المصدر المذكور."
+      ],
+      "imageCandidates": []
+    },
+    {
+      "index": {
+        "id": "david_the_prophet",
+        "name": "القديس داود النبي والملك",
+        "aka": [
+          "داود بن يسى",
+          "النبي داود"
+        ],
+        "category": "نبي | ملك",
+        "blurb": "نبي وملك من بيت لحم، وتربط السيرة الكنسية اسمه بالمزامير وبفضائل الاتضاع والعدل.",
+        "highlights": [
+          "من سبط يهوذا وبيت لحم",
+          "اختاره صموئيل ومسحه ملكًا",
+          "ينسب إليه سفر المزامير في التقليد الكنسي"
+        ]
+      },
+      "detail": {
+        "title": "داود النبي والملك",
+        "intro": "يجمع هذا السجل بين نص السنكسار القبطي وفصول كتاب داود النبي والملك للأنبا بيشوي، مع الاقتصار على ما ورد في الصفحات المفتوحة.",
+        "sections": [
+          {
+            "title": "النشأة",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "يذكر السنكسار أن داود بن يسى كان من سبط يهوذا ومن بيت لحم، وأنه صار ثاني ملوك بني إسرائيل.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                  "snippet": "وكان من سبط يهوذا من بيت لحم",
+                  "heading": "نياحة داود النبى والملك"
+                }
+              }
+            ]
+          },
+          {
+            "title": "المسح ملكًا",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "تشرح رواية الأنبا بيشوي أن داود كان أصغر إخوته، وأن صموئيل جاء إلى بيت لحم لمسحه ملكًا باختيار الله.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/books/anba-bishoy/david/king.html",
+                  "snippet": "كان لداود سبعة إخوة وهو الثامن",
+                  "heading": "مسح داود ملكًا"
+                }
+              }
+            ]
+          },
+          {
+            "title": "مواجهة جليات",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "يخصص الكتاب فصلًا لمواجهة داود جليات، ويبرز أن حضوره بدأ بتفقد إخوته قبل تقدمه للمواجهة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/books/anba-bishoy/david/goliath.html",
+                  "snippet": "كان داود قد جاء ليفتقد اخوته",
+                  "heading": "في حربه مع جليات"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الملك والعدل",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "يصف السنكسار داود بأنه ثاني ملوك بني إسرائيل، ويبرز عدله واتضاعه وحرصه على عدم الانتقام من شاول.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                  "snippet": "وهو ثاني ملك علي بني إسرائيل",
+                  "heading": "نياحة داود النبى والملك"
+                }
+              }
+            ]
+          },
+          {
+            "title": "الصلاة والمزامير",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "ينسب السنكسار إلى داود سفر المزامير، ويقدمه كنصوص صلاة وتعليم روحي في حياة الكنيسة.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                  "snippet": "وتنبأ بسفر المزامير المنسوب له",
+                  "heading": "نياحة داود النبى والملك"
+                }
+              }
+            ]
+          },
+          {
+            "title": "التواضع",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "يعرض فصل بئر بيت لحم موقفًا يبرز احترام داود لتعب رجاله، ورفضه أن ينتفع بما اعتبره ثمينًا بسبب مخاطرتهم.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/books/anba-bishoy/david/beth.html",
+                  "snippet": "فلم يشأ أن يشربه بل سكبَه للرب",
+                  "heading": "بئر بيت لحم"
+                }
+              }
+            ]
+          },
+          {
+            "title": "النياحة والتذكار",
+            "blocks": [
+              {
+                "kind": "tradition",
+                "text": "يذكر السنكسار أن داود عاش سبعين سنة، ويُقرأ تذكاره في 23 كيهك بحسب الصفحة السنكسارية.",
+                "refs": [
+                  "r1"
+                ],
+                "evidence": {
+                  "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+                  "snippet": "وكانت حياة داود سبعين سنة",
+                  "heading": "نياحة داود النبى والملك"
+                }
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "id": "r1",
+            "title": "كتاب داود النبي والملك - الأنبا بيشوي",
+            "url": "https://st-takla.org/books/anba-bishoy/david/index.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r2",
+            "title": "مسح داود ملكًا - كتاب داود النبي والملك",
+            "url": "https://st-takla.org/books/anba-bishoy/david/king.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r3",
+            "title": "في حربه مع جليات - كتاب داود النبي والملك",
+            "url": "https://st-takla.org/books/anba-bishoy/david/goliath.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r4",
+            "title": "بئر بيت لحم - كتاب داود النبي والملك",
+            "url": "https://st-takla.org/books/anba-bishoy/david/beth.html",
+            "site": "st-takla.org"
+          },
+          {
+            "id": "r5",
+            "title": "23 كيهك - السنكسار القبطي",
+            "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/04-Keyahk/23-Keyahk.html",
+            "site": "st-takla.org"
+          }
+        ]
+      },
+      "conflicts": [],
+      "unverified": [
+        "تعذّر فتح بعض الفصول الفرعية من كتاب داود؛ لم تُستخدم كمصادر."
       ],
       "imageCandidates": []
     }
