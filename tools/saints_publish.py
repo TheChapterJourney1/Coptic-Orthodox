@@ -14,7 +14,7 @@ start=None
 if '--from' in sys.argv:start=sys.argv[sys.argv.index('--from')+1];args=[a for a in args if a!=start]
 cfg=J(os.path.join(D,'config.json'))
 RS={r['index']['id']:r for r in J(os.path.join(D,'saints.json'))['records']}
-VER=J(os.path.join(D,'verification.json'))['verified']
+V=J(os.path.join(D,'verification.json'));VER=V['verified'];COR=V.get('corrections',{})
 files=[(b['file'],J(os.path.join(ROOT,b['file']))) for b in cfg['batches']]
 last=max([s['revealDate'] for f,d in files for s in d['saints'] if s.get('status')=='published'],default=None)
 nxt=datetime.date.fromisoformat(start) if start else (datetime.date.fromisoformat(last)+datetime.timedelta(days=1) if last else None)
@@ -35,8 +35,13 @@ for i in args:
             if s.get('status')=='published':sys.exit(i+' منشور بالفعل')
             x=r['index'];s.update(status='published',revealDate=nxt.isoformat(),blurb=x['blurb'],aka=x.get('aka',[]),highlights=x.get('highlights',[]))
             if len(blocks)>=MINB:
-                dt=r['detail'];W(os.path.join(D,'s',i+'.json'),{"id":i,"title":dt.get('title',''),"feast":dt.get('feast'),"intro":dt.get('intro',''),
-                  "sections":[{"title":sec['title'],"blocks":[{k:v for k,v in b.items() if k!='evidence'} for b in sec['blocks']]} for sec in dt['sections']],
+                dt=r['detail'];cor=COR.get(i,{});cb=cor.get('blocks',{});cnt=[0]
+                def blk(b):
+                    k=cnt[0];cnt[0]+=1;o={kk:v for kk,v in b.items() if kk!='evidence'}
+                    if str(k) in cb:o['text']=cb[str(k)]
+                    return o
+                W(os.path.join(D,'s',i+'.json'),{"id":i,"title":dt.get('title',''),"feast":({k:v for k,v in dt['feast'].items() if k!='evidence'} if dt.get('feast') else None),"intro":cor.get('intro',dt.get('intro','')),
+                  "sections":[{"title":sec['title'],"blocks":[blk(b) for b in sec['blocks']]} for sec in dt['sections']],
                   "sources":dt['sources'],"review":{"status":"reviewed","date":datetime.date.today().isoformat()}});s['hasDetail']=True
             else:s['hasDetail']=False
             done.append((i,s['revealDate'],s['hasDetail']));nxt+=datetime.timedelta(days=1)
