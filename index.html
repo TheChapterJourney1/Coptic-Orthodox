@@ -2068,6 +2068,7 @@ import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/cale
     title.textContent = lang.title;
     status.textContent = lang.loading;
     list.replaceChildren();
+    box.querySelector(".saints-note")?.remove();
     box.setAttribute("aria-busy", "true");
     try {
       const [calendarResponse, imagesResponse] = await Promise.all([
