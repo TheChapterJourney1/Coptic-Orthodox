@@ -6521,6 +6521,664 @@
           "site": "CopticChurch.net"
         }
       ]
+    },
+    {
+      "recordKey": "1-7-1-7-tout-the-departure-of-st-dioscorus-25th-pope-of-alexand",
+      "id": "pope_dioscorus_i",
+      "name": "البابا ديسقورس الأول بطل الأرثوذكسية",
+      "aliases": [
+        "ديسقورس الكبير",
+        "البابا ديسقورس الأول"
+      ],
+      "category": "بابا الإسكندرية | بطريرك | معلم",
+      "summary": "البطريرك الخامس والعشرون للكنيسة القبطية، اشتهر بالدفاع عن الإيمان الأرثوذكسي في القرن الخامس.",
+      "highlights": [
+        "خلف القديس كيرلس الكبير على الكرسي المرقسي.",
+        "دافع عن الإيمان في مجمع خلقيدونية.",
+        "نُفي إلى جزيرة غاغرا وظل ثابتًا في اعترافه."
+      ],
+      "intro": "تعرض المصادر القبطية سيرة البابا ديسقورس ومواقفه العقيدية والكنسية، مع عرضها في سياقها التاريخي.",
+      "feast": {
+        "month": "توت",
+        "day": 7,
+        "label": "7 توت",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الخدمة البطريركية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "خلف البابا ديسقورس القديس كيرلس الكبير على كرسي الإسكندرية سنة 444م، وكان رئيسًا للشمامسة قبل اختياره.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_940.html",
+                "heading": "البابا ديسقورس الأول",
+                "snippet": "في سنة 444 م. تنيح القديس كيرلس وخلفه رئيس الشمامسة ديسقورس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الدفاع عن الإيمان",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه المصادر القبطية بأنه دافع عن الإيمان الذي تسلمته الكنيسة من القديس كيرلس، ورفض الصيغ التي رآها مخالفة له.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-025-Pope-Dioscorus-I_.html",
+                "heading": "البابا ديسقورس الأول",
+                "snippet": "بطل الأرثوذكسية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "مجمع خلقيدونية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تتناول السيرة موقفه من مجمع خلقيدونية سنة 451م وما ترتب عليه من عزله ونفيه، وهي أحداث تحتاج قراءة تاريخية كاملة لفهم سياقها.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_940.html",
+                "heading": "القديس ديسقورس ومجمع خلقيدونية",
+                "snippet": "تتناول السيرة موقف البابا من المجمع."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في المنفى",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه نُفي إلى جزيرة غاغرا، وظل متمسكًا باعترافه الإيماني حتى نياحته.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-025-Pope-Dioscorus-I_.html",
+                "heading": "البابا ديسقورس الأول",
+                "snippet": "نُفي إلى جزيرة غاغرا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة البابا ديسقورس الأول في 7 توت.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+                "heading": "السنكسار – 7 توت",
+                "snippet": "نياحة البابا ديسقورس الخامس والعشرين."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس ديسقورس الأول البابا الخامس والعشرون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_940.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا ديسقورس الأول – البطريرك رقم 25",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-025-Pope-Dioscorus-I_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 7 توت",
+          "url": "https://www.copticchurch.net/synaxarium/1_7.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-6-4-6-toba-ar-4",
+      "id": "pope_mark_iii",
+      "name": "البابا مرقس الثالث البابا الثالث والسبعون",
+      "aliases": [
+        "مرقس بن زرعة",
+        "البابا مرقص الثالث"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الثالث والسبعون للكنيسة القبطية، خدم في القرن الثاني عشر وعاصر نهاية الدولة الفاطمية وبداية الدولة الأيوبية.",
+      "highlights": [
+        "كان علمانيًا قبل اختياره بحسب السيرة.",
+        "جلس على الكرسي المرقسي سنة 1166م.",
+        "امتدت حبريته أكثر من اثنتين وعشرين سنة."
+      ],
+      "intro": "تقدم المصادر سيرة البابا مرقس الثالث وخدمته الطويلة في فترة انتقال سياسي وتاريخي.",
+      "feast": {
+        "month": "طوبة",
+        "day": 6,
+        "label": "6 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_6.html?lang=ar#4"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر سجلات البطاركة أنه كان علمانيًا من أصل سرياني، وكان اسمه أبو الفرج بن أبي السعد ابن زرعة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-073-Pope-Mark-III_.html",
+                "heading": "البابا مرقس الثالث",
+                "snippet": "الاسم قبل البطريركية: أبو الفرج بن أبو السعد ابن زرعه."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "جلس على الكرسي المرقسي سنة 1166م، واستمرت حبريته حتى سنة 1189م.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-073-Pope-Mark-III_.html",
+                "heading": "البابا مرقس الثالث",
+                "snippet": "1166 - 1189 م."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الكنسية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه عُرف بالتقوى والصلاة والصدقات والخبرة بأمور الكهنوت، وكانت له مكانة طيبة بين الأقباط وغيرهم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-073-Pope-Mark-III_.html",
+                "heading": "البابا مرقس الثالث",
+                "snippet": "كان تقيًا عفيفًا صائمًا مصليًا كثير الصدقات وفعل الخير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الظروف التاريخية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "عاصر نهاية الدولة الفاطمية وبداية الدولة الأيوبية، وهي فترة شهدت اضطرابات سياسية وأمنية انعكست على حياة البلاد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-073-Pope-Mark-III_.html",
+                "heading": "معلومات إضافية",
+                "snippet": "عاصر نهاية الدولة الفاطمية وبداية الدولة الأيوبية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة نياحة البابا مرقس الثالث في 6 طوبة سنة 1189م.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_6.html?lang=ar",
+                "heading": "السنكسار – 6 طوبة",
+                "snippet": "نياحة البابا مرقس الثالث."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "البابا مرقس الثالث – البطريرك رقم 73",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-073-Pope-Mark-III_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 6 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_6.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-16-3-16-hator-ar-3",
+      "id": "pope_mina_ii",
+      "name": "البابا مينا الثاني البابا الحادي والستون",
+      "aliases": [
+        "مينا الثاني",
+        "البابا مينا بن صندلا"
+      ],
+      "category": "بابا الإسكندرية | بطريرك",
+      "summary": "البطريرك الحادي والستون للكنيسة القبطية، اشتهر بالرعاية والتعليم وبناء الكنائس والمدارس.",
+      "highlights": [
+        "كان من صندلا بمركز كفر الشيخ.",
+        "ترهب في دير أبي مقار.",
+        "اهتم ببناء الكنائس والكتاتيب والمدارس."
+      ],
+      "intro": "تعرض السيرة حياة البابا مينا الثاني قبل البطريركية وأعماله الرعوية والتعليمية.",
+      "feast": {
+        "month": "هاتور",
+        "day": 16,
+        "label": "16 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_16.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة والرهبنة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه من صندلا بمركز كفر الشيخ، وترهب في دير القديس مقاريوس بعد أن اختار حياة التكريس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1769.html",
+                "heading": "زواجه وبتوليته",
+                "snippet": "مينا من دير أنبا مقار وموطنه الأصلي صندلا مركز كفر الشيخ."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختياره بطريركًا",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد نياحة البابا ثاؤفانيوس، أرشد الروح الأساقفة إلى الراهب مينا ليجلس على كرسي مار مرقس.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1769.html",
+                "heading": "زواجه وبتوليته",
+                "snippet": "أرشدهم الروح إلى راهب ناسك بسيط هو مينا."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الأعمال الرعوية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "قام بزيارات رعوية إلى بلاد مصر، واهتم ببناء الكنائس وترميمها وإقامة الكتاتيب والمدارس للأطفال.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1769.html",
+                "heading": "أعماله الرعوية",
+                "snippet": "انصرف البابا إلى بناء الكنائس وترميمها وإقامة الكتاتيب والمدارس للأطفال."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة والتعليم",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر المصادر أنه كرس الميرون في كنيسة أقامها على اسم مار مرقس بمحلة دانيال، واهتم بتعليم الشعب.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1769.html",
+                "heading": "أعماله الرعوية",
+                "snippet": "كرس الميرون المقدس في الكنيسة التي أقامها على اسم مار مرقس."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة نياحة البابا مينا الثاني سنة 974م، وتحتفل الكنيسة بتذكاره في 16 هاتور بحسب سجل التقويم.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_16.html?lang=ar",
+                "heading": "السنكسار – 16 هاتور",
+                "snippet": "نياحة البابا مينا الثاني."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس مينا الثاني البابا الحادي والستون",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1769.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "البابا مينا الثاني – البطريرك رقم 61",
+          "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-061-Pope-Mina-II_.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 16 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_16.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "3-13-4-13-hator-the-departure-of-st-timothy-bishop-of-ansena-antin",
+      "id": "timothy_bishop_of_ansena",
+      "name": "القديس الأنبا تيموثاوس أسقف أنصنا",
+      "aliases": [
+        "تيموثاوس أسقف أنصنا",
+        "الأنبا تيموثاوس"
+      ],
+      "category": "أسقف | معترف",
+      "summary": "أسقف قبطي من أنصنا، عُرف برعايته لشعبه وثباته في الإيمان والاهتمام بالمؤمنين.",
+      "highlights": [
+        "اشتاق إلى حياة الخلوة منذ صباه.",
+        "ترهب ثم اختير أسقفًا على أنصنا.",
+        "اهتم برعيته وظل يصلي من أجل مضطهديه."
+      ],
+      "intro": "تعرض السيرة الأنبا تيموثاوس أسقف أنصنا بوصفه راعيًا محبًا لشعبه، مع توثيق الأحداث من المصدر السنكساري.",
+      "feast": {
+        "month": "هاتور",
+        "day": 13,
+        "label": "13 هاتور",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/3_13.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "الدعوة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه اشتاق إلى حياة الخلوة والسكون منذ صباه، وترهب وهو صغير ثم نما في النعمة والفضيلة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_726.html",
+                "heading": "القديس الأنبا تيموثاوس أسقف أنصنا",
+                "snippet": "اشتاق إلى حياة الخلوة والسكون منذ صباه فترهب وهو بعد صغير."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الخدمة الأسقفية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "اختير أسقفًا على أنصنا، وكان أبًا مهتمًا بأولاده وراعيًا يبذل نفسه من أجل قطيع المسيح.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_726.html",
+                "heading": "القديس الأنبا تيموثاوس أسقف أنصنا",
+                "snippet": "اختير أسقفًا على أنصنا فكان الأب المهتم بأولاده."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الثبات في الإيمان",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تذكر السيرة أنه تعرض للسجن والاضطهاد مع عدد من الكهنة والشعب، وظل ثابتًا في إيمانه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_726.html",
+                "heading": "القديس الأنبا تيموثاوس أسقف أنصنا",
+                "snippet": "أُلقي القبض عليه ونال عذابات كثيرة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "المحبة والصلاة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "بعد خروجه من السجن عاد إلى كرسيه، وتذكر السيرة أنه صلى من أجل الوالي الذي تسبب في آلامه، ثم صار الوالي تلميذًا له.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_726.html",
+                "heading": "القديس الأنبا تيموثاوس أسقف أنصنا",
+                "snippet": "كان يصلي شاكرًا الله وسائلًا من أجل خير الوالي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا تيموثاوس أسقف أنصنا في 13 هاتور.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_13.html?lang=ar",
+                "heading": "السنكسار – 13 هاتور",
+                "snippet": "نياحة الأنبا تيموثاوس أسقف أنصنا."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا تيموثاوس أسقف أنصنا",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_726.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 13 هاتور",
+          "url": "https://www.copticchurch.net/synaxarium/3_13.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "4-23-2-23-kiahk-the-departure-of-st-timothy-the-anchorite",
+      "id": "timothy_the_anchorite",
+      "name": "القديس الأنبا تيموثاوس السائح",
+      "aliases": [
+        "تيموثاوس المتوحد",
+        "تيموثاوس الناسك"
+      ],
+      "category": "راهب | ناسك",
+      "summary": "راهب متوحد عُرف بمحبة الغرباء وخدمة الفقراء، وتذكر الكنيسة نياحته في 23 كيهك.",
+      "highlights": [
+        "نشأ في عائلة تقية.",
+        "اختار حياة السكون والوحدة.",
+        "خدم الغرباء واهتم بالفقراء."
+      ],
+      "intro": "تعرض السيرة الأنبا تيموثاوس السائح بوصفه ناسكًا يجمع بين حياة الصلاة وخدمة المحتاجين.",
+      "feast": {
+        "month": "كيهك",
+        "day": 23,
+        "label": "23 كيهك",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/4_23.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنه نشأ في عائلة تقية محبة لله، وتربى على آداب الكنيسة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_727.html",
+                "heading": "القديس الأنبا تيموثاوس السائح",
+                "snippet": "نشأ تيموثاوس في عائلة تقية محبة لله."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الحياة الرهبانية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "التحق بأحد الأديرة، ثم ترك الدير ليعيش متوحدًا في قلاية بناها لنفسه بالقرب منه.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_727.html",
+                "heading": "القديس الأنبا تيموثاوس السائح",
+                "snippet": "ترك الدير ليعيش كمتوحد في موضع قريب."
+              }
+            }
+          ]
+        },
+        {
+          "title": "خدمة الغرباء",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تصفه السيرة بأنه كان بقلب متسع بالمحبة، يخدم الغرباء ويهتم بالفقراء.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_727.html",
+                "heading": "القديس الأنبا تيموثاوس السائح",
+                "snippet": "كان يخدم الغرباء ويهتم بالفقراء."
+              }
+            }
+          ]
+        },
+        {
+          "title": "الجهاد الروحي",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة صراعه الروحي مع أفكار الشر، وتعرض أهمية السهر الروحي والاتضاع في حياة المتوحد.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_727.html",
+                "heading": "القديس الأنبا تيموثاوس السائح",
+                "snippet": "تتناول السيرة جهاده الروحي."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تحتفل الكنيسة بتذكار نياحة الأنبا تيموثاوس السائح في 23 كيهك.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/4_23.html?lang=ar",
+                "heading": "السنكسار – 23 كيهك",
+                "snippet": "نياحة القديس تيموثاوس السائح."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديس الأنبا تيموثاوس السائح",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_727.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 23 كيهك",
+          "url": "https://www.copticchurch.net/synaxarium/4_23.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
+    },
+    {
+      "recordKey": "5-17-1-17-toba-the-departure-of-st-maximus-and-st-domatius-domadi",
+      "id": "maximus_and_domadius",
+      "name": "القديسان مكسيموس ودوماديوس",
+      "aliases": [
+        "الأخوان مكسيموس ودوماديوس",
+        "دوماديوس ومكسيموس"
+      ],
+      "category": "راهبان | ناسكان",
+      "summary": "أخوان اختارا حياة النسك وتركَا مظاهر المجد، وصارا مثالًا للحياة النسكية في تقليد الكنيسة.",
+      "highlights": [
+        "كانا من أسرة ذات مكانة بحسب السيرة.",
+        "تركا حياة القصور واتجها إلى البرية.",
+        "أعجب الأنبا مقاريوس بجهادهما الروحي."
+      ],
+      "intro": "تعرض السيرة الأخوين مكسيموس ودوماديوس بوصفهما ناسكين صغيرين اختارا الملكوت وحياة الصلاة.",
+      "feast": {
+        "month": "طوبة",
+        "day": 17,
+        "label": "17 طوبة",
+        "eventType": "نياحة",
+        "synaxariumUrl": "https://www.copticchurch.net/synaxarium/5_17.html?lang=ar"
+      },
+      "sections": [
+        {
+          "title": "النشأة",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر السيرة أنهما كانا شابين من أسرة ذات مكانة، وأدركا قيمة الحياة الروحية فتركا المجد والغنى.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_922.html",
+                "heading": "القديسان دوماديوس ومكسيموس",
+                "snippet": "شابان صغيرا السن أدركا غنى الملكوت."
+              }
+            }
+          ]
+        },
+        {
+          "title": "اختيار الحياة النسكية",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تركا مظاهر الملك والجاه والكرامة، واتجها إلى سكنى البراري والقفار في حياة نسكية.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_922.html",
+                "heading": "القديسان دوماديوس ومكسيموس",
+                "snippet": "تركا عظمة الملك والجاه ووفرة الغنى والكرامة."
+              }
+            }
+          ]
+        },
+        {
+          "title": "حياتهما في البرية",
+          "blocks": [
+            {
+              "kind": "tradition",
+              "text": "تروي السيرة أن الأنبا مقاريوس كان يصطحب زائريه إلى مغارتهما ليروا سيرتهما النسكية، وكان يحسبهما شهيدين بلا سفك دم.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_922.html",
+                "heading": "القديسان دوماديوس ومكسيموس",
+                "snippet": "كان القديس مقاريوس يستصحب بعض زائريه إلى مغارتهما."
+              }
+            }
+          ]
+        },
+        {
+          "title": "القدوة الروحية",
+          "blocks": [
+            {
+              "kind": "reflection",
+              "text": "تقدم سيرتهما مثالًا لترك التعلق بالمظاهر والاتجاه إلى حياة الصلاة والاتضاع. هذه قراءة مستخلصة من السيرة وليست اقتباسًا من تفسير آبائي مستقل.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_922.html",
+                "heading": "القديسان دوماديوس ومكسيموس",
+                "snippet": "سلكا بسيرة ملائكية."
+              }
+            }
+          ]
+        },
+        {
+          "title": "التذكار",
+          "blocks": [
+            {
+              "kind": "fact",
+              "text": "تذكر الكنيسة تذكار نياحة القديسين مكسيموس ودوماديوس في 17 طوبة.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/5_17.html?lang=ar",
+                "heading": "السنكسار – 17 طوبة",
+                "snippet": "نياحة القديس دوماديوس أخي مكسيموس."
+              }
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "القديسان دوماديوس ومكسيموس",
+          "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_922.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "السنكسار القبطي – 17 طوبة",
+          "url": "https://www.copticchurch.net/synaxarium/5_17.html?lang=ar",
+          "site": "CopticChurch.net"
+        }
+      ]
     }
   ]
 }
