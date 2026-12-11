@@ -30,7 +30,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 11);
+  assert.equal(data.profiles.length, 13);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -39,11 +39,15 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
     assert.ok(getSaintProfile(data, profile.recordKey));
   }
   assert.equal(getSaintProfile(data, "unknown-record"), null);
+  assert.ok(getSaintProfile(data, "4-2-1-2-kiahk-the-departure-of-the-saint-abba-hor-the-monk"));
+  const hermina = getSaintProfile(data, "4-2-2-2-kiahk-ar-2");
+  assert.ok(hermina.scriptureReferences.some(item => item.reference === "مرقس 10:29-30"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
   assert.match(isAllowedSaintSource("https://st-takla.org/Saints/example.html"), /^https:/);
   assert.match(isAllowedSaintSource("https://copticchurch.net/synaxarium"), /^https:/);
+  assert.match(isAllowedSaintSource("https://copticplace.org/Saints_web/example.html"), /^https:/);
   assert.match(isAllowedSaintSource("https://commons.wikimedia.org/wiki/File:StMarkcoptic.jpg"), /^https:/);
   assert.equal(isAllowedSaintSource("http://st-takla.org/example"), "");
   assert.equal(isAllowedSaintSource("https://example.com/"), "");
