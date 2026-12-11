@@ -31,7 +31,7 @@ import { getSaintProfile, isAllowedSaintSource, isAllowedSaintImage } from "../j
 test("curated saint profiles resolve only through exact Synaxarium record keys", async () => {
   const data = JSON.parse(await readFile(new URL("../data/saints/profiles/index.json", import.meta.url), "utf8"));
   const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
-  assert.equal(data.profiles.length, 174);
+  assert.equal(data.profiles.length, 183);
   for (const profile of data.profiles) {
     assert.ok(profile.recordKey);
     assert.ok(profile.sections.length >= 4);
@@ -199,6 +199,15 @@ test("curated saint profiles resolve only through exact Synaxarium record keys",
   assert.ok(getSaintProfile(data, "1-28-1-28-tout-the-martyrdom-of-saints-abadir-apater-and-eraee-he"));
   assert.ok(getSaintProfile(data, "1-29-2-29-tout-the-martyrdom-of-st-arbsima-repsima-the-virgin-and"));
   assert.ok(getSaintProfile(data, "1-29-3-29-tout-ar-3"));
+  assert.ok(getSaintProfile(data, "2-3-1-3-baba-the-departure-of-st-simon-ii-51st-pope-of-the-see-"));
+  assert.ok(getSaintProfile(data, "2-3-3-3-baba-ar-3"));
+  assert.ok(getSaintProfile(data, "2-4-1-4-baba-the-martyrdom-of-st-bacchus-the-friend-of-st-sergi"));
+  assert.ok(getSaintProfile(data, "2-5-1-5-baba-the-martyrdom-of-st-paul-patriarch-of-constantinop"));
+  assert.ok(getSaintProfile(data, "2-6-1-6-baba-the-departure-of-the-righteous-hannah-the-prophete"));
+  assert.ok(getSaintProfile(data, "2-9-1-9-baba-the-departure-of-st-eumenius-the-seventh-pope-of-t"));
+  assert.ok(getSaintProfile(data, "2-11-2-11-baba-the-departure-of-st-pelagia"));
+  assert.ok(getSaintProfile(data, "2-14-1-14-baba-the-departure-of-st-philip-one-of-the-seven-deacon"));
+  assert.ok(getSaintProfile(data, "2-24-1-24-baba-the-departure-of-the-righteous-father-abba-hilario"));
 });
 
 test("saint source links allow only HTTPS links from approved Orthodox source domains", () => {
