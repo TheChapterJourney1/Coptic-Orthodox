@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 */4 * * *"
   workflow_dispatch:
+    inputs:
+      send_test:
+        description: "Send a test payload to Make without sending a real email"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -27,11 +33,25 @@ jobs:
       - name: Check website and notify only on status changes
         env:
           MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+          SEND_TEST: ${{ inputs.send_test }}
         shell: bash
         run: |
           set -u
           mkdir -p .monitor-state
           URL="https://thechapterjourney1.github.io/Coptic-Orthodox/"
+
+          if [ "$SEND_TEST" = "true" ]; then
+            if [ -z "$MAKE_WEBHOOK_URL" ]; then
+              echo "::error::Missing repository secret MAKE_WEBHOOK_URL"
+              exit 1
+            fi
+            jq -n --arg url "$URL" --arg checked_at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" \
+              '{test:true,status:"up",previous_status:"down",http_status:"200",response_time_seconds:"0.42",checked_at:$checked_at,url:$url}' \
+              | curl -fsS -X POST "$MAKE_WEBHOOK_URL" -H "Content-Type: application/json" --data-binary @-
+            echo "Test payload sent. It is marked test=true and must not send an email."
+            exit 0
+          fi
+
           PREVIOUS=""
           if [ -f .monitor-state/status ]; then
             PREVIOUS="$(cat .monitor-state/status)"
