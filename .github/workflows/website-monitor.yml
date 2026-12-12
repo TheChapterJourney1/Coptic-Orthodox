@@ -67,7 +67,6 @@ jobs:
             CURRENT="down"
           fi
 
-          printf '%s' "$CURRENT" > .monitor-state/status
           echo "Website status: $CURRENT (HTTP $HTTP_CODE, ${RESPONSE_TIME:-unknown}s)"
 
           if [ -n "$PREVIOUS" ] && [ "$CURRENT" != "$PREVIOUS" ]; then
@@ -86,6 +85,8 @@ jobs:
               '{status:$status, previous_status:$previous_status, http_status:$http_status, response_time_seconds:$response_time_seconds, checked_at:$checked_at, url:$url}' \
               | curl -fsS -X POST "$MAKE_WEBHOOK_URL" -H "Content-Type: application/json" --data-binary @-
             echo "Status changed: $PREVIOUS -> $CURRENT; notification sent to Make."
+            printf '%s' "$CURRENT" > .monitor-state/status
           else
             echo "No status transition; no notification sent."
+            printf '%s' "$CURRENT" > .monitor-state/status
           fi
