@@ -1,0 +1,71 @@
+name: Website Monitor
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Restore previous status
+        uses: actions/cache@v4
+        with:
+          path: .monitor-state
+          key: website-monitor-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            website-monitor-
+
+      - name: Check website and notify only on status changes
+        env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
+        shell: bash
+        run: |
+          set -u
+          mkdir -p .monitor-state
+          URL="https://thechapterjourney1.github.io/Coptic-Orthodox/"
+          PREVIOUS=""
+          if [ -f .monitor-state/status ]; then
+            PREVIOUS="$(cat .monitor-state/status)"
+          fi
+
+          RESULT="$(curl -L -sS -o /dev/null --max-time 30 -w '%{http_code} %{time_total}' "$URL" || true)"
+          HTTP_CODE="$(printf '%s' "$RESULT" | awk '{print $1}')"
+          RESPONSE_TIME="$(printf '%s' "$RESULT" | awk '{print $2}')"
+
+          if [[ "$HTTP_CODE" =~ ^[0-9]{3}$ ]] && [ "$HTTP_CODE" -ge 200 ] && [ "$HTTP_CODE" -lt 400 ]; then
+            CURRENT="up"
+          else
+            CURRENT="down"
+          fi
+
+          printf '%s' "$CURRENT" > .monitor-state/status
+          echo "Website status: $CURRENT (HTTP $HTTP_CODE, ${RESPONSE_TIME:-unknown}s)"
+
+          if [ -n "$PREVIOUS" ] && [ "$CURRENT" != "$PREVIOUS" ]; then
+            if [ -z "$MAKE_WEBHOOK_URL" ]; then
+              echo "::error::Missing repository secret MAKE_WEBHOOK_URL"
+              exit 1
+            fi
+            CHECKED_AT="$(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            jq -n \
+              --arg status "$CURRENT" \
+              --arg previous_status "$PREVIOUS" \
+              --arg http_status "${HTTP_CODE:-000}" \
+              --arg response_time_seconds "${RESPONSE_TIME:-unknown}" \
+              --arg checked_at "$CHECKED_AT" \
+              --arg url "$URL" \
+              '{status:$status, previous_status:$previous_status, http_status:$http_status, response_time_seconds:$response_time_seconds, checked_at:$checked_at, url:$url}' \
+              | curl -fsS -X POST "$MAKE_WEBHOOK_URL" -H "Content-Type: application/json" --data-binary @-
+            echo "Status changed: $PREVIOUS -> $CURRENT; notification sent to Make."
+          else
+            echo "No status transition; no notification sent."
+          fi
