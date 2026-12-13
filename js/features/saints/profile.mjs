@@ -6,6 +6,7 @@ export function getSaintProfile(profileData, recordKey) {
 }
 
 export function isAllowedSaintSource(value) {
+  if (/^\.\/data\/saints\/images\/st-takla\/[\w\u0600-\u06FF-]+\.jpg$/.test(value)) return value;
   try {
     const url = new URL(value);
     return url.protocol === "https:" && ALLOWED_HOSTS.has(url.hostname) ? url.href : "";
