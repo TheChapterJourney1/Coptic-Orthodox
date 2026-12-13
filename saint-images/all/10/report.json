@@ -1,0 +1,550 @@
+{
+ "month": 10,
+ "results": [
+  {
+   "recordKey": "10-1-1-1-paona-the-consecration-of-the-church-of-st-abe-fam-epiph",
+   "day": 1,
+   "name": "استشهاد القديس أبي فام الجندي",
+   "images": []
+  },
+  {
+   "recordKey": "10-1-2-1-paona-the-martyrdom-of-st-qozman-el-tahawy-and-his-compa",
+   "day": 1,
+   "name": "استشهاد القديس قزمان الطحاوي ورفقته",
+   "images": []
+  },
+  {
+   "recordKey": "10-1-4-1-paona-ar-4",
+   "day": 1,
+   "name": "نياحة القديس كاربوس أحد السبعين رسولا",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Covers/by-author/24-meem2/bishop-mettaous/hagiography/www-st-takla-org--anba-metaos-book-cover-saints-04.jpg",
+     "label": "St-Takla.org Image: The Name of the Seventy - Book cover - by Bishop Mettaous, Abbott of the Syrian Monastery صورة في موقع الأنبا تكلا: غلاف كتاب أسماء السبعين - الأنبا متاؤس رئيس دير السريان",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-013-His-Grace-Bishop-Metaos/001-Asmaa2l-Al-Rosol-Sab3in/Names-of-Seventy-Apostles-00-index.html",
+     "match": "weak",
+     "score": 1,
+     "file": "01-001.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-2-2-2-paona-the-departure-of-pope-yoannis-the-eighteenth-the-1",
+   "day": 2,
+   "name": "نياحة البابا يوأنس الثامن عشر البطريرك",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-107.jpg",
+     "label": "St-Takla.org Image: St. John XVIII - Pope Yoannis - Pope of Alexandria and Patriarch of the See of St. Mark (107) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا يوأنس الثامن عشر - بابا الإسكندرية وبطريرك الكرازة المرقسية (107) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-107-Pope-John-XVIII_.html",
+     "match": "strong",
+     "score": 3,
+     "file": "02-002.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-3-1-3-paona-the-departure-of-st-abraam-bishop-of-el-fayyoum",
+   "day": 3,
+   "name": "نياحة الانبا ابرام أسقف الفيوم",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Abraam-Bishop-of-Fayoum/www-St-Takla-org--Coptic-Saints-Saint-Abraam-01.jpg",
+     "label": "St-Takla.org Image: Coptic icon of Saint Abram, Bishop of Faiyum , Egypt. صورة في موقع الأنبا تكلا: أيقونة قبطية للقديس الأنبا أبرام أسقف الفيوم - مصر.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_22.html",
+     "match": "strong",
+     "score": 2,
+     "file": "03-003.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-3-2-3-paona-the-martyrdom-of-st-alladius-the-bishop",
+   "day": 3,
+   "name": "استشهاد القديس اللاديوس الأسقف",
+   "images": []
+  },
+  {
+   "recordKey": "10-3-4-3-paona-the-departure-of-st-martha-of-egypt",
+   "day": 3,
+   "name": "نياحة القديسة مرتا المصرية",
+   "images": []
+  },
+  {
+   "recordKey": "10-3-5-3-paona-the-departure-of-pope-cosmas-the-44th-patriarch",
+   "day": 3,
+   "name": "نياحة البابا قسما البطريرك",
+   "images": []
+  },
+  {
+   "recordKey": "10-4-1-4-paona-the-martyrdom-of-st-shenousi-sanusi",
+   "day": 4,
+   "name": "استشهاد القديس سينوسيوس",
+   "images": []
+  },
+  {
+   "recordKey": "10-5-1-5-paona-the-departure-of-st-james-of-the-east",
+   "day": 5,
+   "name": "استشهاد القديس يعقوب المشرقى",
+   "images": []
+  },
+  {
+   "recordKey": "10-5-2-5-paona-the-martyrdom-of-sts-anba-bshay-ebsoy-and-anba-bot",
+   "day": 5,
+   "name": "استشهاد القديسين الأنبا بشاي والأنبا بطرس",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/02-Beh-B-P/bishay-peter/www-St-Takla-org--Sts-Bishay-Botros-2.jpg",
+     "label": "St-Takla.org Image: Saints Peter and Epshai Al-Buhy - Coptic icon - by Fakhry, 2012. صورة في موقع الأنبا تكلا: الشهيد بطرس البوهي والأنبا بيشاي - أيقونة قبطية - رسم فخري، 2012 م.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/05-Bawoonah.html",
+     "match": "strong",
+     "score": 2,
+     "file": "05-004.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-6-1-6-paona-ar-1",
+   "day": 6,
+   "name": "استشهاد ثاؤذورس الراهب",
+   "images": []
+  },
+  {
+   "recordKey": "10-6-2-6-paona-ar-2",
+   "day": 6,
+   "name": "استشهاد أربعة أراخنة من أسنا",
+   "images": []
+  },
+  {
+   "recordKey": "10-7-1-7-paona-the-martyrdom-of-st-abaskhiroun-the-soldier",
+   "day": 7,
+   "name": "استشهاد القديس ابسخيرون الجندى القلينى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Abaskhairoun/www-St-Takla-org--Coptic-Saints-Saint-Abaskhairoun-01.jpg",
+     "label": "St-Takla.org Image: Saint Abaskhiroun El-Kellini, modern Coptic art. صورة في موقع الأنبا تكلا: أيقونة قبطية حديثة تصور الشهيد أبسخيرون القليني",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_36.html",
+     "match": "strong",
+     "score": 2,
+     "file": "07-005.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Abaskhairoun/www-St-Takla-org--Coptic-Saints-Saint-Abaskhairoun-02.jpg",
+     "label": "St-Takla.org Image: Saint Abaskhiron Al-Qualini the Martyr, ancient Coptic art. صورة في موقع الأنبا تكلا: أيقونة قبطية أثرية تصور الشهيد أبا سخايرون القليني.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_36.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-006.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-8-2-8-paona-the-martyrdom-of-george-girgis-the-new-martyr",
+   "day": 8,
+   "name": "استشهاد القديس جرجس الجديد",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Covers/by-author/06-haa/helmy-el-kommos/06-file/3-new-testament/www-st-takla-org--helmy-elkommos--book-cover-criticism-nt-01.jpg",
+     "label": "St-Takla.org Image: Answering Biblical Criticism: P1: Introduction (1) - book cover (\"Open File\" Series - New Testament), by Helmy El-Komos Yaacoub صورة في موقع الأنبا تكلا: غلاف كتاب مدارس النقد والتشكيك والرد عليها: الجزء الأول: مقدمة (1) (سلسلة ملف مفتوح - العهد الجديد) - أ. حلمي القمص يعقوب",
+     "page": "https://st-takla.org/books/helmy-elkommos/biblical-criticism/new-testament/index-new-testament.html",
+     "match": "weak",
+     "score": 1,
+     "file": "08-007.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-8-3-8-paona-the-commemoration-of-st-tamada-and-her-children-an",
+   "day": 8,
+   "name": "تذكار القديسة تمادا وأولادها وأرمانوس وأمه",
+   "images": []
+  },
+  {
+   "recordKey": "10-9-2-9-paona-ar-2",
+   "day": 9,
+   "name": "نياحة صموئيل النبى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/01-Old-Testament/2-History/09-First-Samuel/Chapter-28/www-St-Takla-org--Prophet-Samuel-1-Sam-28-Witch-Saul-Spirit.jpg",
+     "label": "St-Takla.org         Image: Saul and the Witch of Endor painting, 1777 (woman bringing up the soul of a spirit \"ghost\", but not Samuel), by  Benjamin West (1738-1820) صورة: لوحة شاول وعرافة عين دور، 1977 (العرافة مع الروح التي ظهرت، وشاول يسجد - الظن خطأ أن هذه هي روح صموئيل صموئيل النبي) - رسم الفنان بنيامين ويست (1738-1820)",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/14_SAD/SAD_071.html",
+     "match": "strong",
+     "score": 2,
+     "file": "09-008.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-9-3-9-paona-ar-3",
+   "day": 9,
+   "name": "استشهاد القديس لوكيليانوس وأربعة آخرين معه",
+   "images": []
+  },
+  {
+   "recordKey": "10-10-1-10-paona-the-martyrdom-of-st-dabamon",
+   "day": 10,
+   "name": "استشهاد القديس دابامون والسياف",
+   "images": []
+  },
+  {
+   "recordKey": "10-10-2-10-paona-ar-2",
+   "day": 10,
+   "name": "استشهاد القديسة الأم دولاجى ومن معها",
+   "images": []
+  },
+  {
+   "recordKey": "10-10-4-10-paona-the-departure-of-st-yoannis-the-16th-the-103rd-pop",
+   "day": 10,
+   "name": "نياحة القديس البابا يوأنس أل 103 من باباوات الإسكندرية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-103.jpg",
+     "label": "St-Takla.org Image: St. John XVI - Pope Yoannis - Pope of Alexandria and Patriarch of the See of St. Mark (103) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا يوأنس السادس عشر - بابا الإسكندرية وبطريرك الكرازة المرقسية (103) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-103-Pope-John-XVI_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "10-009.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Egypt/Alexandria/www-St-Takla-org--Alexandria-Egypt-01.jpg",
+     "label": "St-Takla.org Image: Corniche of Alexandria, Egypt. صورة في موقع الأنبا تكلا: كورنيش مدينة الإسكندرية، مصر.",
+     "page": "https://st-takla.org/Alexandria-1_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "10-010.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-11-1-11-paona-the-martyrdom-of-st-claudius",
+   "day": 11,
+   "name": "استشهاد القديس اقلاديوس",
+   "images": []
+  },
+  {
+   "recordKey": "10-12-1-12-paona-the-commemoration-of-archangel-michael",
+   "day": 12,
+   "name": "عيد رئيس الملائكة الجليل ميخائيل",
+   "images": []
+  },
+  {
+   "recordKey": "10-12-2-12-paona-the-departure-of-st-euphemia",
+   "day": 12,
+   "name": "نياحة القديسة اوفومية",
+   "images": []
+  },
+  {
+   "recordKey": "10-13-1-13-paona-the-commemoration-of-the-archangel-gabriel-the-ann",
+   "day": 13,
+   "name": "تذكار رئيس الملائكة الجليل جبرائيل \"غبريال\"",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/Illustrations/sm/42-Luke/www-st-takla-org--sweet-bible-Lk_01_12.jpg",
+     "label": "St-Takla.org Image: Archangel Gabriel: ‘You will conceive and give birth to a son, and you are to call Him Jesus. He will be great and will be called the Son of the Most High. His Kingdom will never end.’ (Luke 1: 31-33) - \"The birth of Jesus\" images set (Matthew 1:18-24, Luke 1:26-56, Luke 2:1-7): image (3) - The Gospels, Bible illustrations by James Padgett (1931-2009), published by Sweet Media صورة في موقع الأنبا تكلا: رئيس الملائكة جبرائيل: \"وها أنت ستحبلين وتلدين ابنا وتسمينه يسوع. هذا يكون عظيما، وابن العلي يدعى، ويعطيه الرب الإله كرسي داود أبيه، ويملك على بيت يعقوب إلى الأبد، ولا يكون لملكه نهاية\" (لوقا 1: 31-33) - مجموعة \"ميلاد يسوع\" (متى 1: 18-24؛ لوقا 1: 26-56؛ لوقا 2: 1-7) - صورة (3) - صور الأناجيل الأربعة، رسم جيمز بادجيت (1931-2009)، إصدار شركة سويت ميديا",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/13-Bawoonah.html",
+     "match": "strong",
+     "score": 3,
+     "file": "13-011.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-13-2-13-paona-the-departure-of-st-john-bishop-of-jerusalem",
+   "day": 13,
+   "name": "نياحة القديس يوحنا أسقف أورشليم",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/Illustrations/Bible-Slides/OT/16-Nehemiah/www-St-Takla-org--Bible-Slides-nehemiah-1258.jpg",
+     "label": "St-Takla.org Image: Nehemiah sees the wrecked wall of Jerusalem (Nehemiah 2:12-16) صورة في موقع الأنبا تكلا: نحميا يشاهد سور أورشليم المنهدم (نحميا 2: 12-16)",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/01_A/A_448.html",
+     "match": "weak",
+     "score": 1,
+     "file": "13-012.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Art-Portraits-Paintings/Christian/Artists/R/Roberts-David/www-St-Takla-org--David-Roberts-Siege-and-Destruction-of-Jerusalem.jpg",
+     "label": "St-Takla.org Image: The Siege and Destruction of Jerusalem by the Romans Under the Command of Titus, A.D. 70, Oil on canvas, 1850 - David Roberts صورة في موقع الأنبا تكلا: لوحة حصار ودمار أورشليم على يد الرومان بقيادة تيطس سنة 70 م، رسم الفنان دافيد روبيرتس، 1850",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/01_A/A_448.html",
+     "match": "weak",
+     "score": 1,
+     "file": "13-013.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-14-1-14-paona-the-martyrdom-of-sts-apakir-john-ptolemy-and-phili",
+   "day": 14,
+   "name": "استشهاد القديس اباكير ورفيقيه يوحنا وابطلماوس",
+   "images": []
+  },
+  {
+   "recordKey": "10-14-2-14-paona-the-departure-of-pope-yoannis-the-nineteenth-113th",
+   "day": 14,
+   "name": "نياحة البابا يوأنس التاسع عشر البطريرك",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/113-Pope-John-XIX/www-St-Takla-org--H-H-Pope-Yoannes-XIX-113-001.jpg",
+     "label": "St-Takla.org Image: His Holiness Pope John XIX (19), Alexandrian Coptic Pope # 113 صورة في موقع الأنبا تكلا: قداسة البابا المعظم الأنبا يوأنس التاسع عشر، بابا الإسكندرية رقم 113",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/14-Bawoonah.html",
+     "match": "strong",
+     "score": 3,
+     "file": "14-014.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-113.jpg",
+     "label": "St-Takla.org Image: Pope John XIX - Pope Yoannis - Pope of Alexandria and Patriarch of the See of St. Mark (113) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا يوأنس التاسع عشر - بابا الإسكندرية وبطريرك الكرازة المرقسية (113) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-113-Pope-John-XIX_.html",
+     "match": "strong",
+     "score": 3,
+     "file": "14-015.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-16-1-16-paona-the-departure-of-st-abba-nofer-the-anchorite",
+   "day": 16,
+   "name": "نياحة القديس ابو نوفر السائح",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/14-Saad/Saint-Samuel-the-Confessor/www-St-Takla-org--Coptic-Saints-Saint-Samuel-the-confessor-18.jpg",
+     "label": "St-Takla.org Image: Right to left: Saint Samuel the Confessor, Saint Yoannes the priest of Sheheat, and Abba Noder - ancient Coptic fresco from St. Makarios Monastery, Egypt. From the paintings of St. Michael Church, at the ancient fortress of the monastery. صورة في موقع الأنبا تكلا: من اليمين لليسار: القديس الأنبا صموئيل المعترف، أنبا يؤنس قمص شيهيت، وأبا نوفر - لوحة فريسكو حائطية أثرية في دير القديس العظيم أنبا مقار في مصر - من الرسوم الجدارية بكنائس الحصن الأثري: كنيسة الملاك ميخائيل بالطابق الثالث.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1801.html",
+     "match": "weak",
+     "score": 1,
+     "file": "16-016.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-17-1-17-paona-the-departure-of-st-latsoun-el-bahnasawy",
+   "day": 17,
+   "name": "نياحة القديس لاتصون البهنساوى",
+   "images": []
+  },
+  {
+   "recordKey": "10-18-1-18-paona-the-departure-of-st-damianos-35th-pope-of-alexandr",
+   "day": 18,
+   "name": "نياحة البابا داميانوس ال 35",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/035-pope-damian/www-st-takla-org--pope-damian-of-alexandria-01.jpg",
+     "label": "St-Takla.org Image: His Holiness Pope Damian of Alexandria, 35th Pope of Alexandria & Patriarch of the See of St. Mark. صورة في موقع الأنبا تكلا: قداسة البابا دميان (البابا داميانوس)، بابا الإسكندرية وبطريرك الكرازة المرقسية 35.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-035-Pope-Damian_.html",
+     "match": "strong",
+     "score": 1,
+     "file": "18-017.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-19-1-19-paona-the-martyrdom-of-st-george-girgis-known-as-el-meza",
+   "day": 19,
+   "name": "استشهاد القديس جرجس المزاحم",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/05-Geem/Saint-Gerges-El-Mozahem/www-St-Takla-org--Saint-George-El-Mozahem-001.jpg",
+     "label": "St-Takla.org Image: Modern Coptic icon depicting St. George El-Mozahem the martyr صورة في موقع الأنبا تكلا: أيقونة قبطية حديثة تصور الشهيد مار جرجس المزاحم",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/19-Bawoonah.html",
+     "match": "strong",
+     "score": 2,
+     "file": "19-018.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/05-Geem/Saint-Gerges-El-Mozahem/www-St-Takla-org--Saint-George-El-Mozahem-002.jpg",
+     "label": "St-Takla.org Image: Modern Coptic icon depicting St. George (Girgis) known as El-Mezahem صورة في موقع الأنبا تكلا: أيقونة قبطية حديثة تصور الشهيد مارجرجس المزاحم",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_794.html",
+     "match": "weak",
+     "score": 1,
+     "file": "19-019.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-19-2-19-paona-the-martyrdom-of-st-bishai-anoub",
+   "day": 19,
+   "name": "استشهاد القديس بشاى انوب الدمياطى في انصنا",
+   "images": []
+  },
+  {
+   "recordKey": "10-19-4-19-paona-the-departure-of-pope-archelaus-the-eighteenth-pop",
+   "day": 19,
+   "name": "نياحة البابا أشيلاوس البطريرك الثامن عشر",
+   "images": []
+  },
+  {
+   "recordKey": "10-20-1-20-paona-the-departure-of-elisha-the-prophet",
+   "day": 20,
+   "name": "نياحة القديس اليشع النبى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/Illustrations/sm/12-2-Kings/www-st-takla-org--sweet-bible-2Ki_04_11b.jpg",
+     "label": "St-Takla.org Image: Elisha said to Gehazi, ‘Tuck your cloak into your belt, take my staff in your hand and run. Don’t greet anyone you meet, and if anyone greets you, do not answer. Lay my staff on the boy’s face.’ (2 Kings 4: 29) - \"Elisha: a dead boy raised to life\" images set (2 Kings 4:8-37): image (11) - 2 Kings, Bible illustrations by James Padgett (1931-2009), published by Sweet Media صورة في موقع الأنبا تكلا: \"فقال لجيحزي: «أشدد حقويك وخذ عكازي بيدك وانطلق، وإذا صادفت أحدا فلا تباركه، وإن باركك أحد فلا تجبه. وضع عكازي على وجه الصبي»\" (الملوك الثاني 4: 29) - مجموعة \"إليشع وإقامة صبي من الموت\" (ملوك الثاني 4: 8-37) - صورة (11) - صور سفر الملوك الثاني، رسم جيمز بادجيت (1931-2009)، إصدار شركة سويت ميديا",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/10-Bawoonah/20-Bawoonah.html",
+     "match": "weak",
+     "score": 1,
+     "file": "20-020.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-21-2-21-paona-the-martyrdom-of-st-timothy-of-memphis-el-masry",
+   "day": 21,
+   "name": "استشهاد القديس تيموثاؤس المصري",
+   "images": []
+  },
+  {
+   "recordKey": "10-21-3-21-paona-the-departure-of-st-cedron-kardonos-the-fourth-pat",
+   "day": 21,
+   "name": "نياحة البابا القديس كردونوس الرابع من باباوات الكرازة المرقسية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-004.jpg",
+     "label": "St-Takla.org Image: St. Kedron, Pope Kerdonou - Pope of Alexandria and Patriarch of the See of St. Mark (4) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019 صورة في موقع الأنبا تكلا: البابا كرذوذوس - بابا الإسكندرية وبطريرك الكرازة المرقسية (4) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-004-Pope-Kedron_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "21-021.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-23-1-23-paona-the-departure-of-st-abba-noub-the-confessor",
+   "day": 23,
+   "name": "نياحة القديس ابانوب المعترف",
+   "images": []
+  },
+  {
+   "recordKey": "10-24-1-24-paona-martyrdom-of-the-great-saint-anba-moses-the-black",
+   "day": 24,
+   "name": "استشهاد القديس أنبا موسى الأسود",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/24-Meem/Saint-Moses-the-Black/www-St-Takla-org--Coptic-Saints-Saint-Moses-the-Black-03.jpg",
+     "label": "St-Takla.org Image: Saint Moses the black, the martyr, Coptic icon. صورة في موقع الأنبا تكلا: أيقونة قبطية تصور القديس موسى الأسود الشهيد",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+     "match": "strong",
+     "score": 2,
+     "file": "24-022.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/24-Meem/Saint-Moses-the-Black/www-St-Takla-org--Coptic-Saints-Saint-Moses-the-Black-01.jpg",
+     "label": "St-Takla.org Image: St. Moses the Black icon. صورة في موقع الأنبا تكلا: أيقونة القديس الشهيد الأنبا موسى الأسود.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1720.html",
+     "match": "strong",
+     "score": 2,
+     "file": "24-023.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-25-1-25-paona-the-martyrdom-of-st-jude-one-of-the-seventy-discip",
+   "day": 25,
+   "name": "استشهاد القديس يهوذا أحد السبعين رسولا",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Covers/by-author/24-meem2/bishop-mettaous/hagiography/www-st-takla-org--anba-metaos-book-cover-saints-04.jpg",
+     "label": "St-Takla.org Image: The Name of the Seventy - Book cover - by Bishop Mettaous, Abbott of the Syrian Monastery صورة في موقع الأنبا تكلا: غلاف كتاب أسماء السبعين - الأنبا متاؤس رئيس دير السريان",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-013-His-Grace-Bishop-Metaos/001-Asmaa2l-Al-Rosol-Sab3in/Names-of-Seventy-Apostles-00-index.html",
+     "match": "weak",
+     "score": 1,
+     "file": "01-001.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-25-2-25-paona-the-departure-of-st-peter-the-fourth-34th-pope-of-",
+   "day": 25,
+   "name": "نياحة القديس البابا بطرس الرابع البطريرك 34",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-034.jpg",
+     "label": "St-Takla.org Image: St. Peter IV - Pope Petros - Pope of Alexandria and Patriarch of the See of St. Mark (34) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019 صورة في موقع الأنبا تكلا: البابا بطرس الرابع - بابا الإسكندرية وبطريرك الكرازة المرقسية (34) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-034-Pope-Peter-IV_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "25-024.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-26-2-26-paona-the-departure-of-the-great-prophet-joshua-son-of-n",
+   "day": 26,
+   "name": "نياحة يشوع ابن نون النبى",
+   "images": []
+  },
+  {
+   "recordKey": "10-26-3-26-paona-ar-3",
+   "day": 26,
+   "name": "استشهاد القديس ايسنت حاجب ترجان",
+   "images": []
+  },
+  {
+   "recordKey": "10-27-1-27-paona-the-martyrdom-of-st-thomas-of-shentalet",
+   "day": 27,
+   "name": "استشهاد القديس توماس الشندلاتى",
+   "images": []
+  },
+  {
+   "recordKey": "10-27-2-27-paona-ar-2",
+   "day": 27,
+   "name": "استشهاد القديس مار بقطر بن رومانيوس",
+   "images": []
+  },
+  {
+   "recordKey": "10-27-3-27-paona-the-martyrdom-of-st-ananias-the-apostle",
+   "day": 27,
+   "name": "استشهاد القديس حنانيا الرسول أحد السبعين",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/02-New-Testament/Saint-Paul/www-St-Takla-org--034-St-Paul-with-King-Agrippa.jpg",
+     "label": "St-Takla.org Image: Saint Paul the Apostle in front of King Agrippa and Festus. صورة في موقع الأنبا تكلا: القديس بولس الرسول أمام الملك أغريباس وفستوس.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/02_B/B_257.html",
+     "match": "weak",
+     "score": 1,
+     "file": "27-025.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/02-New-Testament/z-Collection/www-St-Takla-org--Apostle-01.gif",
+     "label": "St-Takla.org Image: The Apostle, and the Letters - Coptic icon by Tasone Sawsan. صورة في موقع الأنبا تكلا: الرسول والرسائل - أيقونة قبطية رسم تاسوني سوسن.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/02_B/B_257.html",
+     "match": "weak",
+     "score": 1,
+     "file": "27-026.gif"
+    }
+   ]
+  },
+  {
+   "recordKey": "10-28-1-28-paona-the-departure-of-st-theodosius-33rd-pope-of-alexan",
+   "day": 28,
+   "name": "نياحة البابا ثاؤذورس \"33 \"",
+   "images": []
+  },
+  {
+   "recordKey": "10-29-1-29-paona-the-martyrdom-of-sts-abba-hour-and-his-mother-theo",
+   "day": 29,
+   "name": "استشهاد القديس اباهور ، أبا بيشاى",
+   "images": []
+  },
+  {
+   "recordKey": "10-29-2-29-paona-the-martyrdom-of-the-seven-ascetic-saints-in-touna",
+   "day": 29,
+   "name": "استشهاد السبعة نساك بجبل تونه",
+   "images": []
+  },
+  {
+   "recordKey": "10-30-1-30-paona-the-nativity-of-st-john-the-baptist",
+   "day": 30,
+   "name": "ميلاد القديس يوحنا المعمدان",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/Illustrations/sm/42-Luke/www-st-takla-org--sweet-bible-Lk_03_06.jpg",
+     "label": "St-Takla.org Image: John the Baptist: \"In those days John the Baptist came preaching in the wilderness of Judea, and saying, “Repent, for the kingdom of heaven is at hand!”\" (Matthew 3: 1-2) - \"John came baptizing in the wilderness and preaching a baptism of repentance for the remission of sins\" (Mark 1: 4) - \"And he went into all the region around the Jordan, preaching a baptism of repentance for the remission of sins\" (Luke 3: 3) - \"Now this is the testimony of John, when the Jews sent priests and Levites from Jerusalem to ask him, “Who are you?” He confessed, and did not deny, but confessed, “I am not the Christ.” And they asked him, “What then? Are you Elijah?” He said, “I am not.” “Are you the Prophet?” And he answered, “No.”\" (John 1: 19-21) - Luke, Bible illustrations by James Padgett (1931-2009), published by Sweet Media صورة في موقع الأنبا تكلا: يوحنا المعمدان: \"وفي تلك الأيام جاء يوحنا المعمدان يكرز في برية اليهودية قائلا: «توبوا، لأنه قد اقترب ملكوت السماوات\" (متى 3: 1-2) - \"كان يوحنا يعمد في البرية ويكرز بمعمودية التوبة لمغفرة الخطايا\" (مرقس 1: 4) - \"فجاء إلى جميع الكورة المحيطة بالأردن يكرز بمعمودية التوبة لمغفرة الخطايا\" (لوقا 3: 3) - \"وهذه هي شهادة يوحنا، حين أرسل اليهود من أورشليم كهنة ولاويين ليسألوه: «من أنت؟» فاعترف ولم ينكر، وأقر: «إني لست أنا المسيح». فسألوه: «إذا ماذا؟ إيليا أنت؟» فقال: «لست أنا». «ألنبي أنت؟» فأجاب: «لا»\" (يوحنا 1: 19-21) - صور إنجيل لوقا، رسم جيمز بادجيت (1931-2009)، إصدار شركة سويت ميديا",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Arabic-Bible-Dictionary/03_T/baptist-disciples.html",
+     "match": "strong",
+     "score": 2,
+     "file": "30-027.jpg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "month": 11,
+ "results": [
+  {
+   "recordKey": "11-1-1-1-epep-the-martyrdom-of-saint-febronia-the-ascetic",
+   "day": 1,
+   "name": "استشهاد القديسة افرونية الناسكة",
+   "images": []
+  },
+  {
+   "recordKey": "11-1-2-1-epep-the-departure-of-saints-bioukha-and-tayaban-banaye",
+   "day": 1,
+   "name": "نياحة القديس بيوخا وبناين القسيسين",
+   "images": []
+  },
+  {
+   "recordKey": "11-2-1-2-epep-the-departure-of-st-thaddaeus-the-apostle",
+   "day": 2,
+   "name": "نياحة القديس تداؤس الرسول",
+   "images": []
+  },
+  {
+   "recordKey": "11-3-1-3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t",
+   "day": 3,
+   "name": "استشهاد القديس كيرلس عمود الدين البابا ال24",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-024.jpg",
+     "label": "St-Takla.org Image: St. Cyril the Pillar of Faith - Pope Kyrillos - Pope of Alexandria and Patriarch of the See of St. Mark (24) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا كيرلس الأول (كيرلس عمود الدين | كيرلس الكبير) - بابا الإسكندرية وبطريرك الكرازة المرقسية (24) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-024-Pope-Cyril-I_.html",
+     "match": "strong",
+     "score": 3,
+     "file": "03-001.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/024-Saint-Pope-Cyril-The-Great/www-St-Takla-org--Saint-Pope-Cyril-The-Great-03.jpg",
+     "label": "St-Takla.org Image: Saint Cyril the Great Coptic Pope of Alexandria. صورة في موقع الأنبا تكلا: أيقونة قبطية، قداسة البابا القديس كيرلس الكبير، عمود الدين بابا الإسكندرية.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-024-Pope-Cyril-I_.html",
+     "match": "strong",
+     "score": 3,
+     "file": "03-002.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-3-2-3-epep-the-departure-of-st-celestine-pope-of-rome",
+   "day": 3,
+   "name": "نياحة البابا كلستينوس بابا رومية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/024-Saint-Pope-Cyril-The-Great/www-St-Takla-org--Saint-Pope-Cyril-The-Great-02.jpg",
+     "label": "St-Takla.org Image: Saint Cyril the Great of Alexandria, Coptic pope, modern Coptic icon صورة في موقع الأنبا تكلا: أيقونة قبطية حديثة تصور القديس البابا كيرلس الكبير بابا الإسكندرية وبطريرك الكرازة المرقسية",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/03-Abeeb.html",
+     "match": "weak",
+     "score": 1,
+     "file": "03-003.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-024.jpg",
+     "label": "St-Takla.org Image: St. Cyril the Pillar of Faith - Pope Kyrillos - Pope of Alexandria and Patriarch of the See of St. Mark (24) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا كيرلس الأول (كيرلس عمود الدين | كيرلس الكبير) - بابا الإسكندرية وبطريرك الكرازة المرقسية (24) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-024-Pope-Cyril-I_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "03-001.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-5-1-5-epep-the-martyrdom-of-sts-peter-and-paul-the-apostles",
+   "day": 5,
+   "name": "استشهاد القديسين الرسولين بطرس وبولس وفطر صوم الرسل",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Bible/02-New-Testament/Saint-Paul/Saint-Peter-St-Paul/www-St-Takla-org--017-Saints-Peter-and-Paul.jpg",
+     "label": "St-Takla.org Image: Ancient icon of Saint Peter and St. Paul the martyrs. صورة في موقع الأنبا تكلا: أيقونة أثرية تصور القديس بطرس والقديس بولس الشهيدين.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/05-Abeeb.html",
+     "match": "weak",
+     "score": 1,
+     "file": "05-004.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-6-1-6-epep-the-martyrdom-of-st-aoulimpas-the-apostle",
+   "day": 6,
+   "name": "استشهاد القديس اولمباس أحد السبعين رسولا",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Manuscripts/Religious/mb/www-st-takla-org--menologion-of-basil-ii-173.jpg",
+     "label": "St-Takla.org Image: Saints and Martyrs Erastus, Olympus (Olympas), Rhodion, Sosipater, Quartus and Tertius (from the Seventy disciples) - Menologion of Basil II, 10th century manuscript, Vatican Library. صورة في موقع الأنبا تكلا: قديسين وشهداء من السبعين رسول: أرسطوس، أولمباس، هيروديون، سوسيباترس، كوارتس، ترتيوس - من مخطوط كتاب خدمات الإمبراطور باسيليوس الثاني، القرن العاشر، مكتبة الفاتيكان.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_388.html",
+     "match": "strong",
+     "score": 2,
+     "file": "06-005.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Covers/by-author/24-meem2/bishop-mettaous/hagiography/www-st-takla-org--anba-metaos-book-cover-saints-04.jpg",
+     "label": "St-Takla.org Image: The Name of the Seventy - Book cover - by Bishop Mettaous, Abbott of the Syrian Monastery صورة في موقع الأنبا تكلا: غلاف كتاب أسماء السبعين - الأنبا متاؤس رئيس دير السريان",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-013-His-Grace-Bishop-Metaos/001-Asmaa2l-Al-Rosol-Sab3in/Names-of-Seventy-Apostles-00-index.html",
+     "match": "weak",
+     "score": 1,
+     "file": "06-006.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-6-2-6-epep-the-martyrdom-of-st-theodosia-and-her-companions",
+   "day": 6,
+   "name": "استشهاد القديسة ثاؤدوسية ومن معها",
+   "images": []
+  },
+  {
+   "recordKey": "11-7-1-7-epep-the-departure-of-st-shenouda-shenoute-the-archiman",
+   "day": 7,
+   "name": "نياحة القديس شنودة رئيس المتوحدين",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/117-Pope-Shenouda-III/13-Portraits/www-St-Takla-org--Coptic-Pope-Shenooda-III-Portraits-001.jpg",
+     "label": "St-Takla.org Image: His Holiness Pope Shenouda III painting. صورة في موقع الأنبا تكلا: لوحة لقداسة البابا شنوده الثالث.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/His-Holiness-Pope-Shenouda-III-Books-Online/Pope-Shenoda-Books_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-007.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-117.jpg",
+     "label": "St-Takla.org Image: Pope Shenouda III - Pope of Alexandria and Patriarch of the See of St. Mark (117) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا شنوده الثالث (معلم المسكونة) - بابا الإسكندرية وبطريرك الكرازة المرقسية (117) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-117-Pope-Shenouda-III_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-008.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-7-2-7-epep-the-martyrdom-of-st-ignatius-bishop-of-antioch-in-",
+   "day": 7,
+   "name": "استشهاد القديس اغناطيوس اسقف انطاكية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Ignatius-of-Antioch/www-St-Takla-org--Coptic-Saints-Saint-Ignatius-of-Antioch-01.jpg",
+     "label": "St-Takla.org Image: Icon of the Martyrdom of Saint Ignatius of Antioch Theophoros, Aghnatios El Antaky صورة في موقع الأنبا تكلا: Icon of the أيقونة تصور إستشهاد القديس أغناطيوس الأنطاكي الثيوفوروس",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_247.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-009.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-8-1-8-epep-the-departure-of-st-anba-bishoy",
+   "day": 8,
+   "name": "نياحة القديس العظيم الانبا بيشوى كوكب البرية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/02-Beh-B-P/Saint-Bishoy/www-St-Takla-org--Saint-Bishoy-06.jpg",
+     "label": "St-Takla.org         Image: Saint Bishoy carrying Jesus Christ, Mosaic at St. Pishoy Monastery, El Natroun Valley, Egypt صورة: فسيفساء حديثة تصور القديس بيشوي حامل المسيح، في دير الأنبا بيشوي بوادي النطرون، مصر",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/08-Abeeb.html",
+     "match": "weak",
+     "score": 1,
+     "file": "08-010.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/02-Beh-B-P/Saint-Bishoy/www-St-Takla-org--Coptic-Saints-Saint-Bishoy-02.jpg",
+     "label": "St-Takla.org Image: Saint Bishoy, Jesus Christ visitng St. Pishoy صورة في موقع الأنبا تكلا: القديس الأنبا بيشوي حامل المسيح، السيد المسيح يزور القديس بيشوي",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_639.html",
+     "match": "weak",
+     "score": 1,
+     "file": "08-011.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-8-2-8-epep-the-martyrdom-of-st-epime-pimanon",
+   "day": 8,
+   "name": "استشهاد القديس ابيرو وادوم وبلانا",
+   "images": []
+  },
+  {
+   "recordKey": "11-8-3-8-epep-the-departure-of-cyrus-karas-brother-of-emperor-th",
+   "day": 8,
+   "name": "نياحة القديس كاراس شقيق ثاؤدسيوس الملك",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/22-Kaf/Saint-Karas/www-St-Takla-org--Coptic-Saints-Saint-Karas-01.jpg",
+     "label": "St-Takla.org Image: Saint Karas the Anchorite. صورة في موقع الأنبا تكلا: الأنبا كاراس السائح.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1410.html",
+     "match": "weak",
+     "score": 1,
+     "file": "08-012.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/22-Kaf/Saint-Karas/www-St-Takla-org--Coptic-Saints-Saint-Karas-02.jpg",
+     "label": "St-Takla.org Image: Painting of Saint Karas the Anchorite, by Momtaz, 1989. صورة في موقع الأنبا تكلا: لوحة الأنبا كاراس السائح، رسم الفنان ممتاز، 1989 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1410.html",
+     "match": "weak",
+     "score": 1,
+     "file": "08-013.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-9-1-9-epep-the-martyrdom-of-st-simon-cleophas-the-apostle",
+   "day": 9,
+   "name": "استشهاد القديس سمعان كلوبا أحد السبعين رسولا",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Covers/by-author/24-meem2/bishop-mettaous/hagiography/www-st-takla-org--anba-metaos-book-cover-saints-04.jpg",
+     "label": "St-Takla.org Image: The Name of the Seventy - Book cover - by Bishop Mettaous, Abbott of the Syrian Monastery صورة في موقع الأنبا تكلا: غلاف كتاب أسماء السبعين - الأنبا متاؤس رئيس دير السريان",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-013-His-Grace-Bishop-Metaos/001-Asmaa2l-Al-Rosol-Sab3in/Names-of-Seventy-Apostles-00-index.html",
+     "match": "weak",
+     "score": 1,
+     "file": "06-006.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-9-2-9-epep-the-departure-of-st-cladianus-celadion-the-ninth-p",
+   "day": 9,
+   "name": "نياحة القديس البابا كلاديانوس التاسع من باباوات الكرازة المرقسية",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-009.jpg",
+     "label": "St-Takla.org Image: St. Celadion, Pope Kalavtianos - Pope of Alexandria and Patriarch of the See of St. Mark (9) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019 صورة في موقع الأنبا تكلا: البابا كلاديانوس - بابا الإسكندرية وبطريرك الكرازة المرقسية (9) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-009-Pope-Celadion_.html",
+     "match": "strong",
+     "score": 3,
+     "file": "09-014.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-10-1-10-epep-the-martyrdom-of-st-theodore-bishop-of-pentapolis",
+   "day": 10,
+   "name": "استشهاد القديس ثاؤذورس الاسقف",
+   "images": []
+  },
+  {
+   "recordKey": "11-10-2-10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale",
+   "day": 10,
+   "name": "نياحة الأنبا غبريال السابع البابا أل 95",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-095.jpg",
+     "label": "St-Takla.org Image: St. Gabriel VII - Pope Ghabrial - Pope of Alexandria and Patriarch of the See of St. Mark (95) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا غبريال السابع - بابا الإسكندرية وبطريرك الكرازة المرقسية (95) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "10-015.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/095-pope-gabriel-vii/www-st-takla-org--pope-gabriel-vii-01.jpg",
+     "label": "St-Takla.org Image: His Holiness Pope Gabriel VII (Pope Ghabrial) - Pope of Alexandria and Patriarch of the See of St. Mark (95) - Art by Fr. Bemwa Al-Souriany, 2021 (used with permission), at the guesthouse, Al-Sourian Monastery, Wady El-Natroun, Egypt. صورة في موقع الأنبا تكلا: قداسة البابا غبريال السابع، بابا الإسكندرية وبطريرك الكرازة المرقسية (95) - تنفيذ الأب الراهب بموا السرياني (موضوعة بإذن)، توجد في قصر ضيافة دير السريان، وادي النطرون، مصر.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-095-Pope-Gabriel-VII_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "10-016.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-10-3-10-epep-the-martyrdom-of-st-theodore-bishop-of-corinth-and",
+   "day": 10,
+   "name": "استشهاد القديس ثاؤذورس أسقف كورنثوس ومن معه",
+   "images": []
+  },
+  {
+   "recordKey": "11-11-1-11-epep-the-martyrdom-of-sts-john-and-simon-his-cousin",
+   "day": 11,
+   "name": "استشهاد القديس يوحنا وسمعان ابن عمه",
+   "images": []
+  },
+  {
+   "recordKey": "11-11-2-11-epep-the-departure-of-st-isaiah-the-hermit",
+   "day": 11,
+   "name": "نياحة القديس أشعيا المتوحد",
+   "images": []
+  },
+  {
+   "recordKey": "11-12-1-12-epep-the-martyrdom-of-st-abba-hour-el-siriakousy",
+   "day": 12,
+   "name": "استشهاد القديس اباهور السرياقوسى",
+   "images": []
+  },
+  {
+   "recordKey": "11-12-2-12-epep-the-commemoration-of-archangel-michael",
+   "day": 12,
+   "name": "التذكار الشهري لرئيس الملائكة الجليل ميخائيل",
+   "images": []
+  },
+  {
+   "recordKey": "11-13-1-13-epep-the-departure-of-st-pisentius-bishop-of-qift",
+   "day": 13,
+   "name": "نياحة القديس بسنتاؤس أسقف قفط",
+   "images": []
+  },
+  {
+   "recordKey": "11-13-2-13-epep-the-martyrdom-of-st-apamon-of-toukh",
+   "day": 13,
+   "name": "استشهاد القديس أبامون الطوخي",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Kids/Coloring/Christian/Saints/01-Alef-A-E-I-O/www-St-Takla-org--Coloring-St-Amun-ElTokhy.jpg",
+     "label": "St-Takla.org Image: Coloring picture of Saint Amun Eltokhy - Courtesy of \"Encyclopedia of the Saints' Colouring Images\". صورة في موقع الأنبا تكلا: صورة تلوين للشهيد آمون الطوخي الشهير بـ: أبامون الطوخي - موضوعة بإذن: موسوعة صور القديسين للتلوين.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_11.html",
+     "match": "strong",
+     "score": 2,
+     "file": "13-017.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-13-3-13-epep-the-martyrdom-of-st-abba-shenoute-during-the-early",
+   "day": 13,
+   "name": "استشهاد الأنبا شنودة في أوائل حكم العرب",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Clergy/Coptic-Popes/117-Pope-Shenouda-III/13-Portraits/www-St-Takla-org--Coptic-Pope-Shenooda-III-Portraits-001.jpg",
+     "label": "St-Takla.org Image: His Holiness Pope Shenouda III painting. صورة في موقع الأنبا تكلا: لوحة لقداسة البابا شنوده الثالث.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/His-Holiness-Pope-Shenouda-III-Books-Online/Pope-Shenoda-Books_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-007.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-117.jpg",
+     "label": "St-Takla.org Image: Pope Shenouda III - Pope of Alexandria and Patriarch of the See of St. Mark (117) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا شنوده الثالث (معلم المسكونة) - بابا الإسكندرية وبطريرك الكرازة المرقسية (117) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-117-Pope-Shenouda-III_.html",
+     "match": "weak",
+     "score": 1,
+     "file": "07-008.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-14-1-14-epep-the-martyrdom-of-st-procopius-proconius-of-jerusal",
+   "day": 14,
+   "name": "استشهاد القديس بروكوبيوس",
+   "images": []
+  },
+  {
+   "recordKey": "11-14-2-14-epep-ar-2",
+   "day": 14,
+   "name": "نياحة القديس مكاريوس الاسكندرى اب القلالى",
+   "images": []
+  },
+  {
+   "recordKey": "11-14-3-14-epep-the-departure-of-st-peter-the-fifth-83rd-patriarch",
+   "day": 14,
+   "name": "نياحة البابا بطرس الخامس ال\"83\"",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-083.jpg",
+     "label": "St-Takla.org Image: St. Peter V - Pope Petros - Pope of Alexandria and Patriarch of the See of St. Mark (83) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا بطرس الخامس - بابا الإسكندرية وبطريرك الكرازة المرقسية (83) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-083-Pope-Peter-V_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "14-018.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-15-1-15-epep-the-departure-of-st-ephraem-el-soriani-the-syrian",
+   "day": 15,
+   "name": "نياحة القديس الانبا افرام السريانى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Books/Manuscripts/Religious/mb/www-st-takla-org--menologion-of-basil-ii-354.jpg",
+     "label": "St-Takla.org Image: Saint Ephrem the Syrian (c. 306-373) - Menologion of Basil II, 10th century manuscript, Vatican Library. صورة في موقع الأنبا تكلا: القديس أفرام السرياني (~306-373) - من مخطوط كتاب خدمات الإمبراطور باسيليوس الثاني، القرن العاشر، مكتبة الفاتيكان.",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/15-Abeeb.html",
+     "match": "strong",
+     "score": 2,
+     "file": "15-019.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Afraam-El-Sorany/www-St-Takla-org--Coptic-Saints-Saint-Afraam-El-Sorany-01.jpg",
+     "label": "St-Takla.org         Image: Saint Mar Ephream The Syrian (El Soriany) صورة: أيقونة القديس الأنبا مار إفرآم السرياني",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_258.html",
+     "match": "strong",
+     "score": 2,
+     "file": "15-020.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-15-2-15-epep-the-martyrdom-of-st-cyriacus-and-st-julietta-his-m",
+   "day": 15,
+   "name": "استشهاد القديس كرياكوس وأمه يوليطة",
+   "images": []
+  },
+  {
+   "recordKey": "11-15-3-15-epep-the-martyrdom-of-st-horesius-harsios-of-soul",
+   "day": 15,
+   "name": "استشهاد القديس الجليل أنبا هرسيوس بصول",
+   "images": []
+  },
+  {
+   "recordKey": "11-16-1-16-epep-the-departure-of-st-john-of-the-golden-gospel",
+   "day": 16,
+   "name": "نياحة القديس يوحنا صاحب الانجيل الذهبى",
+   "images": []
+  },
+  {
+   "recordKey": "11-17-1-17-epep-the-martyrdom-of-st-euphemia",
+   "day": 17,
+   "name": "استشهاد القديسة أوفيمية",
+   "images": []
+  },
+  {
+   "recordKey": "11-17-2-17-epep-ar-2",
+   "day": 17,
+   "name": "استشهاد القديستين تكلا ومرثا من أسنا",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Ethiopia/Ethiopian-Museums/Ethiopia-2000-Exhibition/www-St-Takla-org--Ethiopia-2008--Ethiopian-Patriarchate-2000-Exhibition-96.jpg",
+     "label": "St-Takla.org Image: \"Ethiopia stretches out her hands unto God\" (Psalm 68:31) - Ethiopia 2000 Exhibition, Addis Ababa, from St-Takla.org's Ethiopia visit - Photograph by Michael Ghaly for St-Takla.org, April-June 2008. Note that we as a Coptic Church do not accept depicting God the Father, as the Bible says \"No one has seen God at any time. The only begotten Son, who is in the bosom of the Father, He has declared Him.\" (John 1:18) صورة في موقع الأنبا تكلا: \"كوش تسرع بيديها إلى الله\" - (مزمور 61: 31) - من ألبوم صور معرض الألفية الحبشية في الكاتدرائية الحبشية، في أديس أبابا بالحبشة - تصوير مايكل غالي لموقع الأنبا تكلاهيمانوت، من رحلة موقع الأنبا تكلا إلى إثيوبيا، إبريل - يونيو 2008 م. - لاحظ أننا ككنيسة قبطية لا نقبل تصوير الله الآب، لأن \"الله لم يره أحد قط. الابن الوحيد الذي هو في حضن الآب هو خبر\" (يوحنا 1: 18).",
+     "page": "https://st-takla.org/Ethiopia/www.St-Takla.org__Visit-to-Ethiopia-2008__00-index.html",
+     "match": "weak",
+     "score": 1,
+     "file": "17-021.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-18-1-18-epep-the-martyrdom-of-st-james-the-apostle-bishop-of-je",
+   "day": 18,
+   "name": "استشهاد القديس يعقوب الرسول",
+   "images": []
+  },
+  {
+   "recordKey": "11-19-1-19-epep-the-martyrdom-of-st-pantaleemon-the-physician",
+   "day": 19,
+   "name": "استشهاد القديس بطلان الطبيب ومن معه",
+   "images": []
+  },
+  {
+   "recordKey": "11-19-2-19-epep-the-martyrdom-of-sts-bidaba-bishop-of-qift-anba-an",
+   "day": 19,
+   "name": "استشهاد القديس أنبا بضابا ورفيقيه",
+   "images": []
+  },
+  {
+   "recordKey": "11-19-3-19-epep-the-departure-of-pope-youanis-x-85th-patriarch-of-",
+   "day": 19,
+   "name": "نياحة البابا يوأنس العاشر البطريرك أل 85",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-085.jpg",
+     "label": "St-Takla.org Image: St. John X - Pope Yoannis - Pope of Alexandria and Patriarch of the See of St. Mark (85) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا يوأنس العاشر - بابا الإسكندرية وبطريرك الكرازة المرقسية (85) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-085-Pope-John-X_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "19-022.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-20-1-20-epep-the-martyrdom-of-st-theodore-of-shotep",
+   "day": 20,
+   "name": "استشهاد القديس ثاؤدورس الشطبى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/03-Teh/Saint-Tadros-of-Shatb/www-St-Takla-org--Coptic-Saints-Saint-Tadros-03.jpg",
+     "label": "St-Takla.org Image: An ancient Coptic icon of Saint Tadros El-Shatby (St. Theodore Stratelates, Theodore of Shotep, Saint Tadros of Shotep, Prince Theodore). صورة في موقع الأنبا تكلا: صورة قبطية أثرية: أيقونة القديس الشهيد الأمير تادرس الشطبي.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_677.html",
+     "match": "weak",
+     "score": 1,
+     "file": "20-023.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/03-Teh/Saint-Tadros-of-Shatb/www-St-Takla-org--Coptic-Saints-Saint-Theodore-the-Prince-02.jpg",
+     "label": "St-Takla.org Image: Saint Martyr Prince Theodore El Shatby (St. Theodore Stratelates, Theodore of Shotep, Saint Tadros of Shotep, Prince Theodore, El Amir Tadros of Shatb). صورة في موقع الأنبا تكلا: أيقونة القديس الشهيد الأمير تادرس الشطبي (خطأ: الأمير تادرس الشاطبي).",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_677.html",
+     "match": "weak",
+     "score": 1,
+     "file": "20-024.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-21-1-21-epep-the-departure-of-st-sisinnios-sosenius-the-eunich",
+   "day": 21,
+   "name": "نياحة سوسنيوس الخصى",
+   "images": []
+  },
+  {
+   "recordKey": "11-21-2-21-epep-the-commemoration-of-the-lady-the-virgin-mary",
+   "day": 21,
+   "name": "التذكار الشهري لوالدة الاله القديسة مريم العذراء",
+   "images": []
+  },
+  {
+   "recordKey": "11-22-1-22-epep-the-commemoration-of-the-martyrdom-of-st-macarius-",
+   "day": 22,
+   "name": "استشهاد مقاريوس ابن واسيليدس الوزير",
+   "images": []
+  },
+  {
+   "recordKey": "11-22-2-22-epep-the-commemoration-of-the-martyrdom-of-st-leontius-",
+   "day": 22,
+   "name": "تذكار استشهاد القديس لاونديوس",
+   "images": []
+  },
+  {
+   "recordKey": "11-23-1-23-epep-the-martyrdom-of-st-longinus-the-soldier",
+   "day": 23,
+   "name": "استشهاد القديس لونجينوس",
+   "images": []
+  },
+  {
+   "recordKey": "11-23-2-23-epep-the-martyrdom-of-st-marina-of-antioch",
+   "day": 23,
+   "name": "استشهاد مارينا الشهيدة",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Maps-Countries-Tourism/z-2-europe/2-france/1-paris/2014-10-11/louvre/www-st-takla-org--10-11-paris-louvre-a-0334.jpg",
+     "label": "St-Takla.org Image: Saint Margaret of Antioch (St. Marina the Virgin), painting by Raphael, 1518, oil on canvas, height: 178 cm (70 in); width: 122 cm (48 in). Peintures italiennes, room 8: Grande Galerie. Denon, 1st floor. - The Louvre Museum (Musée du Louvre), Paris, France - Photograph by Michael Ghaly for St-Takla.org, October 11-12, 2014 صورة في موقع الأنبا تكلا: لوحة القديسة مارجريت من أنطاكية (الشهيدة مارينا العذراء الأنطاكية)، رسم الفنان رافيل (رافئيل) عام 1518، زيت على قماش بمقاس 178×122 سم. في قسم فناني إيطاليا، حجرة 8، المتحف الكبير، الدور الأول. - صور متحف اللوفر (اللوڤر)، باريس، فرنسا - تصوير مايكل غالي لموقع الأنبا تكلاهيمانوت، 11-12 أكتوبر 2014",
+     "page": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/11-Abeeb/23-Abeeb.html",
+     "match": "strong",
+     "score": 2,
+     "file": "23-025.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-24-1-24-epep-the-martyrdom-of-st-apanoub",
+   "day": 24,
+   "name": "استشهاد ابانوب النهيسى",
+   "images": [
+    {
+     "source": "https://st-takla.org/Pix/Saints/01-Coptic-Orthodox-Saints_Alef/St-Takla-org_Coptic-Saints_Saint-Abanoub-03.jpg",
+     "label": "St-Takla.org Image: Saint Abanoub the young martyr صورة في موقع الأنبا تكلا: الشهيد أبانوب الصغير",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+     "match": "weak",
+     "score": 1,
+     "file": "24-026.jpg"
+    },
+    {
+     "source": "https://st-takla.org/Pix/Saints/01-Coptic-Orthodox-Saints_Alef/St-Takla-org_Coptic-Saints_Saint-Abanoub-02.jpg",
+     "label": "St-Takla.org Image: Saint Abanoub the young martyr صورة في موقع الأنبا تكلا: الشهيد أبانوب الصغير",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_13.html",
+     "match": "weak",
+     "score": 1,
+     "file": "24-027.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-24-2-24-epep-the-departure-of-st-simeon-the-first-42nd-pope-of-",
+   "day": 24,
+   "name": "نياحة القديس سيمون الأول بابا الإسكندرية الثاني والأربعين",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-042.jpg",
+     "label": "St-Takla.org Image: St. Simeon I - Pope Simeon - Pope of Alexandria and Patriarch of the See of St. Mark (42) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019. صورة في موقع الأنبا تكلا: البابا سيمون الأول - بابا الإسكندرية وبطريرك الكرازة المرقسية (42) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-042-Pope-Simeon-I_.html",
+     "match": "strong",
+     "score": 4,
+     "file": "24-028.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-25-2-25-epep-the-departure-of-st-thecla",
+   "day": 25,
+   "name": "نياحة القديسة تكلة",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-3-25-epep-the-martyrdom-of-sts-thecla-and-mouji",
+   "day": 25,
+   "name": "استشهاد القديستين تكلة وموجي",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-4-25-epep-the-martyrdom-of-st-hilaria",
+   "day": 25,
+   "name": "استشهاد القديسة ليارية",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-5-25-epep-the-martyrdom-of-the-saint-abba-isaac",
+   "day": 25,
+   "name": "استشهاد القديس أبا اسحق",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-6-25-epep-the-martyrdom-of-st-antonius-anthony-of-beba",
+   "day": 25,
+   "name": "استشهاد القديس أنطونيوس",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-7-25-epep-the-martyrdom-of-st-domadius-el-souriani-the-syria",
+   "day": 25,
+   "name": "استشهاد القديس دوماديوس السرياني",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-8-25-epep-the-departure-of-st-palamon-the-father-of-the-monk",
+   "day": 25,
+   "name": "نياحة القديس بلامون أب الرهبان",
+   "images": []
+  },
+  {
+   "recordKey": "11-25-9-25-epep-the-martyrdom-of-st-abakragoun",
+   "day": 25,
+   "name": "استشهاد القديس أباكراجون",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Saints-and-Figures/01-Alef-A-E-I-O/Saint-Aba-Ekragon-El-Batanouny/www-St-Takla-org--Coptic-Saints-Saint-Aba-Ekragon-El-Batanouny-02.jpg",
+     "label": "St-Takla.org Image: Saint Martyr Aba Ekragon of Batanoun (St Abakragon El-Batanouny) - by Samy Hennes, Sept. 2004. صورة في موقع الأنبا تكلا: القديس الشهيد أبا إكراجون البتانوني - آباكراجون البتنوني - رسم سامي حنس، ديسمبر 2004 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1439.html",
+     "match": "strong",
+     "score": 1,
+     "file": "25-029.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-26-1-26-epep-repose-of-st-joseph-the-carpentar",
+   "day": 26,
+   "name": "نياحة القديس يوسف البار",
+   "images": []
+  },
+  {
+   "recordKey": "11-26-2-26-epep-repose-of-timothy-i-pope-of-alexanderia",
+   "day": 26,
+   "name": "نياحة القديس تيموثاؤس بابا الإسكندرية الثاني والعشرين",
+   "images": [
+    {
+     "source": "https://st-takla.org/Gallery/var/resizes/Words/Christian/popes-names/www-st-takla-org--coptic-pope-022.jpg",
+     "label": "St-Takla.org Image: St. Timothy I - Pope Timotheos - Pope of Alexandria and Patriarch of the See of St. Mark (22) - Arabic, Coptic and English name - Designed by Michael Ghaly for St-Takla.org, November 2019 صورة في موقع الأنبا تكلا: البابا تيموثاوس الأول (الكبير) - بابا الإسكندرية وبطريرك الكرازة المرقسية (22) - الاسم باللغات العربية، القبطية، الإنجليزية - تصميم مايكل غالي لـ: موقع الأنبا تكلا هيمانوت، نوفمبر 2019 م.",
+     "page": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-022-Pope-Timothy-I_.html",
+     "match": "strong",
+     "score": 2,
+     "file": "26-030.jpg"
+    }
+   ]
+  },
+  {
+   "recordKey": "11-27-1-27-epep-the-martyrdom-of-st-apamon-abba-amoun",
+   "day": 27,
+   "name": "استشهاد القديس ابامون",
+   "images": []
+  },
+  {
+   "recordKey": "11-28-1-28-epep-the-departure-of-st-mary-magdalene",
+   "day": 28,
+   "name": "نياحة القديسة مريم المجدلية",
+   "images": []
+  },
+  {
+   "recordKey": "11-29-1-29-epep-the-martyrdom-of-st-ouarshenoufa-warshenofius",
+   "day": 29,
+   "name": "استشهاد القديس ورشنوفيوس",
+   "images": []
+  },
+  {
+   "recordKey": "11-30-1-30-epep-the-martyrdom-of-sts-mercurius-and-ephraem",
+   "day": 30,
+   "name": "استشهاد القديس مرقوريوس وأفرام بأخميم",
+   "images": []
+  }
+ ]
+}
