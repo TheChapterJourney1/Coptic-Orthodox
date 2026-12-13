@@ -560,6 +560,71 @@ def breadcrumb_ld(crumbs: list[tuple[str, str]]) -> dict[str, Any]:
 # Main generator
 # ---------------------------------------------------------------------------
 
+def build_synaxarium_pages(root: Path, register_page) -> None:
+    """Static Arabic Synaxarium pages: index, one per Coptic month, one per day."""
+    slugs = "tout baba hator kiahk toba amshir baramhat baramouda bashans baouna abib mesra nasie".split()
+    months = []
+    for n in range(1, 14):
+        path = root / "data" / "synaxarium" / f"{n:02d}.json"
+        if path.exists():
+            months.append((slugs[n - 1], json.loads(path.read_text(encoding="utf-8"))))
+    if not months:
+        return
+    e = lambda text: html_lib.escape(text, quote=True)
+    home = ("رحلة الإصحاح", BASE_PATH)
+    top = ("السنكسار", f"{BASE_PATH}synaxarium/")
+
+    def emit(parts, title, desc, crumbs, body):
+        rel = "/".join(["synaxarium", *parts])
+        url = f"{SITE_URL}{rel}/"
+        full = e(f"{title} | رحلة الإصحاح")
+        desc = e(clean_desc(desc))
+        ld = json.dumps([
+            {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": url, "inLanguage": "ar"},
+            breadcrumb_ld([(name, "https://thechapterjourney1.github.io" + href) for name, href in crumbs]),
+        ], ensure_ascii=False).replace("</", "<\\/")
+        meta = "".join(f'<meta property="og:{k}" content="{v}">' for k, v in (
+            ("type", "article"), ("title", full), ("description", desc), ("url", url),
+            ("image", e(DEFAULT_OG_IMAGE)), ("image:alt", "رحلة الإصحاح")))
+        page = (
+            '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
+            f'<base href="{BASE_PATH}"><meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<title>{full}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{meta}'
+            f'<script type="application/ld+json">{ld}</script>'
+            '<style>:root{color-scheme:dark}body{margin:0;background:#0B1624;color:#F2EBDA;font:17px/1.9 system-ui,sans-serif;overflow-wrap:anywhere}'
+            'article{max-width:720px;margin:auto;padding:16px}h1,h2,a{color:#C9A24D}li{margin:6px 0}</style></head><body>'
+            f'<article id="seo-ssr">{breadcrumb_nav(crumbs)}<h1>{e(title)}</h1>{body}'
+            '<p><small>المصدر: <a href="https://st-takla.org">موقع الأنبا تكلا هيمانوت</a></small></p></article></body></html>\n'
+        )
+        target = root / rel / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        register_page(target, url, page)
+
+    month_links = []
+    for slug, data in months:
+        name = data["name"]
+        month_crumb = (name, f"{BASE_PATH}synaxarium/{slug}/")
+        month_links.append((f"شهر {name}", month_crumb[1]))
+        days = [d for d in data["days"] if d["entries"]]
+        for i, d in enumerate(days):
+            title = f"سنكسار {d['day']} {name}"
+            body = "".join(
+                f"<h2>{e(x['title'])}</h2>" + "".join(f"<p>{e(t)}</p>" for t in x["paragraphs"])
+                for x in d["entries"])
+            nav = []
+            if i:
+                nav.append(("اليوم السابق", f"{month_crumb[1]}{days[i - 1]['day']}/"))
+            if i + 1 < len(days):
+                nav.append(("اليوم التالي", f"{month_crumb[1]}{days[i + 1]['day']}/"))
+            emit([slug, str(d["day"])], title, title + ": " + "، ".join(x["title"] for x in d["entries"]),
+                 [home, top, month_crumb, (str(d["day"]), f"{month_crumb[1]}{d['day']}/")],
+                 body + links_list("أيام أخرى", nav))
+        emit([slug], f"سنكسار شهر {name}", f"تذكارات كل يوم من أيام شهر {name} القبطي.", [home, top, month_crumb],
+             links_list("الأيام", [(f"{d['day']} {name}", f"{month_crumb[1]}{d['day']}/") for d in days]))
+    emit([], "السنكسار القبطي", "تذكارات القديسين والأعياد والأحداث لكل يوم من الشهور القبطية.", [home, top],
+         links_list("الشهور", month_links))
+
+
 def main() -> None:
     root = Path(".")
     index_path = root / "index.html"
@@ -1000,6 +1065,8 @@ def main() -> None:
         hide_ssr=False,
     )
     register_page(root / "privacy" / "index.html", privacy_url, privacy_page)
+
+    build_synaxarium_pages(root, register_page)
 
     # 5. sitemap.xml
     sm_lines = [
