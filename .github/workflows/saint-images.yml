@@ -15,19 +15,21 @@ jobs:
           fetch-depth: 0
       - name: Make sure the site did not change since the release was built
         run: |
-          test "$(git rev-parse HEAD:index.html)" = ed8fd571ec20c573fefd5ce65123d24e4254b24d
-          test "$(git rev-parse HEAD:js/features/saints/profile.mjs)" = c439ade7c39ca8edb7563183523120343fc83f77
-          test "$(git rev-parse HEAD:data/saints/images/manifest.json)" = 02d177af1b9938221283ead5105f23fd88bd2a87
-      - name: Unpack and test
+          test "$(git rev-parse HEAD:index.html)" = 5fb012785dfb74ed45d4f572e7930257c8f1f370
+          test "$(git rev-parse HEAD:build_pages.py)" = 05c408220858ffca3e9f75d0bb7cda5b1360f57f
+          test "$(git rev-parse HEAD:seo_check.py)" = 34a6b364f2434dad1125919f154b8fa76cae995a
+      - name: Unpack, build pages and check
         run: |
           git fetch origin saint-images
           git show origin/saint-images:release.zip > /tmp/release.zip
-          unzip -o -q /tmp/release.zip index.html js/features/saints/profile.mjs 'data/synaxarium/*' 'data/saints/images/*'
+          unzip -o -q /tmp/release.zip build_pages.py seo_check.py index.html
+          python3 -m pip install -q Pillow
           python3 validate_javascript.py
-          node --test tests/*.mjs
+          python3 build_pages.py
+          python3 seo_check.py
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html js/features/saints/profile.mjs data/synaxarium data/saints/images
-          git commit -m "Add Synaxarium and saint images"
+          git add build_pages.py seo_check.py index.html sitemap.xml capsule section occasion heaven privacy synaxarium
+          git commit -m "Add Synaxarium pages for search"
           git push origin HEAD:main
