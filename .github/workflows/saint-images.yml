@@ -1,21 +1,33 @@
-name: Saint images
+name: Publish release
 on:
   push:
     branches: [saint-images]
-    paths: [tools/saint-images/**, .github/workflows/saint-images.yml]
-  workflow_dispatch:
+    paths: [release.zip]
 permissions:
   contents: write
 jobs:
-  collect:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/saint-images/all_months.py
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Make sure the site did not change since the release was built
+        run: |
+          test "$(git rev-parse HEAD:index.html)" = ed8fd571ec20c573fefd5ce65123d24e4254b24d
+          test "$(git rev-parse HEAD:js/features/saints/profile.mjs)" = c439ade7c39ca8edb7563183523120343fc83f77
+          test "$(git rev-parse HEAD:data/saints/images/manifest.json)" = 02d177af1b9938221283ead5105f23fd88bd2a87
+      - name: Unpack and test
+        run: |
+          git fetch origin saint-images
+          git show origin/saint-images:release.zip > /tmp/release.zip
+          unzip -o -q /tmp/release.zip index.html js/features/saints/profile.mjs 'data/synaxarium/*' 'data/saints/images/*'
+          python3 validate_javascript.py
+          node --test tests/*.mjs
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add saint-images
-          git diff --cached --quiet || git commit -m "Add candidate images for review"
-          git push
+          git add index.html js/features/saints/profile.mjs data/synaxarium data/saints/images
+          git commit -m "Add Synaxarium and saint images"
+          git push origin HEAD:main
