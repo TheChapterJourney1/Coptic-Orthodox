@@ -46,6 +46,7 @@ jobs:
         run: |
           python validate_bible.py
           python validate_javascript.py
+          node --test tests/saints-calendar.test.mjs
           python build_pages.py
           python seo_check.py
       - name: Report repository and asset sizes
