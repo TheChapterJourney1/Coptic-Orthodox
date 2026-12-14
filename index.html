@@ -19,9 +19,9 @@
     window.addEventListener(eventName,loadTagManager,{once:true,passive:true});
   });
   if(document.readyState==="complete"){
-    window.setTimeout(loadTagManager,5000);
+    window.setTimeout(loadTagManager,15000);
   }else{
-    window.addEventListener("load",function(){window.setTimeout(loadTagManager,5000)},{once:true});
+    window.addEventListener("load",function(){window.setTimeout(loadTagManager,15000)},{once:true});
   }
 })();
 </script>
