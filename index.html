@@ -1,7 +1,30 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3MSHZX4"></script>
+<script>
+(function(){
+  var loaded=false;
+  function loadTagManager(){
+    if(loaded)return;
+    loaded=true;
+    var script=document.createElement("script");
+    script.async=true;
+    script.src="https://www.googletagmanager.com/gtm.js?id=GTM-K3MSHZX4";
+    document.head.appendChild(script);
+    ["pointerdown","keydown","scroll","touchstart"].forEach(function(eventName){
+      window.removeEventListener(eventName,loadTagManager);
+    });
+  }
+  ["pointerdown","keydown","scroll","touchstart"].forEach(function(eventName){
+    window.addEventListener(eventName,loadTagManager,{once:true,passive:true});
+  });
+  if(document.readyState==="complete"){
+    window.setTimeout(loadTagManager,5000);
+  }else{
+    window.addEventListener("load",function(){window.setTimeout(loadTagManager,5000)},{once:true});
+  }
+})();
+</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
