@@ -2070,8 +2070,8 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Kiahk","05-Toba","06-Amshir","07-Baramhat","08-Baramouda","09-Bashans","10-Baouna","11-Abib","12-Mesra","13-Nasie"];
   const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
   const cleanSaintName = value => value
-    .replace(/^تذكار\\s+(?:نياحة|شفاء)\\s+/, "")
-    .replace(/^(?:نياحة|استشهاد|تذكار)\\s+/, "")
+    .replace(/^تذكار\s+(?:نياحة|شفاء)\s+/, "")
+    .replace(/^(?:نياحة|استشهاد|تذكار)\s+/, "")
     .trim();
   const showSynaxariumText = (entry, copticDate) => {
     let dialog = document.getElementById("daily-saint-reading");
