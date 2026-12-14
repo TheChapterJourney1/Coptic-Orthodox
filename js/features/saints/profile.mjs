@@ -20,7 +20,10 @@ export function isAllowedSaintImage(value) {
   if (typeof value === "string" && /^\.\/data\/saints\/images\/st-takla\/[\w\u0600-\u06FF-]+\.jpg$/.test(value)) return value;
   try {
     const url = new URL(value);
-    return url.protocol === "https:" && url.hostname === "upload.wikimedia.org" ? url.href : "";
+    const isWikimedia = url.protocol === "https:" && url.hostname === "upload.wikimedia.org";
+    const isStTaklaGallery = url.protocol === "https:" && url.hostname === "st-takla.org" &&
+      url.pathname.startsWith("/Gallery/var/albums/") && /\.(?:jpe?g|png|webp)$/i.test(url.pathname);
+    return isWikimedia || isStTaklaGallery ? url.href : "";
   } catch {
     return "";
   }
