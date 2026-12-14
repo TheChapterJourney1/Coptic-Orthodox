@@ -15,14 +15,14 @@ jobs:
           fetch-depth: 0
       - name: Make sure the site did not change since the release was built
         run: |
-          test "$(git rev-parse HEAD:index.html)" = 5fb012785dfb74ed45d4f572e7930257c8f1f370
-          test "$(git rev-parse HEAD:build_pages.py)" = 05c408220858ffca3e9f75d0bb7cda5b1360f57f
-          test "$(git rev-parse HEAD:seo_check.py)" = 34a6b364f2434dad1125919f154b8fa76cae995a
+          test "$(git rev-parse HEAD:index.html)" = f1d8f5a608b0a13f5c4d976bb5d56a2f4006f881
+          test "$(git rev-parse HEAD:build_pages.py)" = f0a52cc4964b566970e51bfd76c6e565662402d5
+          test "$(git rev-parse HEAD:data/synaxarium)" = bcbb792fb6ad3bc12c8e4d22c0c4420c04b98cd0
       - name: Unpack, build pages and check
         run: |
           git fetch origin saint-images
           git show origin/saint-images:release.zip > /tmp/release.zip
-          unzip -o -q /tmp/release.zip build_pages.py seo_check.py index.html
+          unzip -o -q /tmp/release.zip index.html build_pages.py 'data/synaxarium/*'
           python3 -m pip install -q Pillow
           python3 validate_javascript.py
           python3 build_pages.py
@@ -30,6 +30,6 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add build_pages.py seo_check.py index.html sitemap.xml capsule section occasion heaven privacy synaxarium
-          git commit -m "Add Synaxarium pages for search"
+          git add build_pages.py index.html data/synaxarium sitemap.xml capsule section occasion heaven privacy synaxarium
+          git commit -m "Improve Synaxarium view"
           git push origin HEAD:main
