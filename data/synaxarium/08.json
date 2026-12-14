@@ -617,7 +617,8 @@
      "id": "08-21-03",
      "type": "event",
      "recordKey": "8-21-3-21-baramouda-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },

@@ -410,7 +410,8 @@
      "id": "10-11-02",
      "type": "event",
      "recordKey": "10-11-2-11-paona-ar-2",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     },
     {
      "title": "تذكار تشييد هيكل الأربعين شهيدا بكنيسة المخلص",
@@ -529,7 +530,8 @@
      "id": "10-14-03",
      "type": "event",
      "recordKey": "10-14-3-14-paona-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },

@@ -746,7 +746,8 @@
      "id": "01-21-03",
      "type": "event",
      "recordKey": "1-21-3-21-tout-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -892,7 +893,8 @@
      "id": "01-26-02",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     }
    ]
   },

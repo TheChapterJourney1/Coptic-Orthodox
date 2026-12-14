@@ -605,6 +605,8 @@ def build_synaxarium_pages(root: Path, register_page) -> None:
         name = data["name"]
         month_crumb = (name, f"{BASE_PATH}synaxarium/{slug}/")
         month_links.append((f"شهر {name}", month_crumb[1]))
+        for d in data["days"]:
+            d["entries"] = [x for x in d["entries"] if not x.get("hidden")]
         days = [d for d in data["days"] if d["entries"]]
         for i, d in enumerate(days):
             title = f"سنكسار {d['day']} {name}"

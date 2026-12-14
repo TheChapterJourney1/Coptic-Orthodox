@@ -92,7 +92,8 @@
      "id": "03-02-04",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     }
    ]
   },
@@ -340,7 +341,8 @@
      "id": "03-08-04",
      "type": "event",
      "recordKey": "3-8-4-8-hator-ar-4",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -564,7 +566,8 @@
      "id": "03-14-03",
      "type": "event",
      "recordKey": "3-14-3-14-hator-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -966,7 +969,8 @@
      "id": "03-26-03",
      "type": "event",
      "recordKey": "3-26-3-26-hator-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },

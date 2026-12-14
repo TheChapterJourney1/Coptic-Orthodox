@@ -18,7 +18,8 @@
      "id": "05-01-01",
      "type": "note",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     },
     {
      "title": "استشهاد القديس اسطفانوس رئيس الشمامسة",
@@ -114,7 +115,8 @@
      "id": "05-03-02",
      "type": "event",
      "recordKey": "5-3-2-3-toba-ar-2",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -398,7 +400,8 @@
      "id": "05-10-03",
      "type": "note",
      "recordKey": "5-10-3-10-toba-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     },
     {
      "title": "نوة الغطاس : غربية ممطرة ثلاثة ايام",
@@ -411,7 +414,8 @@
      "id": "05-10-04",
      "type": "event",
      "recordKey": "5-10-4-10-toba-ar-4",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -440,7 +444,8 @@
      "id": "05-11-02",
      "type": "note",
      "recordKey": "5-11-2-11-toba-ar-2",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     },
     {
      "title": "نياحة البابا يوأنس السادس ال74",
@@ -470,7 +475,8 @@
      "id": "05-11-05",
      "type": "note",
      "recordKey": "5-11-5-11-toba-ar-5",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -730,7 +736,8 @@
      "id": "05-19-02",
      "type": "event",
      "recordKey": "5-19-2-19-toba-ar-2",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },

@@ -17,7 +17,8 @@
      "id": "12-01-01",
      "type": "note",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     },
     {
      "title": "استشهاد القديس ابالى بن يسطس",

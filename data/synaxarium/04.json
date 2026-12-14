@@ -401,7 +401,8 @@
      "id": "04-11-04",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     },
     {
      "title": "أطول ليله فى السنة",
@@ -411,7 +412,8 @@
      "id": "04-11-05",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     }
    ]
   },
@@ -466,7 +468,8 @@
      "id": "04-12-05",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     }
    ]
   },
@@ -706,7 +709,8 @@
      "id": "04-17-03",
      "type": "event",
      "recordKey": null,
-     "matchStatus": "review"
+     "matchStatus": "review",
+     "hidden": true
     }
    ]
   },
@@ -797,7 +801,8 @@
      "id": "04-20-03",
      "type": "event",
      "recordKey": "4-20-3-20-kiahk-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -907,7 +912,8 @@
      "id": "04-23-03",
      "type": "event",
      "recordKey": "4-23-3-23-kiahk-ar-3",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     }
    ]
   },
@@ -1101,7 +1107,8 @@
      "id": "04-29-02",
      "type": "feast",
      "recordKey": "4-29-2-29-kiahk-the-feast-of-the-nativity-of-our-lord-jesus-christ",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     },
     {
      "title": "تاريخ ميلاد السيد المسيح",
@@ -1123,7 +1130,8 @@
      "id": "04-29-03",
      "type": "feast",
      "recordKey": "4-29-3-29-kiahk-the-feast-of-the-nativity-of-our-lord-jesus-christ",
-     "matchStatus": "auto"
+     "matchStatus": "auto",
+     "hidden": true
     },
     {
      "title": "تذكار شهداء أخميم",
