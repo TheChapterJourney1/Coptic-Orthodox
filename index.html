@@ -2160,13 +2160,16 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const synMonth = await synResponse.json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).filter(entry => entry.type === "saint").map(entry => ({
-        ...known.find(record => record.recordKey === entry.recordKey),
-        recordKey: entry.recordKey || entry.id,
-        name: cleanSaintName(entry.title),
-        entry,
-        copticDate
-      }));
+      const dayEntries = synDay ? synDay.entries : [];
+      const saints = known.map(record => {
+        const entry = dayEntries.find(item => item.recordKey === record.recordKey);
+        return entry ? {
+          ...record,
+          name: cleanSaintName(entry.title || record.name),
+          entry,
+          copticDate
+        } : null;
+      }).filter(Boolean);
       dateLabel.textContent = copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
       if (!saints.length) {
         status.textContent = lang.none;
