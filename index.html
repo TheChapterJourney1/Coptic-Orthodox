@@ -2066,7 +2066,9 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     if (text !== undefined) el.textContent = text;
     return el;
   };
-  const synaxariumIndexUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Synexarium-or-Synexarion-index-2.html";
+  const synaxariumBaseUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/";
+  const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Kiahk","05-Toba","06-Amshir","07-Baramhat","08-Baramouda","09-Bashans","10-Baouna","11-Abib","12-Mesra","13-Nasie"];
+  const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
   const cleanSaintName = value => value
     .replace(/^تذكار\\s+(?:نياحة|شفاء)\\s+/, "")
     .replace(/^(?:نياحة|استشهاد|تذكار)\\s+/, "")
@@ -2093,7 +2095,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const source = make("p", "daily-saint-reading-source");
       source.append(document.createTextNode("مصدر النص: "));
       const sourceLink = make("a", "", "السنكسار القبطي – موقع الأنبا تكلا هيمانوت");
-      sourceLink.href = synaxariumIndexUrl;
+      sourceLink.href = synaxariumSourceFor(copticDate);
       sourceLink.target = "_blank";
       sourceLink.rel = "noopener noreferrer";
       source.append(sourceLink);
