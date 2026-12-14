@@ -2085,7 +2085,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const synMonth = await (await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json")).json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").slice(0, 3).map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
+      const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
       dateLabel.textContent = root.lang === "en"
         ? copticDate.day + " " + copticDate.monthEnglish + " " + copticDate.year
         : copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
