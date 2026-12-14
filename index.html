@@ -544,6 +544,7 @@ nav .bw .brand{margin:0}
     <div id="daily-saints" class="saints-panel" aria-live="polite" aria-busy="true">
       <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">التقويم القبطي</p><h2 id="daily-saints-title">قديس اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
       <p class="saints-loading" id="daily-saints-status">جارٍ تحميل تذكار اليوم...</p>
+      <div class="saints-date-controls" aria-label="اختيار تاريخ التذكار"><label for="daily-saints-month">الشهر القبطي</label><select id="daily-saints-month"></select><label for="daily-saints-day">اليوم</label><select id="daily-saints-day"></select></div>
       <div class="saints-grid" id="daily-saints-list"></div>
     </div>
   </div>
@@ -626,6 +627,7 @@ nav .bw .brand{margin:0}
 .saints-eyebrow{margin:0;color:var(--gold);font:600 13px/1.6 var(--fb)}
 .saints-ornament{color:var(--gold);font-size:17px;opacity:.8}
 .saints-loading{margin:10px 0;text-align:center;color:var(--cream);font:400 15px/1.9 var(--fb)}
+.saints-date-controls{display:grid;grid-template-columns:auto minmax(130px,1fr) auto minmax(90px,.55fr);align-items:center;gap:9px;max-width:560px;margin:0 auto 22px;color:var(--cream);font:600 13px/1.5 var(--fb)}.saints-date-controls select{width:100%;min-height:44px;padding:7px 12px;border:1px solid var(--line);border-radius:12px;background:var(--pn,#112238);color:var(--light);font:600 15px var(--fb)}@media(max-width:480px){.saints-date-controls{grid-template-columns:1fr 1fr}.saints-date-controls label:nth-of-type(2){grid-column:1}.saints-date-controls select:last-child{grid-column:2}}
 .saints-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
 .saint-day-card{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;padding:18px 16px;border:1px solid var(--line);border-radius:17px;background:rgba(var(--pn-rgb),.72);text-align:center}
 .saint-day-icon{display:grid;place-items:center;width:112px;height:112px;border:1.5px solid var(--gold);border-radius:50%;background:radial-gradient(circle,rgba(var(--g-rgb),.16),transparent 72%);color:var(--gold);font:400 48px/1 var(--fh);overflow:hidden}
@@ -2043,7 +2045,12 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   const title = document.getElementById("daily-saints-title");
   const status = document.getElementById("daily-saints-status");
   const list = document.getElementById("daily-saints-list");
-  if (!box || !dateLabel || !title || !status || !list) return;
+  const monthSelect = document.getElementById("daily-saints-month");
+  const daySelect = document.getElementById("daily-saints-day");
+  const monthNames = ["توت","بابة","هاتور","كيهك","طوبة","أمشير","برمهات","برمودة","بشنس","بؤونة","أبيب","مسرى","النسيء"];
+  if (!box || !dateLabel || !title || !status || !list || !monthSelect || !daySelect) return;
+  monthNames.forEach((name,index)=>monthSelect.add(new Option(name,String(index+1))));
+  const updateDays = (selectedDay) => { const count=Number(monthSelect.value)===13?6:30; daySelect.replaceChildren(...Array.from({length:count},(_,i)=>new Option(String(i+1),String(i+1)))); daySelect.value=String(Math.min(Number(selectedDay)||1,count)); };
 
   const labels = {
     ar: { title: "قديس اليوم", loading: "جارٍ تحميل تذكار اليوم...", none: "لا توجد تذكارات قديسين مسجلة لهذا اليوم في الفهرس الحالي.", more: "اعرف معلومات أكتر", kind: "تذكار اليوم", image: "الأيقونة غير متاحة حاليًا", note: "أسماء وتذكارات اليوم من فهرس السنكسار القبطي. افتح المصدر لقراءة النص الأصلي." },
@@ -2081,8 +2088,13 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const calendar = await calendarResponse.json();
       const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
       const profileData = profilesResponse?.ok ? await profilesResponse.json() : { profiles: [] };
-      const copticDate = getCopticDate(new Date());
-      const synMonth = await (await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json")).json();
+      const today = getCopticDate(new Date());
+      if (!monthSelect.value) monthSelect.value=String(today.monthIndex);
+      if (!daySelect.options.length) updateDays(today.day);
+      const copticDate = { ...today, monthIndex:Number(monthSelect.value), month:monthNames[Number(monthSelect.value)-1], day:Number(daySelect.value) };
+      const synResponse = await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json");
+      if (!synResponse.ok) throw new Error("synaxarium");
+      const synMonth = await synResponse.json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
       const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
@@ -2142,6 +2154,9 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       box.setAttribute("aria-busy", "false");
     }
   };
+  monthSelect.addEventListener("change",()=>{updateDays(1);render();});
+  daySelect.addEventListener("change",render);
+  const todayForControls=getCopticDate(new Date()); monthSelect.value=String(todayForControls.monthIndex); updateDays(todayForControls.day);
   render();
   new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ["lang"] });
 })();
