@@ -638,6 +638,7 @@ nav .bw .brand{margin:0}
 .saint-day-link:hover,.saint-day-link:focus-visible{background:rgba(var(--g-rgb),.24);outline:2px solid transparent}
 .saints-note{margin:14px 0 0;color:var(--cream);opacity:.72;text-align:center;font:400 12px/1.8 var(--fb)}
 @media(min-width:760px){.saints-panel{padding:28px 30px}.saints-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.saint-day-card{padding:22px 18px}}
+.daily-saint-reading{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:18px;background:rgba(3,8,15,.88);backdrop-filter:blur(8px);overflow:auto}.daily-saint-reading[hidden]{display:none}.daily-saint-reading-panel{width:min(100%,760px);max-height:min(88vh,900px);overflow:auto;padding:22px;border:1px solid var(--gold);border-radius:20px;background:var(--bg);color:var(--cream);box-shadow:0 20px 70px rgba(0,0,0,.5)}.daily-saint-reading-close{display:block;margin:0 0 14px auto;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;background:transparent;color:var(--light);font:600 14px var(--fb);cursor:pointer}.daily-saint-reading-panel h3{font:700 25px/1.6 var(--fh);text-align:center}.daily-saint-reading-date,.daily-saint-reading-source{text-align:center;color:var(--gold);font:600 13px/1.8 var(--fb)}.daily-saint-reading-body{font:400 18px/2.1 var(--fh);text-align:justify}.daily-saint-reading-body p{margin:0 0 14px}.daily-saint-reading-source a{color:var(--light);text-underline-offset:3px}.saint-day-link{appearance:none;cursor:pointer;font-family:var(--fb)}@media(max-width:520px){.daily-saint-reading{padding:8px}.daily-saint-reading-panel{padding:16px;border-radius:14px}.daily-saint-reading-body{font-size:17px}}
 </style>
 <script>
 const WHATSAPP_LINK="https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N";
@@ -2065,29 +2066,64 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     if (text !== undefined) el.textContent = text;
     return el;
   };
-  const validSource = value => {
-    try {
-      const url = new URL(value);
-      return url.protocol === "https:" && ["copticchurch.net", "www.copticchurch.net"].includes(url.hostname) ? url.href : "";
-    } catch { return ""; }
+  const synaxariumIndexUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/Synexarium-or-Synexarion-index-2.html";
+  const cleanSaintName = value => value
+    .replace(/^تذكار\\s+(?:نياحة|شفاء)\\s+/, "")
+    .replace(/^(?:نياحة|استشهاد|تذكار)\\s+/, "")
+    .trim();
+  const showSynaxariumText = (entry, copticDate) => {
+    let dialog = document.getElementById("daily-saint-reading");
+    if (!dialog) {
+      dialog = make("div", "daily-saint-reading");
+      dialog.id = "daily-saint-reading";
+      dialog.hidden = true;
+      dialog.setAttribute("role", "dialog");
+      dialog.setAttribute("aria-modal", "true");
+      dialog.setAttribute("aria-labelledby", "daily-saint-reading-title");
+      const panel = make("div", "daily-saint-reading-panel");
+      const close = make("button", "daily-saint-reading-close", "رجوع");
+      close.type = "button";
+      close.addEventListener("click", () => { dialog.hidden = true; });
+      const heading = make("h3", "", "");
+      heading.id = "daily-saint-reading-title";
+      const date = make("p", "daily-saint-reading-date", "");
+      date.id = "daily-saint-reading-date";
+      const body = make("div", "daily-saint-reading-body");
+      body.id = "daily-saint-reading-body";
+      const source = make("p", "daily-saint-reading-source");
+      source.append(document.createTextNode("مصدر النص: "));
+      const sourceLink = make("a", "", "السنكسار القبطي – موقع الأنبا تكلا هيمانوت");
+      sourceLink.href = synaxariumIndexUrl;
+      sourceLink.target = "_blank";
+      sourceLink.rel = "noopener noreferrer";
+      source.append(sourceLink);
+      panel.append(close, heading, date, body, source);
+      dialog.append(panel);
+      dialog.addEventListener("click", event => { if (event.target === dialog) dialog.hidden = true; });
+      document.body.append(dialog);
+      document.addEventListener("keydown", event => { if (event.key === "Escape") dialog.hidden = true; });
+    }
+    dialog.querySelector("#daily-saint-reading-title").textContent = entry.title;
+    dialog.querySelector("#daily-saint-reading-date").textContent = "تذكار يوم " + copticDate.day + " " + copticDate.month;
+    const body = dialog.querySelector("#daily-saint-reading-body");
+    body.replaceChildren(...(entry.paragraphs || []).map(paragraph => make("p", "", paragraph)));
+    dialog.hidden = false;
+    dialog.querySelector(".daily-saint-reading-close").focus();
   };
   const render = async () => {
     const lang = t();
     title.textContent = lang.title;
     status.textContent = lang.loading;
     list.replaceChildren();
-    box.querySelector(".saints-note")?.remove();
     box.setAttribute("aria-busy", "true");
     try {
-      const [calendarResponse, imagesResponse, profilesResponse] = await Promise.all([
+      const [calendarResponse, imagesResponse] = await Promise.all([
         fetch("./data/saints/calendar/index.json"),
-        fetch("./data/saints/images/manifest.json"),
-        fetch("./data/saints/profiles/index.json").catch(() => null)
+        fetch("./data/saints/images/manifest.json")
       ]);
       if (!calendarResponse.ok) throw new Error("calendar");
       const calendar = await calendarResponse.json();
       const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
-      const profileData = profilesResponse?.ok ? await profilesResponse.json() : { profiles: [] };
       const today = getCopticDate(new Date());
       if (!monthSelect.value) monthSelect.value=String(today.monthIndex);
       if (!daySelect.options.length) updateDays(today.day);
@@ -2097,10 +2133,14 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const synMonth = await synResponse.json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
-      dateLabel.textContent = root.lang === "en"
-        ? copticDate.day + " " + copticDate.monthEnglish + " " + copticDate.year
-        : copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
+      const saints = (synDay ? synDay.entries : []).filter(entry => entry.type === "saint").map(entry => ({
+        ...known.find(record => record.recordKey === entry.recordKey),
+        recordKey: entry.recordKey || entry.id,
+        name: cleanSaintName(entry.title),
+        entry,
+        copticDate
+      }));
+      dateLabel.textContent = copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
       if (!saints.length) {
         status.textContent = lang.none;
         return;
@@ -2121,22 +2161,15 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
           img.loading = "lazy";
           iconWrap.append(img);
         } else {
-          iconWrap.setAttribute("aria-label", lang.image);
+          iconWrap.setAttribute("aria-hidden", "true");
           iconWrap.textContent = "✝";
         }
-        const kind = make("p", "saint-day-kind", lang.kind);
         const name = make("h3", "", record.name);
         name.dir = "auto";
-        const source = validSource(record.sourceUrl);
-        const hasLocalProfile = (profileData.profiles || []).some(profile => profile.recordKey === record.recordKey);
-        card.append(iconWrap, name);
-        if (true) {
-          const link = make("a", "saint-day-link", lang.more);
-          link.href = "#saint/" + record.copticDate.monthIndex + "/" + record.copticDate.day + "/" + encodeURIComponent(record.recordKey);
-          link.removeAttribute("target");
-          if (!hasLocalProfile) {  link.rel = "noopener noreferrer"; }
-          card.append(link);
-        }
+        const link = make("button", "saint-day-link", "اعرف أكتر");
+        link.type = "button";
+        link.addEventListener("click", () => showSynaxariumText(record.entry, record.copticDate));
+        card.append(iconWrap, name, link);
         if (image && isAllowedSaintSource(image.sourcePage)) {
           const credit = make("a", "saint-image-credit", "مصدر الصورة");
           credit.href = isAllowedSaintSource(image.sourcePage);
