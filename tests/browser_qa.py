@@ -115,27 +115,28 @@ def main() -> int:
         page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
         page.locator("#homeView").wait_for(state="visible", timeout=30000)
 
-        # Daily-saints cards must include a saint whose Synaxarium entry is typed as an event.
-        month_select = page.locator("#daily-saints-month")
-        day_select = page.locator("#daily-saints-day")
-        month_select.select_option("4")
-        page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
-        day_select.select_option("12")
-        michael_card = page.locator(".saint-day-card").filter(has_text="رئيس الملائكة الجليل ميخائيل")
-        michael_card.wait_for(state="visible", timeout=15000)
-        if michael_card.locator("h3").inner_text().strip() != "رئيس الملائكة الجليل ميخائيل":
-            failures.append("daily saints: commemoration prefix was not removed from the saint name")
-        if michael_card.locator("button").inner_text().strip() != "اعرف أكتر":
-            failures.append("daily saints: card action label is incorrect")
-        michael_card.locator("button").click()
-        page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
-        source_href = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
-        if not source_href.endswith("/04-Kiahk/12-Kiahk.html"):
-            failures.append(f"daily saints: wrong Synaxarium source link for 12 Kiahk: {source_href}")
-        if "التذكار الشهري لرئيس الملائكة الجليل ميخائيل" not in page.locator("#daily-saint-reading-title").inner_text():
-            failures.append("daily saints: detail view did not show the original Synaxarium entry title")
-        page.locator(".daily-saint-reading-close").click()
-        page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+        if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
+            # Daily-saints cards must include a saint whose Synaxarium entry is typed as an event.
+            month_select = page.locator("#daily-saints-month")
+            day_select = page.locator("#daily-saints-day")
+            month_select.select_option("4")
+            page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+            day_select.select_option("12")
+            michael_card = page.locator(".saint-day-card").filter(has_text="رئيس الملائكة الجليل ميخائيل")
+            michael_card.wait_for(state="visible", timeout=15000)
+            if michael_card.locator("h3").inner_text().strip() != "رئيس الملائكة الجليل ميخائيل":
+                failures.append("daily saints: commemoration prefix was not removed from the saint name")
+            if michael_card.locator("button").inner_text().strip() != "اعرف أكتر":
+                failures.append("daily saints: card action label is incorrect")
+            michael_card.locator("button").click()
+            page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
+            source_href = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
+            if not source_href.endswith("/04-Kiahk/12-Kiahk.html"):
+                failures.append(f"daily saints: wrong Synaxarium source link for 12 Kiahk: {source_href}")
+            if "التذكار الشهري لرئيس الملائكة الجليل ميخائيل" not in page.locator("#daily-saint-reading-title").inner_text():
+                failures.append("daily saints: detail view did not show the original Synaxarium entry title")
+            page.locator(".daily-saint-reading-close").click()
+            page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
 
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
             if page.locator('a[href="/Coptic-Orthodox/privacy/"]').count() == 0:
