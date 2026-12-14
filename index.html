@@ -2094,7 +2094,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
   const cleanSaintName = value => value
     .replace(/^التذكار الشهري(?: الخاص)?\s*(?:ب|ل|لـ)?\s*/, "")
-    .replace(/^تذكار\s+(?:نياحة|شفاء)\s+/, "")
+    .replace(/^تذكار\s+(?:نياحة|شفاء|استشهاد)\s+/, "")
     .replace(/^(?:التذكار|نياحة|استشهاد|تذكار|عيد|ميلاد)\s+/, "")
     .trim();
   const showSynaxariumText = (entry, copticDate) => {
