@@ -236,6 +236,10 @@ def main() -> int:
                     cardRect: (() => { const r = document.querySelector('#secView .card')?.getBoundingClientRect(); return r ? {x:r.x,y:r.y,width:r.width,height:r.height} : null; })(),
                     hitTarget: (() => { const e=document.querySelector('#secView .card'); if(!e)return null; const r=e.getBoundingClientRect(); const h=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2); return h ? {tag:h.tagName,className:h.className} : null; })(),
                     lastCardClick: window.__lastCardClick,
+                    inertAncestors: (() => { const e=document.querySelector('#secView .card'); const a=[]; for(let n=e;n;n=n.parentElement){if(n.inert||n.hasAttribute('inert'))a.push({tag:n.tagName,id:n.id,className:n.className});} return a; })(),
+                    cardPointerEvents: getComputedStyle(document.querySelector('#secView .card')).pointerEvents,
+                    cardVisibility: getComputedStyle(document.querySelector('#secView .card')).visibility,
+                    activeElement: document.activeElement?.outerHTML?.slice(0, 300) || '',
                     scriptErrors: window.__qaErrors || []
                 })""")
                 failures.append("capsule reader: card click did not open reader; " + json.dumps({"error": str(exc), "debug": debug, "page_errors": interaction_errors}, ensure_ascii=False))
