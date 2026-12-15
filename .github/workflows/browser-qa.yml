@@ -71,6 +71,7 @@ jobs:
         env:
           SITE_URL: http://127.0.0.1:8000/
           CHECK_PRIVACY_PAGE: "1"
+          EXPECT_LAZY_CAPSULES: "1"
         run: python tests/browser_qa.py
       - name: Measure mobile and desktop performance with Lighthouse
         run: |
