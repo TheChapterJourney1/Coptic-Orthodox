@@ -194,8 +194,7 @@ def main() -> int:
 
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
-        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1":
-            page.wait_for_function("capsulesReady === true", timeout=15000)
+        page.wait_for_function("capsulesReady === true", timeout=30000)
         page.wait_for_timeout(350)
         if page.locator("#secView").is_hidden():
             failures.append("search: results view did not open")
