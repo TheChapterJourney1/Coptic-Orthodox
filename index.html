@@ -2090,7 +2090,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     return el;
   };
   const synaxariumBaseUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/";
-  const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Kiahk","05-Toba","06-Amshir","07-Baramhat","08-Baramouda","09-Bashans","10-Baouna","11-Abib","12-Mesra","13-Nasie"];
+  const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Keyahk","05-Topah","06-Amsheer","07-Baramhat","08-Bermodah","09-Bashans","10-Bawoonah","11-Abeeb","12-Mesraa","13-Nasea"];
   const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
   const cleanSaintName = value => value
     .replace(/^التذكار الشهري(?: الخاص)?\s*(?:ب|ل|لـ)?\s*/, "")
