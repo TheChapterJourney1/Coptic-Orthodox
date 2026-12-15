@@ -1627,7 +1627,7 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر المصادر أنه وُلد في بلدة إبشادات القريبة من هور بمركز ملوي، وسُمّي صليبًا وتعلّم علوم البيعة.",
+              "text": "تذكر المصادر أنه وُلد في بلدة هور بمركز ملوي بمحافظة المنيا، وسُمّي صليبًا وتعلّم علوم البيعة.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1218.html",
                 "heading": "نشأته",
@@ -2193,11 +2193,20 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين، ثم اعتنقت أسرته المسيحية بحسب الرواية.",
+              "text": "تذكر سيرة St-Takla أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين، ثم اعتنقت أسرته المسيحية بحسب هذه الرواية.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
                 "heading": "نشأته",
                 "snippet": "ولد حوالي سنة 224 م."
+              }
+            },
+            {
+              "kind": "tradition",
+              "text": "وتذكر رواية السنكسار المنشورة على CopticChurch.net أن والديه كانا مسيحيين وربياه على الإيمان؛ لذلك تختلف الروايتان في ديانة والديه عند ميلاده.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_25.html?lang=ar",
+                "heading": "The Martyrdom of St. Mercurius Known as the Saint with the Two Swords",
+                "snippet": "His parents were Christians and they called him Philopateer"
               }
             }
           ]
@@ -2646,7 +2655,7 @@
               "evidence": {
                 "url": "https://st-takla.org/Bibles/BibleSearch/",
                 "heading": "إنجيل لوقا 3:1-18",
-                "snippet": "بداية خدمة يوحنا المعمدان وكرازته بالتوبة."
+                "snippet": "متى 3: 1–12؛ لوقا 3: 1–20"
               }
             }
           ]
@@ -2660,7 +2669,7 @@
               "evidence": {
                 "url": "https://st-takla.org/Bibles/BibleSearch/",
                 "heading": "يوحنا 1:19-34",
-                "snippet": "شهادة يوحنا المعمدان للمسيح."
+                "snippet": "يوحنا 1: 19–34؛ 3: 22–36"
               }
             }
           ]
@@ -2688,7 +2697,7 @@
               "evidence": {
                 "url": "https://st-takla.org/Bibles/BibleSearch/",
                 "heading": "يوحنا 3:27-30",
-                "snippet": "ينبغي أن ذلك يزيد وأني أنا أنقص."
+                "snippet": "لوقا 1؛ متى 3؛ يوحنا 1؛ مرقس 6"
               }
             }
           ]
@@ -2696,16 +2705,20 @@
       ],
       "scriptureReferences": [
         {
-          "reference": "لوقا 1:5-25",
-          "note": "بشارة الملاك لزكريا بميلاد يوحنا."
+          "reference": "لوقا 1: 5–25، 57–80",
+          "note": "بشارة ميلاد يوحنا وميلاده وتسميته."
         },
         {
-          "reference": "لوقا 3:1-18",
-          "note": "خدمة يوحنا ودعوته إلى التوبة."
+          "reference": "متى 3: 1–12؛ لوقا 3: 1–20",
+          "note": "كرازة يوحنا بالتوبة ومعمودية التوبة."
         },
         {
-          "reference": "متى 14:1-12",
-          "note": "رواية الإنجيل عن سجن يوحنا واستشهاده."
+          "reference": "يوحنا 1: 19–34؛ 3: 22–36",
+          "note": "شهادة يوحنا للمسيح."
+        },
+        {
+          "reference": "متى 14: 1–12؛ مرقس 6: 14–29",
+          "note": "سجن يوحنا واستشهاده."
         }
       ],
       "sources": [
@@ -2717,6 +2730,11 @@
         {
           "title": "إنجيل لوقا – الإصحاح الأول",
           "url": "https://st-takla.org/Full-Free-Coptic-Books/FreeCopticBooks-002-Holy-Bible-Old-Testament/New-Testament/01-Luke/Luke-01.html",
+          "site": "St-Takla.org"
+        },
+        {
+          "title": "بحث الكتاب المقدس - موقع الأنبا تكلا",
+          "url": "https://st-takla.org/Bibles/BibleSearch/",
           "site": "St-Takla.org"
         }
       ]
@@ -3354,11 +3372,20 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر الكنيسة نياحة البابا يوساب الأول في 23 بابه سنة 849م بحسب السيرة.",
+              "text": "تذكر صفحة تاريخ البطاركة في St-Takla نياحة البابا يوساب الأول في 23 بابه سنة 849م، بينما يورد نص السنكسار في الصفحة نفسها سنة 841م؛ لذلك نثبت التذكار القبطي ونوضح اختلاف السنة الميلادية بين النصوص.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Synaxarium-Orthodox-Saints-Biography-00-Coptic-Orthodox-Popes/Life-of-Coptic-Pope-052-Pope-Joseph-I_.html",
                 "heading": "البابا يوساب الأول",
-                "snippet": "تاريخ النياحة: 23 بابه 566 للشهداء – 20 أكتوبر 849 للميلاد."
+                "snippet": "تاريخ النياحة: 23 بابه 566 للشهداء - 849 للميلاد."
+              }
+            },
+            {
+              "kind": "fact",
+              "text": "ويذكر السنكسار المنشور على CopticChurch.net سنة 841م لليوم نفسه؛ لذا لا يصح عرض سنة ميلادية واحدة كأنها متفق عليها بين المصدرين.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/2_23.html?lang=ar",
+                "heading": "السنكسار بابه 23",
+                "snippet": "في مثل هذا اليوم من سنة 841 ميلادية تنيح"
               }
             }
           ]
@@ -3632,7 +3659,7 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أنه وُلد في قيصرية الكبادوك نحو سنة 329م في أسرة مسيحية عُرفت بالشهادة والإيمان.",
+              "text": "تذكر السيرة أنه وُلد في قيصرية الكبادوك نحو 329/330م في أسرة مسيحية عُرفت بالشهادة والإيمان.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_458.html",
                 "heading": "نشأته",
@@ -3961,11 +3988,20 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أنه وُلد نحو سنة 330م في أسرة مسيحية تقية، وكان من إخوته باسيليوس الكبير وماكرينا.",
+              "text": "تذكر السيرة أنه وُلد في القرن الرابع في أسرة مسيحية تقية، وكان من إخوته باسيليوس الكبير وماكرينا.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
                 "heading": "نشأته",
                 "snippet": "ولد حوالي عام 330 م من أبوين مسيحيين تقيين."
+              }
+            },
+            {
+              "kind": "fact",
+              "text": "تختلف بيانات صفحة St-Takla نفسها؛ فعنوانها يذكر 335–394م، بينما يذكر متنها الميلاد نحو 330م، لذلك لا نثبت سنة ميلاد واحدة هنا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "القديس غريغوريوس أسقف نيصص",
+                "snippet": "335-394 م. / ولد حوالي عام 330 م."
               }
             }
           ]
@@ -4178,7 +4214,7 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر المصادر أن لوقا كان أمميًا، ويرجح أنها كانت من أنطاكية سوريا، ولا تقدم تفاصيل مؤكدة كثيرة عن حياته قبل تعرفه على بولس.",
+              "text": "تذكر المصادر أن لوقا كان أمميًا، ويُرجَّح أنه كان من أنطاكية سوريا، ولا تقدم تفاصيل مؤكدة كثيرة عن حياته قبل تعرفه على بولس.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
                 "heading": "أممي",
@@ -4362,6 +4398,15 @@
                 "heading": "السنكسار – 26 بشنس",
                 "snippet": "استشهاد توما الرسول."
               }
+            },
+            {
+              "kind": "fact",
+              "text": "يذكر مقال السيرة في St-Takla يوم 21 بشنس، بينما يحدد نص السنكسار نفسه 26 بشنس، وهو ما يتفق مع CopticChurch؛ لذلك نعتمد 26 بشنس في تاريخ السنكسار ونوضح اختلاف صفحة السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "العيد يوم 21 بشنس."
+              }
             }
           ]
         }
@@ -4386,6 +4431,11 @@
           "title": "السنكسار القبطي – 26 بشنس",
           "url": "https://www.copticchurch.net/synaxarium/9_26.html?lang=ar",
           "site": "CopticChurch.net"
+        },
+        {
+          "title": "سنكسار 26 بشنس - St-Takla",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/26-Bashans.html",
+          "site": "St-Takla.org"
         }
       ]
     },
@@ -4480,6 +4530,15 @@
                 "url": "https://www.copticchurch.net/synaxarium/5_1.html?lang=ar",
                 "heading": "السنكسار – 1 طوبة",
                 "snippet": "استشهاد القديس اسطفانوس رئيس الشمامسة."
+              }
+            },
+            {
+              "kind": "fact",
+              "text": "يذكر كتاب سبع الرتب الكنسية يوم 15 توت لتذكار الشهادة، بينما يحدد نص السنكسار القبطي وCopticChurch يوم 1 طوبة؛ لذلك نعتمد 1 طوبة في عرض السنكسار ونوضح اختلاف المصدر الثانوي.",
+              "evidence": {
+                "url": "https://st-takla.org/books/youssef-habib/seven-deacon-ranks/first-seven-deacons.html",
+                "heading": "سبعة الشمامسة الأولون",
+                "snippet": "وتعيد له الكنيسة في 15 توت تذكار شهادته."
               }
             }
           ]
@@ -4694,9 +4753,9 @@
               "kind": "tradition",
               "text": "تذكر مصادر القطمارس السنوي أن تيموثاوس واصل التبشير وتبكيت المخالفين، وأنه نال الشهادة في أفسس.",
               "evidence": {
-                "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
-                "heading": "شهادة تيموثاوس الرسول",
-                "snippet": "شهادة تيموثاوس الرسول تلميذ بولس الرسول."
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/23-Topah.html",
+                "heading": "استشهاد القديس تيموثاوس أسقف أفسس تلميذ القديس بولس الرسول (23 طوبة)",
+                "snippet": "استشهاد القديس تيموثاوس الرسول"
               }
             }
           ]
@@ -4718,16 +4777,20 @@
       ],
       "scriptureReferences": [
         {
-          "reference": "2 تيموثاوس 1:5",
-          "note": "إشارة بولس إلى الإيمان الصادق الذي سكن في تيموثاوس."
+          "reference": "2 تيموثاوس 1:5؛ 3:14–15",
+          "note": "إيمان تيموثاوس الذي سكن في جدته لوئيس وأمه أفنيكي، ومعرفته بالكتب المقدسة منذ الطفولة."
         },
         {
-          "reference": "2 تيموثاوس 3:14-15",
-          "note": "معرفة تيموثاوس بالكتب المقدسة منذ الطفولة."
+          "reference": "أعمال الرسل 16:1–3",
+          "note": "لقاء بولس بتيموثاوس واصطحابه في الخدمة."
         },
         {
-          "reference": "1 تيموثاوس 4:12-16",
-          "note": "إرشادات بولس لتيموثاوس في خدمته وتعليمه."
+          "reference": "1 تيموثاوس 1:3؛ 4:12–16",
+          "note": "خدمته في أفسس وتثبيته في التعليم والرعاية."
+        },
+        {
+          "reference": "2 تيموثاوس 4:6–8",
+          "note": "كلمات بولس الأخيرة عن جهاده وثباته في الإيمان."
         }
       ],
       "sources": [
@@ -4737,8 +4800,8 @@
           "site": "St-Takla.org"
         },
         {
-          "title": "شهادة تيموثاوس الرسول – القطمارس",
-          "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
+          "title": "سنكسار 23 طوبة - St-Takla",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/23-Topah.html",
           "site": "St-Takla.org"
         },
         {
