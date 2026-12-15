@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 BASE_URL = os.environ.get("SITE_URL", "http://127.0.0.1:8000/")
@@ -15,8 +16,40 @@ VIEWPORTS = [
 ]
 
 
+def check_generated_synaxarium_sources(failures: list[str]) -> None:
+    """Check exact St-Takla source links in generated day pages."""
+    months = [
+        ("tout", "01-Toot"), ("baba", "02-Babah"), ("hator", "03-Hatoor"),
+        ("kiahk", "04-Keyahk"), ("toba", "05-Topah"), ("amshir", "06-Amsheer"),
+        ("baramhat", "07-Baramhat"), ("baramouda", "08-Bermodah"),
+        ("bashans", "09-Bashans"), ("baouna", "10-Bawoonah"),
+        ("abib", "11-Abeeb"), ("mesra", "12-Mesraa"), ("nasie", "13-Nasea"),
+    ]
+    for month_index, (slug, source_folder) in enumerate(months, start=1):
+        data_path = Path("data") / "synaxarium" / f"{month_index:02d}.json"
+        if not data_path.is_file():
+            failures.append(f"Synaxarium: missing month data {data_path}")
+            continue
+        data = json.loads(data_path.read_text(encoding="utf-8"))
+        for day in data.get("days", []):
+            if not any(not entry.get("hidden") for entry in day.get("entries", [])):
+                continue
+            page_path = Path("synaxarium") / slug / str(day["day"]) / "index.html"
+            if not page_path.is_file():
+                failures.append(f"Synaxarium: missing generated day page {page_path}")
+                continue
+            expected = (
+                "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/"
+                f"{source_folder}/{day['day']:02d}-{source_folder[3:]}.html"
+            )
+            if f'href="{expected}"' not in page_path.read_text(encoding="utf-8"):
+                failures.append(f"Synaxarium: incorrect source link for {month_index}/{day['day']}: {expected}")
+
+
 def main() -> int:
     failures: list[str] = []
+    if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
+        check_generated_synaxarium_sources(failures)
     results: list[dict[str, object]] = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -194,8 +227,7 @@ def main() -> int:
 
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
-        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1":
-            page.wait_for_function("capsulesReady === true", timeout=15000)
+        page.wait_for_function("capsulesReady === true", timeout=30000)
         page.wait_for_timeout(350)
         if page.locator("#secView").is_hidden():
             failures.append("search: results view did not open")
@@ -207,9 +239,9 @@ def main() -> int:
         capsule_section = page.evaluate("CAPSULES.find(c => c.t && c.h && SEC[c.c]).c")
         page.evaluate("(section) => { location.hash = section; }", capsule_section)
         page.locator("#secView").wait_for(state="visible", timeout=10000)
-        page.locator(".card").first.wait_for(state="visible", timeout=10000)
-        if page.locator(".card").count():
-            page.locator(".card").first.click()
+        page.locator("#secView .card").first.wait_for(state="visible", timeout=10000)
+        if page.locator("#secView .card").count():
+            page.locator("#secView .card").first.click()
             page.locator("#reader").wait_for(state="visible", timeout=10000)
             page.locator("#rfav").click()
             if page.locator("#rfav").get_attribute("aria-pressed") != "true":
