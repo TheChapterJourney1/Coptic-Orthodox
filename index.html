@@ -2258,16 +2258,31 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
 <div id="syn" hidden role="dialog" aria-modal="true" aria-label="السنكسار" dir="rtl" style="position:fixed;inset:0;z-index:999;overflow:auto;background:var(--bg);color:var(--cream);padding:16px;line-height:1.9"><div style="max-width:720px;margin:auto"><button id="synx" type="button" class="btn">← رجوع</button><h2 id="synH">السنكسار</h2><p id="synN" dir="auto"></p><select id="synm" aria-label="الشهر" style="min-height:44px"></select> <select id="synd" aria-label="اليوم" style="min-height:44px"></select><div id="synl"></div><small>المصدر: <a href="https://st-takla.org" rel="noopener" target="_blank" style="color:var(--gold)">موقع الأنبا تكلا هيمانوت</a></small></div></div>
 <script type="module">
 import { getCopticDate } from "./js/features/saints/calendar.mjs";
+import { isAllowedSaintImage } from "./js/features/saints/profile.mjs";
 const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e};
 "توت بابة هاتور كيهك طوبة أمشير برمهات برمودة بشنس بؤونة أبيب مسرى النسيء".split(" ").forEach((n,i)=>$("synm").add(new Option(n,i+1)));
 const SL={ar:["السنكسار","تذكارات كل يوم قبطي","← رجوع",""],en:["Synaxarium","Commemorations for every Coptic day","← Back","Synaxarium texts are in Arabic."],fr:["Synaxaire","Les commémorations de chaque jour copte","← Retour","Les textes sont en arabe."],de:["Synaxarium","Gedenktage jedes koptischen Tages","← Zurück","Die Texte sind auf Arabisch."]};
 function label(){let l="ar";try{l=localStorage.getItem("kr_lang")||document.documentElement.lang}catch(e){}const x=SL[document.documentElement.lang]||SL[l]||SL.ar;$("synT").textContent=$("synH").textContent=x[0];$("synS").textContent=x[1];$("synx").textContent=x[2];$("synN").textContent=x[3]}
 new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});label();
 let seq=0;
+const jsonCache = new Map();
+function loadJson(url) {
+  if (!jsonCache.has(url)) {
+    const request = fetch(url).then(response => {
+      if (!response.ok) throw new Error("Failed to load " + url);
+      return response.json();
+    }).catch(error => {
+      jsonCache.delete(url);
+      throw error;
+    });
+    jsonCache.set(url, request);
+  }
+  return jsonCache.get(url);
+}
 async function show(m,d,key,one){$("synm").hidden=$("synd").hidden=!!one;const n=++seq;$("synm").value=m;$("synl").textContent="جارٍ التحميل...";
- try{const r=await fetch("./data/synaxarium/"+String(m).padStart(2,"0")+".json");if(!r.ok)throw 0;const data=await r.json();if(n!==seq)return;data.days.forEach(x=>x.entries=x.entries.filter(e=>!e.hidden));
+ try{const data=await loadJson("./data/synaxarium/"+String(m).padStart(2,"0")+".json");if(n!==seq)return;data.days.forEach(x=>x.entries=x.entries.filter(e=>!e.hidden));
   $("synd").length=0;data.days.forEach(x=>$("synd").add(new Option(x.day,x.day)));const day=data.days.find(x=>x.day==d)||data.days[0];$("synd").value=day.day;$("synl").textContent="";
-  if(one)fetch("./data/saints/images/manifest.json").then(r=>r.json()).then(j=>{const g=(j.images||[]).find(x=>x.recordKey===key);if(g&&n===seq){const i=el("img");i.src=g.path;i.alt=g.alt;i.style.cssText="display:block;max-width:100%;max-height:360px;margin:12px auto;border-radius:12px";const c=el("small",g.credit);$("synl").prepend(i,c)}}).catch(()=>{});(one?day.entries.filter(e=>e.recordKey===key):day.entries).forEach(e=>{const t=el("details");t.style.cssText="border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:10px 0;background:var(--pn)";t.append(el("summary",e.title));e.paragraphs.forEach(p=>t.append(el("p",p)));$("synl").append(t);if(key&&(e.recordKey===key||e.id===key)){t.open=true;t.scrollIntoView()}});if(one){const h=$("synl").querySelector("summary");$("synH").textContent=h?h.textContent:"";if(!h)$("synl").textContent="النص غير متاح.";fetch("./data/saints/profiles/index.json").then(r=>r.json()).then(j=>{if(n===seq&&(j.profiles||[]).some(x=>x.recordKey===key)){const l=el("a","معلومات أكتر عن القديس");l.href="./saint.html?recordKey="+encodeURIComponent(key);l.style.color="var(--gold)";$("synl").append(l)}}).catch(()=>{})}}
+  if(one)loadJson("./data/saints/images/manifest.json").then(j=>{const g=(j.images||[]).find(x=>x.recordKey===key&&["approved","public-domain-verified","permission-stated-by-owner"].includes(x.permissionStatus));const imageSrc=g&&isAllowedSaintImage(g.path);if(imageSrc&&n===seq){const i=el("img");i.src=imageSrc;i.alt=g.alt;i.style.cssText="display:block;max-width:100%;max-height:360px;margin:12px auto;border-radius:12px";const c=el("small",g.credit);$("synl").prepend(i,c)}}).catch(()=>{});(one?day.entries.filter(e=>e.recordKey===key):day.entries).forEach(e=>{const t=el("details");t.style.cssText="border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:10px 0;background:var(--pn)";t.append(el("summary",e.title));e.paragraphs.forEach(p=>t.append(el("p",p)));$("synl").append(t);if(key&&(e.recordKey===key||e.id===key)){t.open=true;t.scrollIntoView()}});if(one){const h=$("synl").querySelector("summary");$("synH").textContent=h?h.textContent:"";if(!h)$("synl").textContent="النص غير متاح.";loadJson("./data/saints/profiles/index.json").then(j=>{if(n===seq&&(j.profiles||[]).some(x=>x.recordKey===key)){const l=el("a","معلومات أكتر عن القديس");l.href="./saint.html?recordKey="+encodeURIComponent(key);l.style.color="var(--gold)";$("synl").append(l)}}).catch(()=>{})}}
  catch(e){if(n===seq)$("synl").textContent="تعذر تحميل السنكسار."}}
 function sync(){const h=location.hash.split("/");const one=h[0]==="#saint",on=one||h[0]==="#synaxarium";label();$("syn").hidden=!on;document.documentElement.style.overflow=on?"hidden":"";if(!on)return;const t=getCopticDate();show(+h[1]||t.monthIndex,+h[2]||t.day,h[3]&&decodeURIComponent(h[3]),one)}
 $("synm").onchange=()=>show(+$("synm").value,1);$("synd").onchange=()=>show(+$("synm").value,+$("synd").value);
