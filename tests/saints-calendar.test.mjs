@@ -50,8 +50,41 @@ test("saint source links allow only HTTPS links from approved Orthodox source do
 });
 
 
-test("saint images are restricted to verified Wikimedia upload URLs", () => {
+test("saint images allow only verified Wikimedia and St-Takla image paths", () => {
   assert.match(isAllowedSaintImage("https://upload.wikimedia.org/wikipedia/commons/example.jpg"), /^https:/);
+  assert.match(isAllowedSaintImage("./data/saints/images/st-takla/pope-milius.jpg"), /^\.\//);
+  assert.match(isAllowedSaintImage("https://st-takla.org/Gallery/var/albums/Clergy/Popes/example.jpg"), /^https:/);
   assert.equal(isAllowedSaintImage("http://upload.wikimedia.org/example.jpg"), "");
+  assert.equal(isAllowedSaintImage("https://st-takla.org/Gallery/not-an-album/example.jpg"), "");
   assert.equal(isAllowedSaintImage("https://example.com/image.jpg"), "");
+});
+
+test("all 690 homepage daily-saint records resolve to a Synaxarium entry by exact record key", async () => {
+  const calendar = JSON.parse(await readFile(new URL("../data/saints/calendar/index.json", import.meta.url), "utf8"));
+  let total = 0;
+  let nonSaintEntryTypes = 0;
+  for (let monthIndex = 1; monthIndex <= 13; monthIndex += 1) {
+    const month = String(monthIndex).padStart(2, "0");
+    const synaxarium = JSON.parse(await readFile(new URL(`../data/synaxarium/${month}.json`, import.meta.url), "utf8"));
+    for (const day of synaxarium.days) {
+      const records = getSaintsForCopticDate(calendar, { monthIndex, day: day.day });
+      for (const record of records) {
+        const entry = day.entries.find(item => item.recordKey === record.recordKey);
+        assert.ok(entry, `Missing Synaxarium entry for ${record.recordKey}`);
+        if (entry.type !== "saint") nonSaintEntryTypes += 1;
+        total += 1;
+      }
+    }
+  }
+  assert.equal(total, 690);
+  assert.ok(nonSaintEntryTypes > 0, "the test should cover saint commemorations stored as feast/event entries");
+});
+
+test("formerly unkeyed saint entries now map to their exact calendar records", async () => {
+  const firstMonth = JSON.parse(await readFile(new URL("../data/synaxarium/01.json", import.meta.url), "utf8"));
+  const ninthMonth = JSON.parse(await readFile(new URL("../data/synaxarium/09.json", import.meta.url), "utf8"));
+  const rebecca = firstMonth.days.find(day => day.day === 7).entries.find(entry => entry.id === "01-07-04");
+  const colluthus = ninthMonth.days.find(day => day.day === 25).entries.find(entry => entry.id === "09-25-01");
+  assert.equal(rebecca.recordKey, "1-7-4-7-tout-the-martyrdom-of-sts-agathon-peter-john-amun-and-a");
+  assert.equal(colluthus.recordKey, "9-25-1-25-bashans-the-martyrdom-of-st-colluthus-of-antinoe-known-as-");
 });

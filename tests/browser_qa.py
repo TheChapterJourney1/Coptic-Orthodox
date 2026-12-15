@@ -116,6 +116,53 @@ def main() -> int:
         page.locator("#homeView").wait_for(state="visible", timeout=30000)
 
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
+            # Daily-saints cards must include a saint whose Synaxarium entry is typed as an event.
+            month_select = page.locator("#daily-saints-month")
+            day_select = page.locator("#daily-saints-day")
+            month_select.select_option("4")
+            page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+            day_select.select_option("12")
+            michael_card = page.locator(".saint-day-card").filter(has_text="رئيس الملائكة الجليل ميخائيل")
+            michael_card.wait_for(state="visible", timeout=15000)
+            if michael_card.locator("h3").inner_text().strip() != "رئيس الملائكة الجليل ميخائيل":
+                failures.append("daily saints: commemoration prefix was not removed from the saint name")
+            if michael_card.locator("button").inner_text().strip() != "اعرف أكتر":
+                failures.append("daily saints: card action label is incorrect")
+            michael_card.locator("button").click()
+            page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
+            source_href = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
+            if not source_href.endswith("/04-Keyahk/12-Keyahk.html"):
+                failures.append(f"daily saints: wrong Synaxarium source link for 12 Kiahk: {source_href}")
+            if "التذكار الشهري لرئيس الملائكة الجليل ميخائيل" not in page.locator("#daily-saint-reading-title").inner_text():
+                failures.append("daily saints: detail view did not show the original Synaxarium entry title")
+            page.locator(".daily-saint-reading-close").click()
+            page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+
+            # Verify the canonical St-Takla folder and filename for all 13 Coptic months.
+            st_takla_months = [
+                "01-Toot", "02-Babah", "03-Hatoor", "04-Keyahk", "05-Topah",
+                "06-Amsheer", "07-Baramhat", "08-Bermodah", "09-Bashans",
+                "10-Bawoonah", "11-Abeeb", "12-Mesraa", "13-Nasea",
+            ]
+            for month_number, month_slug in enumerate(st_takla_months, start=1):
+                month_select.select_option(str(month_number))
+                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+                day_select.select_option("1")
+                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+                first_card = page.locator(".saint-day-card").first
+                first_card.wait_for(state="visible", timeout=15000)
+                first_card.locator("button").click()
+                page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
+                actual_source = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
+                expected_source = f"/{month_slug}/01-{month_slug[3:]}.html"
+                if not actual_source.endswith(expected_source):
+                    failures.append(
+                        f"daily saints: wrong St-Takla source for Coptic month {month_number}: {actual_source}"
+                    )
+                page.locator(".daily-saint-reading-close").click()
+                page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+
+        if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
             if page.locator('a[href="/Coptic-Orthodox/privacy/"]').count() == 0:
                 failures.append("privacy: homepage does not link to the privacy policy")
             privacy_page = context.new_page()

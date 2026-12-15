@@ -1,7 +1,30 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K3MSHZX4"></script>
+<script>
+(function(){
+  var loaded=false;
+  function loadTagManager(){
+    if(loaded)return;
+    loaded=true;
+    var script=document.createElement("script");
+    script.async=true;
+    script.src="https://www.googletagmanager.com/gtm.js?id=GTM-K3MSHZX4";
+    document.head.appendChild(script);
+    ["pointerdown","keydown","scroll","touchstart"].forEach(function(eventName){
+      window.removeEventListener(eventName,loadTagManager);
+    });
+  }
+  ["pointerdown","keydown","scroll","touchstart"].forEach(function(eventName){
+    window.addEventListener(eventName,loadTagManager,{once:true,passive:true});
+  });
+  if(document.readyState==="complete"){
+    window.setTimeout(loadTagManager,15000);
+  }else{
+    window.addEventListener("load",function(){window.setTimeout(loadTagManager,15000)},{once:true});
+  }
+})();
+</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -544,6 +567,7 @@ nav .bw .brand{margin:0}
     <div id="daily-saints" class="saints-panel" aria-live="polite" aria-busy="true">
       <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">التقويم القبطي</p><h2 id="daily-saints-title">قديس اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
       <p class="saints-loading" id="daily-saints-status">جارٍ تحميل تذكار اليوم...</p>
+      <div class="saints-date-controls" aria-label="اختيار تاريخ التذكار"><label for="daily-saints-month">الشهر القبطي</label><select id="daily-saints-month"></select><label for="daily-saints-day">اليوم</label><select id="daily-saints-day"></select></div>
       <div class="saints-grid" id="daily-saints-list"></div>
     </div>
   </div>
@@ -626,6 +650,7 @@ nav .bw .brand{margin:0}
 .saints-eyebrow{margin:0;color:var(--gold);font:600 13px/1.6 var(--fb)}
 .saints-ornament{color:var(--gold);font-size:17px;opacity:.8}
 .saints-loading{margin:10px 0;text-align:center;color:var(--cream);font:400 15px/1.9 var(--fb)}
+.saints-date-controls{display:grid;grid-template-columns:auto minmax(130px,1fr) auto minmax(90px,.55fr);align-items:center;gap:9px;max-width:560px;margin:0 auto 22px;color:var(--cream);font:600 13px/1.5 var(--fb)}.saints-date-controls select{width:100%;min-height:44px;padding:7px 12px;border:1px solid var(--line);border-radius:12px;background:var(--pn,#112238);color:var(--light);font:600 15px var(--fb)}@media(max-width:480px){.saints-date-controls{grid-template-columns:1fr 1fr}.saints-date-controls label:nth-of-type(2){grid-column:1}.saints-date-controls select:last-child{grid-column:2}}
 .saints-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
 .saint-day-card{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;padding:18px 16px;border:1px solid var(--line);border-radius:17px;background:rgba(var(--pn-rgb),.72);text-align:center}
 .saint-day-icon{display:grid;place-items:center;width:112px;height:112px;border:1.5px solid var(--gold);border-radius:50%;background:radial-gradient(circle,rgba(var(--g-rgb),.16),transparent 72%);color:var(--gold);font:400 48px/1 var(--fh);overflow:hidden}
@@ -636,6 +661,7 @@ nav .bw .brand{margin:0}
 .saint-day-link:hover,.saint-day-link:focus-visible{background:rgba(var(--g-rgb),.24);outline:2px solid transparent}
 .saints-note{margin:14px 0 0;color:var(--cream);opacity:.72;text-align:center;font:400 12px/1.8 var(--fb)}
 @media(min-width:760px){.saints-panel{padding:28px 30px}.saints-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.saint-day-card{padding:22px 18px}}
+.daily-saint-reading{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:18px;background:rgba(3,8,15,.88);backdrop-filter:blur(8px);overflow:auto}.daily-saint-reading[hidden]{display:none}.daily-saint-reading-panel{width:min(100%,760px);max-height:min(88vh,900px);overflow:auto;padding:22px;border:1px solid var(--gold);border-radius:20px;background:var(--bg);color:var(--cream);box-shadow:0 20px 70px rgba(0,0,0,.5)}.daily-saint-reading-close{display:block;margin:0 0 14px auto;padding:8px 20px;border:1px solid var(--gold);border-radius:999px;background:transparent;color:var(--light);font:600 14px var(--fb);cursor:pointer}.daily-saint-reading-panel h3{font:700 25px/1.6 var(--fh);text-align:center}.daily-saint-reading-date,.daily-saint-reading-source{text-align:center;color:var(--gold);font:600 13px/1.8 var(--fb)}.daily-saint-reading-body{font:400 18px/2.1 var(--fh);text-align:justify}.daily-saint-reading-body p{margin:0 0 14px}.daily-saint-reading-source a{color:var(--light);text-underline-offset:3px}.saint-day-link{appearance:none;cursor:pointer;font-family:var(--fb)}@media(max-width:520px){.daily-saint-reading{padding:8px}.daily-saint-reading-panel{padding:16px;border-radius:14px}.daily-saint-reading-body{font-size:17px}}
 </style>
 <script>
 const WHATSAPP_LINK="https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N";
@@ -2043,7 +2069,12 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   const title = document.getElementById("daily-saints-title");
   const status = document.getElementById("daily-saints-status");
   const list = document.getElementById("daily-saints-list");
-  if (!box || !dateLabel || !title || !status || !list) return;
+  const monthSelect = document.getElementById("daily-saints-month");
+  const daySelect = document.getElementById("daily-saints-day");
+  const monthNames = ["توت","بابة","هاتور","كيهك","طوبة","أمشير","برمهات","برمودة","بشنس","بؤونة","أبيب","مسرى","النسيء"];
+  if (!box || !dateLabel || !title || !status || !list || !monthSelect || !daySelect) return;
+  monthNames.forEach((name,index)=>monthSelect.add(new Option(name,String(index+1))));
+  const updateDays = (selectedDay) => { const count=Number(monthSelect.value)===13?6:30; daySelect.replaceChildren(...Array.from({length:count},(_,i)=>new Option(String(i+1),String(i+1)))); daySelect.value=String(Math.min(Number(selectedDay)||1,count)); };
 
   const labels = {
     ar: { title: "قديس اليوم", loading: "جارٍ تحميل تذكار اليوم...", none: "لا توجد تذكارات قديسين مسجلة لهذا اليوم في الفهرس الحالي.", more: "اعرف معلومات أكتر", kind: "تذكار اليوم", image: "الأيقونة غير متاحة حاليًا", note: "أسماء وتذكارات اليوم من فهرس السنكسار القبطي. افتح المصدر لقراءة النص الأصلي." },
@@ -2058,37 +2089,102 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     if (text !== undefined) el.textContent = text;
     return el;
   };
-  const validSource = value => {
-    try {
-      const url = new URL(value);
-      return url.protocol === "https:" && ["copticchurch.net", "www.copticchurch.net"].includes(url.hostname) ? url.href : "";
-    } catch { return ""; }
+  const synaxariumBaseUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/";
+  const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Keyahk","05-Topah","06-Amsheer","07-Baramhat","08-Bermodah","09-Bashans","10-Bawoonah","11-Abeeb","12-Mesraa","13-Nasea"];
+  const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
+  const cleanSaintName = value => value
+    .replace(/^التذكار الشهري(?: الخاص)?\s*(?:ب|ل|لـ)?\s*/, "")
+    .replace(/^تذكار\s+(?:نياحة|شفاء|استشهاد)\s+/, "")
+    .replace(/^(?:التذكار|نياحة|استشهاد|تذكار|عيد|ميلاد)\s+/, "")
+    .trim();
+  const showSynaxariumText = (entry, copticDate) => {
+    let dialog = document.getElementById("daily-saint-reading");
+    if (!dialog) {
+      dialog = make("div", "daily-saint-reading");
+      dialog.id = "daily-saint-reading";
+      dialog.hidden = true;
+      dialog.setAttribute("role", "dialog");
+      dialog.setAttribute("aria-modal", "true");
+      dialog.setAttribute("aria-labelledby", "daily-saint-reading-title");
+      const panel = make("div", "daily-saint-reading-panel");
+      const close = make("button", "daily-saint-reading-close", "رجوع");
+      close.type = "button";
+      close.addEventListener("click", () => { dialog.hidden = true; });
+      const heading = make("h3", "", "");
+      heading.id = "daily-saint-reading-title";
+      const date = make("p", "daily-saint-reading-date", "");
+      date.id = "daily-saint-reading-date";
+      const body = make("div", "daily-saint-reading-body");
+      body.id = "daily-saint-reading-body";
+      const source = make("p", "daily-saint-reading-source");
+      source.append(document.createTextNode("مصدر النص: "));
+      const sourceLink = make("a", "", "السنكسار القبطي – موقع الأنبا تكلا هيمانوت");
+      sourceLink.id = "daily-saint-reading-source-link";
+      sourceLink.href = synaxariumSourceFor(copticDate);
+      sourceLink.target = "_blank";
+      sourceLink.rel = "noopener noreferrer";
+      source.append(sourceLink);
+      panel.append(close, heading, date, body, source);
+      dialog.append(panel);
+      dialog.addEventListener("click", event => { if (event.target === dialog) dialog.hidden = true; });
+      document.body.append(dialog);
+      document.addEventListener("keydown", event => { if (event.key === "Escape") dialog.hidden = true; });
+    }
+    dialog.querySelector("#daily-saint-reading-source-link").href = synaxariumSourceFor(copticDate);
+    dialog.querySelector("#daily-saint-reading-title").textContent = entry.title;
+    dialog.querySelector("#daily-saint-reading-date").textContent = "تذكار يوم " + copticDate.day + " " + copticDate.month;
+    const body = dialog.querySelector("#daily-saint-reading-body");
+    body.replaceChildren(...(entry.paragraphs || []).map(paragraph => make("p", "", paragraph)));
+    dialog.hidden = false;
+    dialog.querySelector(".daily-saint-reading-close").focus();
+  };
+  const jsonCache = new Map();
+  let renderSequence = 0;
+  const loadJson = (url) => {
+    if (!jsonCache.has(url)) {
+      const request = fetch(url).then(response => {
+        if (!response.ok) throw new Error("Failed to load " + url + ": " + response.status);
+        return response.json();
+      }).catch(error => {
+        jsonCache.delete(url);
+        throw error;
+      });
+      jsonCache.set(url, request);
+    }
+    return jsonCache.get(url);
   };
   const render = async () => {
+    const requestId = ++renderSequence;
     const lang = t();
     title.textContent = lang.title;
     status.textContent = lang.loading;
     list.replaceChildren();
-    box.querySelector(".saints-note")?.remove();
     box.setAttribute("aria-busy", "true");
     try {
-      const [calendarResponse, imagesResponse, profilesResponse] = await Promise.all([
-        fetch("./data/saints/calendar/index.json"),
-        fetch("./data/saints/images/manifest.json"),
-        fetch("./data/saints/profiles/index.json").catch(() => null)
+      const [calendar, images] = await Promise.all([
+        loadJson("./data/saints/calendar/index.json"),
+        loadJson("./data/saints/images/manifest.json").catch(() => ({ images: [] }))
       ]);
-      if (!calendarResponse.ok) throw new Error("calendar");
-      const calendar = await calendarResponse.json();
-      const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
-      const profileData = profilesResponse?.ok ? await profilesResponse.json() : { profiles: [] };
-      const copticDate = getCopticDate(new Date());
-      const synMonth = await (await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json")).json();
+      if (requestId !== renderSequence) return;
+      const today = getCopticDate(new Date());
+      if (!monthSelect.value) monthSelect.value=String(today.monthIndex);
+      if (!daySelect.options.length) updateDays(today.day);
+      const copticDate = { ...today, monthIndex:Number(monthSelect.value), month:monthNames[Number(monthSelect.value)-1], day:Number(daySelect.value) };
+      const synMonth = await loadJson("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json");
+      if (requestId !== renderSequence) return;
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").slice(0, 3).map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
-      dateLabel.textContent = root.lang === "en"
-        ? copticDate.day + " " + copticDate.monthEnglish + " " + copticDate.year
-        : copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
+      const dayEntries = synDay ? synDay.entries : [];
+      const saints = known.map(record => {
+        const entry = dayEntries.find(item => item.recordKey === record.recordKey);
+        return entry ? {
+          ...record,
+          name: cleanSaintName(entry.title || record.name),
+          entry,
+          copticDate
+        } : null;
+      }).filter(Boolean);
+      dateLabel.textContent = copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
       if (!saints.length) {
         status.textContent = lang.none;
         return;
@@ -2109,22 +2205,15 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
           img.loading = "lazy";
           iconWrap.append(img);
         } else {
-          iconWrap.setAttribute("aria-label", lang.image);
+          iconWrap.setAttribute("aria-hidden", "true");
           iconWrap.textContent = "✝";
         }
-        const kind = make("p", "saint-day-kind", lang.kind);
         const name = make("h3", "", record.name);
         name.dir = "auto";
-        const source = validSource(record.sourceUrl);
-        const hasLocalProfile = (profileData.profiles || []).some(profile => profile.recordKey === record.recordKey);
-        card.append(iconWrap, name);
-        if (true) {
-          const link = make("a", "saint-day-link", lang.more);
-          link.href = "#saint/" + record.copticDate.monthIndex + "/" + record.copticDate.day + "/" + encodeURIComponent(record.recordKey);
-          link.removeAttribute("target");
-          if (!hasLocalProfile) {  link.rel = "noopener noreferrer"; }
-          card.append(link);
-        }
+        const link = make("button", "saint-day-link", "اعرف أكتر");
+        link.type = "button";
+        link.addEventListener("click", () => showSynaxariumText(record.entry, record.copticDate));
+        card.append(iconWrap, name, link);
         if (image && isAllowedSaintSource(image.sourcePage)) {
           const credit = make("a", "saint-image-credit", "مصدر الصورة");
           credit.href = isAllowedSaintSource(image.sourcePage);
@@ -2135,13 +2224,17 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
         list.append(card);
       });
     } catch (error) {
+      if (requestId !== renderSequence) return;
       status.textContent = root.lang === "en"
         ? "The saints calendar could not be loaded. Please try again later."
         : "تعذر تحميل فهرس القديسين حاليًا. حاول تحديث الصفحة لاحقًا.";
     } finally {
-      box.setAttribute("aria-busy", "false");
+      if (requestId === renderSequence) box.setAttribute("aria-busy", "false");
     }
   };
+  monthSelect.addEventListener("change",()=>{updateDays(1);render();});
+  daySelect.addEventListener("change",render);
+  const todayForControls=getCopticDate(new Date()); monthSelect.value=String(todayForControls.monthIndex); updateDays(todayForControls.day);
   render();
   new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ["lang"] });
 })();
@@ -2165,16 +2258,31 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
 <div id="syn" hidden role="dialog" aria-modal="true" aria-label="السنكسار" dir="rtl" style="position:fixed;inset:0;z-index:999;overflow:auto;background:var(--bg);color:var(--cream);padding:16px;line-height:1.9"><div style="max-width:720px;margin:auto"><button id="synx" type="button" class="btn">← رجوع</button><h2 id="synH">السنكسار</h2><p id="synN" dir="auto"></p><select id="synm" aria-label="الشهر" style="min-height:44px"></select> <select id="synd" aria-label="اليوم" style="min-height:44px"></select><div id="synl"></div><small>المصدر: <a href="https://st-takla.org" rel="noopener" target="_blank" style="color:var(--gold)">موقع الأنبا تكلا هيمانوت</a></small></div></div>
 <script type="module">
 import { getCopticDate } from "./js/features/saints/calendar.mjs";
+import { isAllowedSaintImage } from "./js/features/saints/profile.mjs";
 const $=i=>document.getElementById(i),el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e};
 "توت بابة هاتور كيهك طوبة أمشير برمهات برمودة بشنس بؤونة أبيب مسرى النسيء".split(" ").forEach((n,i)=>$("synm").add(new Option(n,i+1)));
 const SL={ar:["السنكسار","تذكارات كل يوم قبطي","← رجوع",""],en:["Synaxarium","Commemorations for every Coptic day","← Back","Synaxarium texts are in Arabic."],fr:["Synaxaire","Les commémorations de chaque jour copte","← Retour","Les textes sont en arabe."],de:["Synaxarium","Gedenktage jedes koptischen Tages","← Zurück","Die Texte sind auf Arabisch."]};
 function label(){let l="ar";try{l=localStorage.getItem("kr_lang")||document.documentElement.lang}catch(e){}const x=SL[document.documentElement.lang]||SL[l]||SL.ar;$("synT").textContent=$("synH").textContent=x[0];$("synS").textContent=x[1];$("synx").textContent=x[2];$("synN").textContent=x[3]}
 new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});label();
 let seq=0;
+const jsonCache = new Map();
+function loadJson(url) {
+  if (!jsonCache.has(url)) {
+    const request = fetch(url).then(response => {
+      if (!response.ok) throw new Error("Failed to load " + url);
+      return response.json();
+    }).catch(error => {
+      jsonCache.delete(url);
+      throw error;
+    });
+    jsonCache.set(url, request);
+  }
+  return jsonCache.get(url);
+}
 async function show(m,d,key,one){$("synm").hidden=$("synd").hidden=!!one;const n=++seq;$("synm").value=m;$("synl").textContent="جارٍ التحميل...";
- try{const r=await fetch("./data/synaxarium/"+String(m).padStart(2,"0")+".json");if(!r.ok)throw 0;const data=await r.json();if(n!==seq)return;data.days.forEach(x=>x.entries=x.entries.filter(e=>!e.hidden));
+ try{const data=await loadJson("./data/synaxarium/"+String(m).padStart(2,"0")+".json");if(n!==seq)return;data.days.forEach(x=>x.entries=x.entries.filter(e=>!e.hidden));
   $("synd").length=0;data.days.forEach(x=>$("synd").add(new Option(x.day,x.day)));const day=data.days.find(x=>x.day==d)||data.days[0];$("synd").value=day.day;$("synl").textContent="";
-  if(one)fetch("./data/saints/images/manifest.json").then(r=>r.json()).then(j=>{const g=(j.images||[]).find(x=>x.recordKey===key);if(g&&n===seq){const i=el("img");i.src=g.path;i.alt=g.alt;i.style.cssText="display:block;max-width:100%;max-height:360px;margin:12px auto;border-radius:12px";const c=el("small",g.credit);$("synl").prepend(i,c)}}).catch(()=>{});(one?day.entries.filter(e=>e.recordKey===key):day.entries).forEach(e=>{const t=el("details");t.style.cssText="border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:10px 0;background:var(--pn)";t.append(el("summary",e.title));e.paragraphs.forEach(p=>t.append(el("p",p)));$("synl").append(t);if(key&&(e.recordKey===key||e.id===key)){t.open=true;t.scrollIntoView()}});if(one){const h=$("synl").querySelector("summary");$("synH").textContent=h?h.textContent:"";if(!h)$("synl").textContent="النص غير متاح.";fetch("./data/saints/profiles/index.json").then(r=>r.json()).then(j=>{if(n===seq&&(j.profiles||[]).some(x=>x.recordKey===key)){const l=el("a","معلومات أكتر عن القديس");l.href="./saint.html?recordKey="+encodeURIComponent(key);l.style.color="var(--gold)";$("synl").append(l)}}).catch(()=>{})}}
+  if(one)loadJson("./data/saints/images/manifest.json").then(j=>{const g=(j.images||[]).find(x=>x.recordKey===key&&["approved","public-domain-verified","permission-stated-by-owner"].includes(x.permissionStatus));const imageSrc=g&&isAllowedSaintImage(g.path);if(imageSrc&&n===seq){const i=el("img");i.src=imageSrc;i.alt=g.alt;i.style.cssText="display:block;max-width:100%;max-height:360px;margin:12px auto;border-radius:12px";const c=el("small",g.credit);$("synl").prepend(i,c)}}).catch(()=>{});(one?day.entries.filter(e=>e.recordKey===key):day.entries).forEach(e=>{const t=el("details");t.style.cssText="border:1px solid var(--line);border-radius:var(--r);padding:12px;margin:10px 0;background:var(--pn)";t.append(el("summary",e.title));e.paragraphs.forEach(p=>t.append(el("p",p)));$("synl").append(t);if(key&&(e.recordKey===key||e.id===key)){t.open=true;t.scrollIntoView()}});if(one){const h=$("synl").querySelector("summary");$("synH").textContent=h?h.textContent:"";if(!h)$("synl").textContent="النص غير متاح.";loadJson("./data/saints/profiles/index.json").then(j=>{if(n===seq&&(j.profiles||[]).some(x=>x.recordKey===key)){const l=el("a","معلومات أكتر عن القديس");l.href="./saint.html?recordKey="+encodeURIComponent(key);l.style.color="var(--gold)";$("synl").append(l)}}).catch(()=>{})}}
  catch(e){if(n===seq)$("synl").textContent="تعذر تحميل السنكسار."}}
 function sync(){const h=location.hash.split("/");const one=h[0]==="#saint",on=one||h[0]==="#synaxarium";label();$("syn").hidden=!on;document.documentElement.style.overflow=on?"hidden":"";if(!on)return;const t=getCopticDate();show(+h[1]||t.monthIndex,+h[2]||t.day,h[3]&&decodeURIComponent(h[3]),one)}
 $("synm").onchange=()=>show(+$("synm").value,1);$("synd").onchange=()=>show(+$("synm").value,+$("synd").value);
