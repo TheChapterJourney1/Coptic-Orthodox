@@ -164,51 +164,54 @@ def main() -> int:
             failures.append("capsules: content was loaded before the first user interaction")
 
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
-            # Daily-saints cards must include a saint whose Synaxarium entry is typed as an event.
-            month_select = page.locator("#daily-saints-month")
-            day_select = page.locator("#daily-saints-day")
-            month_select.select_option("4")
+            # The homepage now presents the Cairo-local current Synaxarium date automatically.
+            daily = page.locator("#daily-saints")
+            daily.wait_for(state="visible", timeout=15000)
             page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
-            day_select.select_option("12")
-            michael_card = page.locator(".saint-day-card").filter(has_text="رئيس الملائكة الجليل ميخائيل")
-            michael_card.wait_for(state="visible", timeout=15000)
-            if michael_card.locator("h3").inner_text().strip() != "رئيس الملائكة الجليل ميخائيل":
-                failures.append("daily saints: commemoration prefix was not removed from the saint name")
-            if michael_card.locator("button").inner_text().strip() != "اعرف أكتر":
-                failures.append("daily saints: card action label is incorrect")
-            michael_card.locator("button").click()
-            page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
-            source_href = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
-            if not source_href.endswith("/04-Keyahk/12-Keyahk.html"):
-                failures.append(f"daily saints: wrong Synaxarium source link for 12 Kiahk: {source_href}")
-            if "التذكار الشهري لرئيس الملائكة الجليل ميخائيل" not in page.locator("#daily-saint-reading-title").inner_text():
-                failures.append("daily saints: detail view did not show the original Synaxarium entry title")
-            page.locator(".daily-saint-reading-close").click()
-            page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+            if daily.locator("#daily-saints-title").inner_text().strip() != "سنكسار اليوم":
+                failures.append("daily Synaxarium: homepage heading is incorrect")
+            if page.locator("#daily-saints-month, #daily-saints-day").count():
+                failures.append("daily Synaxarium: manual date selectors must not appear on the homepage")
+            if not daily.locator(".synaxarium-entry-card").count():
+                failures.append("daily Synaxarium: today's entries did not render")
+            first_entry = daily.locator(".synaxarium-entry-card").first
+            if first_entry.locator("button").inner_text().strip() != "اعرف أكتر":
+                failures.append("daily Synaxarium: entry action label is incorrect")
+            first_entry.locator("button").click()
+            if first_entry.locator(".synaxarium-entry-content").is_hidden():
+                failures.append("daily Synaxarium: entry details did not expand")
 
-            # Verify the canonical St-Takla folder and filename for all 13 Coptic months.
-            st_takla_months = [
-                "01-Toot", "02-Babah", "03-Hatoor", "04-Keyahk", "05-Topah",
-                "06-Amsheer", "07-Baramhat", "08-Bermodah", "09-Bashans",
-                "10-Bawoonah", "11-Abeeb", "12-Mesraa", "13-Nasea",
-            ]
-            for month_number, month_slug in enumerate(st_takla_months, start=1):
-                month_select.select_option(str(month_number))
-                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
-                day_select.select_option("1")
-                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
-                first_card = page.locator(".saint-day-card").first
-                first_card.wait_for(state="visible", timeout=15000)
-                first_card.locator("button").click()
-                page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
-                actual_source = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
-                expected_source = f"/{month_slug}/01-{month_slug[3:]}.html"
-                if not actual_source.endswith(expected_source):
-                    failures.append(
-                        f"daily saints: wrong St-Takla source for Coptic month {month_number}: {actual_source}"
-                    )
-                page.locator(".daily-saint-reading-close").click()
-                page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+            # Exercise the dedicated month -> day -> entries flow on the phone viewport.
+            syn_page = context.new_page()
+            syn_errors: list[str] = []
+            syn_page.on("pageerror", lambda exc: syn_errors.append(str(exc)))
+            syn_page.goto(BASE_URL.rstrip("/") + "/synaxarium/", wait_until="domcontentloaded", timeout=60000)
+            syn_page.locator("#monthSelect").wait_for(state="visible", timeout=15000)
+            if syn_page.locator("#monthSelect option").count() != 14:
+                failures.append("Synaxarium page: all 13 Coptic months plus the placeholder must be listed")
+            syn_page.locator("#monthSelect").select_option("1")
+            syn_page.locator("#daysPanel").wait_for(state="visible", timeout=10000)
+            syn_page.wait_for_function("Array.from(document.querySelectorAll('.day')).length === 30 && Array.from(document.querySelectorAll('.day')).every(b => !b.disabled)", timeout=15000)
+            syn_page.locator(".day").filter(has_text="1").click()
+            syn_page.locator("#entriesPanel").wait_for(state="visible", timeout=10000)
+            syn_page.locator(".entry").first.wait_for(state="visible", timeout=10000)
+            if syn_page.locator(".entry").count() < 2:
+                failures.append("Synaxarium page: day entries were not separated into individual cards")
+            details_button = syn_page.locator(".entry").first.locator("button.more")
+            details_button.click()
+            if syn_page.locator(".entry").first.locator(".details").is_hidden():
+                failures.append("Synaxarium page: اعرف أكتر did not reveal the entry text")
+            syn_page.locator("#themeToggle").click()
+            if syn_page.locator("html").get_attribute("data-theme") != "light":
+                failures.append("Synaxarium page: light theme toggle did not activate")
+            light_bg = syn_page.locator("body").evaluate("(el) => getComputedStyle(el).backgroundColor")
+            if light_bg not in ("rgb(255, 255, 255)", "rgb(255, 255, 255)"):
+                failures.append(f"Synaxarium page: light theme background is not white ({light_bg})")
+            syn_page.locator("#monthSelect").select_option("13")
+            syn_page.wait_for_function("document.querySelectorAll('.day').length === 6 && Array.from(document.querySelectorAll('.day')).every(b => !b.disabled)", timeout=15000)
+            if syn_errors:
+                failures.extend(f"Synaxarium page: JavaScript exception: {error}" for error in syn_errors)
+            syn_page.close()
 
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
             if page.locator('a[href="/Coptic-Orthodox/privacy/"]').count() == 0:
