@@ -138,6 +138,30 @@ def main() -> int:
             page.locator(".daily-saint-reading-close").click()
             page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
 
+            # Verify the canonical St-Takla folder and filename for all 13 Coptic months.
+            st_takla_months = [
+                "01-Toot", "02-Babah", "03-Hatoor", "04-Keyahk", "05-Topah",
+                "06-Amsheer", "07-Baramhat", "08-Bermodah", "09-Bashans",
+                "10-Bawoonah", "11-Abeeb", "12-Mesraa", "13-Nasea",
+            ]
+            for month_number, month_slug in enumerate(st_takla_months, start=1):
+                month_select.select_option(str(month_number))
+                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+                day_select.select_option("1")
+                page.wait_for_function("document.querySelector('#daily-saints').getAttribute('aria-busy') === 'false'")
+                first_card = page.locator(".saint-day-card").first
+                first_card.wait_for(state="visible", timeout=15000)
+                first_card.locator("button").click()
+                page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
+                actual_source = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
+                expected_source = f"/{month_slug}/01-{month_slug[3:]}.html"
+                if not actual_source.endswith(expected_source):
+                    failures.append(
+                        f"daily saints: wrong St-Takla source for Coptic month {month_number}: {actual_source}"
+                    )
+                page.locator(".daily-saint-reading-close").click()
+                page.locator("#daily-saint-reading").wait_for(state="hidden", timeout=10000)
+
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
             if page.locator('a[href="/Coptic-Orthodox/privacy/"]').count() == 0:
                 failures.append("privacy: homepage does not link to the privacy policy")
