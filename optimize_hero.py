@@ -12,6 +12,7 @@ from PIL import Image
 SOURCE = Path("assets/img/hero.webp")
 DERIVATIVES = (
     (Path("assets/img/hero-200.webp"), 200, 70),
+    (Path("assets/img/hero-280.webp"), 280, 71),
     (Path("assets/img/hero-small.webp"), 480, 72),
 )
 
