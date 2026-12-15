@@ -2138,27 +2138,40 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     dialog.hidden = false;
     dialog.querySelector(".daily-saint-reading-close").focus();
   };
+  const jsonCache = new Map();
+  let renderSequence = 0;
+  const loadJson = (url) => {
+    if (!jsonCache.has(url)) {
+      const request = fetch(url).then(response => {
+        if (!response.ok) throw new Error("Failed to load " + url + ": " + response.status);
+        return response.json();
+      }).catch(error => {
+        jsonCache.delete(url);
+        throw error;
+      });
+      jsonCache.set(url, request);
+    }
+    return jsonCache.get(url);
+  };
   const render = async () => {
+    const requestId = ++renderSequence;
     const lang = t();
     title.textContent = lang.title;
     status.textContent = lang.loading;
     list.replaceChildren();
     box.setAttribute("aria-busy", "true");
     try {
-      const [calendarResponse, imagesResponse] = await Promise.all([
-        fetch("./data/saints/calendar/index.json"),
-        fetch("./data/saints/images/manifest.json")
+      const [calendar, images] = await Promise.all([
+        loadJson("./data/saints/calendar/index.json"),
+        loadJson("./data/saints/images/manifest.json").catch(() => ({ images: [] }))
       ]);
-      if (!calendarResponse.ok) throw new Error("calendar");
-      const calendar = await calendarResponse.json();
-      const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
+      if (requestId !== renderSequence) return;
       const today = getCopticDate(new Date());
       if (!monthSelect.value) monthSelect.value=String(today.monthIndex);
       if (!daySelect.options.length) updateDays(today.day);
       const copticDate = { ...today, monthIndex:Number(monthSelect.value), month:monthNames[Number(monthSelect.value)-1], day:Number(daySelect.value) };
-      const synResponse = await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json");
-      if (!synResponse.ok) throw new Error("synaxarium");
-      const synMonth = await synResponse.json();
+      const synMonth = await loadJson("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json");
+      if (requestId !== renderSequence) return;
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
       const dayEntries = synDay ? synDay.entries : [];
@@ -2211,11 +2224,12 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
         list.append(card);
       });
     } catch (error) {
+      if (requestId !== renderSequence) return;
       status.textContent = root.lang === "en"
         ? "The saints calendar could not be loaded. Please try again later."
         : "تعذر تحميل فهرس القديسين حاليًا. حاول تحديث الصفحة لاحقًا.";
     } finally {
-      box.setAttribute("aria-busy", "false");
+      if (requestId === renderSequence) box.setAttribute("aria-busy", "false");
     }
   };
   monthSelect.addEventListener("change",()=>{updateDays(1);render();});
