@@ -209,6 +209,16 @@ def main() -> int:
         page.locator("#secView .card").first.wait_for(state="visible", timeout=10000)
         if page.locator("#secView .card").count():
             selected_card = page.locator("#secView .card").first
+            page.evaluate("""() => {
+                window.__lastCardClick = null;
+                document.addEventListener("click", event => {
+                    window.__lastCardClick = {
+                        target: event.target?.tagName || "",
+                        targetClass: event.target?.className || "",
+                        cardText: event.target?.closest(".card")?.innerText || ""
+                    };
+                }, true);
+            }""")
             selected_card.click()
             try:
                 page.locator("#reader").wait_for(state="visible", timeout=10000)
@@ -221,6 +231,11 @@ def main() -> int:
                     readerHidden: document.querySelector('#reader').hidden,
                     cardCount: document.querySelectorAll('#secView .card').length,
                     cardText: document.querySelector('#secView .card')?.innerText || '',
+                    cardHtml: document.querySelector('#secView .card')?.outerHTML.slice(0, 1200) || '',
+                    cardDisabled: document.querySelector('#secView .card')?.disabled ?? null,
+                    cardRect: (() => { const r = document.querySelector('#secView .card')?.getBoundingClientRect(); return r ? {x:r.x,y:r.y,width:r.width,height:r.height} : null; })(),
+                    hitTarget: (() => { const e=document.querySelector('#secView .card'); if(!e)return null; const r=e.getBoundingClientRect(); const h=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2); return h ? {tag:h.tagName,className:h.className} : null; })(),
+                    lastCardClick: window.__lastCardClick,
                     scriptErrors: window.__qaErrors || []
                 })""")
                 failures.append("capsule reader: card click did not open reader; " + json.dumps({"error": str(exc), "debug": debug, "page_errors": interaction_errors}, ensure_ascii=False))
