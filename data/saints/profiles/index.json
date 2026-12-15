@@ -3659,7 +3659,7 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أنه وُلد في قيصرية الكبادوك نحو سنة 329م في أسرة مسيحية عُرفت بالشهادة والإيمان.",
+              "text": "تذكر السيرة أنه وُلد في قيصرية الكبادوك نحو 329/330م في أسرة مسيحية عُرفت بالشهادة والإيمان.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_458.html",
                 "heading": "نشأته",
@@ -3988,11 +3988,20 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أنه وُلد نحو سنة 330م في أسرة مسيحية تقية، وكان من إخوته باسيليوس الكبير وماكرينا.",
+              "text": "تذكر السيرة أنه وُلد في القرن الرابع في أسرة مسيحية تقية، وكان من إخوته باسيليوس الكبير وماكرينا.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
                 "heading": "نشأته",
                 "snippet": "ولد حوالي عام 330 م من أبوين مسيحيين تقيين."
+              }
+            },
+            {
+              "kind": "fact",
+              "text": "تختلف بيانات صفحة St-Takla نفسها؛ فعنوانها يذكر 335–394م، بينما يذكر متنها الميلاد نحو 330م، لذلك لا نثبت سنة ميلاد واحدة هنا.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_241.html",
+                "heading": "القديس غريغوريوس أسقف نيصص",
+                "snippet": "335-394 م. / ولد حوالي عام 330 م."
               }
             }
           ]
@@ -4205,7 +4214,7 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر المصادر أن لوقا كان أمميًا، ويرجح أنها كانت من أنطاكية سوريا، ولا تقدم تفاصيل مؤكدة كثيرة عن حياته قبل تعرفه على بولس.",
+              "text": "تذكر المصادر أن لوقا كان أمميًا، ويُرجَّح أنه كان من أنطاكية سوريا، ولا تقدم تفاصيل مؤكدة كثيرة عن حياته قبل تعرفه على بولس.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1532.html",
                 "heading": "أممي",
@@ -4389,6 +4398,15 @@
                 "heading": "السنكسار – 26 بشنس",
                 "snippet": "استشهاد توما الرسول."
               }
+            },
+            {
+              "kind": "fact",
+              "text": "يذكر مقال السيرة في St-Takla يوم 21 بشنس، بينما يحدد نص السنكسار نفسه 26 بشنس، وهو ما يتفق مع CopticChurch؛ لذلك نعتمد 26 بشنس في تاريخ السنكسار ونوضح اختلاف صفحة السيرة.",
+              "evidence": {
+                "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_710.html",
+                "heading": "الشهيد توما الرسول",
+                "snippet": "العيد يوم 21 بشنس."
+              }
             }
           ]
         }
@@ -4413,6 +4431,11 @@
           "title": "السنكسار القبطي – 26 بشنس",
           "url": "https://www.copticchurch.net/synaxarium/9_26.html?lang=ar",
           "site": "CopticChurch.net"
+        },
+        {
+          "title": "سنكسار 26 بشنس - St-Takla",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/09-Bashans/26-Bashans.html",
+          "site": "St-Takla.org"
         }
       ]
     },
@@ -4507,6 +4530,15 @@
                 "url": "https://www.copticchurch.net/synaxarium/5_1.html?lang=ar",
                 "heading": "السنكسار – 1 طوبة",
                 "snippet": "استشهاد القديس اسطفانوس رئيس الشمامسة."
+              }
+            },
+            {
+              "kind": "fact",
+              "text": "يذكر كتاب سبع الرتب الكنسية يوم 15 توت لتذكار الشهادة، بينما يحدد نص السنكسار القبطي وCopticChurch يوم 1 طوبة؛ لذلك نعتمد 1 طوبة في عرض السنكسار ونوضح اختلاف المصدر الثانوي.",
+              "evidence": {
+                "url": "https://st-takla.org/books/youssef-habib/seven-deacon-ranks/first-seven-deacons.html",
+                "heading": "سبعة الشمامسة الأولون",
+                "snippet": "وتعيد له الكنيسة في 15 توت تذكار شهادته."
               }
             }
           ]
