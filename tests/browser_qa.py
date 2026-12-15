@@ -208,9 +208,25 @@ def main() -> int:
         page.locator("#secView").wait_for(state="visible", timeout=10000)
         page.locator("#secView .card").first.wait_for(state="visible", timeout=10000)
         if page.locator("#secView .card").count():
-            page.locator("#secView .card").first.click()
-            page.locator("#reader").wait_for(state="visible", timeout=10000)
-            page.locator("#rfav").click()
+            selected_card = page.locator("#secView .card").first
+            selected_card.click()
+            try:
+                page.locator("#reader").wait_for(state="visible", timeout=10000)
+            except Exception as exc:
+                debug = page.evaluate("""() => ({
+                    hash: location.hash,
+                    capsuleCount: CAPSULES.length,
+                    capsulesReady: capsulesReady,
+                    sectionVisible: !document.querySelector('#secView').hidden,
+                    readerHidden: document.querySelector('#reader').hidden,
+                    cardCount: document.querySelectorAll('#secView .card').length,
+                    cardText: document.querySelector('#secView .card')?.innerText || '',
+                    scriptErrors: window.__qaErrors || []
+                })""")
+                failures.append("capsule reader: card click did not open reader; " + json.dumps({"error": str(exc), "debug": debug, "page_errors": interaction_errors}, ensure_ascii=False))
+                debug = None
+            if page.locator("#reader").is_visible():
+                page.locator("#rfav").click()
             if page.locator("#rfav").get_attribute("aria-pressed") != "true":
                 failures.append("favorites: favorite button did not toggle")
             page.locator("#rx").click()
