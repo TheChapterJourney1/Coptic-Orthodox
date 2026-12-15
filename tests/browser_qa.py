@@ -115,7 +115,7 @@ def main() -> int:
         page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
         page.locator("#homeView").wait_for(state="visible", timeout=30000)
 
-        if os.environ.get("CHECK_PRIVACY_PAGE") == "1" and page.evaluate("CAPSULES.length") != 0:
+        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1" and page.evaluate("CAPSULES.length") != 0:
             failures.append("capsules: content was loaded before the first user interaction")
 
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
@@ -194,7 +194,8 @@ def main() -> int:
 
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
-        page.wait_for_function("capsulesReady === true", timeout=15000)
+        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1":
+            page.wait_for_function("capsulesReady === true", timeout=15000)
         page.wait_for_timeout(350)
         if page.locator("#secView").is_hidden():
             failures.append("search: results view did not open")
