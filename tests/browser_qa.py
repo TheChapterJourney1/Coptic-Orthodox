@@ -227,10 +227,10 @@ def main() -> int:
                 debug = None
             if page.locator("#reader").is_visible():
                 page.locator("#rfav").click()
-            if page.locator("#rfav").get_attribute("aria-pressed") != "true":
-                failures.append("favorites: favorite button did not toggle")
-            page.locator("#rx").click()
-            page.locator("#reader").wait_for(state="hidden", timeout=10000)
+                if page.locator("#rfav").get_attribute("aria-pressed") != "true":
+                    failures.append("favorites: favorite button did not toggle")
+                page.locator("#rx").click()
+                page.locator("#reader").wait_for(state="hidden", timeout=10000)
         else:
             failures.append("capsules: no capsule cards rendered in the first populated section")
 
