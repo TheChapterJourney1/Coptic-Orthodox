@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { getCopticDate, getSaintsForCopticDate, getSaintByKey } from "../js/features/saints/calendar.mjs";
+import { getCopticDate, getSaintsForCopticDate, getSaintByKey, getSaintImage } from "../js/features/saints/calendar.mjs";
 
 test("Coptic date uses Cairo timezone and the site's calendar arithmetic", () => {
   assert.deepEqual(
@@ -177,4 +177,15 @@ test("formerly unkeyed saint entries now map to their exact calendar records", a
   const colluthus = ninthMonth.days.find(day => day.day === 25).entries.find(entry => entry.id === "09-25-01");
   assert.equal(rebecca.recordKey, "1-7-4-7-tout-the-martyrdom-of-sts-agathon-peter-john-amun-and-a");
   assert.equal(colluthus.recordKey, "9-25-1-25-bashans-the-martyrdom-of-st-colluthus-of-antinoe-known-as-");
+});
+
+test("images without documented reuse permission stay out of the public saint views", async () => {
+  const manifest = JSON.parse(await readFile(new URL("../data/saints/images/manifest.json", import.meta.url), "utf8"));
+  const publicDomain = manifest.images.filter(image => image.permissionStatus === "public-domain-verified");
+  const permissionNeeded = manifest.images.filter(image => image.permissionStatus === "permission-needed");
+  assert.equal(publicDomain.length, 9);
+  assert.equal(permissionNeeded.length, 99);
+  for (const image of permissionNeeded) {
+    assert.equal(getSaintImage(manifest, image.recordKey), null, image.recordKey);
+  }
 });
