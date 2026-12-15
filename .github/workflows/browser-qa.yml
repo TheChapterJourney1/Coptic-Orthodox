@@ -12,6 +12,7 @@ on:
       - tools/saints_calendar_check.py
       - tests/**
       - data/bible/**
+      - data/capsules.json
       - data/saints/**
       - data/synaxarium/**
       - synaxarium/**
@@ -51,7 +52,7 @@ jobs:
           python validate_bible.py
           python validate_javascript.py
           python tools/saints_calendar_check.py
-          node --test tests/saints-calendar.test.mjs
+          node --test tests/saints-calendar.test.mjs tests/capsules-data.test.mjs
           python build_pages.py
           python seo_check.py
       - name: Report repository and asset sizes
