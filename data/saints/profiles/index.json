@@ -2193,11 +2193,20 @@
           "blocks": [
             {
               "kind": "fact",
-              "text": "تذكر السيرة أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين، ثم اعتنقت أسرته المسيحية بحسب الرواية.",
+              "text": "تذكر سيرة St-Takla أن اسمه فيلوباتير، وأنه وُلد نحو سنة 224م من أبوين وثنيين، ثم اعتنقت أسرته المسيحية بحسب هذه الرواية.",
               "evidence": {
                 "url": "https://st-takla.org/Saints/Coptic-Orthodox-Saints-Biography/Coptic-Saints-Story_1363.html",
                 "heading": "نشأته",
                 "snippet": "ولد حوالي سنة 224 م."
+              }
+            },
+            {
+              "kind": "tradition",
+              "text": "وتذكر رواية السنكسار المنشورة على CopticChurch.net أن والديه كانا مسيحيين وربياه على الإيمان؛ لذلك تختلف الروايتان في ديانة والديه عند ميلاده.",
+              "evidence": {
+                "url": "https://www.copticchurch.net/synaxarium/3_25.html?lang=ar",
+                "heading": "The Martyrdom of St. Mercurius Known as the Saint with the Two Swords",
+                "snippet": "His parents were Christians and they called him Philopateer"
               }
             }
           ]
