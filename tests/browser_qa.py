@@ -53,6 +53,8 @@ def check_responsive_hero(failures: list[str]) -> None:
         failures.append("hero: 200px responsive source is missing from srcset")
     if not Path("assets/img/hero-200.webp").is_file():
         failures.append("hero: generated 200px WebP asset is missing")
+    if not Path("assets/img/hero-280.webp").is_file():
+        failures.append("hero: generated 280px WebP asset is missing")
 
 
 def main() -> int:
