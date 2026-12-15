@@ -2254,8 +2254,12 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     hasStarted = true;
     render();
   };
-  monthSelect.addEventListener("change",()=>{updateDays(1);startRender();});
-  daySelect.addEventListener("change",startRender);
+  const rerender = () => {
+    hasStarted = true;
+    render();
+  };
+  monthSelect.addEventListener("change",()=>{updateDays(1);rerender();});
+  daySelect.addEventListener("change",rerender);
   const todayForControls=getCopticDate(new Date()); monthSelect.value=String(todayForControls.monthIndex); updateDays(todayForControls.day);
   title.textContent = t().title;
   status.textContent = t().loading;
