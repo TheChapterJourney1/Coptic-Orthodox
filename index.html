@@ -2137,7 +2137,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
         const image=saint?imageFor(entry):null;
         if(image){const img=make("img");img.src=isAllowedSaintImage(image.path);img.alt=image.alt||entry.title;img.loading="lazy";icon.append(img)}
         else{icon.setAttribute("aria-hidden","true");icon.textContent=saint?"✝":"✦"}
-        const kind=make("p","synaxarium-entry-kind",saint?"تذكار قديس":"حدث أو مناسبة كنسية");
+        const kindLabel=entry.type==="saint"?"تذكار قديس":entry.type==="event"?"حدث كنسي":entry.type==="feast"?"عيد أو مناسبة":entry.type==="note"?"ملاحظة سنكسارية":"تذكار سنكساري";\n        const kind=make("p","synaxarium-entry-kind",kindLabel);
         const name=make("h3","",entry.title);name.dir="auto";
         const more=make("button","saint-day-link","اعرف أكتر");more.type="button";
         const content=make("div","synaxarium-entry-content");content.hidden=true;
