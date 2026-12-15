@@ -635,7 +635,12 @@ def main() -> None:
 
     index_html = index_path.read_text(encoding="utf-8")
 
-    capsules: list[dict[str, Any]] = extract_var_json(index_html, "CAPSULES", "[", "]")
+    capsules_path = root / "data" / "capsules.json"
+    if not capsules_path.is_file():
+        raise FileNotFoundError(f"Missing capsule data file: {capsules_path}")
+    capsules = json.loads(capsules_path.read_text(encoding="utf-8"))
+    if not isinstance(capsules, list) or not all(isinstance(item, dict) for item in capsules):
+        raise ValueError("data/capsules.json must contain an array of capsule objects")
     mqs: list[list[str]] = extract_var_json(index_html, "MQS", "[", "]")
     sec_map: dict[str, str] = extract_var_json(index_html, "SEC", "{", "}")
     bgr_map: dict[str, list[str]] = extract_var_json(index_html, "BGR", "{", "}")

@@ -12,10 +12,12 @@ on:
       - validate_bible.py
       - validate_javascript.py
       - data/bible/**
+      - data/capsules.json
       - data/saints/**
       - data/synaxarium/**
       - js/features/saints/**
       - tests/saints-calendar.test.mjs
+      - tests/capsules-data.test.mjs
       - tools/saints_calendar_check.py
       - assets/**
       - section/**
@@ -59,7 +61,7 @@ jobs:
       - name: Validate saints calendar data
         run: python tools/saints_calendar_check.py
       - name: Test saints calendar logic
-        run: node --test tests/saints-calendar.test.mjs
+        run: node --test tests/saints-calendar.test.mjs tests/capsules-data.test.mjs
       - name: Generate SEO pages, sitemap, and robots.txt
         run: python build_pages.py
       - name: Run automated SEO verification gate

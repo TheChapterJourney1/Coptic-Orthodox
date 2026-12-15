@@ -115,6 +115,9 @@ def main() -> int:
         page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
         page.locator("#homeView").wait_for(state="visible", timeout=30000)
 
+        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1" and page.evaluate("CAPSULES.length") != 0:
+            failures.append("capsules: content was loaded before the first user interaction")
+
         if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
             # Daily-saints cards must include a saint whose Synaxarium entry is typed as an event.
             month_select = page.locator("#daily-saints-month")
@@ -191,6 +194,8 @@ def main() -> int:
 
         # Search results render without breaking the home shell.
         page.locator("#q").fill("يسوع")
+        if os.environ.get("EXPECT_LAZY_CAPSULES") == "1":
+            page.wait_for_function("capsulesReady === true", timeout=15000)
         page.wait_for_timeout(350)
         if page.locator("#secView").is_hidden():
             failures.append("search: results view did not open")
