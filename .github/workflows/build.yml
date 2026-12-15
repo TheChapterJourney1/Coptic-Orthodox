@@ -70,7 +70,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: optimized-hero-asset
-          path: assets/img/hero-small.webp
+          path: |
+            assets/img/hero-200.webp
+            assets/img/hero-small.webp assets/img/hero-200.webp
           if-no-files-found: error
       - name: Commit generated SEO files on main only
         if: github.ref == 'refs/heads/main'
