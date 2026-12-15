@@ -2248,11 +2248,41 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       if (requestId === renderSequence) box.setAttribute("aria-busy", "false");
     }
   };
-  monthSelect.addEventListener("change",()=>{updateDays(1);render();});
-  daySelect.addEventListener("change",render);
+  let hasStarted = false;
+  const startRender = () => {
+    if (hasStarted) return;
+    hasStarted = true;
+    render();
+  };
+  monthSelect.addEventListener("change",()=>{updateDays(1);startRender();});
+  daySelect.addEventListener("change",startRender);
   const todayForControls=getCopticDate(new Date()); monthSelect.value=String(todayForControls.monthIndex); updateDays(todayForControls.day);
-  render();
-  new MutationObserver(render).observe(root, { attributes: true, attributeFilter: ["lang"] });
+  title.textContent = t().title;
+  status.textContent = t().loading;
+  new MutationObserver(() => {
+    const lang = t();
+    title.textContent = lang.title;
+    if (hasStarted) render();
+    else status.textContent = lang.loading;
+  }).observe(root, { attributes: true, attributeFilter: ["lang"] });
+  const observeWhenNearViewport = () => {
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          observer.disconnect();
+          startRender();
+        }
+      }, { rootMargin: "150px 0px" });
+      observer.observe(box);
+    } else {
+      setTimeout(startRender, 1500);
+    }
+  };
+  if (typeof window.requestIdleCallback === "function") {
+    window.requestIdleCallback(observeWhenNearViewport, { timeout: 1800 });
+  } else {
+    setTimeout(observeWhenNearViewport, 1000);
+  }
 })();
 </script>
 
