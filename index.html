@@ -1471,7 +1471,7 @@ lab();
 })();
 applyTheme();applyLang(true);
 $("boot").hidden=true;window.__rdy=1;(function(){var s=document.getElementById("skel");if(s)s.remove();document.documentElement.classList.remove("bootfail")})();
-const warmCapsules=()=>{ensureCapsulesLoaded().then(()=>{if(location.hash||q.value.trim())route()}).catch(()=>{})};
+const warmCapsules=()=>{if(capsulesReady)return;ensureCapsulesLoaded().then(()=>{if(location.hash||q.value.trim())route()}).catch(()=>{})};
 if(location.hash)warmCapsules();
 document.addEventListener("pointerdown",warmCapsules,{once:true,passive:true});
 document.addEventListener("keydown",warmCapsules,{once:true});
