@@ -46,10 +46,20 @@ def check_generated_synaxarium_sources(failures: list[str]) -> None:
                 failures.append(f"Synaxarium: incorrect source link for {month_index}/{day['day']}: {expected}")
 
 
+def check_responsive_hero(failures: list[str]) -> None:
+    """Ensure the homepage serves the small hero asset to mobile screens."""
+    html = Path("index.html").read_text(encoding="utf-8")
+    if "hero-200.webp 200w" not in html:
+        failures.append("hero: 200px responsive source is missing from srcset")
+    if not Path("assets/img/hero-200.webp").is_file():
+        failures.append("hero: generated 200px WebP asset is missing")
+
+
 def main() -> int:
     failures: list[str] = []
     if os.environ.get("CHECK_PRIVACY_PAGE") == "1":
         check_generated_synaxarium_sources(failures)
+        check_responsive_hero(failures)
     results: list[dict[str, object]] = []
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
