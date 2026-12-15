@@ -9,6 +9,7 @@ on:
       - seo_check.py
       - validate_bible.py
       - validate_javascript.py
+      - tools/saints_calendar_check.py
       - tests/**
       - data/bible/**
       - assets/**
@@ -46,6 +47,7 @@ jobs:
         run: |
           python validate_bible.py
           python validate_javascript.py
+          python tools/saints_calendar_check.py
           node --test tests/saints-calendar.test.mjs
           python build_pages.py
           python seo_check.py
