@@ -2,6 +2,7 @@
 """Validate the saints calendar index and image-rights manifest."""
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 calendar = json.loads((ROOT / "data/saints/calendar/index.json").read_text(encoding="utf-8"))
 manifest = json.loads((ROOT / "data/saints/images/manifest.json").read_text(encoding="utf-8"))
@@ -13,7 +14,10 @@ keys = [r.get("recordKey") for r in records]
 if len(keys) != len(set(keys)): errors.append("recordKey values must be unique")
 for r in records:
     date = r.get("copticDate", {})
-    if not r.get("name") or not (r.get("sourceUrl", "").startswith("https://www.copticchurch.net/synaxarium/") or r.get("sourceUrl", "").startswith("https://copticchurch.net/synaxarium/")):
+    source = urlsplit(r.get("sourceUrl", ""))
+    valid_copticchurch = source.scheme == "https" and source.hostname in {"copticchurch.net", "www.copticchurch.net"} and source.path.startswith("/synaxarium/")
+    valid_st_takla = source.scheme == "https" and source.hostname in {"st-takla.org", "www.st-takla.org"} and source.path.startswith("/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/")
+    if not r.get("name") or not (valid_copticchurch or valid_st_takla):
         errors.append(f"missing name/source URL: {r.get('recordKey')}")
     if not (1 <= date.get("monthIndex", 0) <= 13 and 1 <= date.get("day", 0) <= (6 if date.get("monthIndex") == 13 else 30)):
         errors.append(f"invalid Coptic date: {r.get('recordKey')}")
