@@ -138,6 +138,32 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install playwright
           python -m playwright install --with-deps chromium
+      - name: Wait for the latest GitHub Pages build
+        run: |
+          python - <<'PY'
+          import time
+          import urllib.request
+
+          base = "https://thechapterjourney1.github.io/Coptic-Orthodox/"
+          expected_home = "if(capsulesReady)return;"
+          expected_day = 'href="https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/01-Toot/01-Toot.html"'
+
+          for attempt in range(60):
+              try:
+                  with urllib.request.urlopen(base, timeout=15) as response:
+                      home = response.read().decode("utf-8", errors="replace")
+                  with urllib.request.urlopen(base + "synaxarium/tout/1/", timeout=15) as response:
+                      day = response.read().decode("utf-8", errors="replace")
+                  if expected_home in home and expected_day in day:
+                      print("Latest homepage and generated Synaxarium source links are live.")
+                      break
+                  print(f"Waiting for Pages content to update ({attempt + 1}/60).")
+              except Exception as error:
+                  print(f"Pages is not ready yet ({attempt + 1}/60): {error}")
+              time.sleep(10)
+          else:
+              raise SystemExit("Timed out waiting for the latest GitHub Pages build.")
+          PY
       - name: Test the published GitHub Pages site
         env:
           SITE_URL: https://thechapterjourney1.github.io/Coptic-Orthodox/
