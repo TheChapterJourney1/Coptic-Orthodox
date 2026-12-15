@@ -131,7 +131,7 @@ def main() -> int:
             michael_card.locator("button").click()
             page.locator("#daily-saint-reading").wait_for(state="visible", timeout=10000)
             source_href = page.locator("#daily-saint-reading-source-link").get_attribute("href") or ""
-            if not source_href.endswith("/04-Kiahk/12-Kiahk.html"):
+            if not source_href.endswith("/04-Keyahk/12-Keyahk.html"):
                 failures.append(f"daily saints: wrong Synaxarium source link for 12 Kiahk: {source_href}")
             if "التذكار الشهري لرئيس الملائكة الجليل ميخائيل" not in page.locator("#daily-saint-reading-title").inner_text():
                 failures.append("daily saints: detail view did not show the original Synaxarium entry title")
