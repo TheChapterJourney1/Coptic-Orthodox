@@ -33,6 +33,10 @@
 <meta charset="utf-8">
 <base href="/Coptic-Orthodox/">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>
+try{var savedTheme=localStorage.getItem("kr_theme");if(savedTheme==="light"||savedTheme==="dark")document.documentElement.dataset.theme=savedTheme;}catch(e){}
+</script>
+
 <meta name="color-scheme" content="dark light">
 <title>إزاي المسيح يتألم بجد وهو عارف النهاية؟ — رحلة الإصحاح</title>
 <meta name="description" content="إزاي المسيح يتألم بجد وهو عارف النهاية ؟&quot; ف الحقيقة دا من احلي الاسئلة اللي وصلتنا لغاية دلوقتى وعلشان كدة خلينا نمشيها بالراحة 👇 اول حاجة لازم كلنا نبقى…">
@@ -550,6 +554,28 @@ nav .bw .brand{margin:0}
 .kr-v{margin:0 0 12px;line-height:2;font-family:var(--fh);font-size:var(--kr-bfs,20px);color:var(--cream)}
 .kr-vn{display:inline-block;min-width:26px;text-align:center;font-family:var(--fb);font-size:13px;font-weight:700;color:var(--gold);margin-inline-end:6px}
 
+
+/* Theme consistency: light mode uses a real light canvas and readable violet/gold text. */
+html[data-theme="light"]{color-scheme:light!important;--bg:#fff;--bg-rgb:255,255,255;--pn:#fff;--pn-rgb:255,255,255;--cream:#4b286d;--light:#54217f;--gold:#8a6725;--g-rgb:138,103,37;--line:rgba(138,103,37,.28);--ov-rgb:40,20,60}
+html[data-theme="light"] body{background:#fff!important;background-image:none!important;color:#4b286d!important}
+html[data-theme="light"] body::before{background:transparent!important}
+html[data-theme="light"] nav{background:rgba(255,255,255,.94)!important}
+html[data-theme="light"] nav .lk a{color:#4b286d!important}
+html[data-theme="light"] .saints-panel,html[data-theme="light"] .saint-day-card,html[data-theme="light"] .ftr{background:#fff!important;color:#4b286d!important;border-color:rgba(138,103,37,.35)}
+html[data-theme="light"] .saints-loading,html[data-theme="light"] .saints-date-controls{color:#4b286d!important}
+html[data-theme="light"] .saints-heading h2,html[data-theme="light"] .ftrt b{color:#54217f!important}
+html[data-theme="light"] .synaxarium-entry-kind{color:#8a6725!important}
+.saints-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.synaxarium-entry-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:18px 14px;min-width:0}
+.synaxarium-entry-card .saint-day-icon{width:104px;height:104px;display:grid;place-items:center;border-radius:50%;overflow:hidden;background:rgba(var(--g-rgb),.12);border:1px solid var(--line);font-size:42px;color:var(--gold)}
+.synaxarium-entry-card .saint-day-icon img{width:100%;height:100%;object-fit:cover}
+.synaxarium-entry-kind{margin:0;color:var(--gold);font-size:13px;font-weight:700}
+.synaxarium-entry-card h3{font-size:19px;line-height:1.7}
+.synaxarium-entry-content{width:100%;text-align:start;margin-top:8px;border-top:1px solid var(--line);padding-top:12px}
+.synaxarium-entry-content p{margin:0 0 12px;line-height:2}
+.synaxarium-entry-content[hidden]{display:none}
+.synaxarium-open-today{display:block;width:max-content;max-width:100%;margin:22px auto 0;text-align:center}
+.saint-profile-link{color:var(--gold);font-weight:700;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -572,15 +598,15 @@ nav .bw .brand{margin:0}
 <section id="daily-saints-section" aria-labelledby="daily-saints-title" style="border:0;padding:28px 0 12px">
   <div class="wrap wide">
     <div id="daily-saints" class="saints-panel" aria-live="polite" aria-busy="true">
-      <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">التقويم القبطي</p><h2 id="daily-saints-title">قديس اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
-      <p class="saints-loading" id="daily-saints-status">جارٍ تحميل تذكار اليوم...</p>
-      <div class="saints-date-controls" aria-label="اختيار تاريخ التذكار"><label for="daily-saints-month">الشهر القبطي</label><select id="daily-saints-month"></select><label for="daily-saints-day">اليوم</label><select id="daily-saints-day"></select></div>
+      <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">تذكار اليوم بحسب التقويم القبطي</p><h2 id="daily-saints-title">سنكسار اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
+      <p class="saints-loading" id="daily-saints-status">جارٍ تحميل سنكسار اليوم...</p>
       <div class="saints-grid" id="daily-saints-list"></div>
+      <a class="btn synaxarium-open-today" href="./synaxarium/">تصفح السنكسار واختيار شهر ويوم آخر</a>
     </div>
   </div>
 </section>
 <section style="border:0;padding:46px 0 8px"><div class="wrap wide" style="text-align:center"><div class="mqh"><span class="mqw"><button id="mqb" class="mqb" type="button" aria-haspopup="dialog"><i class="mqz mqz1" aria-hidden="true"></i><i class="mqz mqz2" aria-hidden="true"></i><b class="mqt1" aria-hidden="true"></b><span aria-hidden="true">؟</span><b class="mqt2" aria-hidden="true"></b></button></span></div></div></section>
-<section id="secs"><div class="wrap wide"><h2 data-i="pick"></h2><p class="ainote" data-i="ai"></p><p class="ainote" id="lnote1" data-i="note" hidden></p><div id="rndw"><a class="ftr hot big" id="abtn" href="#arch"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="ftrt"><b id="archT"></b><small id="archS"></small></span><span class="ftra"></span></a><a class="ftr" id="gmbtn" href="#games"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="4"/><path d="M8 11v4M6 13h4M15.5 12h.01M18 14h.01"/></svg></span><span class="ftrt"><b id="gmT"></b><small id="gmS"></small></span><span class="ftra"></span></a><a class="ftr jbtn" id="jbtn" href="#journal"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7.5h6M9 11h4"/></svg></span><span class="ftrt"><b id="jT"></b><small id="jS"></small></span><span class="ftra"></span></a><a class="ftr" id="synbtn" href="#synaxarium"><span class="ftri" aria-hidden="true">✝</span><span class="ftrt"><b id="synT">السنكسار</b><small id="synS">تذكارات كل يوم قبطي</small></span><span class="ftra"></span></a><a class="ftr" id="bibleBtn" href="#holy-bible"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M12 7v8M9 10h6"/></svg></span><span class="ftrt"><b id="bibleBtnT">الكتاب المقدس</b><small id="bibleBtnS">73 سفرًا — بالتشكيل (العهد القديم والجديد والأسفار القانونية الثانية)</small></span><span class="ftra"></span></a><a class="ftr" id="favbtn" href="#fav"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg></span><span class="ftrt"><b id="favcT">المفضلة</b><small id="favcS">فقرات رحلة الإصحاح والآيات اللي حفظتها — على جهازك بس.</small></span><span class="ftra"></span></a></div><div id="gmSrc" hidden><a class="ftr" id="gbtn0" href="#game"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a2 2 0 0 0 2 4M16 6h3a2 2 0 0 1-2 4M12 13v4M9 20h6M10 17h4"/></svg></span><span class="ftrt"><b data-g="gbt"></b><small data-g="gbs"></small></span><span class="ftra"></span></a><a class="ftr" id="wbtn0" href="#who"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span><span class="ftrt"><b data-w="wct"></b><small data-w="wcs"></small></span><span class="ftra"></span></a></div><div id="tiles" class="tiles"><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div></div></div></section>
+<section id="secs"><div class="wrap wide"><h2 data-i="pick"></h2><p class="ainote" data-i="ai"></p><p class="ainote" id="lnote1" data-i="note" hidden></p><div id="rndw"><a class="ftr hot big" id="abtn" href="#arch"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><span class="ftrt"><b id="archT"></b><small id="archS"></small></span><span class="ftra"></span></a><a class="ftr" id="gmbtn" href="#games"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="10" rx="4"/><path d="M8 11v4M6 13h4M15.5 12h.01M18 14h.01"/></svg></span><span class="ftrt"><b id="gmT"></b><small id="gmS"></small></span><span class="ftra"></span></a><a class="ftr jbtn" id="jbtn" href="#journal"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M9 7.5h6M9 11h4"/></svg></span><span class="ftrt"><b id="jT"></b><small id="jS"></small></span><span class="ftra"></span></a><a class="ftr" id="synbtn" href="./synaxarium/"><span class="ftri" aria-hidden="true">✝</span><span class="ftrt"><b id="synT">السنكسار</b><small id="synS">تذكارات كل يوم قبطي</small></span><span class="ftra"></span></a><a class="ftr" id="bibleBtn" href="#holy-bible"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M12 7v8M9 10h6"/></svg></span><span class="ftrt"><b id="bibleBtnT">الكتاب المقدس</b><small id="bibleBtnS">73 سفرًا — بالتشكيل (العهد القديم والجديد والأسفار القانونية الثانية)</small></span><span class="ftra"></span></a><a class="ftr" id="favbtn" href="#fav"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.6-9 9-9 9z"/></svg></span><span class="ftrt"><b id="favcT">المفضلة</b><small id="favcS">فقرات رحلة الإصحاح والآيات اللي حفظتها — على جهازك بس.</small></span><span class="ftra"></span></a></div><div id="gmSrc" hidden><a class="ftr" id="gbtn0" href="#game"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a2 2 0 0 0 2 4M16 6h3a2 2 0 0 1-2 4M12 13v4M9 20h6M10 17h4"/></svg></span><span class="ftrt"><b data-g="gbt"></b><small data-g="gbs"></small></span><span class="ftra"></span></a><a class="ftr" id="wbtn0" href="#who"><span class="ftri"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg></span><span class="ftrt"><b data-w="wct"></b><small data-w="wcs"></small></span><span class="ftra"></span></a></div><div id="tiles" class="tiles"><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div><div class="skc" aria-hidden="true"><i></i><b></b><small></small></div></div></div></section>
 <section id="about"><div class="wrap wide panel"><h2 data-i="abt"></h2><p data-i="tag"></p><h3 data-i="h1"></h3><p data-i="p1"></p><h3 data-i="h2"></h3><p data-i="p2"></p><p data-i="p3"></p>
 <div class="acts">
 <a class="act" href="https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N" target="_blank" rel="noopener"><span class="ic"><svg class="wai" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><b data-i="a4t"></b><span class="go" data-i="a4g"></span></a>
@@ -2082,218 +2108,66 @@ html.krhl #fab{display:none}
 
 
 <script type="module">
-import { getCopticDate, getSaintsForCopticDate } from "./js/features/saints/calendar.mjs";
+import { getCopticDate } from "./js/features/saints/calendar.mjs";
 import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/profile.mjs";
 
 (() => {
-  const root = document.documentElement;
-  const box = document.getElementById("daily-saints");
-  const dateLabel = document.getElementById("daily-saints-date");
-  const title = document.getElementById("daily-saints-title");
-  const status = document.getElementById("daily-saints-status");
-  const list = document.getElementById("daily-saints-list");
-  const monthSelect = document.getElementById("daily-saints-month");
-  const daySelect = document.getElementById("daily-saints-day");
-  const monthNames = ["توت","بابة","هاتور","كيهك","طوبة","أمشير","برمهات","برمودة","بشنس","بؤونة","أبيب","مسرى","النسيء"];
-  if (!box || !dateLabel || !title || !status || !list || !monthSelect || !daySelect) return;
-  monthNames.forEach((name,index)=>monthSelect.add(new Option(name,String(index+1))));
-  const updateDays = (selectedDay) => { const count=Number(monthSelect.value)===13?6:30; daySelect.replaceChildren(...Array.from({length:count},(_,i)=>new Option(String(i+1),String(i+1)))); daySelect.value=String(Math.min(Number(selectedDay)||1,count)); };
-
-  const labels = {
-    ar: { title: "قديس اليوم", loading: "جارٍ تحميل تذكار اليوم...", none: "لا توجد تذكارات قديسين مسجلة لهذا اليوم في الفهرس الحالي.", more: "اعرف معلومات أكتر", kind: "تذكار اليوم", image: "الأيقونة غير متاحة حاليًا", note: "أسماء وتذكارات اليوم من فهرس السنكسار القبطي. افتح المصدر لقراءة النص الأصلي." },
-    en: { title: "Saints of the Day", loading: "Loading today's commemorations...", none: "No saint commemorations are listed for this date in the current index.", more: "Read more", kind: "Today's commemoration", image: "Icon not available yet", note: "Commemorations are indexed from the Coptic Synaxarium. Open the source for the original text." },
-    fr: { title: "Saints du jour", loading: "Chargement des commémorations...", none: "Aucune commémoration de saint n'est répertoriée pour cette date.", more: "En savoir plus", kind: "Commémoration du jour", image: "Icône non disponible", note: "Les commémorations proviennent de l'index du Synaxaire copte. Consultez la source pour le texte original." },
-    de: { title: "Heilige des Tages", loading: "Gedenktage werden geladen...", none: "Für dieses Datum sind im aktuellen Verzeichnis keine Heiligengedenktage eingetragen.", more: "Mehr erfahren", kind: "Gedenktag", image: "Ikone derzeit nicht verfügbar", note: "Die Gedenktage stammen aus dem koptischen Synaxarium-Index. Der Originaltext steht in der Quelle." }
-  };
-  const t = () => labels[root.lang] || labels.ar;
-  const make = (tag, className, text) => {
-    const el = document.createElement(tag);
-    if (className) el.className = className;
-    if (text !== undefined) el.textContent = text;
-    return el;
-  };
-  const synaxariumBaseUrl = "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/";
-  const synaxariumMonths = ["01-Toot","02-Babah","03-Hatoor","04-Keyahk","05-Topah","06-Amsheer","07-Baramhat","08-Bermodah","09-Bashans","10-Bawoonah","11-Abeeb","12-Mesraa","13-Nasea"];
-  const synaxariumSourceFor = date => { const folder=synaxariumMonths[date.monthIndex-1]; return folder ? synaxariumBaseUrl + folder + "/" + String(date.day).padStart(2,"0") + "-" + folder.slice(3) + ".html" : synaxariumBaseUrl; };
-  const cleanSaintName = value => value
-    .replace(/^التذكار الشهري(?: الخاص)?\s*(?:ب|ل|لـ)?\s*/, "")
-    .replace(/^تذكار\s+(?:نياحة|شفاء|استشهاد)\s+/, "")
-    .replace(/^(?:التذكار|نياحة|استشهاد|تذكار|عيد|ميلاد)\s+/, "")
-    .trim();
-  const showSynaxariumText = (entry, copticDate) => {
-    let dialog = document.getElementById("daily-saint-reading");
-    if (!dialog) {
-      dialog = make("div", "daily-saint-reading");
-      dialog.id = "daily-saint-reading";
-      dialog.hidden = true;
-      dialog.setAttribute("role", "dialog");
-      dialog.setAttribute("aria-modal", "true");
-      dialog.setAttribute("aria-labelledby", "daily-saint-reading-title");
-      const panel = make("div", "daily-saint-reading-panel");
-      const close = make("button", "daily-saint-reading-close", "رجوع");
-      close.type = "button";
-      close.addEventListener("click", () => { dialog.hidden = true; });
-      const heading = make("h3", "", "");
-      heading.id = "daily-saint-reading-title";
-      const date = make("p", "daily-saint-reading-date", "");
-      date.id = "daily-saint-reading-date";
-      const body = make("div", "daily-saint-reading-body");
-      body.id = "daily-saint-reading-body";
-      const source = make("p", "daily-saint-reading-source");
-      source.append(document.createTextNode("مصدر النص: "));
-      const sourceLink = make("a", "", "السنكسار القبطي – موقع الأنبا تكلا هيمانوت");
-      sourceLink.id = "daily-saint-reading-source-link";
-      sourceLink.href = synaxariumSourceFor(copticDate);
-      sourceLink.target = "_blank";
-      sourceLink.rel = "noopener noreferrer";
-      source.append(sourceLink);
-      panel.append(close, heading, date, body, source);
-      dialog.append(panel);
-      dialog.addEventListener("click", event => { if (event.target === dialog) dialog.hidden = true; });
-      document.body.append(dialog);
-      document.addEventListener("keydown", event => { if (event.key === "Escape") dialog.hidden = true; });
-    }
-    dialog.querySelector("#daily-saint-reading-source-link").href = synaxariumSourceFor(copticDate);
-    dialog.querySelector("#daily-saint-reading-title").textContent = entry.title;
-    dialog.querySelector("#daily-saint-reading-date").textContent = "تذكار يوم " + copticDate.day + " " + copticDate.month;
-    const body = dialog.querySelector("#daily-saint-reading-body");
-    body.replaceChildren(...(entry.paragraphs || []).map(paragraph => make("p", "", paragraph)));
-    dialog.hidden = false;
-    dialog.querySelector(".daily-saint-reading-close").focus();
-  };
-  const jsonCache = new Map();
-  let renderSequence = 0;
-  const loadJson = (url) => {
-    if (!jsonCache.has(url)) {
-      const request = fetch(url).then(response => {
-        if (!response.ok) throw new Error("Failed to load " + url + ": " + response.status);
-        return response.json();
-      }).catch(error => {
-        jsonCache.delete(url);
-        throw error;
-      });
-      jsonCache.set(url, request);
-    }
-    return jsonCache.get(url);
-  };
-  const render = async () => {
-    const requestId = ++renderSequence;
-    const lang = t();
-    title.textContent = lang.title;
-    status.textContent = lang.loading;
-    list.replaceChildren();
-    box.setAttribute("aria-busy", "true");
-    try {
-      const [calendar, images] = await Promise.all([
-        loadJson("./data/saints/calendar/index.json"),
-        loadJson("./data/saints/images/manifest.json").catch(() => ({ images: [] }))
-      ]);
-      if (requestId !== renderSequence) return;
-      const today = getCopticDate(new Date());
-      if (!monthSelect.value) monthSelect.value=String(today.monthIndex);
-      if (!daySelect.options.length) updateDays(today.day);
-      const copticDate = { ...today, monthIndex:Number(monthSelect.value), month:monthNames[Number(monthSelect.value)-1], day:Number(daySelect.value) };
-      const synMonth = await loadJson("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json");
-      if (requestId !== renderSequence) return;
-      const synDay = synMonth.days.find(x => x.day === copticDate.day);
-      const known = getSaintsForCopticDate(calendar, copticDate);
-      const dayEntries = synDay ? synDay.entries : [];
-      const saints = known.map(record => {
-        const entry = dayEntries.find(item => item.recordKey === record.recordKey);
-        return entry ? {
-          ...record,
-          name: cleanSaintName(entry.title || record.name),
-          entry,
-          copticDate
-        } : null;
-      }).filter(Boolean);
-      dateLabel.textContent = copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
-      if (!saints.length) {
-        status.textContent = lang.none;
-        return;
-      }
-      status.textContent = "";
-      saints.forEach(record => {
-        const card = make("article", "saint-day-card");
-        const iconWrap = make("div", "saint-day-icon");
-        const image = (images.images || []).find(item =>
-          item.recordKey === record.recordKey &&
-          ["approved", "public-domain-verified"].includes(item.permissionStatus) &&
-          isAllowedSaintImage(item.path)
-        );
-        if (image) {
-          const img = make("img");
-          img.src = isAllowedSaintImage(image.path);
-          img.alt = image.alt || record.name;
-          img.loading = "lazy";
-          iconWrap.append(img);
-        } else {
-          iconWrap.setAttribute("aria-hidden", "true");
-          iconWrap.textContent = "✝";
+  const root=document.documentElement;
+  const box=document.getElementById("daily-saints");
+  const dateLabel=document.getElementById("daily-saints-date");
+  const title=document.getElementById("daily-saints-title");
+  const status=document.getElementById("daily-saints-status");
+  const list=document.getElementById("daily-saints-list");
+  if(!box||!dateLabel||!title||!status||!list)return;
+  const months=["توت","بابة","هاتور","كيهك","طوبة","أمشير","برمهات","برمودة","بشنس","بؤونة","أبيب","مسرى","النسيء"];
+  const make=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node};
+  const cache=new Map();
+  const load=url=>{if(!cache.has(url))cache.set(url,fetch(url).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).catch(e=>{cache.delete(url);throw e}));return cache.get(url)};
+  const today=getCopticDate(new Date());
+  const date={...today,month:months[today.monthIndex-1]};
+  const render=async()=>{
+    box.setAttribute("aria-busy","true");status.textContent="جارٍ تحميل سنكسار اليوم...";list.replaceChildren();
+    try{
+      const [data,manifest,profiles]=await Promise.all([
+        load("./data/synaxarium/"+String(date.monthIndex).padStart(2,"0")+".json"),
+        load("./data/saints/images/manifest.json").catch(()=>({images:[]})),
+        load("./data/saints/profiles/index.json").catch(()=>({profiles:[]}))]);
+      const day=(data.days||[]).find(x=>Number(x.day)===date.day);
+      const entries=(day?.entries||[]).filter(e=>!e.hidden);
+      dateLabel.textContent=date.day+" "+date.month+" "+date.year+" هـ.ش.";
+      if(!entries.length){status.textContent="لا توجد تذكارات مسجلة لهذا اليوم في ملف السنكسار الحالي.";return}
+      status.textContent="";
+      const imageFor=entry=>(manifest.images||[]).find(x=>x.recordKey===entry.recordKey&&["approved","public-domain-verified"].includes(x.permissionStatus)&&isAllowedSaintImage(x.path));
+      entries.forEach((entry,index)=>{
+        const saint=entry.type==="saint";
+        const card=make("article", "saint-day-card synaxarium-entry-card "+(saint?"is-saint":"is-event"));
+        const icon=make("div","saint-day-icon");
+        const image=saint?imageFor(entry):null;
+        if(image){const img=make("img");img.src=isAllowedSaintImage(image.path);img.alt=image.alt||entry.title;img.loading="lazy";icon.append(img)}
+        else{icon.setAttribute("aria-hidden","true");icon.textContent=saint?"✝":"✦"}
+        const kindLabel=entry.type==="saint"?"تذكار قديس":entry.type==="event"?"حدث كنسي":entry.type==="feast"?"عيد أو مناسبة":entry.type==="note"?"ملاحظة سنكسارية":"تذكار سنكساري";
+        const kind=make("p","synaxarium-entry-kind",kindLabel);
+        const name=make("h3","",entry.title);name.dir="auto";
+        const more=make("button","saint-day-link","اعرف أكتر");more.type="button";
+        const content=make("div","synaxarium-entry-content");content.hidden=true;
+        (entry.paragraphs||[]).forEach(p=>content.append(make("p","",p)));
+        more.setAttribute("aria-expanded","false");
+        more.addEventListener("click",()=>{
+          const open=content.hidden;content.hidden=!open;more.setAttribute("aria-expanded",String(open));more.textContent=open?"إخفاء":"اعرف أكتر";
+        });
+        card.append(icon,kind,name,more,content);
+        if(saint){
+          const profile=(profiles.profiles||[]).find(p=>p.recordKey===entry.recordKey);
+          if(profile){const link=make("a","saint-profile-link","السيرة الكاملة");link.href="./saint.html?recordKey="+encodeURIComponent(entry.recordKey);card.append(link)}
         }
-        const name = make("h3", "", record.name);
-        name.dir = "auto";
-        const link = make("button", "saint-day-link", "اعرف أكتر");
-        link.type = "button";
-        link.addEventListener("click", () => showSynaxariumText(record.entry, record.copticDate));
-        card.append(iconWrap, name, link);
-        if (image && isAllowedSaintSource(image.sourcePage)) {
-          const credit = make("a", "saint-image-credit", "مصدر الصورة");
-          credit.href = isAllowedSaintSource(image.sourcePage);
-          credit.target = "_blank";
-          credit.rel = "noopener noreferrer";
-          card.append(credit);
-        }
+        if(image&&isAllowedSaintSource(image.sourcePage)){const credit=make("a","saint-image-credit","مصدر الصورة");credit.href=isAllowedSaintSource(image.sourcePage);credit.target="_blank";credit.rel="noopener noreferrer";card.append(credit)}
         list.append(card);
       });
-    } catch (error) {
-      if (requestId !== renderSequence) return;
-      status.textContent = root.lang === "en"
-        ? "The saints calendar could not be loaded. Please try again later."
-        : "تعذر تحميل فهرس القديسين حاليًا. حاول تحديث الصفحة لاحقًا.";
-    } finally {
-      if (requestId === renderSequence) box.setAttribute("aria-busy", "false");
-    }
+    }catch(error){status.textContent="تعذر تحميل سنكسار اليوم. حاول تحديث الصفحة لاحقًا."}
+    finally{box.setAttribute("aria-busy","false")}
   };
-  let hasStarted = false;
-  const startRender = () => {
-    if (hasStarted) return;
-    hasStarted = true;
-    render();
-  };
-  const rerender = () => {
-    hasStarted = true;
-    render();
-  };
-  monthSelect.addEventListener("change",()=>{updateDays(1);rerender();});
-  daySelect.addEventListener("change",rerender);
-  const todayForControls=getCopticDate(new Date()); monthSelect.value=String(todayForControls.monthIndex); updateDays(todayForControls.day);
-  title.textContent = t().title;
-  status.textContent = t().loading;
-  new MutationObserver(() => {
-    const lang = t();
-    title.textContent = lang.title;
-    if (hasStarted) render();
-    else status.textContent = lang.loading;
-  }).observe(root, { attributes: true, attributeFilter: ["lang"] });
-  const observeWhenNearViewport = () => {
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(entries => {
-        if (entries.some(entry => entry.isIntersecting)) {
-          observer.disconnect();
-          startRender();
-        }
-      }, { rootMargin: "150px 0px" });
-      observer.observe(box);
-    } else {
-      setTimeout(startRender, 1500);
-    }
-  };
-  if (typeof window.requestIdleCallback === "function") {
-    window.requestIdleCallback(observeWhenNearViewport, { timeout: 1800 });
-  } else {
-    setTimeout(observeWhenNearViewport, 1000);
-  }
+  render();
+  new MutationObserver(()=>{title.textContent=root.lang==="en"?"Today's Synaxarium":root.lang==="fr"?"Synaxaire du jour":root.lang==="de"?"Synaxarium des Tages":"سنكسار اليوم"}).observe(root,{attributes:true,attributeFilter:["lang"]});
 })();
 </script>
 
