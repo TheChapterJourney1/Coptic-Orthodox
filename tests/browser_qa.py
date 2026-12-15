@@ -192,7 +192,7 @@ def main() -> int:
             syn_page.locator("#monthSelect").select_option("1")
             syn_page.locator("#daysPanel").wait_for(state="visible", timeout=10000)
             syn_page.wait_for_function("Array.from(document.querySelectorAll('.day')).length === 30 && Array.from(document.querySelectorAll('.day')).every(b => !b.disabled)", timeout=15000)
-            syn_page.locator(".day").filter(has_text="1").click()
+            syn_page.locator(".day").first.click()
             syn_page.locator("#entriesPanel").wait_for(state="visible", timeout=10000)
             syn_page.locator(".entry").first.wait_for(state="visible", timeout=10000)
             if syn_page.locator(".entry").count() < 2:
@@ -201,6 +201,9 @@ def main() -> int:
             details_button.click()
             if syn_page.locator(".entry").first.locator(".details").is_hidden():
                 failures.append("Synaxarium page: اعرف أكتر did not reveal the entry text")
+            mobile_width = syn_page.evaluate("({viewport: innerWidth, document: document.documentElement.scrollWidth})")
+            if mobile_width["document"] > mobile_width["viewport"] + 1:
+                failures.append("Synaxarium page: horizontal overflow on mobile")
             syn_page.locator("#themeToggle").click()
             if syn_page.locator("html").get_attribute("data-theme") != "light":
                 failures.append("Synaxarium page: light theme toggle did not activate")
