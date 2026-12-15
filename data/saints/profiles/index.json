@@ -4753,9 +4753,9 @@
               "kind": "tradition",
               "text": "تذكر مصادر القطمارس السنوي أن تيموثاوس واصل التبشير وتبكيت المخالفين، وأنه نال الشهادة في أفسس.",
               "evidence": {
-                "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
-                "heading": "شهادة تيموثاوس الرسول",
-                "snippet": "شهادة تيموثاوس الرسول تلميذ بولس الرسول."
+                "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/23-Topah.html",
+                "heading": "استشهاد القديس تيموثاوس أسقف أفسس تلميذ القديس بولس الرسول (23 طوبة)",
+                "snippet": "استشهاد القديس تيموثاوس الرسول"
               }
             }
           ]
@@ -4777,16 +4777,20 @@
       ],
       "scriptureReferences": [
         {
-          "reference": "2 تيموثاوس 1:5",
-          "note": "إشارة بولس إلى الإيمان الصادق الذي سكن في تيموثاوس."
+          "reference": "2 تيموثاوس 1:5؛ 3:14–15",
+          "note": "إيمان تيموثاوس الذي سكن في جدته لوئيس وأمه أفنيكي، ومعرفته بالكتب المقدسة منذ الطفولة."
         },
         {
-          "reference": "2 تيموثاوس 3:14-15",
-          "note": "معرفة تيموثاوس بالكتب المقدسة منذ الطفولة."
+          "reference": "أعمال الرسل 16:1–3",
+          "note": "لقاء بولس بتيموثاوس واصطحابه في الخدمة."
         },
         {
-          "reference": "1 تيموثاوس 4:12-16",
-          "note": "إرشادات بولس لتيموثاوس في خدمته وتعليمه."
+          "reference": "1 تيموثاوس 1:3؛ 4:12–16",
+          "note": "خدمته في أفسس وتثبيته في التعليم والرعاية."
+        },
+        {
+          "reference": "2 تيموثاوس 4:6–8",
+          "note": "كلمات بولس الأخيرة عن جهاده وثباته في الإيمان."
         }
       ],
       "sources": [
@@ -4796,8 +4800,8 @@
           "site": "St-Takla.org"
         },
         {
-          "title": "شهادة تيموثاوس الرسول – القطمارس",
-          "url": "https://st-takla.org/books/fr-antonios-fekry/readings/katamares-days/hator-28.html",
+          "title": "سنكسار 23 طوبة - St-Takla",
+          "url": "https://st-takla.org/Full-Free-Coptic-Books/Synaxarium-or-Synaxarion/05-Topah/23-Topah.html",
           "site": "St-Takla.org"
         },
         {
