@@ -12,6 +12,9 @@ on:
       - tools/saints_calendar_check.py
       - tests/**
       - data/bible/**
+      - data/saints/**
+      - data/synaxarium/**
+      - synaxarium/**
       - assets/**
       - .github/workflows/browser-qa.yml
   pull_request:
