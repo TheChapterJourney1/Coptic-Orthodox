@@ -1,8 +1,8 @@
-const ALLOWED_HOSTS = new Set(["st-takla.org", "www.st-takla.org", "copticchurch.net", "www.copticchurch.net", "copticorthodox.church", "www.copticorthodox.church", "popeshenouda.org.eg", "www.popeshenouda.org.eg", "metropolitan-bishoy.org", "www.metropolitan-bishoy.org", "commons.wikimedia.org"]);
+const ALLOWED_HOSTS = new Set(["st-takla.org", "www.st-takla.org", "copticchurch.net", "www.copticchurch.net", "copticorthodox.church", "www.copticorthodox.church", "popeshenouda.org.eg", "www.popeshenouda.org.eg", "metropolitan-bishoy.org", "www.metropolitan-bishoy.org", "commons.wikimedia.org", "copticplace.org", "www.copticplace.org", "avabishoy.com", "www.avabishoy.com"]);
 
 export function getSaintProfile(profileData, recordKey) {
   if (!recordKey || !Array.isArray(profileData?.profiles)) return null;
-  return profileData.profiles.find(profile => profile.recordKey === recordKey) ?? null;
+  return profileData.profiles.find(profile => profile.recordKey === recordKey || profile.additionalRecordKeys?.includes(recordKey)) ?? null;
 }
 
 export function isAllowedSaintSource(value) {
