@@ -542,7 +542,7 @@ nav .bw .brand{margin:0}
 <section id="daily-saints-section" aria-labelledby="daily-saints-title" style="border:0;padding:28px 0 12px">
   <div class="wrap wide">
     <div id="daily-saints" class="saints-panel" aria-live="polite" aria-busy="true">
-      <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">التقويم القبطي</p><h2 id="daily-saints-title">قديس اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
+      <div class="saints-heading"><span class="saints-ornament" aria-hidden="true">✦</span><div><p class="saints-eyebrow" id="daily-saints-date">التقويم القبطي</p><h2 id="daily-saints-title">سنكسار اليوم</h2></div><span class="saints-ornament" aria-hidden="true">✦</span></div>
       <p class="saints-loading" id="daily-saints-status">جارٍ تحميل تذكار اليوم...</p>
       <div class="saints-grid" id="daily-saints-list"></div>
     </div>
@@ -2095,10 +2095,10 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   if (!box || !dateLabel || !title || !status || !list) return;
 
   const labels = {
-    ar: { title: "قديس اليوم", loading: "جارٍ تحميل تذكار اليوم...", none: "لا توجد تذكارات قديسين مسجلة لهذا اليوم في الفهرس الحالي.", more: "اعرف معلومات أكتر", kind: "تذكار اليوم", image: "الأيقونة غير متاحة حاليًا", note: "أسماء وتذكارات اليوم من فهرس السنكسار القبطي. افتح المصدر لقراءة النص الأصلي." },
-    en: { title: "Saints of the Day", loading: "Loading today's commemorations...", none: "No saint commemorations are listed for this date in the current index.", more: "Read more", kind: "Today's commemoration", image: "Icon not available yet", note: "Commemorations are indexed from the Coptic Synaxarium. Open the source for the original text." },
-    fr: { title: "Saints du jour", loading: "Chargement des commémorations...", none: "Aucune commémoration de saint n'est répertoriée pour cette date.", more: "En savoir plus", kind: "Commémoration du jour", image: "Icône non disponible", note: "Les commémorations proviennent de l'index du Synaxaire copte. Consultez la source pour le texte original." },
-    de: { title: "Heilige des Tages", loading: "Gedenktage werden geladen...", none: "Für dieses Datum sind im aktuellen Verzeichnis keine Heiligengedenktage eingetragen.", more: "Mehr erfahren", kind: "Gedenktag", image: "Ikone derzeit nicht verfügbar", note: "Die Gedenktage stammen aus dem koptischen Synaxarium-Index. Der Originaltext steht in der Quelle." }
+    ar: { title: "سنكسار اليوم", loading: "جارٍ تحميل تذكارات اليوم...", none: "لا توجد تذكارات مسجلة لهذا اليوم.", more: "اعرف معلومات أكتر", kinds: { saint: "قديس", event: "حدث", feast: "عيد" }, image: "الأيقونة غير متاحة حاليًا", era: "شهداء" },
+    en: { title: "Synaxarium of the Day", loading: "Loading today's commemorations...", none: "No commemorations are listed for this date.", more: "Read more", kinds: { saint: "Saint", event: "Event", feast: "Feast" }, image: "Icon not available yet", era: "A.M." },
+    fr: { title: "Synaxaire du jour", loading: "Chargement des commémorations...", none: "Aucune commémoration n'est répertoriée pour cette date.", more: "En savoir plus", kinds: { saint: "Saint", event: "Événement", feast: "Fête" }, image: "Icône non disponible", era: "A.M." },
+    de: { title: "Synaxarium des Tages", loading: "Gedenktage werden geladen...", none: "Für dieses Datum sind keine Gedenktage eingetragen.", more: "Mehr erfahren", kinds: { saint: "Heiliger", event: "Ereignis", feast: "Fest" }, image: "Ikone derzeit nicht verfügbar", era: "A.M." }
   };
   const t = () => labels[root.lang] || labels.ar;
   const make = (tag, className, text) => {
@@ -2134,10 +2134,10 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const synMonth = await (await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json")).json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).filter(e => e.type === "saint").slice(0, 3).map(e => ({ ...known.find(r => r.recordKey === e.recordKey), recordKey: e.recordKey || e.id, name: e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, ""), copticDate }));
+      const saints = (synDay ? synDay.entries : []).map((e, i) => ({ ...(e.type === "saint" ? known.find(r => r.recordKey === e.recordKey) : null), recordKey: e.recordKey || e.id, type: e.type, index: i + 1, name: e.type === "saint" ? e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, "") : e.title, copticDate }));
       dateLabel.textContent = root.lang === "en"
         ? copticDate.day + " " + copticDate.monthEnglish + " " + copticDate.year
-        : copticDate.day + " " + copticDate.month + " " + copticDate.year + " هـ.ش.";
+        : copticDate.day + " " + copticDate.month + " " + copticDate.year + " " + lang.era;
       if (!saints.length) {
         status.textContent = lang.none;
         return;
@@ -2159,9 +2159,9 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
           iconWrap.append(img);
         } else {
           iconWrap.setAttribute("aria-label", lang.image);
-          iconWrap.textContent = "✝";
+          iconWrap.textContent = record.type === "saint" ? "✝" : "✦";
         }
-        const kind = make("p", "saint-day-kind", lang.kind);
+        const kind = make("p", "saint-day-kind", lang.kinds[record.type] || lang.kinds.event);
         const name = make("h3", "", record.name);
         name.dir = "auto";
         const source = validSource(record.sourceUrl);
@@ -2169,9 +2169,9 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
         card.append(iconWrap, kind, name);
         if (true) {
           const link = make("a", "saint-day-link", lang.more);
-          link.href = "#saint/" + record.copticDate.monthIndex + "/" + record.copticDate.day + "/" + encodeURIComponent(record.recordKey);
+          link.href = "#synaxarium/" + record.copticDate.monthIndex + "/" + record.copticDate.day + "/" + record.index;
           link.removeAttribute("target");
-          if (!hasLocalProfile) {  link.rel = "noopener noreferrer"; }
+          
           card.append(link);
         }
         if (image && isAllowedSaintSource(image.sourcePage)) {
@@ -2183,8 +2183,6 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
         }
         list.append(card);
       });
-      const note = make("p", "saints-note", lang.note);
-      list.after(note);
     } catch (error) {
       status.textContent = root.lang === "en"
         ? "The saints calendar could not be loaded. Please try again later."
@@ -2277,7 +2275,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
   var FF={amiri:"'Amiri','Cormorant Garamond',Georgia,serif",cairo:"'Cairo',system-ui,sans-serif"};
 
   /* ===== الإسدال: نافذة بتنزل من فوق ===== */
-  var sh=null,shLast=null,shKey=null;
+  var sh=null,shLast=null,shKey=null,shCtx=null;
   function reduced(){try{return window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){return false}}
   function closeSheet(now){
     if(!sh)return;
@@ -2287,10 +2285,11 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     el.classList.remove("on");
     if(now||reduced())el.remove();else setTimeout(function(){el.remove()},300);
     var f=shLast;shLast=null;
+    if(!now&&shCtx&&/^#synaxarium\/\d+\/\d+\/\d+$/.test(location.hash)){try{history.replaceState(null,"","#synaxarium/"+shCtx.m+"/"+shCtx.d)}catch(e){}}
     if(!now&&f&&document.contains(f)){try{f.focus({preventScroll:true})}catch(e){}}
   }
-  function plainText(e,m,d){
-    var url=location.origin+location.pathname+"#synaxarium/"+m+"/"+d;
+  function plainText(e,m,d,ei){
+    var url=location.origin+location.pathname+"#synaxarium/"+m+"/"+d+(ei?"/"+ei:"");
     var body=(e.paragraphs||[]).join("\n\n");
     return {url:url,text:e.title+"\n\n"+body+"\n\n"+S("src")+S("srcN")+" — "+S("title")+" · رحلة الإصحاح\n"+url};
   }
@@ -2311,9 +2310,9 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     }
     return legacy();
   }
-  function openSheet(e,m,d,opener){
+  function openSheet(e,m,d,opener,ei){
     closeSheet(true);
-    shLast=opener||null;
+    shLast=opener||null;shCtx={m:m,d:d};
     var bfs=readFs(),ffk=readFf();
     sh=mk("div","krs");sh.setAttribute("role","dialog");sh.setAttribute("aria-modal","true");sh.setAttribute("aria-labelledby","krst");
     sh.style.setProperty("--kr-bfs",bfs+"px");sh.style.setProperty("--kr-ff",FF[ffk]);
@@ -2348,11 +2347,11 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     function say(t){st.textContent=t;clearTimeout(tmr);tmr=setTimeout(function(){st.textContent=""},2200)}
     var cp=mk("button","kr-btn",S("copy"));cp.type="button";
     cp.addEventListener("click",function(){
-      copyText(plainText(e,m,d).text).then(function(){say(S("copied"))},function(){});
+      copyText(plainText(e,m,d,ei).text).then(function(){say(S("copied"))},function(){});
     });
     var sb=mk("button","kr-btn",S("share"));sb.type="button";
     sb.addEventListener("click",function(){
-      var pt=plainText(e,m,d);
+      var pt=plainText(e,m,d,ei);
       function fallback(){copyText(pt.text).then(function(){say(S("copied"))},function(){})}
       if(navigator.share){
         navigator.share({title:e.title,text:pt.text,url:pt.url}).catch(function(er){if(er&&er.name==="AbortError")return;fallback()});
@@ -2444,13 +2443,14 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     var ht=mk("h3","kr-h",fmt(S("dayT"),d,mname));ht.dir="auto";box.append(ht);
     var entries=Array.isArray(day.entries)?day.entries:[];
     if(!entries.length)box.append(mk("p","syn-none",S("none")));
-    entries.forEach(function(e){
-      var c=mk("button","syc");c.type="button";c.setAttribute("aria-haspopup","dialog");
+    var cardEls=[];
+    entries.forEach(function(e,ei){
+      var c=mk("button","syc");cardEls.push(c);c.type="button";c.setAttribute("aria-haspopup","dialog");
       if(e.type==="saint"||e.type==="feast"||e.type==="event")c.append(mk("span","syt",S(e.type)));
       var h4=mk("h4",null,e.title);h4.dir="rtl";
       var pv=mk("p",null,(e.paragraphs&&e.paragraphs[0])||"");pv.dir="rtl";
       c.append(h4,pv,mk("span","syo",S("open")+arrow(false)));
-      c.addEventListener("click",function(){openSheet(e,m,d,c)});
+      c.addEventListener("click",function(){openSheet(e,m,d,c,ei+1)});
       box.append(c);
     });
     var sr=mk("p","sysrc",S("src"));
@@ -2468,6 +2468,8 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     nb.addEventListener("click",function(){go("synaxarium/"+nm+"/"+nd)});
     nav.append(pb,nb);box.append(nav);
     window.scrollTo(0,0);
+    var want=parseInt(parts[3],10)||0;
+    if(want>=1&&want<=entries.length)openSheet(entries[want-1],m,d,cardEls[want-1],want);
   }
 
   if(typeof route==="function"){
