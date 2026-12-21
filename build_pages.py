@@ -29,6 +29,21 @@ SITE_URL = f"{SITE_ORIGIN}{BASE_PATH}"
 DEFAULT_OG_IMAGE = f"{SITE_URL}assets/og-image.png"
 SITE_NAME = "رحلة الإصحاح"
 
+# Simple symbolic marks for Synaxarium entries that have no confirmed icon.
+SYN_FALLBACK_MARKS = {
+    "saint": '<circle cx="12" cy="8.2" r="3.2"/><path d="M5.2 20c1.1-3.9 3.6-6 6.8-6s5.7 2.1 6.8 6"/>',
+    "event": '<path d="M12 3.2v2.6M10.7 4.5h2.6"/><path d="M5.4 20v-5.4a6.6 6.6 0 0 1 13.2 0V20"/><path d="M3.8 20h16.4"/>',
+    "feast": '<path d="M12 3l2.2 6.4 6.4 2.2-6.4 2.2L12 20l-2.2-6.2L3.4 11.6l6.4-2.2z"/>',
+}
+SYN_ICON_CSS = (
+    ".sx-hd{display:flex;gap:14px;align-items:flex-start;margin:22px 0 8px}"
+    ".sx-hd h2{margin:0;flex:1 1 auto;min-width:0}"
+    ".sx-i{flex:none;margin:0;display:grid;place-items:center;width:72px;height:72px;"
+    "border-radius:14px;border:1px solid rgba(201,162,77,.35);background:rgba(201,162,77,.10);overflow:hidden}"
+    ".sx-i img{display:block;width:100%;height:100%;object-fit:cover}"
+    ".sx-i svg{width:60%;height:60%;fill:none;stroke:#C9A24D;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}"
+)
+
 
 # ---------------------------------------------------------------------------
 # JS literal extraction (stdlib only)
@@ -572,6 +587,35 @@ def build_synaxarium_pages(root: Path, register_page) -> None:
         return
     e = lambda text: html_lib.escape(text, quote=True)
     home = ("رحلة الإصحاح", BASE_PATH)
+
+    # Icon index (built outside this script). Missing/unreadable -> symbolic marks only.
+    img_map: dict[str, Any] = {}
+    img_json = root / "data" / "synaxarium_images.json"
+    if img_json.is_file():
+        try:
+            loaded = json.loads(img_json.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                img_map = loaded
+        except (json.JSONDecodeError, OSError):
+            img_map = {}
+
+    def entry_icon(entry: dict[str, Any]) -> str:
+        kind = entry.get("type")
+        kind = kind if kind in SYN_FALLBACK_MARKS else "event"
+        record = img_map.get(str(entry.get("id") or ""))
+        src = record.get("image") if isinstance(record, dict) else None
+        alt = e("أيقونة " + str(entry.get("title") or ""))
+        # Only local assets that really exist: seo_check.py fails on missing local resources.
+        if isinstance(src, str) and src.startswith("assets/") and ".." not in src and (root / src).is_file():
+            return (
+                f'<figure class="sx-i"><img src="{BASE_PATH}{e(src)}" alt="{alt}"'
+                ' width="96" height="96" loading="lazy" decoding="async"></figure>'
+            )
+        return (
+            '<figure class="sx-i sx-fb"><svg viewBox="0 0 24 24" aria-hidden="true"'
+            f' focusable="false">{SYN_FALLBACK_MARKS[kind]}</svg></figure>'
+        )
+
     top = ("السنكسار", f"{BASE_PATH}synaxarium/")
 
     def emit(parts, title, desc, crumbs, body):
@@ -592,7 +636,7 @@ def build_synaxarium_pages(root: Path, register_page) -> None:
             f'<title>{full}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">{meta}'
             f'<script type="application/ld+json">{ld}</script>'
             '<style>:root{color-scheme:dark}body{margin:0;background:#0B1624;color:#F2EBDA;font:17px/1.9 system-ui,sans-serif;overflow-wrap:anywhere}'
-            'article{max-width:720px;margin:auto;padding:16px}h1,h2,a{color:#C9A24D}li{margin:6px 0}</style></head><body>'
+            'article{max-width:720px;margin:auto;padding:16px}h1,h2,a{color:#C9A24D}li{margin:6px 0}' + SYN_ICON_CSS + '</style></head><body>'
             f'<article id="seo-ssr">{breadcrumb_nav(crumbs)}<h1>{e(title)}</h1>{body}'
             '<p><small>المصدر: <a href="https://st-takla.org">موقع الأنبا تكلا هيمانوت</a></small></p></article></body></html>\n'
         )
@@ -609,7 +653,8 @@ def build_synaxarium_pages(root: Path, register_page) -> None:
         for i, d in enumerate(days):
             title = f"سنكسار {d['day']} {name}"
             body = "".join(
-                f"<h2>{e(x['title'])}</h2>" + "".join(f"<p>{e(t)}</p>" for t in x["paragraphs"])
+                f'<div class="sx-hd">{entry_icon(x)}<h2>{e(x["title"])}</h2></div>'
+                + "".join(f"<p>{e(t)}</p>" for t in x["paragraphs"])
                 for x in d["entries"])
             nav = []
             if i:
