@@ -13,6 +13,8 @@ on:
       - validate_javascript.py
       - data/bible/**
       - data/saints/**
+      - data/synaxarium/**
+      - data/synaxarium_images.json
       - js/features/saints/**
       - tests/saints-calendar.test.mjs
       - tools/saints_calendar_check.py
@@ -74,7 +76,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A capsule section occasion heaven privacy sitemap.xml robots.txt assets/img/hero-small.webp
+          git add -A capsule section occasion heaven privacy synaxarium sitemap.xml robots.txt assets/img/hero-small.webp
           if git diff --cached --quiet; then
             echo "no changes"
           else
