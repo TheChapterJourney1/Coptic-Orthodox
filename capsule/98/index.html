@@ -2205,13 +2205,25 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
 
 <style id="krsyn">
 /* السنكسار — نفس شكل قارئ الكتاب المقدس (شهر ← يوم ← بطاقات ← إسدال) */
-.syc{appearance:none;display:block;box-sizing:border-box;width:100%;margin:12px 0 0;padding:16px;text-align:start;border-radius:var(--r);border:1px solid var(--line);background:rgba(var(--pn-rgb),.86);color:var(--cream);font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
+.syc{appearance:none;display:flex;align-items:flex-start;gap:14px;box-sizing:border-box;width:100%;margin:12px 0 0;padding:16px;text-align:start;border-radius:var(--r);border:1px solid var(--line);background:rgba(var(--pn-rgb),.86);color:var(--cream);font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .2s,border-color .2s}
 .syc:hover,.syc:focus-visible{border-color:var(--gold);background:rgba(var(--g-rgb),.14);outline:none}
 .syc:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .syt{display:inline-block;padding:2px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(var(--g-rgb),.12);color:var(--gold);font:600 12.5px/1.8 var(--fb)}
 .syc h4{margin:8px 0 6px;font:700 20px/1.6 var(--fh);color:var(--light)}
 .syc p{margin:0;font:400 15px/1.9 var(--fb);color:var(--cream);opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .syo{display:block;margin-top:8px;font:600 14px/1.6 var(--fb);color:var(--gold)}
+/* أيقونة التذكار: مقاس ثابت، ما بتزحلقش النص على الموبايل */
+.syi{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:14px;border:1px solid var(--line);background:rgba(var(--g-rgb),.10);color:var(--gold);overflow:hidden}
+.syi img{display:block;width:100%;height:100%;object-fit:cover}
+.syi svg,.syf svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.syf{display:grid;place-items:center;width:100%;height:100%}
+.sytx{flex:1 1 auto;min-width:0;display:block}
+.krs-hi{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 18px 0}
+.krs-hi .syi{width:88px;height:88px;border-radius:18px}
+.krs-hi .syi svg{width:44px;height:44px}
+.krs-cred{margin:0;font:400 11.5px/1.6 var(--fb);color:var(--gold);opacity:.85}
+.krs-cred a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:400px){.syi{width:56px;height:56px;border-radius:12px}.syi svg,.syf svg{width:30px;height:30px}}
 .sysrc{margin:18px 0 6px;font:400 13px/1.8 var(--fb);color:var(--cream);opacity:.8}
 .sysrc a{color:var(--gold)}
 .syn-none{margin:14px 0}
@@ -2267,6 +2279,56 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     var w=mk("div","kr-crumb");w.append(b);box.append(w);
   }
   function fmt(s,d,m){return s.replace("{d}",d).replace("{m}",m)}
+
+  /* ===== أيقونات التذكارات ===== */
+  var FB={
+    saint:'<circle cx="12" cy="8.2" r="3.2"/><path d="M5.2 20c1.1-3.9 3.6-6 6.8-6s5.7 2.1 6.8 6"/>',
+    event:'<path d="M12 3.2v2.6M10.7 4.5h2.6"/><path d="M5.4 20v-5.4a6.6 6.6 0 0 1 13.2 0V20"/><path d="M3.8 20h16.4"/>',
+    feast:'<path d="M12 3l2.2 6.4 6.4 2.2-6.4 2.2L12 20l-2.2-6.2L3.4 11.6l6.4-2.2z"/>'
+  };
+  var IMG=null,imgP=null;
+  function images(){
+    if(imgP)return imgP;
+    imgP=fetch(new URL("data/synaxarium_images.json",document.baseURI).href,{cache:"force-cache"}).then(function(r){
+      return r.ok?r.json():null;
+    }).then(function(j){
+      IMG=(j&&typeof j==="object")?j:{};
+      return IMG;
+    }).catch(function(){IMG={};return IMG});
+    return imgP;
+  }
+  function iconSrc(rec){
+    var s=rec&&rec.image;
+    if(typeof s!=="string"||!/^assets\/[\w./-]+$/.test(s)||s.indexOf("..")>=0)return "";
+    try{return new URL(s,document.baseURI).href}catch(e){return ""}
+  }
+  function fbMark(kind){
+    var s=mk("span","syf");s.setAttribute("aria-hidden","true");
+    s.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(FB[kind]||FB.event)+'</svg>';
+    return s;
+  }
+  function iconEl(e,cls){
+    var w=mk("span",cls||"syi");
+    var kind=(e&&(e.type==="saint"||e.type==="feast"||e.type==="event"))?e.type:"event";
+    var src=iconSrc(IMG&&e&&e.id?IMG[e.id]:null);
+    if(src){
+      var im=mk("img");
+      im.src=src;im.alt="أيقونة "+((e&&e.title)||"");
+      im.width=96;im.height=96;im.loading="lazy";im.decoding="async";
+      im.addEventListener("error",function(){if(im.parentNode===w)w.replaceChild(fbMark(kind),im)});
+      w.append(im);
+    }else{
+      w.append(fbMark(kind));
+    }
+    return w;
+  }
+  function creditEl(rec){
+    var u=rec&&rec.sourcePage;
+    if(typeof u!=="string"||!/^https:\/\/[\w.-]+\//.test(u))return null;
+    var p=mk("p","krs-cred"),a=mk("a",null,"مصدر الأيقونة");
+    a.href=u;a.target="_blank";a.rel="noopener noreferrer";p.append(a);
+    return p;
+  }
 
   /* تفضيلات الخط: مفاتيح مستقلة للسنكسار، والقيمة الابتدائية من إعدادات الكتاب المقدس */
   function readFs(){
@@ -2324,6 +2386,10 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     sh=mk("div","krs");sh.setAttribute("role","dialog");sh.setAttribute("aria-modal","true");sh.setAttribute("aria-labelledby","krst");
     sh.style.setProperty("--kr-bfs",bfs+"px");sh.style.setProperty("--kr-ff",FF[ffk]);
     var p=mk("div","krs-p");
+    var hi=mk("div","krs-hi");
+    hi.append(iconEl(e,"syi"));
+    var iconRec=IMG&&e.id?IMG[e.id]:null;
+    if(iconSrc(iconRec)){var crd=creditEl(iconRec);if(crd)hi.append(crd)}
     var hd=mk("div","krs-hd");
     var x=mk("button","x");x.type="button";x.setAttribute("aria-label",S("close"));x.title=S("close");
     x.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
@@ -2373,7 +2439,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     var a=mk("a",null,S("srcN"));a.href="https://st-takla.org";a.target="_blank";a.rel="noopener";
     sr.append(a);
     bd.append(tx,sr);
-    p.append(hd,bar,st,bd);sh.append(p);
+    p.append(hi,hd,bar,st,bd);sh.append(p);
 
     sh.addEventListener("click",function(ev){if(ev.target===sh)closeSheet()});
     shKey=function(ev){
@@ -2451,12 +2517,15 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     var entries=Array.isArray(day.entries)?day.entries:[];
     if(!entries.length)box.append(mk("p","syn-none",S("none")));
     var cardEls=[];
+    await images();if(my!==tk)return;
     entries.forEach(function(e,ei){
       var c=mk("button","syc");cardEls.push(c);c.type="button";c.setAttribute("aria-haspopup","dialog");
-      if(e.type==="saint"||e.type==="feast"||e.type==="event")c.append(mk("span","syt",S(e.type)));
+      var tx=mk("div","sytx");
+      if(e.type==="saint"||e.type==="feast"||e.type==="event")tx.append(mk("span","syt",S(e.type)));
       var h4=mk("h4",null,e.title);h4.dir="rtl";
       var pv=mk("p",null,(e.paragraphs&&e.paragraphs[0])||"");pv.dir="rtl";
-      c.append(h4,pv,mk("span","syo",S("open")+arrow(false)));
+      tx.append(h4,pv,mk("span","syo",S("open")+arrow(false)));
+      c.append(iconEl(e,"syi"),tx);
       c.addEventListener("click",function(){openSheet(e,m,d,c,ei+1)});
       box.append(c);
     });
