@@ -2121,11 +2121,13 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
     box.querySelector(".saints-note")?.remove();
     box.setAttribute("aria-busy", "true");
     try {
-      const [calendarResponse, imagesResponse, profilesResponse] = await Promise.all([
+      const [calendarResponse, imagesResponse, profilesResponse, synIconsResponse] = await Promise.all([
         fetch("./data/saints/calendar/index.json"),
         fetch("./data/saints/images/manifest.json"),
-        fetch("./data/saints/profiles/index.json").catch(() => null)
+        fetch("./data/saints/profiles/index.json").catch(() => null),
+        fetch("./data/synaxarium_images.json").catch(() => null)
       ]);
+      const synIcons = synIconsResponse?.ok ? await synIconsResponse.json().catch(() => ({})) : {};
       if (!calendarResponse.ok) throw new Error("calendar");
       const calendar = await calendarResponse.json();
       const images = imagesResponse.ok ? await imagesResponse.json() : { images: [] };
@@ -2134,7 +2136,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
       const synMonth = await (await fetch("./data/synaxarium/" + String(copticDate.monthIndex).padStart(2, "0") + ".json")).json();
       const synDay = synMonth.days.find(x => x.day === copticDate.day);
       const known = getSaintsForCopticDate(calendar, copticDate);
-      const saints = (synDay ? synDay.entries : []).map((e, i) => ({ ...(e.type === "saint" ? known.find(r => r.recordKey === e.recordKey) : null), recordKey: e.recordKey || e.id, type: e.type, index: i + 1, name: e.type === "saint" ? e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, "") : e.title, copticDate }));
+      const saints = (synDay ? synDay.entries : []).map((e, i) => ({ ...(e.type === "saint" ? known.find(r => r.recordKey === e.recordKey) : null), recordKey: e.recordKey || e.id, id: e.id, type: e.type, index: i + 1, name: e.type === "saint" ? e.title.replace(/^(تذكار )?(نياحة|استشهاد) /, "") : e.title, copticDate }));
       dateLabel.textContent = root.lang === "en"
         ? copticDate.day + " " + copticDate.monthEnglish + " " + copticDate.year
         : copticDate.day + " " + copticDate.month + " " + copticDate.year + " " + lang.era;
@@ -2151,7 +2153,15 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
           ["approved", "public-domain-verified", "permission-stated-by-owner"].includes(item.permissionStatus) &&
           isAllowedSaintImage(item.path)
         );
-        if (image) {
+        const synIcon = synIcons[record.id] && synIcons[record.id].image ? synIcons[record.id] : null;
+        if (synIcon) {
+          const img = make("img");
+          img.src = "./" + synIcon.image;
+          img.alt = record.name;
+          img.loading = "lazy";
+          img.addEventListener("error", () => { img.remove(); iconWrap.textContent = record.type === "saint" ? "✝" : "✦"; });
+          iconWrap.append(img);
+        } else if (image) {
           const img = make("img");
           img.src = isAllowedSaintImage(image.path);
           img.alt = image.alt || record.name;
@@ -2174,7 +2184,13 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
           
           card.append(link);
         }
-        if (image && isAllowedSaintSource(image.sourcePage)) {
+        if (synIcon && /^https:\/\/(st-takla\.org|commons\.wikimedia\.org)\//.test(synIcon.sourcePage || "")) {
+          const credit = make("a", "saint-image-credit", "مصدر الصورة");
+          credit.href = synIcon.sourcePage;
+          credit.target = "_blank";
+          credit.rel = "noopener noreferrer";
+          card.append(credit);
+        } else if (image && isAllowedSaintSource(image.sourcePage)) {
           const credit = make("a", "saint-image-credit", "مصدر الصورة");
           credit.href = isAllowedSaintSource(image.sourcePage);
           credit.target = "_blank";
