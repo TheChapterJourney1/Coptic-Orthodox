@@ -635,8 +635,8 @@ nav .bw .brand{margin:0}
 .saints-loading{margin:10px 0;text-align:center;color:var(--cream);font:400 15px/1.9 var(--fb)}
 .saints-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
 .saint-day-card{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0;padding:18px 16px;border:1px solid var(--line);border-radius:17px;background:rgba(var(--pn-rgb),.72);text-align:center}
-.saint-day-icon{display:grid;place-items:center;width:112px;height:112px;border:1.5px solid var(--gold);border-radius:50%;background:radial-gradient(circle,rgba(var(--g-rgb),.16),transparent 72%);color:var(--gold);font:400 48px/1 var(--fh);overflow:hidden}
-.saint-day-icon img{width:100%;height:100%;object-fit:cover}.saint-image-credit{display:block;margin-top:-6px;color:var(--gold);font:400 11px/1.5 var(--fb);text-decoration:underline;text-underline-offset:3px}
+.saint-day-icon{display:grid;place-items:center;width:128px;height:128px;border:1.5px solid var(--gold);border-radius:14px;background:radial-gradient(circle,rgba(var(--g-rgb),.16),transparent 72%);color:var(--gold);font:400 48px/1 var(--fh);overflow:hidden}
+.saint-day-icon img{width:100%;height:100%;object-fit:contain}.saint-image-credit{display:block;margin-top:-6px;color:var(--gold);font:400 11px/1.5 var(--fb);text-decoration:underline;text-underline-offset:3px}
 .saint-day-card h3{margin:0;color:var(--light);font:700 20px/1.65 var(--fh);overflow-wrap:anywhere}
 .saint-day-kind{margin:0;color:var(--gold);font:600 12px/1.6 var(--fb)}
 .saint-day-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;width:100%;margin-top:auto;padding:10px 16px;border:1.5px solid var(--gold);border-radius:999px;background:rgba(var(--g-rgb),.12);color:var(--gold);font:700 14px/1.6 var(--fb);text-decoration:none}
@@ -2230,7 +2230,7 @@ import { isAllowedSaintImage, isAllowedSaintSource } from "./js/features/saints/
 .syo{display:block;margin-top:8px;font:600 14px/1.6 var(--fb);color:var(--gold)}
 /* أيقونة التذكار: مقاس ثابت، ما بتزحلقش النص على الموبايل */
 .syi{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:14px;border:1px solid var(--line);background:rgba(var(--g-rgb),.10);color:var(--gold);overflow:hidden}
-.syi img{display:block;width:100%;height:100%;object-fit:cover}
+.syi img{display:block;width:100%;height:100%;object-fit:contain}
 .syi svg,.syf svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .syf{display:grid;place-items:center;width:100%;height:100%}
 .sytx{flex:1 1 auto;min-width:0;display:block}
