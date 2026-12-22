@@ -40,7 +40,7 @@ SYN_ICON_CSS = (
     ".sx-hd h2{margin:0;flex:1 1 auto;min-width:0}"
     ".sx-i{flex:none;margin:0;display:grid;place-items:center;width:72px;height:72px;"
     "border-radius:14px;border:1px solid rgba(201,162,77,.35);background:rgba(201,162,77,.10);overflow:hidden}"
-    ".sx-i img{display:block;width:100%;height:100%;object-fit:cover}"
+    ".sx-i img{display:block;width:100%;height:100%;object-fit:contain}"
     ".sx-i svg{width:60%;height:60%;fill:none;stroke:#C9A24D;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}"
 )
 
