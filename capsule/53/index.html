@@ -827,8 +827,8 @@ const bar=mk('div','arb'),si=document.createElement('input');si.type='search';si
 const tg=mk('button','btn',arCal?AT('lst'):AT('cal'));tg.type='button';tg.onclick=()=>{arCal=!arCal;tg.textContent=arCal?AT('lst'):AT('cal');archDraw()};bar.append(si,tg);body.append(bar);
 const bx=mk('div');bx.id='arBox';body.append(bx);archDraw();window.scrollTo(0,arScroll||0);arScroll=0}
 
-/* عدّاد «رحلة الإصحاح»: نقطة ارتكاز واحدة (اليوم 555 = 1 هاتور 1743) ثم يزيد يومًا بيوم تلقائيًا */
-const DANCH={y:2026,m:10,d:10,n:555};
+/* عدّاد «رحلة الإصحاح»: نقطة ارتكاز واحدة (اليوم 1 = تأسيس القناة 5 مارس 2025، يعني اليوم 616 = 10 نوفمبر 2026) ثم يزيد يومًا بيوم تلقائيًا */
+const DANCH={y:2026,m:10,d:10,n:616};
 const DCM={ar:['توت','بابة','هاتور','كيهك','طوبة','أمشير','برمهات','برمودة','بشنس','بؤونة','أبيب','مسرى','النسيء'],lat:['Thout','Paopi','Hathor','Koiak','Tobi','Meshir','Paremhat','Paremoude','Pashons','Paoni','Epip','Mesori','Nasie']};
 const DTX={ar:['النهاردة اليوم','من رحلة الإصحاح 📖','ش'],en:['Today is day','of the Chapter Journey 📖','AM'],fr:['Aujourd’hui, jour','du Voyage du Chapitre 📖','AM'],de:['Heute ist Tag','der Kapitel-Reise 📖','AM']};
 const dRD=(y,m,d)=>Math.floor(Date.UTC(y,m,d)/864e5)+719163,dFX=(y,m,d)=>103604+365*(y-1)+Math.floor(y/4)+30*(m-1)+d;
