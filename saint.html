@@ -38,6 +38,7 @@ main{padding:28px 0 64px}.hero{padding:26px 20px;text-align:center;border:1px so
 <section class="panel"><h2>نبذة عن القديس</h2><p id="saint-intro"></p><ul class="highlights" id="saint-highlights"></ul></section>
 <section class="panel"><h2>معلومات التذكار</h2><p id="saint-feast-description"></p><p class="notice">التاريخ القبطي مأخوذ من فهرس السنكسار المرتبط بهذا التذكار.</p></section>
 <section class="panel wide"><h2>سيرة القديس</h2><div id="saint-sections"></div></section>
+<section class="panel wide" id="saint-scripture-panel" hidden><h2>إحالات كتابية مرتبطة بالسيرة</h2><div id="saint-scripture-references"></div></section>
 <section class="panel wide"><h2>المصادر والمراجع</h2><div class="sources" id="saint-sources"></div><p class="notice">الملخصات أعلاه صياغة تعريفية موجزة، ويمكن الرجوع إلى الروابط لقراءة النصوص الأصلية. لا تمثل هذه الصفحة نصًا حرفيًا كاملًا من أي مصدر.</p></section>
 </div>
 </article>
@@ -60,6 +61,7 @@ const addLink=(container,title,url,detail="")=>{const safe=isAllowedSaintSource(
  const synaxarium=isAllowedSaintSource(profile.feast.synaxariumUrl);if(synaxarium)byId("synaxarium-link").href=synaxarium;else byId("synaxarium-link").hidden=true;
  (profile.highlights||[]).forEach(item=>byId("saint-highlights").append(make("li","",item)));
  (profile.sections||[]).forEach(section=>{const wrap=make("section","section");wrap.append(make("h3","",section.title));(section.blocks||[]).forEach(block=>{const p=make("p","block",block.text);if(block.evidence?.url){const safe=isAllowedSaintSource(block.evidence.url);if(safe){const a=make("a","block-source","المصدر");a.href=safe;a.target="_blank";a.rel="noopener noreferrer";p.append(" ",a);}}wrap.append(p);});byId("saint-sections").append(wrap);});
+ const scriptureReferences=profile.scriptureReferences||[];if(scriptureReferences.length){const panel=byId("saint-scripture-panel"),container=byId("saint-scripture-references");scriptureReferences.forEach(ref=>{const item=make("div","section");item.append(make("h3","",ref.reference));if(ref.note)item.append(make("p","block",ref.note));container.append(item);});panel.hidden=false;}
  (profile.sources||[]).forEach(source=>addLink(byId("saint-sources"),source.title,source.url,source.site));
  if(!byId("saint-sources").children.length)addLink(byId("saint-sources"),"صفحة السنكسار",profile.feast.synaxariumUrl);
  document.title=profile.name+" | سيرة قديس";document.querySelector('meta[name="description"]').content=profile.summary;
