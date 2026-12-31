@@ -73,6 +73,7 @@
 | v58 | index (7).html | 0.81 | +52 كبسولة (184) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v58.html) |
 | v59 | index (7).html | 0.86 | +19 كبسولة (203) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v59.html) |
 | v60 | index (7).html | 0.86 | +5 صورة (197) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v60.html) |
+| v61 | index (7).html | 0.87 | +3 كبسولة (206)، +1 صورة (198) | [افتح](https://thechapterjourney1.github.io/Coptic-Orthodox/versions/v61.html) |
 
 ## التفاصيل
 
@@ -492,4 +493,12 @@
 - الكبسولات: 203 ← 203.
   - بدون تغيير (المقارنة بتتجاهل مسارات الصور).
 - الصور (WebP): 192 ← 197 (جوه الملف: 0، ملفات في assets/img: 197).
+- هذا الوصف آلي من الأرقام فقط. تغييرات الواجهة والوظائف ما اتحلّلتش، والنسخة ما اتفتحتش في متصفح.
+
+### v61 — رفع تلقائي من تيليجرام
+- الملف المرفوع: index (7).html (917,324 بايت).
+- الحجم: +13,410 بايت عن v60.
+- الكبسولات: 203 ← 206.
+  - أُضيفت: 3 (أرقام: 211، 212، 213).
+- الصور (WebP): 197 ← 198 (جوه الملف: 0، ملفات في assets/img: 198).
 - هذا الوصف آلي من الأرقام فقط. تغييرات الواجهة والوظائف ما اتحلّلتش، والنسخة ما اتفتحتش في متصفح.
