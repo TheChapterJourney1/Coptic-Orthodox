@@ -1,29 +1,34 @@
-# ✝️ Die Kapitelreise (رحلة الإصحاح)
+# ✝️ Die Kapitelreise
 
-[العربية](README.ar.md) · [English](README.en.md) · [Français](README.fr.md) · [Deutsch](README.de.md)
+[🇪🇬 العربية](README.ar.md) · [🇬🇧 English](README.en.md) · [🇫🇷 Français](README.fr.md) · [🇩🇪 Deutsch](README.de.md)
 
-**Die Kapitelreise** ist eine koptisch-orthodoxe Website zum WhatsApp-Kanal „Kapitelreise“, der jeden Tag ein Kapitel der Bibel mit dir liest. Die Seite bringt Bibelverse und kurze geistliche Gedanken, ein Archiv der kirchlichen Anlässe, Spiele und ein persönliches Tagebuch an einem Ort zusammen.
+**Die Kapitelreise** ist ein unabhängiges koptisch-orthodoxes Digitalprojekt. Es begleitet den gleichnamigen WhatsApp-Kanal beim täglichen Lesen eines Bibelkapitels. Die Website vereint biblische und geistliche Inhalte, ein Archiv kirchlicher Anlässe, das Synaxarium und interaktive Werkzeuge.
 
-🌐 **Website:** https://thechapterjourney1.github.io/Coptic-Orthodox/
-💬 **WhatsApp-Kanal:** https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N
+🌐 **Website:** [Die Kapitelreise öffnen](https://thechapterjourney1.github.io/Coptic-Orthodox/)  
+💬 **WhatsApp-Kanal:** [Die Kapitelreise abonnieren](https://whatsapp.com/channel/0029Vb4EFCw2kNFi78oJIe3N)  
+📦 **Repository:** [GitHub – Coptic-Orthodox](https://github.com/TheChapterJourney1/Coptic-Orthodox)
 
-## Was du findest
+## 📚 Bereiche und Funktionen der Website
 
-- **Startseite:** ein Zähler („Heute ist Tag N der Kapitelreise“), das koptische Datum, eine Karte „Heute in der Kirche“ mit dem aktuellen Anlass oder der Fastenzeit (zum Beispiel das Fasten der Geburt Christi, Tag 9 von 43) und eine Schaltfläche „Botschaft vom Himmel“, die dir eine zufällige Botschaft zeigt.
-- **Bereiche:** Rund um die Bibel (Geschichten, Gleichnisse, Verse), Lehre und Riten, Serien (darunter das Buch der fünfzig Tage), Kirchengeschichte (koptische Sprache, Ikonengeschichten, Kirchengeschichte) und „Wer fragt, verirrt sich nicht“ (Fragen von Abonnenten mit Antworten).
-- **Archiv der kirchlichen Anlässe:** hohe und kleine Herrenfeste, Fastenzeiten und weitere Anlässe, durchsuchbar als Bildkarussell oder Monatskalender, mit Suche, koptischen und gregorianischen Daten und Hinweisen zu beweglichen Festen.
-- **Spiele:** die Wissens-Challenge (10 Fragen, 10 Punkte pro richtiger Antwort, plus 3, wenn du in unter 8 Sekunden antwortest, mit Erklärung und Beleg) und „Wer bin ich?“ (denk an eine Person, das Spiel versucht sie zu erraten; derzeit 60 Personen in der Datenbank).
-- **Mein Reisetagebuch:** ein privater Ort für deine Gedanken, Verse und Fragen. Alles, was du schreibst, bleibt nur auf deinem Gerät.
-- **Favoriten und Suche:** speichere, was dir gefällt, auf deinem Gerät und durchsuche alle Inhalte über die Suchleiste.
-- **Darstellung:** Dunkel- und Hellmodus, Design in Dunkelblau und Gold, geeignet für Smartphone, Tablet und Computer.
+- **Startseite:** den täglichen Leseweg, das koptische Datum, die Karte „Heute in der Kirche“ und verfügbare Tagesinhalte verfolgen.
+- **Inhaltsbereiche:** Bibelressourcen, Lehre und Riten, Reihen, Kirchengeschichte sowie Fragen von Besuchern und Antworten.
+- **Archiv kirchlicher Anlässe:** Feste, Fastenzeiten und weitere Anlässe durchsuchen – mit Suche, Kalenderansichten und koptischen/gregorianischen Daten, sofern verfügbar.
+- **Synaxarium:** koptische Kalendertage durchsuchen und die dazugehörigen Heiligen und Ereignisse im verfügbaren Archiv entdecken.
+- **Wissens-Challenge:** interaktive Fragen zu Bibel und Kirche, mit Antworten, Erklärungen und Quellenangaben, sofern vorhanden.
+- **Wer bin ich?:** ein Figuren-Ratespiel auf Grundlage von Fragen und dokumentierten Eigenschaften.
+- **Mein Reisetagebuch:** ein persönlicher Bereich für Gedanken, Bibelverse und Fragen. Die Tagebuchdaten werden lokal auf dem Gerät des Nutzers gespeichert.
+- **Favoriten und Suche:** ausgewählte Inhalte speichern und die Website durchsuchen.
+- **Darstellung:** Dunkel- und Hellmodus sowie ein responsives Layout für Smartphones, Tablets und Computer.
 
-## Sprachen
+## 🌍 Sprachen
 
-Die Oberfläche gibt es in vier Sprachen: Arabisch, Englisch, Französisch und Deutsch, umschaltbar über die Sprachschaltfläche oben. Die Inhaltstexte (Verse, Gedanken, Fragen und Spielfragen) sind vorerst nur auf Arabisch verfügbar.
+Die Benutzeroberfläche ist auf Arabisch, Englisch, Französisch und Deutsch verfügbar.
 
-## Screenshots
+**Hinweis:** Die zentralen Inhalte – etwa Bibeltexte, geistliche Gedanken, Fragen und Spielinhalte – sind derzeit auf Arabisch verfügbar. Eine übersetzte Benutzeroberfläche bedeutet nicht, dass sämtliche Website-Inhalte übersetzt wurden.
 
-| Startseite | Bereiche | Anlässe-Archiv |
+## 🖼️ Screenshots
+
+| Startseite | Bereiche | Archiv kirchlicher Anlässe |
 |:---:|:---:|:---:|
 | ![Startseite](assets/IMG-20261203-WA0023.jpg) | ![Bereiche](assets/IMG-20261203-WA0024.jpg) | ![Anlässe-Archiv](assets/IMG-20261203-WA0025.jpg) |
 
@@ -31,6 +36,18 @@ Die Oberfläche gibt es in vier Sprachen: Arabisch, Englisch, Französisch und D
 |:---:|:---:|:---:|
 | ![Wissens-Challenge](assets/IMG-20261203-WA0026.jpg) | ![Wer bin ich?](assets/IMG-20261203-WA0027.jpg) | ![Mein Reisetagebuch](assets/IMG-20261203-WA0028.jpg) |
 
-> Die Bilder auf der Seite sind frei erfunden und KI-generiert. Die Screenshots oben zeigen die mobile Ansicht, aufgenommen am 3. Dezember 2026.
+## 🕰️ Versionsverlauf
 
-— By Rafael Tarek
+Die früheren Website-Versionen und ihre dokumentierten Änderungen finden Sie im [vollständigen Versionsverlauf](versions/VERSIONS.md). Ältere Versionen bleiben als Archiv erhalten und können von der aktuellen Website abweichen.
+
+## 👤 Gründer
+
+**Rafael Tarek** — Gründer und Entwickler des Projekts Die Kapitelreise.
+
+## ⚖️ Projektrechte
+
+Dieses Repository ist öffentlich einsehbar, aber **kein Open-Source-Projekt**. Das Kopieren oder Wiederverwenden von Code, Design oder eigenen Projektinhalten erfordert eine vorherige schriftliche Genehmigung. Lesen Sie den [Urheberrechtshinweis](COPYRIGHT.md).
+
+---
+
+✝️ *Eine fortlaufende Reise durch das Wort Gottes, ein Kapitel nach dem anderen.*
