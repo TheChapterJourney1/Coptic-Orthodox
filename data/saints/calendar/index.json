@@ -80,7 +80,7 @@
     {
       "recordKey": "1-1-5-1-tout-ar-5",
       "sourceId": "1-tout-ar-5",
-      "name": "نياحة البابا مرقس الخامس \"93\"",
+      "name": "نياحة البابا مرقس الخامس \"98\"",
       "copticDate": {
         "monthIndex": 1,
         "month": "Tout",
@@ -1480,7 +1480,7 @@
     {
       "recordKey": "2-17-1-17-baba-the-departure-of-st-dioscorus-ii-31st-pope-of-alex",
       "sourceId": "17-baba-the-departure-of-st-dioscorus-ii-31st-pope-of-alex",
-      "name": "نياحة البابا ديوسقورس الثاني ال3",
+      "name": "نياحة البابا ديوسقورس الثاني ال31",
       "copticDate": {
         "monthIndex": 2,
         "month": "Baba",
@@ -2390,7 +2390,7 @@
     {
       "recordKey": "3-14-1-14-hator-the-departure-of-st-martinus-martin-bishop-of-tour",
       "sourceId": "14-hator-the-departure-of-st-martinus-martin-bishop-of-tour",
-      "name": "استشهاد القديس مرتينوس أسقف ثراكى",
+      "name": "نياحة القديس مرتينوس أسقف ثراكى",
       "copticDate": {
         "monthIndex": 3,
         "month": "Hator",
@@ -2936,7 +2936,7 @@
     {
       "recordKey": "3-30-1-30-hator-the-departure-of-st-acacius-patriarch-of-constanti",
       "sourceId": "30-hator-the-departure-of-st-acacius-patriarch-of-constanti",
-      "name": "استشهاد القديس أكاكيوس بطريرك القسطنطينية",
+      "name": "نياحة القديس أكاكيوس بطريرك القسطنطينية",
       "copticDate": {
         "monthIndex": 3,
         "month": "Hator",
@@ -3622,7 +3622,7 @@
     {
       "recordKey": "4-14-4-14-kiahk-ar-4",
       "sourceId": "14-kiahk-ar-4",
-      "name": "نياحة البابا خرستوذولس86",
+      "name": "نياحة البابا خرستوذولس66",
       "copticDate": {
         "monthIndex": 4,
         "month": "Kiahk",
@@ -3902,7 +3902,7 @@
     {
       "recordKey": "4-21-2-21-kiahk-the-martyrdom-of-st-barnabas-one-of-the-seventy-ap",
       "sourceId": "21-kiahk-the-martyrdom-of-st-barnabas-one-of-the-seventy-ap",
-      "name": "نياحة القديس برنابا أحد السبعين رسولا",
+      "name": "استشهاد القديس برنابا أحد السبعين رسولا",
       "copticDate": {
         "monthIndex": 4,
         "month": "Kiahk",
@@ -4042,7 +4042,7 @@
     {
       "recordKey": "4-24-3-24-kiahk-the-departure-of-st-philogonus-patriarch-of-antioc",
       "sourceId": "24-kiahk-the-departure-of-st-philogonus-patriarch-of-antioc",
-      "name": "استشهاد القديس فيلوغونيوس بطريرك انطاكيه",
+      "name": "نياحة القديس فيلوغونيوس بطريرك انطاكيه",
       "copticDate": {
         "monthIndex": 4,
         "month": "Kiahk",
@@ -4168,7 +4168,7 @@
     {
       "recordKey": "4-29-1-29-kiahk-ar-1",
       "sourceId": "29-kiahk-ar-1",
-      "name": "عيد الميلاد الجديد",
+      "name": "عيد الميلاد المجيد",
       "copticDate": {
         "monthIndex": 4,
         "month": "Kiahk",
@@ -4490,7 +4490,7 @@
     {
       "recordKey": "5-6-3-6-toba-the-departure-of-st-marcianus-8th-pope-of-alexandr",
       "sourceId": "6-toba-the-departure-of-st-marcianus-8th-pope-of-alexandr",
-      "name": "نياحة البابا مركيانوس ال81",
+      "name": "نياحة البابا مركيانوس ال8",
       "copticDate": {
         "monthIndex": 5,
         "month": "Toba",
@@ -4504,7 +4504,7 @@
     {
       "recordKey": "5-6-4-6-toba-ar-4",
       "sourceId": "6-toba-ar-4",
-      "name": "نياحة البابا مرقس الثالث ال3",
+      "name": "نياحة البابا مرقس الثالث ال73",
       "copticDate": {
         "monthIndex": 5,
         "month": "Toba",
@@ -4588,7 +4588,7 @@
     {
       "recordKey": "5-8-2-8-toba-departure-of-pope-andronicus-i",
       "sourceId": "8-toba-departure-of-pope-andronicus-i",
-      "name": "نياحة البابا اندونيقوس ال37",
+      "name": "نياحة البابا أندرونيقوس ال37",
       "copticDate": {
         "monthIndex": 5,
         "month": "Toba",
@@ -5904,7 +5904,7 @@
     {
       "recordKey": "6-10-4-10-amshir-the-departure-of-st-isidore-of-pelusium",
       "sourceId": "10-amshir-the-departure-of-st-isidore-of-pelusium",
-      "name": "استشهاد القديس ايسيذورس الفرمى",
+      "name": "نياحة القديس ايسيذورس الفرمى",
       "copticDate": {
         "monthIndex": 6,
         "month": "Amshir",
@@ -6492,7 +6492,7 @@
     {
       "recordKey": "7-2-1-2-baramhat-the-martyrdom-of-st-macrobius-makrawy-the-bishop",
       "sourceId": "2-baramhat-the-martyrdom-of-st-macrobius-makrawy-the-bishop",
-      "name": "نياحة الانبا مكراوى الاسقف من اشمون",
+      "name": "استشهاد الانبا مكراوى الاسقف من اشمون",
       "copticDate": {
         "monthIndex": 7,
         "month": "Baramhat",
@@ -6674,7 +6674,7 @@
     {
       "recordKey": "7-8-1-8-baramhat-the-departure-of-st-julian-the-eleventh-pope-of-al",
       "sourceId": "8-baramhat-the-departure-of-st-julian-the-eleventh-pope-of-al",
-      "name": "استشهاد البابا يوليانوس الاسكندرى",
+      "name": "نياحة البابا يوليانوس الاسكندرى",
       "copticDate": {
         "monthIndex": 7,
         "month": "Baramhat",
@@ -6688,7 +6688,7 @@
     {
       "recordKey": "7-8-2-8-baramhat-the-martyrdom-of-st-matthias-the-apostle",
       "sourceId": "8-baramhat-the-martyrdom-of-st-matthias-the-apostle",
-      "name": "استشهاد متياس الرسول",
+      "name": "نياحة متياس الرسول",
       "copticDate": {
         "monthIndex": 7,
         "month": "Baramhat",
@@ -7402,7 +7402,7 @@
     {
       "recordKey": "7-29-2-29-baramhat-the-commemoration-of-the-resurrection-of-the-lord-",
       "sourceId": "29-baramhat-the-commemoration-of-the-resurrection-of-the-lord-",
-      "name": "تذكار قيامة مخلصنا الصالح من الاموات",
+      "name": "تذكار قيامة مخلصنا الصالح من الأموات",
       "copticDate": {
         "monthIndex": 7,
         "month": "Baramhat",
@@ -8271,7 +8271,7 @@
     {
       "recordKey": "8-26-2-26-baramouda-ar-2",
       "sourceId": "26-baramouda-ar-2",
-      "name": "استشهاد البابا يوأنس الاسكندرىال78",
+      "name": "نياحة البابا يوأنس الاسكندرىال78",
       "copticDate": {
         "monthIndex": 8,
         "month": "Baramouda",
@@ -8468,7 +8468,7 @@
     {
       "recordKey": "9-4-1-4-bashans-ar-1",
       "sourceId": "4-bashans-ar-1",
-      "name": "نياحة البابا يوحنا الخامس ال29",
+      "name": "نياحة البابا يوحنا الأول ال29",
       "copticDate": {
         "monthIndex": 9,
         "month": "Bashans",
@@ -8594,7 +8594,7 @@
     {
       "recordKey": "9-7-2-7-bashans-ar-2",
       "sourceId": "7-bashans-ar-2",
-      "name": "ميلاد أنبا شنوده رئيس المتوحدبن",
+      "name": "ميلاد أنبا شنوده رئيس المتوحدين",
       "copticDate": {
         "monthIndex": 9,
         "month": "Bashans",
@@ -8608,7 +8608,7 @@
     {
       "recordKey": "9-8-1-8-bashans-the-martyrdom-of-st-john-of-senhout",
       "sourceId": "8-bashans-the-martyrdom-of-st-john-of-senhout",
-      "name": "نياحة أنبا يحنس السنهورى",
+      "name": "استشهاد أنبا يحنس السنهورى",
       "copticDate": {
         "monthIndex": 9,
         "month": "Bashans",
@@ -8636,7 +8636,7 @@
     {
       "recordKey": "9-8-3-8-bashans-ar-3",
       "sourceId": "8-bashans-ar-3",
-      "name": "تذكار صعود ربنا الى السماء على اعتبار ان صلبه 27 برمهات وقيامته 29برمهات",
+      "name": "تذكار صعود ربنا الى السماء على اعتبار ان صلبه 27 برمهات وقيامته 29 برمهات",
       "copticDate": {
         "monthIndex": 9,
         "month": "Bashans",
@@ -8930,7 +8930,7 @@
     {
       "recordKey": "9-18-1-18-bashans-the-departure-of-st-george-gaorgi-the-friend-of-st",
       "sourceId": "18-bashans-the-departure-of-st-george-gaorgi-the-friend-of-st",
-      "name": "نياحة الانبا جورحى رفيق إبرام",
+      "name": "نياحة الانبا جورجي رفيق إبرام",
       "copticDate": {
         "monthIndex": 9,
         "month": "Bashans",
@@ -9406,7 +9406,7 @@
     {
       "recordKey": "10-5-1-5-paona-the-departure-of-st-james-of-the-east",
       "sourceId": "5-paona-the-departure-of-st-james-of-the-east",
-      "name": "استشهاد القديس يعقوب المشرقى",
+      "name": "نياحة القديس يعقوب المشرقى",
       "copticDate": {
         "monthIndex": 10,
         "month": "Paona",
@@ -9616,7 +9616,7 @@
     {
       "recordKey": "10-10-4-10-paona-the-departure-of-st-yoannis-the-16th-the-103rd-pop",
       "sourceId": "10-paona-the-departure-of-st-yoannis-the-16th-the-103rd-pop",
-      "name": "نياحة القديس البابا يوأنس أل 103 من باباوات الإسكندرية",
+      "name": "نياحة القديس البابا يوأنس الـ 103 من باباوات الإسكندرية",
       "copticDate": {
         "monthIndex": 10,
         "month": "Paona",
@@ -10148,7 +10148,7 @@
     {
       "recordKey": "10-28-1-28-paona-the-departure-of-st-theodosius-33rd-pope-of-alexan",
       "sourceId": "28-paona-the-departure-of-st-theodosius-33rd-pope-of-alexan",
-      "name": "نياحة البابا ثاؤذورس \"33 \"",
+      "name": "نياحة البابا ثاؤدسيوس ال33",
       "copticDate": {
         "monthIndex": 10,
         "month": "Paona",
@@ -10274,7 +10274,7 @@
     {
       "recordKey": "11-3-1-3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t",
       "sourceId": "3-epep-the-departure-of-st-kyrillos-cyril-the-first-the-t",
-      "name": "استشهاد القديس كيرلس عمود الدين البابا ال24",
+      "name": "نياحة القديس كيرلس عمود الدين البابا ال24",
       "copticDate": {
         "monthIndex": 11,
         "month": "Epep",
@@ -10470,7 +10470,7 @@
     {
       "recordKey": "11-10-2-10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale",
       "sourceId": "10-epep-the-departure-of-anba-gabriel-vii-95th-pope-of-ale",
-      "name": "نياحة الأنبا غبريال السابع البابا أل 95",
+      "name": "نياحة الأنبا غبريال السابع البابا الـ 95",
       "copticDate": {
         "monthIndex": 11,
         "month": "Epep",
@@ -10792,7 +10792,7 @@
     {
       "recordKey": "11-19-3-19-epep-the-departure-of-pope-youanis-x-85th-patriarch-of-",
       "sourceId": "19-epep-the-departure-of-pope-youanis-x-85th-patriarch-of-",
-      "name": "نياحة البابا يوأنس العاشر البطريرك أل 85",
+      "name": "نياحة البابا يوأنس العاشر البطريرك الـ 85",
       "copticDate": {
         "monthIndex": 11,
         "month": "Epep",
@@ -11268,7 +11268,7 @@
     {
       "recordKey": "12-5-1-5-mesra-the-departure-of-st-john-the-soldier",
       "sourceId": "5-mesra-the-departure-of-st-john-the-soldier",
-      "name": "استشهاد القديس يوحنا الجندى",
+      "name": "نياحة القديس يوحنا الجندى",
       "copticDate": {
         "monthIndex": 12,
         "month": "Mesra",
@@ -11492,7 +11492,7 @@
     {
       "recordKey": "12-16-2-16-mesra-the-departure-of-st-mattias-iv-mattheos-102nd-patr",
       "sourceId": "16-mesra-the-departure-of-st-mattias-iv-mattheos-102nd-patr",
-      "name": "نياحة البابا القديس متاؤس الرابع البطريرك أل 102",
+      "name": "نياحة البابا القديس متاؤس الرابع البطريرك الـ 102",
       "copticDate": {
         "monthIndex": 12,
         "month": "Mesra",
@@ -11716,7 +11716,7 @@
     {
       "recordKey": "12-25-2-25-mesra-the-departure-of-st-macarius-iii-114th-pope-of-ale",
       "sourceId": "25-mesra-the-departure-of-st-macarius-iii-114th-pope-of-ale",
-      "name": "نياحة القديس البابا مكاريوس الثالث البطريرك أل 114",
+      "name": "نياحة القديس البابا مكاريوس الثالث البطريرك الـ 114",
       "copticDate": {
         "monthIndex": 12,
         "month": "Mesra",
@@ -11842,7 +11842,7 @@
     {
       "recordKey": "13-1-1-1-nasie-the-departure-of-st-eutychus",
       "sourceId": "1-nasie-the-departure-of-st-eutychus",
-      "name": "استشهاد القديس أفتيخوس",
+      "name": "نياحة القديس أفتيخوس",
       "copticDate": {
         "monthIndex": 13,
         "month": "Nasie",
@@ -11912,7 +11912,7 @@
     {
       "recordKey": "13-3-3-3-nasie-departure-of-st-yoannis-xiv",
       "sourceId": "3-nasie-departure-of-st-yoannis-xiv",
-      "name": "نياحة البابا يوأنس الرابع عشر البطريرك أل 96",
+      "name": "نياحة البابا يوأنس الرابع عشر البطريرك الـ 96",
       "copticDate": {
         "monthIndex": 13,
         "month": "Nasie",
